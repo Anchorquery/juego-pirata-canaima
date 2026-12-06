@@ -3,10 +3,14 @@
 Uso:
   python generar_imagen.py --prompt "texto" --salida ruta.png [--ancho 1344 --alto 768]
                            [--ref imagen1.png --ref imagen2.png] [--semilla 123] [--pasos 4]
+                           [--inicial pose.png --fuerza 0.7]
 
 - Sin --ref: texto a imagen.
 - Con --ref: edición / generación guiada por una o varias imágenes de referencia
   (en el prompt se puede citar "image 1", "image 2"...).
+- Con --inicial: imagen a imagen. Parte de esa imagen (redimensionada a --ancho x --alto) en vez de ruido y
+  solo repinta una parte (--fuerza: 0 = no cambia nada, 1 = la ignora). Sirve para fijar una pose
+  (silueta de maniquí) y que Klein la "vista" con la referencia del personaje.
 Requiere ComfyUI arrancado (por defecto en http://127.0.0.1:8188).
 """
 import argparse
@@ -43,7 +47,7 @@ def subir_imagen(ruta: Path) -> str:
     return resp["name"] if not resp.get("subfolder") else f"{resp['subfolder']}/{resp['name']}"
 
 
-def construir_flujo(prompt, ancho, alto, semilla, pasos, refs):
+def construir_flujo(prompt, ancho, alto, semilla, pasos, refs, inicial=None, fuerza=1.0):
     g = {
         "unet": {"class_type": "UNETLoader", "inputs": {"unet_name": UNET, "weight_dtype": "default"}},
         "clip": {"class_type": "CLIPLoader", "inputs": {"clip_name": CLIP, "type": "flux2", "device": "default"}},
@@ -64,15 +68,26 @@ def construir_flujo(prompt, ancho, alto, semilla, pasos, refs):
     g.update({
         "guia": {"class_type": "CFGGuider", "inputs": {"model": ["unet", 0], "positive": pos, "negative": neg, "cfg": 1.0}},
         "muestreador": {"class_type": "KSamplerSelect", "inputs": {"sampler_name": "euler"}},
-        "sigmas": {"class_type": "Flux2Scheduler", "inputs": {"steps": pasos, "width": ancho, "height": alto}},
         "ruido": {"class_type": "RandomNoise", "inputs": {"noise_seed": semilla}},
-        "latente": {"class_type": "EmptyFlux2LatentImage", "inputs": {"width": ancho, "height": alto, "batch_size": 1}},
         "muestreo": {"class_type": "SamplerCustomAdvanced",
                      "inputs": {"noise": ["ruido", 0], "guider": ["guia", 0], "sampler": ["muestreador", 0],
                                 "sigmas": ["sigmas", 0], "latent_image": ["latente", 0]}},
         "decod": {"class_type": "VAEDecode", "inputs": {"samples": ["muestreo", 0], "vae": ["vae", 0]}},
         "guardar": {"class_type": "SaveImage", "inputs": {"images": ["decod", 0], "filename_prefix": "claude"}},
     })
+    if inicial is None:
+        g["sigmas"] = {"class_type": "Flux2Scheduler", "inputs": {"steps": pasos, "width": ancho, "height": alto}}
+        g["latente"] = {"class_type": "EmptyFlux2LatentImage", "inputs": {"width": ancho, "height": alto, "batch_size": 1}}
+    else:
+        # Programa de ruido completo de round(pasos / fuerza) pasos, del que solo se recorren los `pasos` últimos.
+        total = max(pasos, round(pasos / fuerza))
+        g["todas"] = {"class_type": "Flux2Scheduler", "inputs": {"steps": total, "width": ancho, "height": alto}}
+        g["corte"] = {"class_type": "SplitSigmas", "inputs": {"sigmas": ["todas", 0], "step": total - pasos}}
+        g["inicio"] = {"class_type": "LoadImage", "inputs": {"image": inicial}}
+        g["inicio_escala"] = {"class_type": "ImageScale", "inputs": {"image": ["inicio", 0], "upscale_method": "lanczos",
+                                                                    "width": ancho, "height": alto, "crop": "center"}}
+        g["latente"] = {"class_type": "VAEEncode", "inputs": {"pixels": ["inicio_escala", 0], "vae": ["vae", 0]}}
+        g["muestreo"]["inputs"]["sigmas"] = ["corte", 1]
     return g
 
 
@@ -85,11 +100,16 @@ def main():
     p.add_argument("--ref", action="append", default=[])
     p.add_argument("--semilla", type=int, default=None)
     p.add_argument("--pasos", type=int, default=4)
+    p.add_argument("--inicial", default=None)
+    p.add_argument("--fuerza", type=float, default=0.7)
     a = p.parse_args()
+    if not 0 < a.fuerza <= 1:
+        sys.exit("--fuerza debe estar entre 0 (sin cambios) y 1")
 
     semilla = a.semilla if a.semilla is not None else random.randint(0, 2**48)
     refs = [subir_imagen(Path(r)) for r in a.ref]
-    flujo = construir_flujo(a.prompt, a.ancho, a.alto, semilla, a.pasos, refs)
+    inicial = subir_imagen(Path(a.inicial)) if a.inicial else None
+    flujo = construir_flujo(a.prompt, a.ancho, a.alto, semilla, a.pasos, refs, inicial, a.fuerza)
     resp = json.loads(peticion("/prompt", json.dumps({"prompt": flujo, "client_id": "claude"}).encode(),
                                {"Content-Type": "application/json"}))
     if resp.get("node_errors"):

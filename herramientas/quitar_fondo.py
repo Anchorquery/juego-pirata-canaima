@@ -8,16 +8,20 @@ Uso (con el Python de ComfyUI, que ya tiene torch con CUDA):
 - Sin --silueta: PNG RGBA con el color original y el fondo transparente.
 - Con --silueta: PNG blanco con alfa binario (lo que usa el juego: Godot lo tiñe con `modulate`
   al color de tinta #0B0D1A). --umbral decide qué es figura (0-1).
+- --suavizar R (solo con --silueta): redondea el contorno (desenfoque de radio R y umbral) para quitar los
+  dientes de sierra que deja la IA en los bordes. 2-4 va bien a 1024 px.
 
 El modelo (~450 MB) se descarga la primera vez de Hugging Face (ZhengPeng7/BiRefNet) en una
 revisión fijada y queda en la caché de Hugging Face.
 """
 import argparse
+import json
+import urllib.request
 from pathlib import Path
 
 import numpy as np
 import torch
-from PIL import Image
+from PIL import Image, ImageFilter
 from torchvision import transforms
 from transformers import AutoModelForImageSegmentation
 
@@ -33,7 +37,18 @@ preparar = transforms.Compose([
 ])
 
 
+def liberar_comfyui() -> None:
+    """Si ComfyUI está abierto, le pide que descargue sus modelos de la GPU (si no, BiRefNet se queda sin VRAM)."""
+    try:
+        req = urllib.request.Request("http://127.0.0.1:8188/free", json.dumps(
+            {"unload_models": True, "free_memory": True}).encode(), {"Content-Type": "application/json"})
+        urllib.request.urlopen(req, timeout=5).read()
+    except OSError:
+        pass
+
+
 def cargar_modelo():
+    liberar_comfyui()
     modelo = AutoModelForImageSegmentation.from_pretrained(MODELO, revision=REVISION, trust_remote_code=True)
     dispositivo = "cuda" if torch.cuda.is_available() else "cpu"
     modelo.to(dispositivo).eval()
@@ -52,11 +67,15 @@ def mascara(modelo, dispositivo, imagen: Image.Image) -> np.ndarray:
     return m.numpy()
 
 
-def procesar(modelo, dispositivo, entrada: Path, salida: Path, silueta: bool, umbral: float) -> None:
+def procesar(modelo, dispositivo, entrada: Path, salida: Path, silueta: bool, umbral: float,
+             suavizar: float = 0) -> None:
     imagen = Image.open(entrada)
     m = mascara(modelo, dispositivo, imagen)
     if silueta:
         alfa = (m >= umbral).astype(np.uint8) * 255
+        if suavizar > 0:
+            borroso = Image.fromarray(alfa).filter(ImageFilter.GaussianBlur(suavizar))
+            alfa = (np.asarray(borroso) >= 128).astype(np.uint8) * 255
         rgba = np.dstack([np.full_like(alfa, 255)] * 3 + [alfa])
     else:
         rgb = np.asarray(imagen.convert("RGB"))
@@ -72,15 +91,16 @@ def main() -> None:
     p.add_argument("salida", type=Path)
     p.add_argument("--silueta", action="store_true")
     p.add_argument("--umbral", type=float, default=0.5)
+    p.add_argument("--suavizar", type=float, default=0)
     a = p.parse_args()
 
     modelo, dispositivo = cargar_modelo()
     if a.entrada.is_dir():
         archivos = sorted(f for f in a.entrada.iterdir() if f.suffix.lower() in EXTENSIONES)
         for f in archivos:
-            procesar(modelo, dispositivo, f, a.salida / (f.stem + ".png"), a.silueta, a.umbral)
+            procesar(modelo, dispositivo, f, a.salida / (f.stem + ".png"), a.silueta, a.umbral, a.suavizar)
     else:
-        procesar(modelo, dispositivo, a.entrada, a.salida, a.silueta, a.umbral)
+        procesar(modelo, dispositivo, a.entrada, a.salida, a.silueta, a.umbral, a.suavizar)
 
 
 if __name__ == "__main__":
