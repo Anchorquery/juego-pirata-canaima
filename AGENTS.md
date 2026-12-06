@@ -1,0 +1,39 @@
+# Pirata de Canaima — reglas del proyecto
+
+Reglas comunes para cualquier agente (Claude Code, Codex...). `CLAUDE.md` importa este archivo y solo añade notas propias de Claude.
+
+Juego de acción 2D (metroidvania) sobre un pirata que roba una reliquia y desata una maldición sobre Canaima (Venezuela). Responde siempre en español.
+
+## Motor
+- **Godot 4.7.2 stable**. No uses APIs de Godot 3 (`ParallaxBackground`, `KinematicBody2D`, `yield`, `export var`...). Usa `Parallax2D`, `CharacterBody2D`, `await`, `@export`.
+- **GDScript con tipos estáticos** (`var x: int`, `func f() -> void`). Indentación con tabuladores.
+- Ejecutable: `C:\Users\Pruebas\AppData\Local\Microsoft\WinGet\Packages\GodotEngine.GodotEngine_Microsoft.Winget.Source_8wekyb3d8bbwe\Godot_v4.7.2-stable_win64_console.exe`
+- Comprobar que todo compila: `<godot> --headless --path . --import` y `<godot> --headless --path . --quit-after 120`.
+- Comprobar un script suelto: `<godot> --headless --path . --check-only --script res://scripts/x.gd`.
+- Grabar la demo: `<godot> --path . --write-movie capturas/demo.avi --resolution 1280x720 -- --demo`
+
+## Herramientas de IA instaladas
+- **Godot AI 4.5.1** (`addons/godot_ai`, telemetría desactivada). MCP `godot-ai` configurado en `.mcp.json` (Claude) y `.codex/config.toml` (Codex). Requiere el **editor de Godot abierto** con este proyecto: con él cerrado, las herramientas `godot-ai` no responden. Úsalo para crear y editar escenas y nodos, ejecutar el juego y hacer capturas, en vez de escribir `.tscn` a mano. Para actualizarlo usa el botón **Update** del dock: nunca descomprimas encima de `addons/godot_ai/`.
+- **GodotPrompter**: skills de Godot 4 (máquina de estados, cámara, guardado, UI, testing...). Cárgalas antes de diseñar un sistema.
+- **GUT 9.7.1** (`addons/gut`): tests en `tests/test_*.gd`. Tras cualquier cambio de jugabilidad ejecuta
+  `<godot> --headless --path . -s addons/gut/gut_cmdln.gd` y no des nada por terminado con tests en rojo.
+- **Dialogic 2** (`addons/dialogic`, versión alpha): diálogos y cinemáticas. Los timelines y personajes se editan en su pestaña del editor.
+
+## Hooks automáticos (Claude y Codex)
+Comparten `herramientas/hooks/godot_hooks.py`:
+- **Tras editar un `.gd`**: se valida con `--check-only`. Si hay error de sintaxis o de tipos te llega como respuesta del hook: corrígelo antes de seguir.
+- **Al terminar un turno**: si cambió algún `.gd`/`.tscn` desde la última pasada en verde, se ejecuta GUT. Con tests en rojo el turno no se da por cerrado hasta arreglarlos.
+- **Al empezar la sesión**: avisa si el editor de Godot está cerrado (el MCP no responderá).
+
+## Estructura
+- `escenas/`, `scripts/`, `shaders/` — juego.
+- `arte/fuentes/` — imágenes generadas por IA, sin tocar (ignoradas por Godot).
+- `arte/juego/` — texturas procesadas que usa el juego (`herramientas/procesar_prueba.py`).
+- `herramientas/` — `generar_imagen.py` (ComfyUI local, Flux.2 Klein 4B; arrancar antes `E:\ComfyUI_windows_portable\iniciar_comfyui_claude.bat`), `hooks/`.
+- `historia/` — bóveda de Obsidian (guion, mundo, **guía de estilo** en `historia/07-Arte/Guia-de-estilo.md`). Sincronizada con el móvil por Syncthing: no la reorganices sin pedirlo.
+
+## Arte
+Sigue `historia/07-Arte/Guia-de-estilo.md`: capa de juego en **silueta** (tinta `#0B0D1A`, acentos rojo `#B3202A` y turquesa `#3FF5D8`), fondos **pintados**, cada zona en versión corrompida y sana.
+
+## Git
+- Assets binarios en Git LFS (`.gitattributes`). `.godot/` nunca se sube.

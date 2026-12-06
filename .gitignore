@@ -1,0 +1,19 @@
+# Godot
+.godot/
+*.translation
+export/
+builds/
+
+# Obsidian (estado local de la app)
+historia/.obsidian/workspace*.json
+historia/.obsidian/cache
+
+# Syncthing
+.stfolder
+.stversions/
+*.sync-conflict-*
+
+# Grabaciones de prueba
+capturas/*.avi
+# Claude Code (ajustes personales)
+.claude/settings.local.json

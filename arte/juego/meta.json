@@ -1,0 +1,31 @@
+{
+  "suelo_borde": 259.0,
+  "suelo_tam": [
+    2048,
+    512
+  ],
+  "plataforma_borde": 24.0,
+  "plataforma_tam": [
+    712,
+    342
+  ],
+  "totem_tam": [
+    245,
+    886
+  ],
+  "pirata": {
+    "alto": 994,
+    "ancho": 468,
+    "corte_faldon": 543,
+    "cintura": 547,
+    "colgante": [
+      347.8744680851064,
+      335.336170212766
+    ],
+    "hombro_y": 298,
+    "hombro_x": [
+      202,
+      325
+    ]
+  }
+}

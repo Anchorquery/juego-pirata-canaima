@@ -1,0 +1,46 @@
+{
+  "mcpServers": {
+    "godot-ai": {
+      "args": [
+        "-c",
+        "import subprocess,sys; raise SystemExit(subprocess.call(sys.argv[1:], stdin=sys.stdin, stdout=sys.stdout, stderr=sys.stderr, creationflags=0x08000000))",
+        "C:\\Users\\Pruebas/.local/bin/uvx.exe",
+        "--isolated",
+        "--no-config",
+        "--no-env-file",
+        "--no-sources",
+        "--no-build",
+        "--index-strategy",
+        "first-index",
+        "--keyring-provider",
+        "disabled",
+        "--exclude-newer",
+        "2026-11-29T00:00:00Z",
+        "--exclude-newer-package",
+        "godot-ai=false",
+        "--python",
+        ">=3.11,<3.15",
+        "--index",
+        "https://pypi.org/simple",
+        "--default-index",
+        "https://pypi.org/simple",
+        "--find-links",
+        "https://pypi.org/simple/godot-ai/",
+        "--link-mode",
+        "copy",
+        "--from",
+        "godot-ai==4.5.1",
+        "godot-ai",
+        "attach",
+        "--port",
+        "8000",
+        "--ws-port",
+        "9500",
+        "--disable-telemetry"
+      ],
+      "command": "C:\\Python311/pythonw.exe",
+      "env": {},
+      "type": "stdio"
+    }
+  }
+}

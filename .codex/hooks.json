@@ -1,0 +1,40 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "apply_patch|Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"C:/Python311/python.exe\" \"C:/Users/Pruebas/Desktop/apps/juego-pirata-canaima/herramientas/hooks/godot_hooks.py\" post-edit",
+            "timeout": 90,
+            "statusMessage": "Validando GDScript con Godot..."
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"C:/Python311/python.exe\" \"C:/Users/Pruebas/Desktop/apps/juego-pirata-canaima/herramientas/hooks/godot_hooks.py\" stop",
+            "timeout": 330,
+            "statusMessage": "Ejecutando tests GUT..."
+          }
+        ]
+      }
+    ],
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"C:/Python311/python.exe\" \"C:/Users/Pruebas/Desktop/apps/juego-pirata-canaima/herramientas/hooks/godot_hooks.py\" session-start",
+            "timeout": 15
+          }
+        ]
+      }
+    ]
+  }
+}
