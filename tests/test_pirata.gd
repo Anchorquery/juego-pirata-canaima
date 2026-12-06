@@ -25,26 +25,26 @@ func test_se_queda_en_el_suelo() -> void:
 
 
 func test_camina_a_la_derecha() -> void:
-	_pirata.entrada_virtual = {"eje": 1.0}
+	_pirata.entrada_virtual = { "eje": 1.0 }
 	await wait_physics_frames(30)
 	assert_gt(_pirata.position.x, 100.0)
 	assert_almost_eq(_pirata.velocity.x, Pirata.VELOCIDAD, 1.0)
 
 
 func test_salta_y_vuelve_a_caer() -> void:
-	_pirata.entrada_virtual = {"saltar": true}
+	_pirata.entrada_virtual = { "saltar": true }
 	await wait_physics_frames(10)
 	assert_false(_pirata.is_on_floor(), "debería estar en el aire")
 	assert_lt(_pirata.position.y, -50.0)
-	_pirata.entrada_virtual = {}
+	_pirata.entrada_virtual = { }
 	await wait_physics_frames(90)
 	assert_true(_pirata.is_on_floor(), "debería haber aterrizado")
 
 
 func test_soltar_salto_lo_acorta() -> void:
-	_pirata.entrada_virtual = {"saltar": true}
+	_pirata.entrada_virtual = { "saltar": true }
 	await wait_physics_frames(3)
-	_pirata.entrada_virtual = {}
+	_pirata.entrada_virtual = { }
 	var altura_min := 0.0
 	for i in 60:
 		await wait_physics_frames(1)

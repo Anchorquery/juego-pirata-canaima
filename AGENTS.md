@@ -11,6 +11,12 @@ Juego de acción 2D (metroidvania) sobre un pirata que roba una reliquia y desat
 - Comprobar que todo compila: `<godot> --headless --path . --import` y `<godot> --headless --path . --quit-after 120`.
 - Comprobar un script suelto: `<godot> --headless --path . --check-only --script res://scripts/x.gd`.
 - Grabar la demo: `<godot> --path . --write-movie capturas/demo.avi --resolution 1280x720 -- --demo`
+- Exportar a Windows (plantillas 4.7.2 instaladas, preset en `export_presets.cfg`): `<godot> --headless --path . --export-release "Windows Desktop" builds/windows/PirataDeCanaima.exe`. `builds/` no se sube.
+
+## Formato y lint de GDScript
+- `gdscript-formatter` 0.28.0 (GDQuest) está en el PATH. Tras editar un script: `gdscript-formatter --verify-structure <archivo.gd>` y `gdscript-formatter lint <archivo.gd>`.
+- Si el formateador dice "structurally different", **no lo fuerces**: es un fallo suyo (pasa hoy con `scripts/prueba_sabana.gd`); deja el archivo como está.
+- Nunca formatees `addons/`.
 
 ## Herramientas de IA instaladas
 - **Godot AI 4.5.1** (`addons/godot_ai`, telemetría desactivada). MCP `godot-ai` configurado en `.mcp.json` (Claude) y `.codex/config.toml` (Codex). Requiere el **editor de Godot abierto** con este proyecto: con él cerrado, las herramientas `godot-ai` no responden. Úsalo para crear y editar escenas y nodos, ejecutar el juego y hacer capturas, en vez de escribir `.tscn` a mano. Para actualizarlo usa el botón **Update** del dock: nunca descomprimas encima de `addons/godot_ai/`.
@@ -18,6 +24,10 @@ Juego de acción 2D (metroidvania) sobre un pirata que roba una reliquia y desat
 - **GUT 9.7.1** (`addons/gut`): tests en `tests/test_*.gd`. Tras cualquier cambio de jugabilidad ejecuta
   `<godot> --headless --path . -s addons/gut/gut_cmdln.gd` y no des nada por terminado con tests en rojo.
 - **Dialogic 2** (`addons/dialogic`, versión alpha): diálogos y cinemáticas. Los timelines y personajes se editan en su pestaña del editor.
+- **Phantom Camera 0.12.1.1** (`addons/phantom_camera`): cámaras del juego. Usa `PhantomCameraHost` en la `Camera2D` y nodos `PhantomCamera2D` (seguimiento, límites, zonas, transiciones) en vez de mover la cámara a mano.
+
+## Programas externos
+- **Krita**: retoque de siluetas y fondos generados en `arte/fuentes/` antes de procesarlos.
 
 ## Hooks automáticos (Claude y Codex)
 Comparten `herramientas/hooks/godot_hooks.py`:

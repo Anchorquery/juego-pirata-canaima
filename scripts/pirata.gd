@@ -22,7 +22,7 @@ const TURQUESA := Color("3ff5d8")
 const PIE := Vector2(245, 1090)
 
 ## Entrada virtual para el modo demo: {"eje": float, "saltar": bool, "atacar": bool}
-var entrada_virtual: Dictionary = {}
+var entrada_virtual: Dictionary = { }
 var usar_entrada_virtual := false
 
 var _rig: Node2D
@@ -64,8 +64,8 @@ func _ready() -> void:
 	_construir_rig()
 	_construir_golpe()
 
-
 # ---------------------------------------------------------------- entrada
+
 
 static func _configurar_entrada() -> void:
 	var mapa := {
@@ -104,8 +104,8 @@ func _atacar_mantenido() -> bool:
 		return bool(entrada_virtual.get("atacar", false))
 	return Input.is_action_pressed("atacar")
 
-
 # ---------------------------------------------------------------- física
+
 
 func _physics_process(delta: float) -> void:
 	var eje := _eje()
@@ -157,8 +157,8 @@ func _revisar_golpe() -> void:
 		_golpeados.append(objetivo)
 		objetivo.call("recibir_golpe", self)
 
-
 # ---------------------------------------------------------------- animación
+
 
 func _process(delta: float) -> void:
 	_tiempo += delta
@@ -171,11 +171,23 @@ func _process(delta: float) -> void:
 		var s := sin(_fase)
 		_muslo_d.rotation = lerp_angle(_muslo_d.rotation, -s * 0.6 * r, 0.5)
 		_muslo_t.rotation = lerp_angle(_muslo_t.rotation, s * 0.6 * r, 0.5)
-		_espinilla_d.rotation = lerp_angle(_espinilla_d.rotation, maxf(0.0, sin(_fase - 1.3)) * 1.0 * r, 0.5)
-		_espinilla_t.rotation = lerp_angle(_espinilla_t.rotation, maxf(0.0, -sin(_fase - 1.3)) * 1.0 * r, 0.5)
+		_espinilla_d.rotation = lerp_angle(
+			_espinilla_d.rotation,
+			maxf(0.0, sin(_fase - 1.3)) * 1.0 * r,
+			0.5,
+		)
+		_espinilla_t.rotation = lerp_angle(
+			_espinilla_t.rotation,
+			maxf(0.0, -sin(_fase - 1.3)) * 1.0 * r,
+			0.5,
+		)
 		_cuerpo.position.y = -absf(cos(_fase)) * 16.0 * r + sin(_tiempo * 2.2) * 4.0 * (1.0 - r)
 		_cuerpo.rotation = lerp_angle(_cuerpo.rotation, 0.06 * r, 0.2)
-		_cintura.rotation = lerp_angle(_cintura.rotation, 0.10 * r + sin(_fase * 2.0) * 0.03 * r, 0.25)
+		_cintura.rotation = lerp_angle(
+			_cintura.rotation,
+			0.10 * r + sin(_fase * 2.0) * 0.03 * r,
+			0.25,
+		)
 		_cintura.scale.y = lerpf(_cintura.scale.y, 1.0, 0.3)
 		_brazo_t.rotation = lerp_angle(_brazo_t.rotation, s * 0.45 * r + 0.1, 0.4)
 	else:
@@ -213,8 +225,8 @@ func destello() -> void:
 	tw.tween_property(_brillo_colgante, "scale", Vector2.ONE * 9.0, 0.25)
 	tw.tween_property(_brillo_colgante, "scale", Vector2.ONE * 2.4, 1.2)
 
-
 # ---------------------------------------------------------------- construcción del rig
+
 
 func _construir_rig() -> void:
 	_rig = Node2D.new()
@@ -264,19 +276,33 @@ func _construir_rig() -> void:
 	_espada.position = Vector2(0, 22)
 	mano.add_child(_espada)
 	var hoja := Polygon2D.new()
-	hoja.polygon = PackedVector2Array([
-		Vector2(-9, 8), Vector2(9, 8), Vector2(16, 90), Vector2(26, 170), Vector2(34, 245),
-		Vector2(24, 285), Vector2(8, 250), Vector2(0, 170), Vector2(-6, 90)])
+	hoja.polygon = PackedVector2Array(
+		[
+			Vector2(-9, 8),
+			Vector2(9, 8),
+			Vector2(16, 90),
+			Vector2(26, 170),
+			Vector2(34, 245),
+			Vector2(24, 285),
+			Vector2(8, 250),
+			Vector2(0, 170),
+			Vector2(-6, 90),
+		]
+	)
 	hoja.color = Color("2c3554")
 	hoja.antialiased = true
 	_espada.add_child(hoja)
 	var filo := Line2D.new()
-	filo.points = PackedVector2Array([Vector2(9, 10), Vector2(16, 92), Vector2(26, 172), Vector2(33, 246)])
+	filo.points = PackedVector2Array(
+		[Vector2(9, 10), Vector2(16, 92), Vector2(26, 172), Vector2(33, 246)]
+	)
 	filo.width = 5.0
 	filo.default_color = Color("7d8bb5")
 	_espada.add_child(filo)
 	var guarda := Polygon2D.new()
-	guarda.polygon = PackedVector2Array([Vector2(-26, -2), Vector2(26, -2), Vector2(22, 12), Vector2(-22, 12)])
+	guarda.polygon = PackedVector2Array(
+		[Vector2(-26, -2), Vector2(26, -2), Vector2(22, 12), Vector2(-22, 12)]
+	)
 	guarda.color = TINTA
 	_espada.add_child(guarda)
 
@@ -321,28 +347,54 @@ func _segmento(padre: Node2D, pos: Vector2, puntos: PackedVector2Array, color: C
 
 
 func _poly_muslo() -> PackedVector2Array:
-	return PackedVector2Array([Vector2(-36, -30), Vector2(36, -30), Vector2(31, 196), Vector2(-27, 196)])
+	return PackedVector2Array(
+		[Vector2(-36, -30), Vector2(36, -30), Vector2(31, 196), Vector2(-27, 196)]
+	)
 
 
 func _poly_espinilla() -> PackedVector2Array:
-	return PackedVector2Array([
-		Vector2(-28, -6), Vector2(30, -6), Vector2(28, 92), Vector2(40, 98), Vector2(40, 150),
-		Vector2(66, 158), Vector2(92, 170), Vector2(94, 182), Vector2(-34, 182), Vector2(-38, 150),
-		Vector2(-34, 98)])
+	return PackedVector2Array(
+		[
+			Vector2(-28, -6),
+			Vector2(30, -6),
+			Vector2(28, 92),
+			Vector2(40, 98),
+			Vector2(40, 150),
+			Vector2(66, 158),
+			Vector2(92, 170),
+			Vector2(94, 182),
+			Vector2(-34, 182),
+			Vector2(-38, 150),
+			Vector2(-34, 98),
+		]
+	)
 
 
 func _poly_brazo() -> PackedVector2Array:
-	return PackedVector2Array([Vector2(-34, -24), Vector2(32, -26), Vector2(27, 172), Vector2(-25, 172)])
+	return PackedVector2Array(
+		[Vector2(-34, -24), Vector2(32, -26), Vector2(27, 172), Vector2(-25, 172)]
+	)
 
 
 func _poly_antebrazo() -> PackedVector2Array:
-	return PackedVector2Array([
-		Vector2(-25, -6), Vector2(27, -6), Vector2(25, 112), Vector2(38, 124), Vector2(36, 150),
-		Vector2(-34, 150), Vector2(-36, 124), Vector2(-23, 112)])
+	return PackedVector2Array(
+		[
+			Vector2(-25, -6),
+			Vector2(27, -6),
+			Vector2(25, 112),
+			Vector2(38, 124),
+			Vector2(36, 150),
+			Vector2(-34, 150),
+			Vector2(-36, 124),
+			Vector2(-23, 112),
+		]
+	)
 
 
 func _poly_mano() -> PackedVector2Array:
-	return PackedVector2Array([Vector2(-20, -4), Vector2(20, -4), Vector2(24, 26), Vector2(4, 46), Vector2(-20, 32)])
+	return PackedVector2Array(
+		[Vector2(-20, -4), Vector2(20, -4), Vector2(24, 26), Vector2(4, 46), Vector2(-20, 32)]
+	)
 
 
 func _poly_tajo() -> PackedVector2Array:
