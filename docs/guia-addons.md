@@ -22,6 +22,7 @@ Hasta que se activen, el editor muestra errores tipo `Identifier "MetSys" not de
 | GUT | 9.7.1 | `addons/gut` | Tests |
 | Dialogic 2 | alpha | `addons/dialogic` | Diálogos y cinemáticas |
 | Godot AI | 4.5.1 | `addons/godot_ai` | MCP para que la IA maneje el editor |
+| Sentry | 2.5.1 (GDExtension) | `addons/sentry` | Errores y cuelgues de los jugadores (desactivado sin DSN) |
 
 LimboAI solo incluye los binarios de **Windows x86_64** y **Linux x86_64** (este último lo usa la CI). Si algún día se exporta a Mac, móvil o web, hay que volver a copiar los binarios de esa plataforma desde la release `v1.8.1` (`limboai+v1.8.1.gdextension-4.6.zip`).
 
@@ -76,6 +77,15 @@ Documentación: el README y el `SampleProject` del repositorio https://github.co
 - Todo el movimiento se calcula en `_physics_process`; Godot suaviza el dibujo entre ticks.
 - Tras teletransportar o reaparecer: `reset_physics_interpolation()` en el nodo movido.
 - Si algo sigue la posición de un cuerpo en `_process`, usar `get_global_transform_interpolated().origin` en vez de `position`. Pendiente en `prueba_sabana.gd` (líneas de la cámara).
+
+## Sentry — errores de los jugadores
+- Se activa solo cuando hay DSN: crear cuenta en sentry.io → proyecto *Godot* → copiar el DSN en **Configuración del proyecto → Sentry → Options → Dsn** (activar *Advanced Settings*). Sin DSN el SDK no hace nada.
+- El formulario de opiniones está en `addons/sentry/user_feedback/` (escena `user_feedback_gui.tscn`): sirve para un "Informar de un error" en el menú de pausa.
+- Solo trae binarios de Windows y Linux x86_64 (igual que LimboAI). Plan: activarlo para la demo pública.
+
+## godot-lsp — errores de GDScript para la IA
+- MCP `minimal-godot-mcp` 0.1.9 conectado al servidor de lenguaje del editor (puerto 6005). Necesita el editor abierto, igual que `godot-ai`.
+- Instalado con `npm install -g @ryanmazzolini/minimal-godot-mcp@0.1.9` (versión fijada a propósito; para actualizar, cambiar la versión y repetir).
 
 ## Formato y lint
 Ver la sección correspondiente de `AGENTS.md` (`gdscript-formatter`).

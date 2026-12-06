@@ -26,6 +26,7 @@ Juego de acción 2D (metroidvania) sobre un pirata que roba una reliquia y desat
 
 ## Herramientas de IA instaladas
 - **Godot AI 4.5.1** (`addons/godot_ai`, telemetría desactivada). MCP `godot-ai` configurado en `.mcp.json` (Claude) y `.codex/config.toml` (Codex). Requiere el **editor de Godot abierto** con este proyecto: con él cerrado, las herramientas `godot-ai` no responden. Úsalo para crear y editar escenas y nodos, ejecutar el juego y hacer capturas, en vez de escribir `.tscn` a mano. Para actualizarlo usa el botón **Update** del dock: nunca descomprimas encima de `addons/godot_ai/`.
+- **godot-lsp** (MCP `minimal-godot-mcp` 0.1.9, instalado con npm global; en `.mcp.json` y `.codex/config.toml`): errores de GDScript del servidor de lenguaje del editor (puerto 6005, editor abierto). Herramientas: `get_diagnostics` (un archivo), `scan_workspace_diagnostics` (todo menos `addons/`), `get_console_output` (salida del juego al ejecutarlo con F5). Úsalo tras editar scripts además del hook.
 - **GodotPrompter**: skills de Godot 4 (máquina de estados, cámara, guardado, UI, testing...). Cárgalas antes de diseñar un sistema.
 - **GUT 9.7.1** (`addons/gut`): tests en `tests/test_*.gd`. Tras cualquier cambio de jugabilidad ejecuta
   `<godot> --headless --path . -s addons/gut/gut_cmdln.gd` y no des nada por terminado con tests en rojo.
@@ -41,8 +42,12 @@ Juego de acción 2D (metroidvania) sobre un pirata que roba una reliquia y desat
 - **Interpolación de física activada**: mueve los cuerpos solo en `_physics_process` y llama a `reset_physics_interpolation()` tras teletransportar.
 - Golpes, daño, estadísticas, amuletos y guardado se programan en el proyecto (no hay addon para eso). El guardado es JSON en `user://` con campo `version`; nunca cargues `.tres` desde `user://`.
 
+- **Sentry 2.5.1** (`addons/sentry`, GDExtension, solo Windows y Linux x86_64): informes de errores y cuelgues de los jugadores. **Desactivado** hasta poner un DSN en *Configuración del proyecto → Sentry*. No pongas el DSN en el código.
+
 ## Programas externos
 - **Krita**: retoque de siluetas y fondos generados en `arte/fuentes/` antes de procesarlos.
+- **Audacity**: edición de efectos de sonido y música.
+- **VS Code + godot-tools 2.7.1**: para que el autor lea o edite scripts fuera del editor de Godot.
 
 ## Hooks automáticos (Claude y Codex)
 Comparten `herramientas/hooks/godot_hooks.py`:

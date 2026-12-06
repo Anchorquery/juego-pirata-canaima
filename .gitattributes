@@ -11,3 +11,5 @@
 *.safetensors filter=lfs diff=lfs merge=lfs -text
 *.dll filter=lfs diff=lfs merge=lfs -text
 *.so filter=lfs diff=lfs merge=lfs -text
+*.exe filter=lfs diff=lfs merge=lfs -text
+addons/sentry/bin/**/crashpad_handler filter=lfs diff=lfs merge=lfs -text

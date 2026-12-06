@@ -41,6 +41,16 @@
       "command": "C:\\Python311/pythonw.exe",
       "env": {},
       "type": "stdio"
+    },
+    "godot-lsp": {
+      "command": "node",
+      "args": [
+        "C:\\Users\\Pruebas\\AppData\\Roaming\\npm\\node_modules\\@ryanmazzolini\\minimal-godot-mcp\\dist\\index.js"
+      ],
+      "env": {
+        "GODOT_WORKSPACE_PATH": "C:\\Users\\Pruebas\\Desktop\\apps\\juego-pirata-canaima",
+        "GODOT_DAP_CONNECT": "lazy"
+      }
     }
   }
 }

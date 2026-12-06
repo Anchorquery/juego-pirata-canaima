@@ -45,3 +45,14 @@ tool_timeout_sec = 360
 
 [mcp_servers.godot-ai.env]
 GODOT_AI_DISABLE_TELEMETRY = "true"
+
+# Diagnósticos de GDScript desde el LSP del editor de Godot (puerto 6005, editor abierto)
+[mcp_servers.godot-lsp]
+command = "node"
+args = ['C:\Users\Pruebas\AppData\Roaming\npm\node_modules\@ryanmazzolini\minimal-godot-mcp\dist\index.js']
+startup_timeout_sec = 30
+tool_timeout_sec = 120
+
+[mcp_servers.godot-lsp.env]
+GODOT_WORKSPACE_PATH = 'C:\Users\Pruebas\Desktop\apps\juego-pirata-canaima'
+GODOT_DAP_CONNECT = "lazy"
