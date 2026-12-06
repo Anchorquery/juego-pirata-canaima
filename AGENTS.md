@@ -36,4 +36,6 @@ Comparten `herramientas/hooks/godot_hooks.py`:
 Sigue `historia/07-Arte/Guia-de-estilo.md`: capa de juego en **silueta** (tinta `#0B0D1A`, acentos rojo `#B3202A` y turquesa `#3FF5D8`), fondos **pintados**, cada zona en versión corrompida y sana.
 
 ## Git
-- Assets binarios en Git LFS (`.gitattributes`). `.godot/` nunca se sube.
+- Repositorio privado: https://github.com/Anchorquery/juego-pirata-canaima (rama `main`). Usa `gh` para GitHub.
+- La CI (`.github/workflows/tests.yml`) ejecuta GUT con Godot 4.7.2 en cada push: no subas nada con la CI en rojo.
+- Assets binarios en Git LFS (`.gitattributes`). `.godot/` nunca se sube. Formato de archivos en `.editorconfig`.
