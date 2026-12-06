@@ -59,7 +59,13 @@ Comparten `herramientas/hooks/godot_hooks.py`:
 - `escenas/`, `scripts/`, `shaders/` — juego.
 - `arte/fuentes/` — imágenes generadas por IA, sin tocar (ignoradas por Godot).
 - `arte/juego/` — texturas procesadas que usa el juego (`herramientas/procesar_prueba.py`).
-- `herramientas/` — `generar_imagen.py` (ComfyUI local, Flux.2 Klein 4B; arrancar antes `E:\ComfyUI_windows_portable\iniciar_comfyui_claude.bat`), `hooks/`.
+- `herramientas/` — con el Python de ComfyUI (`E:\ComfyUI_windows_portable\python_embeded\python.exe`; arrancar antes `E:\ComfyUI_windows_portable\iniciar_comfyui_claude.bat`):
+  - `generar_imagen.py`: imágenes con Flux.2 Klein 4B.
+  - `animar_wan.py`: de una pose a vídeo con Wan 2.2 TI2V 5B (fotogramas PNG).
+  - `quitar_fondo.py`: recorte con BiRefNet; `--silueta` da blanco + alfa.
+  - `hoja_sprites.py`: hoja de sprites y GIF de vista previa.
+  - `hooks/`: los hooks de Claude y Codex.
+  - Flujo completo de animación en **`docs/animacion.md`**.
 - `historia/` — bóveda de Obsidian (guion, mundo, **guía de estilo** en `historia/07-Arte/Guia-de-estilo.md`). Sincronizada con el móvil por Syncthing: no la reorganices sin pedirlo.
 
 ## Arte
@@ -75,7 +81,7 @@ Sigue `historia/07-Arte/Guia-de-estilo.md`: capa de juego en **silueta** (tinta 
 
 ## Skills compartidas (Claude y Codex)
 - Originales en `.agents/skills/<nombre>/SKILL.md` (Codex las lee de ahí). El hook de inicio de sesión las copia a `.claude/skills/` para Claude: **edita solo las de `.agents/skills/`**.
-- Disponibles: `generar-arte`, `registrar-decision`, `exportar-build`. Cuando existan los sistemas, añadir `nueva-sala`, `nuevo-enemigo`, `nuevo-poder`.
+- Disponibles: `generar-arte`, `animar`, `registrar-decision`, `exportar-build`. Cuando existan los sistemas, añadir `nueva-sala`, `nuevo-enemigo`, `nuevo-poder`.
 - Formato: frontmatter solo con `name` y `description` para que sirva a los dos agentes.
 
 ## Tareas

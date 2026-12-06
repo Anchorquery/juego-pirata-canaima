@@ -17,5 +17,5 @@ description: Genera arte del juego (fondos pintados, siluetas de personajes, ene
    ```
    Fondos: 2048×768. Personajes: 1024×1024. Anota la semilla para poder repetirla. Para varias imágenes, añade un bloque `Gen` a un `.ps1` como `herramientas/lote_prueba_sabana.ps1`.
 5. **Revisa** la imagen (ábrela y mírala). Si la silueta tiene detalle interior, sombras o color, repite con otra semilla.
-6. **Procesa** a `arte/juego/` (blanco + alfa, Godot la tiñe con `modulate`): amplía `herramientas/procesar_prueba.py` o crea un procesador equivalente; nunca edites a mano lo que hay en `arte/fuentes/`.
+6. **Procesa** a `arte/juego/` (blanco + alfa, Godot la tiñe con `modulate`): `herramientas/quitar_fondo.py ENTRADA SALIDA --silueta` (BiRefNet) o `herramientas/procesar_prueba.py` para los fondos; nunca edites a mano lo que hay en `arte/fuentes/`. Para animar una pose, usa la skill `animar`.
 7. Licencias: solo modelos con uso comercial (Flux.2 Klein **4B**, BiRefNet, Wan 2.2). Nunca Klein 9B, FLUX.2-dev ni RMBG-2.0.
