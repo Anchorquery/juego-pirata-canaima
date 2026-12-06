@@ -8,7 +8,9 @@ Uso (con el Python de ComfyUI, que ya tiene torch con CUDA):
 - Sin --silueta: PNG RGBA con el color original y el fondo transparente.
 - Con --silueta: PNG blanco con alfa binario (lo que usa el juego: Godot lo tiñe con `modulate`
   al color de tinta #0B0D1A). --umbral decide qué es figura (0-1).
-- --suavizar R (solo con --silueta): redondea el contorno (desenfoque de radio R y umbral) para quitar los
+- --tinta HEX (sin --silueta): pinta de ese color todo lo que no tiene color (negro, grises) y deja los acentos (fajín rojo,
+  colgante turquesa). Para el juego: --tinta 0b0d1a.
+- --suavizar R: redondea el contorno (desenfoque de radio R y umbral) para quitar los
   dientes de sierra que deja la IA en los bordes. 2-4 va bien a 1024 px.
 
 El modelo (~450 MB) se descarga la primera vez de Hugging Face (ZhengPeng7/BiRefNet) en una
@@ -68,18 +70,26 @@ def mascara(modelo, dispositivo, imagen: Image.Image) -> np.ndarray:
 
 
 def procesar(modelo, dispositivo, entrada: Path, salida: Path, silueta: bool, umbral: float,
-             suavizar: float = 0) -> None:
+             suavizar: float = 0, tinta: str | None = None) -> None:
     imagen = Image.open(entrada)
     m = mascara(modelo, dispositivo, imagen)
-    if silueta:
+    if silueta or suavizar > 0:
         alfa = (m >= umbral).astype(np.uint8) * 255
         if suavizar > 0:
             borroso = Image.fromarray(alfa).filter(ImageFilter.GaussianBlur(suavizar))
             alfa = (np.asarray(borroso) >= 128).astype(np.uint8) * 255
+    else:
+        alfa = (m * 255).clip(0, 255).astype(np.uint8)
+    if silueta:
         rgba = np.dstack([np.full_like(alfa, 255)] * 3 + [alfa])
     else:
-        rgb = np.asarray(imagen.convert("RGB"))
-        rgba = np.dstack([rgb, (m * 255).clip(0, 255).astype(np.uint8)])
+        rgb = np.array(imagen.convert("RGB"))
+        if tinta:
+            # Todo lo que no es un acento de color (negro, grises del borde) pasa a ser tinta.
+            mx, mn = rgb.max(axis=2).astype(float), rgb.min(axis=2).astype(float)
+            gris = (mx - mn) / np.maximum(mx, 1) < 0.35
+            rgb[gris] = [int(tinta[i:i + 2], 16) for i in (0, 2, 4)]
+        rgba = np.dstack([rgb, alfa])
     salida.parent.mkdir(parents=True, exist_ok=True)
     Image.fromarray(rgba, "RGBA").save(salida)
     print(f"{entrada.name} -> {salida}")
@@ -92,15 +102,16 @@ def main() -> None:
     p.add_argument("--silueta", action="store_true")
     p.add_argument("--umbral", type=float, default=0.5)
     p.add_argument("--suavizar", type=float, default=0)
+    p.add_argument("--tinta", default=None, help="color HEX (sin #) para todo lo que no es un acento de color")
     a = p.parse_args()
 
     modelo, dispositivo = cargar_modelo()
     if a.entrada.is_dir():
         archivos = sorted(f for f in a.entrada.iterdir() if f.suffix.lower() in EXTENSIONES)
         for f in archivos:
-            procesar(modelo, dispositivo, f, a.salida / (f.stem + ".png"), a.silueta, a.umbral, a.suavizar)
+            procesar(modelo, dispositivo, f, a.salida / (f.stem + ".png"), a.silueta, a.umbral, a.suavizar, a.tinta)
     else:
-        procesar(modelo, dispositivo, a.entrada, a.salida, a.silueta, a.umbral, a.suavizar)
+        procesar(modelo, dispositivo, a.entrada, a.salida, a.silueta, a.umbral, a.suavizar, a.tinta)
 
 
 if __name__ == "__main__":

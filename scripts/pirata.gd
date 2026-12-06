@@ -21,6 +21,17 @@ const TURQUESA := Color("3ff5d8")
 ## Píxeles del arte original donde está el punto entre los pies (origen del rig).
 const PIE := Vector2(245, 1090)
 
+## Hoja de la carrera dibujada (herramientas/animar_poses.py): 8 dibujos en una fila.
+const HOJA_CORRER := "res://arte/juego/pirata/correr.png"
+const DIBUJOS_CORRER := 8
+const ESCALA_CORRER := 0.52
+## Desplazamiento del dibujo (en píxeles de la hoja) para que el cuerpo quede sobre el origen.
+const OFFSET_CORRER := Vector2(-45, -232)
+## Brillo del colgante sobre el dibujo (píxeles de la hoja, desde el origen del sprite).
+const PECHO_CORRER := Vector2(31, -323)
+## A partir de qué fracción de la velocidad máxima se usa la carrera dibujada en vez del rig.
+const UMBRAL_CORRER := 0.25
+
 ## Entrada virtual para el modo demo: {"eje": float, "saltar": bool, "atacar": bool}
 var entrada_virtual: Dictionary = { }
 var usar_entrada_virtual := false
@@ -40,6 +51,8 @@ var _espada: Node2D
 var _tajo: Polygon2D
 var _brillo_colgante: Sprite2D
 var _golpe: Area2D
+var _correr: Sprite2D
+var _brillo_correr: Sprite2D
 
 var _fase := 0.0
 var _tiempo := 0.0
@@ -62,6 +75,7 @@ func _ready() -> void:
 	forma.position = Vector2(0, -122)
 	add_child(forma)
 	_construir_rig()
+	_construir_correr()
 	_construir_golpe()
 
 # ---------------------------------------------------------------- entrada
@@ -217,6 +231,42 @@ func _process(delta: float) -> void:
 		_tajo.modulate.a = 0.0
 
 	_brillo_colgante.modulate.a = 0.55 + sin(_tiempo * 3.0) * 0.15
+	_actualizar_correr(en_suelo, r)
+
+
+## Corriendo por el suelo se ve la carrera dibujada; quieto, en el aire o atacando, el rig.
+## El dibujo sigue a `_fase`, así que va más rápido cuanto más rápido corre.
+func _actualizar_correr(en_suelo: bool, r: float) -> void:
+	if _correr == null:
+		return
+	var corriendo := en_suelo and r > UMBRAL_CORRER and _ataque <= 0.0
+	_correr.visible = corriendo
+	_rig.visible = not corriendo
+	if corriendo:
+		_correr.flip_h = _mirando < 0.0
+		_correr.offset.x = OFFSET_CORRER.x * _mirando
+		_correr.frame = int(fposmod(_fase, TAU) / TAU * DIBUJOS_CORRER) % DIBUJOS_CORRER
+		_brillo_correr.position = Vector2(PECHO_CORRER.x * _mirando, PECHO_CORRER.y)
+		_brillo_correr.modulate.a = _brillo_colgante.modulate.a * 0.8
+
+
+func _construir_correr() -> void:
+	var textura := load(HOJA_CORRER) as Texture2D
+	if textura == null:
+		push_warning("Falta la hoja de correr: %s" % HOJA_CORRER)
+		return
+	_correr = Sprite2D.new()
+	_correr.name = "Correr"
+	_correr.texture = textura
+	_correr.hframes = DIBUJOS_CORRER
+	_correr.offset = OFFSET_CORRER
+	_correr.scale = Vector2.ONE * ESCALA_CORRER
+	_correr.visible = false
+	add_child(_correr)
+	# El brillo turquesa del colgante, un poco más pequeño que el del rig: aquí no lo tapa el torso.
+	_brillo_correr = crear_brillo(TURQUESA, 64)
+	_brillo_correr.scale = Vector2.ONE * 1.8 * ESCALA / ESCALA_CORRER
+	_correr.add_child(_brillo_correr)
 
 
 ## Destello del colgante (usado al restaurar la zona).

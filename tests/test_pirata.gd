@@ -51,3 +51,20 @@ func test_soltar_salto_lo_acorta() -> void:
 		altura_min = minf(altura_min, _pirata.position.y)
 	# un salto completo sube ~240 px; uno cortado debe quedarse claramente por debajo
 	assert_gt(altura_min, -150.0)
+
+
+func test_corriendo_usa_la_carrera_dibujada() -> void:
+	var correr := _pirata.get_node("Correr") as Sprite2D
+	var rig := _pirata.get_node("Rig") as Node2D
+	assert_false(correr.visible, "quieto se ve el rig")
+	assert_true(rig.visible)
+	_pirata.entrada_virtual = { "eje": -1.0 }
+	await wait_physics_frames(30)
+	await wait_process_frames(2)
+	assert_true(correr.visible, "corriendo se ve la hoja de correr")
+	assert_false(rig.visible)
+	assert_true(correr.flip_h, "corre hacia la izquierda: el dibujo se voltea")
+	_pirata.entrada_virtual = { }
+	await wait_physics_frames(30)
+	await wait_process_frames(2)
+	assert_false(correr.visible, "al pararse vuelve el rig")

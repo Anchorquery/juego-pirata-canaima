@@ -59,12 +59,16 @@ def main() -> None:
 
     if a.gif:
         fondo = []
+        # Silueta blanca (Godot la tiñe): se previsualiza en tinta. Con color: tal cual.
+        blanca = all(c.convert("RGB").getextrema() == ((255, 255), (255, 255), (255, 255)) for c in celdas)
         for c in celdas:
             lienzo = Image.new("RGBA", c.size, (255, 255, 255, 255))
-            # Vista previa en tinta sobre blanco, como se verá en el juego.
-            tinta = Image.new("RGBA", c.size, (11, 13, 26, 255))
-            lienzo.paste(tinta, (0, 0), c.getchannel("A"))
-            fondo.append(lienzo.convert("P"))
+            if blanca:
+                tinta = Image.new("RGBA", c.size, (11, 13, 26, 255))
+                lienzo.paste(tinta, (0, 0), c.getchannel("A"))
+            else:
+                lienzo.alpha_composite(c)
+            fondo.append(lienzo.convert("RGB").quantize(colors=64))
         fondo[0].save(a.gif, save_all=True, append_images=fondo[1:], duration=round(1000 / a.fps), loop=0)
 
     print(json.dumps({"hoja": str(a.salida), "fotogramas": len(celdas), "celda": [ancho, a.alto],

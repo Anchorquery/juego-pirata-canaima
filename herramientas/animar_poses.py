@@ -1,7 +1,10 @@
 """Convierte las poses de un maniquí en una animación del personaje y monta la hoja de sprites.
 
-Encadena: Flux.2 Klein imagen a imagen (cada pose + la referencia del personaje) → BiRefNet en silueta
-con el contorno suavizado → hoja de sprites + GIF de vista previa. Ver docs/animacion.md.
+Encadena: Flux.2 Klein imagen a imagen (cada pose + la referencia del personaje) → recorte con BiRefNet
+y contorno suavizado → hoja de sprites + GIF de vista previa. Ver docs/animacion.md.
+
+Por defecto la hoja sale en color de tinta #0B0D1A con los acentos (fajín rojo) y se usa tal cual en
+Godot. Con --silueta sale blanca + alfa, para teñirla con `modulate`.
 
 Uso (con el Python de ComfyUI y ComfyUI arrancado):
   python herramientas\\animar_poses.py --poses arte\\fuentes\\anim\\correr-poses --nombre correr
@@ -45,6 +48,9 @@ def main() -> None:
     p.add_argument("--fps", default="12")
     p.add_argument("--alto", default="256")
     p.add_argument("--hoja", default=None)
+    p.add_argument("--silueta", action="store_true", help="hoja blanca + alfa en vez de tinta con acentos")
+    p.add_argument("--solo-montar", action="store_true",
+                   help="no regenera con Klein: rehace el recorte y la hoja a partir de <nombre>-klein")
     a = p.parse_args()
 
     poses = sorted(a.poses.glob("*.png"))
@@ -52,12 +58,14 @@ def main() -> None:
         sys.exit(f"No hay poses PNG en {a.poses}")
     klein, silueta = ANIM / f"{a.nombre}-klein", ANIM / f"{a.nombre}-silueta"
     for carpeta in (klein, silueta):  # que no se mezclen fotogramas de una pasada anterior
-        shutil.rmtree(carpeta, ignore_errors=True)
-    for i, pose in enumerate(poses):
+        if not a.solo_montar or carpeta == silueta:
+            shutil.rmtree(carpeta, ignore_errors=True)
+    for i, pose in enumerate([] if a.solo_montar else poses):
         ejecutar("generar_imagen.py", "--prompt", a.prompt or PROMPT.format(accion=a.accion), "--ref", a.ref, "--inicial", str(pose),
                  "--fuerza", a.fuerza, "--pasos", a.pasos, "--semilla", a.semilla,
                  "--ancho", "768", "--alto", "1024", "--salida", str(klein / f"f{i:03d}.png"))
-    ejecutar("quitar_fondo.py", str(klein), str(silueta), "--silueta", "--suavizar", a.suavizar)
+    modo = ["--silueta"] if a.silueta else ["--tinta", "0b0d1a"]
+    ejecutar("quitar_fondo.py", str(klein), str(silueta), *modo, "--suavizar", a.suavizar)
     hoja = a.hoja or str(ANIM / f"{a.nombre}-hoja.png")
     ejecutar("hoja_sprites.py", str(silueta), hoja, "--cada", "1", "--alto", a.alto,
              "--gif", f"capturas/{a.nombre}.gif", "--fps", a.fps)
