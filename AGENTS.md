@@ -60,9 +60,10 @@ Comparten `herramientas/hooks/godot_hooks.py`:
 - `arte/fuentes/` — imágenes generadas por IA, sin tocar (ignoradas por Godot).
 - `arte/juego/` — texturas procesadas que usa el juego (`herramientas/procesar_prueba.py`).
 - `herramientas/` — con el Python de ComfyUI (`E:\ComfyUI_windows_portable\python_embeded\python.exe`; arrancar antes `E:\ComfyUI_windows_portable\iniciar_comfyui_claude.bat`):
-  - `generar_imagen.py`: imágenes con Flux.2 Klein 4B.
-  - `animar_wan.py`: de una pose a vídeo con Wan 2.2 TI2V 5B (fotogramas PNG).
-  - `quitar_fondo.py`: recorte con BiRefNet; `--silueta` da blanco + alfa.
+  - `generar_imagen.py`: imágenes con Flux.2 Klein 4B; `--inicial` para imagen a imagen.
+  - `maniqui.py` + `animar_poses.py`: animaciones (poses clave de un maniquí → Klein → silueta → hoja).
+  - `animar_wan.py`: de una pose a vídeo con Wan 2.2 TI2V 5B (efectos sueltos o referencia, no ciclos del personaje).
+  - `quitar_fondo.py`: recorte con BiRefNet; `--silueta` da blanco + alfa y `--suavizar` redondea el contorno.
   - `hoja_sprites.py`: hoja de sprites y GIF de vista previa.
   - `hooks/`: los hooks de Claude y Codex.
   - Flujo completo de animación en **`docs/animacion.md`**.
