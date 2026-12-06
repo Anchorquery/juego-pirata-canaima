@@ -17,3 +17,6 @@ historia/.obsidian/cache
 capturas/*.avi
 # Claude Code (ajustes personales)
 .claude/settings.local.json
+
+# Copias temporales que crea el editor al recargar extensiones nativas
+addons/**/bin/~*

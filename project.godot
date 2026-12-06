@@ -38,6 +38,23 @@ window/stretch/mode="canvas_items"
 
 enabled=PackedStringArray("res://addons/dialogic/plugin.cfg", "res://addons/godot_ai/plugin.cfg", "res://addons/gut/plugin.cfg")
 
+[layer_names]
+
+2d_physics/layer_1="Mundo"
+2d_physics/layer_2="Plataformas"
+2d_physics/layer_3="Jugador"
+2d_physics/layer_4="Enemigo"
+2d_physics/layer_5="HurtboxJugador"
+2d_physics/layer_6="HurtboxEnemigo"
+2d_physics/layer_7="HitboxJugador"
+2d_physics/layer_8="HitboxEnemigo"
+2d_physics/layer_9="Peligros"
+2d_physics/layer_10="Disparadores"
+
+[physics]
+
+common/physics_interpolation=true
+
 [rendering]
 
 viewport/hdr_2d=true

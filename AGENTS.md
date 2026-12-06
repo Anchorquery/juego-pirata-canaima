@@ -25,6 +25,15 @@ Juego de acción 2D (metroidvania) sobre un pirata que roba una reliquia y desat
   `<godot> --headless --path . -s addons/gut/gut_cmdln.gd` y no des nada por terminado con tests en rojo.
 - **Dialogic 2** (`addons/dialogic`, versión alpha): diálogos y cinemáticas. Los timelines y personajes se editan en su pestaña del editor.
 - **Phantom Camera 0.12.1.1** (`addons/phantom_camera`): cámaras del juego. Usa `PhantomCameraHost` en la `Camera2D` y nodos `PhantomCamera2D` (seguimiento, límites, zonas, transiciones) en vez de mover la cámara a mano.
+- **LimboAI 1.8.1** (`addons/limboai`, GDExtension): `LimboHSM`/`LimboState` para los estados del pirata y de los jefes, `BTPlayer` + `BehaviorTree` para la IA de enemigos. No escribas máquinas de estados con `match` a mano.
+- **MetSys** (`addons/MetroidvaniaSystem`, commit `0065ae8`): mapa, salas, transiciones y objetos persistentes. Las salas viven en `salas/`.
+- **LimboConsole 0.8.0** (`addons/limbo_console`): consola de trucos; registra comandos solo en builds de depuración.
+- Guía de uso de cada addon, capas de colisión y reglas de física: **`docs/guia-addons.md`**. Léela antes de tocar movimiento, combate, cámara o salas.
+
+## Física (resumen)
+- Capas de colisión con nombre (Mundo, Plataformas, Jugador, Enemigo, Hurtbox/Hitbox de jugador y enemigo, Peligros, Disparadores): usa siempre esos números, ver la tabla en `docs/guia-addons.md`.
+- **Interpolación de física activada**: mueve los cuerpos solo en `_physics_process` y llama a `reset_physics_interpolation()` tras teletransportar.
+- Golpes, daño, estadísticas, amuletos y guardado se programan en el proyecto (no hay addon para eso). El guardado es JSON en `user://` con campo `version`; nunca cargues `.tres` desde `user://`.
 
 ## Programas externos
 - **Krita**: retoque de siluetas y fondos generados en `arte/fuentes/` antes de procesarlos.
