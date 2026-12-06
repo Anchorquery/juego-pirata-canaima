@@ -1,0 +1,26 @@
+name: Tarea
+description: Algo que construir o mejorar en el juego
+labels: []
+body:
+  - type: textarea
+    id: que
+    attributes:
+      label: Qué hay que hacer
+      description: Una o dos frases. Enlaza la sección del diseño (historia/08-Diseno/Diseno-del-juego.md) si aplica.
+    validations:
+      required: true
+  - type: textarea
+    id: hecho
+    attributes:
+      label: Cuándo está terminado
+      description: Lista comprobable (incluye el test GUT que lo demuestra si es jugabilidad).
+      placeholder: |
+        - [ ] ...
+        - [ ] Test GUT en tests/test_....gd
+    validations:
+      required: true
+  - type: textarea
+    id: notas
+    attributes:
+      label: Notas
+      description: Referencias, capturas, valores de ajuste, dudas abiertas.

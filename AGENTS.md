@@ -4,6 +4,12 @@ Reglas comunes para cualquier agente (Claude Code, Codex...). `CLAUDE.md` import
 
 Juego de acción 2D (metroidvania) sobre un pirata que roba una reliquia y desata una maldición sobre Canaima (Venezuela). Responde siempre en español.
 
+## Diseño del juego (memoria del proyecto)
+- Es un **metroidvania tipo *Hollow Knight* con elementos de rol** (mejoras, amuletos, poderes, personajes y misiones).
+- Documento de diseño: **`historia/08-Diseno/Diseno-del-juego.md`**. Léelo antes de programar cualquier mecánica. Marca ✅ decidido, 🟡 propuesta y ❓ abierto: implementa lo ✅; lo 🟡 solo si el autor lo pide y lo ❓ nunca lo decidas tú, pregunta.
+- Cuando el autor decida algo, anótalo arriba del todo en `historia/08-Diseno/Decisiones.md` (`AAAA-MM-DD — decisión — por qué`) y actualiza la marca en el documento de diseño.
+- `historia/` es una bóveda de Obsidian que el autor edita desde el móvil: respeta sus enlaces `[[...]]` y su estructura.
+
 ## Motor
 - **Godot 4.7.2 stable**. No uses APIs de Godot 3 (`ParallaxBackground`, `KinematicBody2D`, `yield`, `export var`...). Usa `Parallax2D`, `CharacterBody2D`, `await`, `@export`.
 - **GDScript con tipos estáticos** (`var x: int`, `func f() -> void`). Indentación con tabuladores.
@@ -54,7 +60,25 @@ Comparten `herramientas/hooks/godot_hooks.py`:
 ## Arte
 Sigue `historia/07-Arte/Guia-de-estilo.md`: capa de juego en **silueta** (tinta `#0B0D1A`, acentos rojo `#B3202A` y turquesa `#3FF5D8`), fondos **pintados**, cada zona en versión corrompida y sana.
 
+## Audio
+- Buses en `default_bus_layout.tres`: `Musica` (con compresor que baja la música cuando suena `Voces`), `Efectos`, `Ambiente`, `Interfaz`, `Voces`; limitador en `Master`. Todo `AudioStreamPlayer` debe tener su bus asignado (nunca `Master` directo).
+- Música adaptativa con `AudioStreamInteractive` (transiciones entre piezas) y `AudioStreamSynchronized` (capas que se suben o bajan).
+
+## Textos, idiomas y accesibilidad
+- Todo texto visible pasa por `tr("CLAVE")` desde el primer día (también en Dialogic), aunque de momento solo haya español.
+- Accesibilidad mínima obligatoria: controles reasignables, mando, subtítulos y opciones para reducir vibración de cámara y destellos (cada efecto de vibración/destello debe respetar esas opciones).
+
+## Skills compartidas (Claude y Codex)
+- Originales en `.agents/skills/<nombre>/SKILL.md` (Codex las lee de ahí). El hook de inicio de sesión las copia a `.claude/skills/` para Claude: **edita solo las de `.agents/skills/`**.
+- Disponibles: `generar-arte`, `registrar-decision`, `exportar-build`. Cuando existan los sistemas, añadir `nueva-sala`, `nuevo-enemigo`, `nuevo-poder`.
+- Formato: frontmatter solo con `name` y `description` para que sirva a los dos agentes.
+
+## Tareas
+- Backlog en GitHub Issues (plantillas *Tarea* y *Error*), con etiquetas por área (`sala`, `enemigo`, `jefe`, `movimiento`, `combate`, `rol`, `arte`, `audio`, `historia`, `interfaz`, `herramientas`) e hitos *Corte vertical: Gran Sabana* y *Demo pública*.
+- Al cerrar una tarea con un commit, referencia el issue (`Cierra #N`).
+
 ## Git
 - Repositorio privado: https://github.com/Anchorquery/juego-pirata-canaima (rama `main`). Usa `gh` para GitHub.
 - La CI (`.github/workflows/tests.yml`) ejecuta GUT con Godot 4.7.2 en cada push: no subas nada con la CI en rojo.
-- Assets binarios en Git LFS (`.gitattributes`). `.godot/` nunca se sube. Formato de archivos en `.editorconfig`.
+- Assets binarios en Git LFS (`.gitattributes`). La cuota gratuita es de 10 GiB de almacenamiento y 10 GiB de descarga al mes; la CI guarda LFS en caché para no gastarla. No subas a Git vídeos, capturas largas ni modelos de IA.
+- `.godot/` nunca se sube. Formato de archivos en `.editorconfig`.

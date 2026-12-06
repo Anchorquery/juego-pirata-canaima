@@ -1,0 +1,30 @@
+name: Error
+description: Algo que no funciona como debería
+labels: ["bug"]
+body:
+  - type: textarea
+    id: pasa
+    attributes:
+      label: Qué pasa
+    validations:
+      required: true
+  - type: textarea
+    id: esperado
+    attributes:
+      label: Qué debería pasar
+    validations:
+      required: true
+  - type: textarea
+    id: pasos
+    attributes:
+      label: Cómo reproducirlo
+      placeholder: |
+        1. Sala / escena:
+        2. ...
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Commit o build
+      description: Salida de `git log --oneline -1` o nombre de la build.

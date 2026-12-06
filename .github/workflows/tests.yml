@@ -14,9 +14,23 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
+      # LFS con caché: cada descarga de LFS gasta de la cuota mensual de GitHub (10 GiB gratis).
       - uses: actions/checkout@v4
         with:
-          lfs: true
+          lfs: false
+
+      - name: Lista de objetos LFS
+        run: git lfs ls-files -l | cut -d' ' -f1 | sort > .lfs-ids
+
+      - name: Caché de LFS
+        uses: actions/cache@v4
+        with:
+          path: .git/lfs/objects
+          key: lfs-${{ hashFiles('.lfs-ids') }}
+          restore-keys: lfs-
+
+      - name: Descargar LFS (solo lo que falte)
+        run: git lfs pull
 
       - name: Caché de Godot
         id: cache-godot

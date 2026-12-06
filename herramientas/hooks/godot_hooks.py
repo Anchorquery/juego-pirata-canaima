@@ -3,7 +3,7 @@
 Uso (lee el JSON del evento por stdin):
   python godot_hooks.py post-edit      -> valida con --check-only los .gd editados
   python godot_hooks.py stop           -> ejecuta GUT si cambió el código desde la última pasada en verde
-  python godot_hooks.py session-start  -> avisa si el editor de Godot (MCP godot-ai) está cerrado
+  python godot_hooks.py session-start  -> copia .agents/skills a .claude/skills y avisa si el editor de Godot está cerrado
 
 Salida: código 0 = todo bien; código 2 + stderr = error que el agente debe corregir.
 Solo biblioteca estándar de Python.
@@ -151,7 +151,34 @@ def stop(evento: dict) -> int:
 
 # ------------------------------------------------------------ session-start
 
+SKILLS_ORIGEN = RAIZ / ".agents" / "skills"   # copia original (la lee Codex)
+SKILLS_ESPEJO = RAIZ / ".claude" / "skills"   # copia para Claude Code
+MARCA_ESPEJO = ".copia-de-agents"
+
+
+def sincronizar_skills() -> None:
+    """Copia .agents/skills a .claude/skills. Solo toca carpetas marcadas como copia."""
+    if not SKILLS_ORIGEN.is_dir():
+        return
+    import shutil
+    SKILLS_ESPEJO.mkdir(parents=True, exist_ok=True)
+    origen = {d.name for d in SKILLS_ORIGEN.iterdir() if (d / "SKILL.md").is_file()}
+    for nombre in origen:
+        destino = SKILLS_ESPEJO / nombre
+        if destino.exists() and not (destino / MARCA_ESPEJO).exists():
+            continue  # skill propia de Claude con el mismo nombre: no la pisamos
+        shutil.copytree(SKILLS_ORIGEN / nombre, destino, dirs_exist_ok=True)
+        (destino / MARCA_ESPEJO).write_text("Generado desde .agents/skills: edita el original.\n", encoding="utf-8")
+    for d in SKILLS_ESPEJO.iterdir():
+        if d.is_dir() and (d / MARCA_ESPEJO).exists() and d.name not in origen:
+            shutil.rmtree(d)
+
+
 def session_start(_evento: dict) -> int:
+    try:
+        sincronizar_skills()
+    except OSError as e:
+        print(f"No se pudieron sincronizar las skills: {e}", file=sys.stderr)
     try:
         with socket.create_connection(("127.0.0.1", PUERTO_MCP), timeout=1):
             return 0  # el editor (y su servidor godot-ai) está abierto
