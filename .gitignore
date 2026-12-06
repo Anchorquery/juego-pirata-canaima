@@ -24,3 +24,5 @@ addons/**/bin/~*
 # Fotogramas intermedios de animación con IA (ver docs/animacion.md)
 arte/fuentes/anim/
 capturas/*.mp4
+capturas/*.gif
+__pycache__/
