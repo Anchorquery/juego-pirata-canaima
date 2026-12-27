@@ -1,0 +1,6612 @@
+{
+  "files": [
+    {
+      "file": "resources.assets",
+      "object_types": {
+        "Material": 187,
+        "Texture2D": 268,
+        "Shader": 106,
+        "TextAsset": 469,
+        "PhysicsMaterial2D": 1,
+        "AnimationClip": 70,
+        "AudioClip": 221,
+        "AnimatorController": 40,
+        "Font": 2,
+        "Sprite": 2392,
+        "AnimatorOverrideController": 2,
+        "AudioMixerController": 7,
+        "AudioMixerGroupController": 37,
+        "AudioMixerSnapshotController": 61,
+        "GameObject": 4860,
+        "Transform": 3038,
+        "Camera": 5,
+        "MeshRenderer": 849,
+        "MeshFilter": 845,
+        "Rigidbody2D": 67,
+        "CircleCollider2D": 55,
+        "PolygonCollider2D": 51,
+        "BoxCollider2D": 182,
+        "AudioListener": 1,
+        "AudioSource": 102,
+        "Animator": 477,
+        "TrailRenderer": 1,
+        "TextMesh": 4,
+        "Light": 2,
+        "ParticleSystem": 325,
+        "ParticleSystemRenderer": 325,
+        "SortingGroup": 1,
+        "SpriteRenderer": 1488,
+        "CanvasRenderer": 1726,
+        "Canvas": 4,
+        "RectTransform": 1822,
+        "CanvasGroup": 161,
+        "SpriteAtlas": 24,
+        "MonoBehaviour": 7852
+      },
+      "classes": {
+        "ThemeStyleSheet": 2,
+        "MusicCue": 1,
+        "RandomAudioClipTable": 1,
+        "GamepadVibration": 29,
+        "PS5VibrationData": 36,
+        "VibrationDataAsset": 44,
+        "AchievementsList": 1,
+        "BossScene": 63,
+        "CleanScenePrefabs": 1,
+        "GameConfig": 1,
+        "GameVersionData": 1,
+        "SceneDefaultSettings": 1,
+        "TMP_FontAsset": 3,
+        "LocalizationSettings": 1,
+        "LocalizationProjectSettings": 1,
+        "PlayMakerPrefs": 1,
+        "FsmTemplate": 52,
+        "PlayMakerGlobals": 1,
+        "PanelSettings": 1,
+        "BossSequence": 6,
+        "AchievementIDMap": 3,
+        "References": 1,
+        "SceneTeleportMap": 1,
+        "TMP_SpriteAsset": 1,
+        "TMP_StyleSheet": 1,
+        "TMP_Settings": 1,
+        "WorldInfo": 1,
+        "StyleSheet": 2,
+        "VisualTreeAsset": 1,
+        "PlayMakerFixedUpdate": 122,
+        "VibrationPlayer": 16,
+        "DisableAfterTime": 1,
+        "GameManager": 1,
+        "PlayMakerFSM": 1040,
+        "tk2dSpriteCollectionData": 39,
+        "tk2dSpriteAnimator": 353,
+        "tk2dSpriteAnimation": 33,
+        "PlayMakerUnity2d": 1,
+        "HeroController": 1,
+        "tk2dSprite": 367,
+        "HeroAnimationController": 1,
+        "TextContainer": 472,
+        "MenuScreen": 21,
+        "KeepWorldScalePositive": 41,
+        "Image": 607,
+        "AutoLocalizeTextUI": 193,
+        "SetParticleScale": 122,
+        "TextMeshPro": 472,
+        "EventTrigger": 70,
+        "Text": 408,
+        "SetTextMeshProGameText": 387,
+        "FixVerticalAlign": 204,
+        "ZeroAlphaOnStart": 75,
+        "ParticleSystemAutoDestroy": 8,
+        "CharmItem": 41,
+        "NonBouncer": 15,
+        "SpriteFlash": 27,
+        "ContentSizeFitter": 91,
+        "InvulnerablePulse": 1,
+        "ParticleSystemAutoRecycle": 31,
+        "MenuSetting": 19,
+        "EventSystem": 1,
+        "SetZ": 7,
+        "SceneParticlesController": 1,
+        "SceneColorManager": 1,
+        "ObjectBounce": 17,
+        "SaveSlotButton": 4,
+        "MenuButton": 70,
+        "CameraTarget": 1,
+        "Slider": 5,
+        "FastNoise": 1,
+        "ActiveRegion": 1,
+        "JournalEntryStats": 170,
+        "NailSlash": 5,
+        "SceneManager": 1,
+        "ClearSaveButton": 4,
+        "ActionButtonIcon": 32,
+        "ConveyorMovement": 2,
+        "ConveyorMovementHero": 1,
+        "VerticalLayoutGroup": 12,
+        "TimeScaleIndependentUpdate": 1,
+        "InputHandler": 1,
+        "CharmIconList": 1,
+        "MeshSortingOrder": 240,
+        "GameCameras": 1,
+        "BrightnessEffect": 1,
+        "OverscanSetting": 1,
+        "OnScreenDebugInfo": 1,
+        "PlayMakerUnity2DProxy": 2,
+        "SetVersionNumber": 1,
+        "SaveProfileMPSlots": 4,
+        "RemoteDisableChild": 1,
+        "PreselectOption": 9,
+        "MenuOptionHorizontal": 16,
+        "MenuPreventDeselect": 7,
+        "SaveProfileHealthBar": 4,
+        "ObjectPool": 1,
+        "GameMap": 1,
+        "Mask": 2,
+        "HeroAudioController": 1,
+        "BloomOptimized": 1,
+        "MainMenuOptions": 1,
+        "UIButtonSkins": 1,
+        "BrightnessSetting": 1,
+        "MenuAudioSlider": 3,
+        "SpriteTweenColorNeutral": 1,
+        "AutoRecycleSelf": 35,
+        "AudioSourcePitchRandomizer": 1,
+        "GeoCounter": 1,
+        "DamageEffectTicker": 7,
+        "JournalList": 1,
+        "DialogueBox": 2,
+        "SaveSlotBackgrounds": 1,
+        "MenuAchievementsList": 1,
+        "UIManager": 1,
+        "MenuAudioController": 1,
+        "ResolutionCountdownTimer": 1,
+        "ColorCorrectionCurves": 1,
+        "CameraFade": 1,
+        "MenuResolutionSetting": 1,
+        "RecyclableScrollRect": 1,
+        "MenuLanguageSetting": 1,
+        "tk2dCamera": 1,
+        "MenuScroller": 1,
+        "HeroBox": 1,
+        "BuildEquippedCharms": 1,
+        "ForceCameraAspect": 1,
+        "CameraController": 1,
+        "Button": 1,
+        "InputModuleActionAdaptor": 1,
+        "CanvasScaler": 4,
+        "PersonalObjectPool": 2,
+        "RoughMapRoom": 101,
+        "ChangeFontByLanguage": 348,
+        "RecycleAfter2dtkAnimation": 20,
+        "ReduceParticleEffects": 77,
+        "SimpleSpriteFade": 11,
+        "PauseMenuButton": 3,
+        "MappableKey": 13,
+        "PlayMakerCollisionEnter2D": 49,
+        "MappableControllerButton": 12,
+        "FlamePin": 18,
+        "GrubPin": 44,
+        "DeactivateAfterDelay": 8,
+        "GetTMProLeftVertex": 6,
+        "SpinSelfSimple": 5,
+        "DeactivateAfter2dtkAnimation": 91,
+        "ActiveRecycler": 2,
+        "BrummFlamePin": 2,
+        "FaceAngleSimple": 2,
+        "PlayMakerTriggerExit2D": 1,
+        "MenuStyleSetting": 1,
+        "AudioLoopMaster": 1,
+        "SplashAnimator": 6,
+        "SetAngleToVelocity": 2,
+        "GrimmEnemyRange": 1,
+        "PlayAudioAndRecycle": 3,
+        "ControllerDetect": 1,
+        "GeoControl": 3,
+        "UnboldIfCJK": 1,
+        "PlayMakerTriggerEnter2D": 1,
+        "PlayMakerTriggerStay": 1,
+        "SpatterOrange": 4,
+        "VideoMenuOptions": 1,
+        "WaveEffectControl": 6,
+        "MenuFrameCapSetting": 1,
+        "KeepInScene": 1,
+        "AchievementHandler": 1,
+        "SetZRandom": 3,
+        "GameMenuOptions": 1,
+        "SpinSelf": 1,
+        "PlayMakerCollisionExit2D": 1,
+        "HUDCamera": 1,
+        "PlayMakerCollisionStay2D": 1,
+        "PlayMakerTriggerStay2D": 1,
+        "InvCharmBackboard": 40,
+        "InvAnimateUpAndDown": 10,
+        "PlatformSpecificLocalisation": 10,
+        "FadeGroup": 22,
+        "Throbber": 12,
+        "CharmDisplay": 40,
+        "DeactivateGameObjectPerBuildType": 2,
+        "EventRegister": 54,
+        "DashEffect": 1,
+        "GlobalPrefabDefaults": 1,
+        "SimpleFadeOut": 84,
+        "MapNextAreaDisplay": 71,
+        "InventoryArrowContainer": 2,
+        "CollisionEnterEvent": 1,
+        "InvItemDisplay": 6,
+        "RandomRotationRange": 6,
+        "InvMarker": 24,
+        "DisplayOnWorldMapOnly": 14,
+        "KillOnContact": 1,
+        "KnightHatchling": 1,
+        "LinkRendererState": 4,
+        "EnemyHitEffectsShade": 1,
+        "TriggerEnterEvent": 5,
+        "EngagedUserPanel": 2,
+        "RectMask2D": 3,
+        "LogoLanguage": 1,
+        "PushableRubble": 4,
+        "GodfinderGateIcon": 5,
+        "JumpEffects": 1,
+        "GodfinderGateIconManager": 1,
+        "MenuButtonChineseListCondition": 4,
+        "MenuButtonList": 10,
+        "SoulOrb": 1,
+        "InvMarkerCollide": 1,
+        "TMP_SubMesh": 4,
+        "AudioManager": 1,
+        "SetPosIfPlayerdataBool": 8,
+        "LimitSendEvents": 5,
+        "InvNailArtBackboard": 1,
+        "MenuButtonIcon": 6,
+        "Recoil": 1,
+        "Scrollbar": 2,
+        "DisplayItemAmount": 9,
+        "RawImage": 3,
+        "HealthManager": 1,
+        "ConnectControllerPanel": 2,
+        "MenuButtonGraphicsListCondition": 1,
+        "StartGameEventTrigger": 3,
+        "HollowKnightInputModule": 1,
+        "MenuButtonControllerListCondition": 1,
+        "DamageHero": 6,
+        "ContentPackDetailsUI": 1,
+        "LoadingCanvas": 1,
+        "EnemyDeathEffects": 1,
+        "LoadingSpinner": 4,
+        "ProgressSaveMessagePanel": 1,
+        "AchievementPopup": 1,
+        "GodfinderIcon": 1,
+        "SpellFluke": 2,
+        "MapMarkerButton": 3,
+        "ParticleSystemCollisionLagFix": 1,
+        "DeactivateIfPlayerdataFalse": 4,
+        "DebrisParticle": 4,
+        "LayoutElement": 2,
+        "AchievementPopupHandler": 1,
+        "MapMarkerMenu": 1,
+        "MenuScrollerBasic": 1,
+        "CinematicSkipPopup": 1,
+        "ScrollBarHandle": 2,
+        "FinishingRigidBody": 3,
+        "BlurManager": 1,
+        "MenuButtonQuitListCondition": 1,
+        "LightBlurredBackground": 1,
+        "ScrollRect": 1,
+        "GameCameraTextureDisplay": 1,
+        "HardLandEffect": 1,
+        "DeactivateIfPlayerdataTrue": 3,
+        "HorizontalLayoutGroup": 1,
+        "SoftMaskScript": 1,
+        "EngagementPromptPanel": 1,
+        "GlobControl": 1,
+        "MenuButtonListPlatformCondition": 4,
+        "MenuButtonSwitchUserListCondition": 1,
+        "CharmVibrations": 1,
+        "PromptMarker": 1,
+        "AlertRange": 1,
+        "DamageEnemies": 1,
+        "WeaverlingEnemyList": 1,
+        "MenuButtonKeyboardListCondition": 1,
+        "InvNailSprite": 1,
+        "RandomScale": 1,
+        "SoftLandEffect": 1,
+        "GraphicRaycaster": 1,
+        "CheckpointSprite": 1,
+        "InvVesselFragments": 1,
+        "GodfinderInvIcon": 1,
+        "SpriteFadePulse": 1,
+        "InvRelicBackboard": 1,
+        "LineOfSightDetector": 1,
+        "AreaTitle": 1,
+        "RandomRotation": 2,
+        "ControllerButtonLabel": 117,
+        "ControllerButtonPositions": 9,
+        "MenuButtonAdvancedControllerListCondition": 2,
+        "TextMeshProUGUI": 20,
+        "DisplayFrozenCamera": 1,
+        "VibrationLocalisation": 2,
+        "CameraRenderScaled": 1,
+        "CameraRenderScaledApply": 1,
+        "MenuButtonSaveImportCondition": 1,
+        "HeroVibrationController": 1,
+        "MaskerBlackout": 1,
+        "NestedFadeGroupSpriteRenderer": 2,
+        "NestedFadeGroup": 2,
+        "MenuButtonAchievementListCondition": 2,
+        "MenuButtonSaveImport": 1,
+        "DarknessCameraEffect": 1,
+        "CheatCodeListener": 1,
+        "MenuAchievement": 1,
+        "HudGlobalHide": 1,
+        "DebandEffect": 1,
+        "PlayMakerLateUpdate": 1,
+        "NestedFadeGroupFloatEvent": 1,
+        "MenuButtonLimitedGraphicsCondition": 1,
+        "NativeInputModuleManager": 1,
+        "InControlManager": 1
+      }
+    },
+    {
+      "file": "sharedassets0.assets",
+      "object_types": {
+        "PreloadData": 1,
+        "Material": 16,
+        "Texture2D": 27,
+        "Shader": 3,
+        "AnimationClip": 10,
+        "AudioClip": 4,
+        "AnimatorController": 3,
+        "Font": 3,
+        "Sprite": 72,
+        "AudioMixerController": 4,
+        "AudioMixerGroupController": 10,
+        "AudioMixerSnapshotController": 7,
+        "GameObject": 4,
+        "Transform": 2,
+        "Camera": 1,
+        "CanvasRenderer": 2,
+        "Canvas": 1,
+        "RectTransform": 2,
+        "SpriteAtlas": 3,
+        "LightingSettings": 1,
+        "MonoBehaviour": 17
+      },
+      "classes": {
+        "TMP_FontAsset": 12,
+        "Image": 2,
+        "CanvasScaler": 1,
+        "StandaloneLoadingSpinner": 1,
+        "LoadingSpinner": 1
+      }
+    }
+  ],
+  "libraries": [
+    {
+      "file": "resources.assets",
+      "path_id": 20547,
+      "name": "",
+      "owner": "Knight",
+      "clips": [
+        {
+          "name": "Idle",
+          "frames": 9,
+          "unique_sprites": 9,
+          "fps": 12.0,
+          "duration": 0.75,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "Dash",
+          "frames": 12,
+          "unique_sprites": 7,
+          "fps": 25.0,
+          "duration": 0.48,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Airborne",
+          "frames": 12,
+          "unique_sprites": 12,
+          "fps": 16.0,
+          "duration": 0.75,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "SlashAlt",
+          "frames": 15,
+          "unique_sprites": 5,
+          "fps": 20.0,
+          "duration": 0.75,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Run",
+          "frames": 13,
+          "unique_sprites": 13,
+          "fps": 12.0,
+          "duration": 1.0833333333333333,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "Slash",
+          "frames": 15,
+          "unique_sprites": 5,
+          "fps": 20.0,
+          "duration": 0.75,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "SlashEffect",
+          "frames": 6,
+          "unique_sprites": 4,
+          "fps": 40.0,
+          "duration": 0.15,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "SlashEffectAlt",
+          "frames": 6,
+          "unique_sprites": 4,
+          "fps": 40.0,
+          "duration": 0.15,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "UpSlash",
+          "frames": 15,
+          "unique_sprites": 5,
+          "fps": 20.0,
+          "duration": 0.75,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "DownSlash",
+          "frames": 15,
+          "unique_sprites": 5,
+          "fps": 20.0,
+          "duration": 0.75,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Land",
+          "frames": 3,
+          "unique_sprites": 3,
+          "fps": 12.0,
+          "duration": 0.25,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "HardLand",
+          "frames": 10,
+          "unique_sprites": 5,
+          "fps": 12.5,
+          "duration": 0.8,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "LookDown",
+          "frames": 6,
+          "unique_sprites": 6,
+          "fps": 12.0,
+          "duration": 0.5,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "LookUp",
+          "frames": 6,
+          "unique_sprites": 6,
+          "fps": 12.0,
+          "duration": 0.5,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "UpSlashEffect",
+          "frames": 6,
+          "unique_sprites": 4,
+          "fps": 40.0,
+          "duration": 0.15,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "DownSlashEffect",
+          "frames": 6,
+          "unique_sprites": 4,
+          "fps": 40.0,
+          "duration": 0.15,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Death",
+          "frames": 18,
+          "unique_sprites": 12,
+          "fps": 10.0,
+          "duration": 1.8,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "SD Crys Grow",
+          "frames": 3,
+          "unique_sprites": 3,
+          "fps": 12.0,
+          "duration": 0.25,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Death Head Normal",
+          "frames": 1,
+          "unique_sprites": 1,
+          "fps": 30.0,
+          "duration": 0.03333333333333333,
+          "wrap_mode": 6,
+          "events": []
+        },
+        {
+          "name": "Death Head Cracked",
+          "frames": 1,
+          "unique_sprites": 1,
+          "fps": 30.0,
+          "duration": 0.03333333333333333,
+          "wrap_mode": 6,
+          "events": []
+        },
+        {
+          "name": "Recoil",
+          "frames": 8,
+          "unique_sprites": 5,
+          "fps": 24.24242401123047,
+          "duration": 0.3300000031471253,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "DN Charge",
+          "frames": 7,
+          "unique_sprites": 7,
+          "fps": 12.0,
+          "duration": 0.5833333333333334,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Lantern Idle",
+          "frames": 12,
+          "unique_sprites": 12,
+          "fps": 12.0,
+          "duration": 1.0,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "Acid Death",
+          "frames": 6,
+          "unique_sprites": 6,
+          "fps": 12.0,
+          "duration": 0.5,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "Spike Death",
+          "frames": 8,
+          "unique_sprites": 8,
+          "fps": 15.0,
+          "duration": 0.5333333333333333,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Hit Crack Appear",
+          "frames": 6,
+          "unique_sprites": 6,
+          "fps": 30.0,
+          "duration": 0.2,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "DN Cancel",
+          "frames": 3,
+          "unique_sprites": 3,
+          "fps": 18.0,
+          "duration": 0.16666666666666666,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Collect Magical 1",
+          "frames": 6,
+          "unique_sprites": 6,
+          "fps": 12.0,
+          "duration": 0.5,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "Collect Magical 2",
+          "frames": 11,
+          "unique_sprites": 11,
+          "fps": 12.0,
+          "duration": 0.9166666666666666,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "Collect Magical 3",
+          "frames": 9,
+          "unique_sprites": 9,
+          "fps": 12.0,
+          "duration": 0.75,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Collect Normal 1",
+          "frames": 8,
+          "unique_sprites": 8,
+          "fps": 12.0,
+          "duration": 0.6666666666666666,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Collect Normal 2",
+          "frames": 4,
+          "unique_sprites": 4,
+          "fps": 12.0,
+          "duration": 0.3333333333333333,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Collect Normal 3",
+          "frames": 5,
+          "unique_sprites": 5,
+          "fps": 12.0,
+          "duration": 0.4166666666666667,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "NA Charge",
+          "frames": 9,
+          "unique_sprites": 9,
+          "fps": 20.0,
+          "duration": 0.45,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "",
+          "frames": 0,
+          "unique_sprites": 0,
+          "fps": 30.0,
+          "duration": 0.0,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "Idle Wind",
+          "frames": 5,
+          "unique_sprites": 5,
+          "fps": 12.0,
+          "duration": 0.4166666666666667,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "Enter",
+          "frames": 10,
+          "unique_sprites": 10,
+          "fps": 12.0,
+          "duration": 0.8333333333333334,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "Roar Lock",
+          "frames": 6,
+          "unique_sprites": 6,
+          "fps": 12.0,
+          "duration": 0.5,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "Sit",
+          "frames": 3,
+          "unique_sprites": 3,
+          "fps": 10.0,
+          "duration": 0.3,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Sit Lean",
+          "frames": 3,
+          "unique_sprites": 3,
+          "fps": 12.0,
+          "duration": 0.25,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "",
+          "frames": 0,
+          "unique_sprites": 0,
+          "fps": 30.0,
+          "duration": 0.0,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "Wake",
+          "frames": 14,
+          "unique_sprites": 9,
+          "fps": 12.0,
+          "duration": 1.1666666666666667,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Get Off",
+          "frames": 5,
+          "unique_sprites": 5,
+          "fps": 12.0,
+          "duration": 0.4166666666666667,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Sitting Asleep",
+          "frames": 1,
+          "unique_sprites": 1,
+          "fps": 30.0,
+          "duration": 0.03333333333333333,
+          "wrap_mode": 6,
+          "events": []
+        },
+        {
+          "name": "Prostrate",
+          "frames": 1,
+          "unique_sprites": 1,
+          "fps": 30.0,
+          "duration": 0.03333333333333333,
+          "wrap_mode": 6,
+          "events": []
+        },
+        {
+          "name": "Prostrate Rise",
+          "frames": 21,
+          "unique_sprites": 18,
+          "fps": 12.0,
+          "duration": 1.75,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Stun",
+          "frames": 1,
+          "unique_sprites": 1,
+          "fps": 1.0,
+          "duration": 1.0,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "Turn",
+          "frames": 2,
+          "unique_sprites": 2,
+          "fps": 20.0,
+          "duration": 0.1,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Run To Idle",
+          "frames": 6,
+          "unique_sprites": 6,
+          "fps": 24.0,
+          "duration": 0.25,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Focus",
+          "frames": 7,
+          "unique_sprites": 7,
+          "fps": 12.0,
+          "duration": 0.5833333333333334,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "Focus Get",
+          "frames": 11,
+          "unique_sprites": 10,
+          "fps": 12.0,
+          "duration": 0.9166666666666666,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "Focus End",
+          "frames": 3,
+          "unique_sprites": 3,
+          "fps": 12.0,
+          "duration": 0.25,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Wake Up Ground",
+          "frames": 46,
+          "unique_sprites": 18,
+          "fps": 18.000003814697266,
+          "duration": 2.5555550139628487,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Focus Get Once",
+          "frames": 5,
+          "unique_sprites": 5,
+          "fps": 21.7391300201416,
+          "duration": 0.23000000438690194,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Hazard Respawn",
+          "frames": 20,
+          "unique_sprites": 9,
+          "fps": 16.0,
+          "duration": 1.25,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Walk",
+          "frames": 7,
+          "unique_sprites": 7,
+          "fps": 10.0,
+          "duration": 0.7,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "Respawn Wake",
+          "frames": 14,
+          "unique_sprites": 5,
+          "fps": 12.0,
+          "duration": 1.1666666666666667,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Sit Fall Asleep",
+          "frames": 2,
+          "unique_sprites": 2,
+          "fps": 12.0,
+          "duration": 0.16666666666666666,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Map Idle",
+          "frames": 7,
+          "unique_sprites": 7,
+          "fps": 12.0,
+          "duration": 0.5833333333333334,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "Map Away",
+          "frames": 2,
+          "unique_sprites": 2,
+          "fps": 12.0,
+          "duration": 0.16666666666666666,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Fall",
+          "frames": 6,
+          "unique_sprites": 6,
+          "fps": 12.0,
+          "duration": 0.5,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "TurnToIdle",
+          "frames": 11,
+          "unique_sprites": 11,
+          "fps": 12.0,
+          "duration": 0.9166666666666666,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "Collect Magical Fall",
+          "frames": 5,
+          "unique_sprites": 5,
+          "fps": 12.0,
+          "duration": 0.4166666666666667,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "Collect Magical Land",
+          "frames": 2,
+          "unique_sprites": 2,
+          "fps": 12.0,
+          "duration": 0.16666666666666666,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "LookUpEnd",
+          "frames": 3,
+          "unique_sprites": 3,
+          "fps": 20.0,
+          "duration": 0.15,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Idle Hurt",
+          "frames": 12,
+          "unique_sprites": 12,
+          "fps": 12.0,
+          "duration": 1.0,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "LookDownEnd",
+          "frames": 2,
+          "unique_sprites": 2,
+          "fps": 20.0,
+          "duration": 0.1,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Collect Heart Piece",
+          "frames": 9,
+          "unique_sprites": 9,
+          "fps": 12.0,
+          "duration": 0.75,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "Collect Heart Piece End",
+          "frames": 3,
+          "unique_sprites": 3,
+          "fps": 16.0,
+          "duration": 0.1875,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Fireball1 Cast",
+          "frames": 6,
+          "unique_sprites": 6,
+          "fps": 20.0,
+          "duration": 0.3,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Fireball Antic",
+          "frames": 3,
+          "unique_sprites": 3,
+          "fps": 30.0,
+          "duration": 0.1,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "",
+          "frames": 0,
+          "unique_sprites": 0,
+          "fps": 30.0,
+          "duration": 0.0,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "SD Crys Idle",
+          "frames": 1,
+          "unique_sprites": 1,
+          "fps": 30.0,
+          "duration": 0.03333333333333333,
+          "wrap_mode": 6,
+          "events": []
+        },
+        {
+          "name": "Scream 2 Get",
+          "frames": 11,
+          "unique_sprites": 8,
+          "fps": 12.0,
+          "duration": 0.9166666666666666,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "",
+          "frames": 0,
+          "unique_sprites": 0,
+          "fps": 30.0,
+          "duration": 0.0,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "Sit Map Open",
+          "frames": 4,
+          "unique_sprites": 4,
+          "fps": 12.0,
+          "duration": 0.3333333333333333,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Wake To Sit",
+          "frames": 9,
+          "unique_sprites": 4,
+          "fps": 12.0,
+          "duration": 0.75,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Sit Map Close",
+          "frames": 5,
+          "unique_sprites": 5,
+          "fps": 12.0,
+          "duration": 0.4166666666666667,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Dash To Idle",
+          "frames": 4,
+          "unique_sprites": 4,
+          "fps": 20.0,
+          "duration": 0.2,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Dash Down",
+          "frames": 5,
+          "unique_sprites": 5,
+          "fps": 20.0,
+          "duration": 0.25,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "Dash Down Land",
+          "frames": 4,
+          "unique_sprites": 4,
+          "fps": 20.0,
+          "duration": 0.2,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Dash Effect",
+          "frames": 8,
+          "unique_sprites": 8,
+          "fps": 25.0,
+          "duration": 0.32,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Lantern Run",
+          "frames": 8,
+          "unique_sprites": 8,
+          "fps": 12.0,
+          "duration": 0.6666666666666666,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "Wall Slide",
+          "frames": 4,
+          "unique_sprites": 4,
+          "fps": 12.0,
+          "duration": 0.3333333333333333,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "SD Charge Ground",
+          "frames": 8,
+          "unique_sprites": 8,
+          "fps": 20.0,
+          "duration": 0.4,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "SD Dash",
+          "frames": 4,
+          "unique_sprites": 4,
+          "fps": 20.0,
+          "duration": 0.2,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "SD Fx Charge",
+          "frames": 16,
+          "unique_sprites": 16,
+          "fps": 20.0,
+          "duration": 0.8,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "SD Charge Ground End",
+          "frames": 4,
+          "unique_sprites": 4,
+          "fps": 12.0,
+          "duration": 0.3333333333333333,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "SD Fx Bling",
+          "frames": 9,
+          "unique_sprites": 9,
+          "fps": 30.0,
+          "duration": 0.3,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "SD Fx Burst",
+          "frames": 6,
+          "unique_sprites": 6,
+          "fps": 20.0,
+          "duration": 0.3,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "SD Hit Wall",
+          "frames": 1,
+          "unique_sprites": 1,
+          "fps": 30.0,
+          "duration": 0.03333333333333333,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "Quake Antic",
+          "frames": 5,
+          "unique_sprites": 5,
+          "fps": 20.0,
+          "duration": 0.25,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Quake Fall",
+          "frames": 3,
+          "unique_sprites": 3,
+          "fps": 20.0,
+          "duration": 0.15,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "Quake Land",
+          "frames": 9,
+          "unique_sprites": 4,
+          "fps": 12.0,
+          "duration": 0.75,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Map Walk",
+          "frames": 8,
+          "unique_sprites": 8,
+          "fps": 10.0,
+          "duration": 0.8,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "SD Air Brake",
+          "frames": 8,
+          "unique_sprites": 8,
+          "fps": 15.0,
+          "duration": 0.5333333333333333,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "SD Wall Charge",
+          "frames": 9,
+          "unique_sprites": 9,
+          "fps": 20.0,
+          "duration": 0.45,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "Double Jump",
+          "frames": 8,
+          "unique_sprites": 8,
+          "fps": 16.0,
+          "duration": 0.5,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "",
+          "frames": 0,
+          "unique_sprites": 0,
+          "fps": 30.0,
+          "duration": 0.0,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "Double Jump Wings 2",
+          "frames": 6,
+          "unique_sprites": 6,
+          "fps": 16.0,
+          "duration": 0.375,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Fireball2 Cast",
+          "frames": 6,
+          "unique_sprites": 6,
+          "fps": 20.0,
+          "duration": 0.3,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Map Open",
+          "frames": 3,
+          "unique_sprites": 3,
+          "fps": 12.0,
+          "duration": 0.25,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "NA Big Slash",
+          "frames": 8,
+          "unique_sprites": 8,
+          "fps": 20.0,
+          "duration": 0.4,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "NA Big Slash Effect",
+          "frames": 16,
+          "unique_sprites": 7,
+          "fps": 40.0,
+          "duration": 0.4,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "TurnToBG",
+          "frames": 3,
+          "unique_sprites": 3,
+          "fps": 12.0,
+          "duration": 0.25,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "NA Charged Effect",
+          "frames": 10,
+          "unique_sprites": 10,
+          "fps": 20.0,
+          "duration": 0.5,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "",
+          "frames": 0,
+          "unique_sprites": 0,
+          "fps": 30.0,
+          "duration": 0.0,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "NA Cyclone",
+          "frames": 5,
+          "unique_sprites": 5,
+          "fps": 20.0,
+          "duration": 0.25,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "NA Cyclone End",
+          "frames": 3,
+          "unique_sprites": 3,
+          "fps": 30.0,
+          "duration": 0.1,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "NA Cyclone Start",
+          "frames": 3,
+          "unique_sprites": 3,
+          "fps": 30.0,
+          "duration": 0.1,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Quake Fall 2",
+          "frames": 3,
+          "unique_sprites": 3,
+          "fps": 20.0,
+          "duration": 0.15,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "Quake Land 2",
+          "frames": 14,
+          "unique_sprites": 14,
+          "fps": 20.0,
+          "duration": 0.7,
+          "wrap_mode": 2,
+          "events": [
+            {
+              "frame": 7,
+              "info": "",
+              "int": 0,
+              "float": 0.0
+            }
+          ]
+        },
+        {
+          "name": "Scream",
+          "frames": 7,
+          "unique_sprites": 7,
+          "fps": 20.0,
+          "duration": 0.35,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "Scream End 2",
+          "frames": 1,
+          "unique_sprites": 1,
+          "fps": 20.0,
+          "duration": 0.05,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Scream End",
+          "frames": 1,
+          "unique_sprites": 1,
+          "fps": 20.0,
+          "duration": 0.05,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Scream Start",
+          "frames": 2,
+          "unique_sprites": 2,
+          "fps": 20.0,
+          "duration": 0.1,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Scream 2",
+          "frames": 7,
+          "unique_sprites": 7,
+          "fps": 20.0,
+          "duration": 0.35,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "SD Break",
+          "frames": 5,
+          "unique_sprites": 5,
+          "fps": 25.0,
+          "duration": 0.2,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "SD Trail",
+          "frames": 7,
+          "unique_sprites": 7,
+          "fps": 20.0,
+          "duration": 0.35,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "SD Trail End",
+          "frames": 4,
+          "unique_sprites": 4,
+          "fps": 20.0,
+          "duration": 0.2,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Shadow Dash",
+          "frames": 11,
+          "unique_sprites": 7,
+          "fps": 25.0,
+          "duration": 0.44,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Shadow Dash Burst",
+          "frames": 13,
+          "unique_sprites": 13,
+          "fps": 20.0,
+          "duration": 0.65,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Shadow Dash Down",
+          "frames": 11,
+          "unique_sprites": 7,
+          "fps": 25.0,
+          "duration": 0.44,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Shadow Recharge",
+          "frames": 21,
+          "unique_sprites": 21,
+          "fps": 20.0,
+          "duration": 1.05,
+          "wrap_mode": 2,
+          "events": [
+            {
+              "frame": 17,
+              "info": "",
+              "int": 0,
+              "float": 0.0
+            }
+          ]
+        },
+        {
+          "name": "Wall Slash",
+          "frames": 7,
+          "unique_sprites": 5,
+          "fps": 20.0,
+          "duration": 0.35,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "DG Set Charge",
+          "frames": 8,
+          "unique_sprites": 8,
+          "fps": 12.0,
+          "duration": 0.6666666666666666,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "Cyclone Effect",
+          "frames": 5,
+          "unique_sprites": 5,
+          "fps": 20.0,
+          "duration": 0.25,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "Cyclone Effect End",
+          "frames": 1,
+          "unique_sprites": 1,
+          "fps": 20.0,
+          "duration": 0.05,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Surface Swim",
+          "frames": 5,
+          "unique_sprites": 5,
+          "fps": 12.0,
+          "duration": 0.4166666666666667,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "Surface Idle",
+          "frames": 7,
+          "unique_sprites": 7,
+          "fps": 12.0,
+          "duration": 0.5833333333333334,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "Surface In",
+          "frames": 7,
+          "unique_sprites": 7,
+          "fps": 12.0,
+          "duration": 0.5833333333333334,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "DG Set End",
+          "frames": 2,
+          "unique_sprites": 2,
+          "fps": 12.0,
+          "duration": 0.16666666666666666,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Walljump",
+          "frames": 9,
+          "unique_sprites": 6,
+          "fps": 24.0,
+          "duration": 0.375,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Walljump Puff",
+          "frames": 6,
+          "unique_sprites": 6,
+          "fps": 20.0,
+          "duration": 0.3,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "LookUpToIdle",
+          "frames": 10,
+          "unique_sprites": 10,
+          "fps": 12.0,
+          "duration": 0.8333333333333334,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "ToProne",
+          "frames": 5,
+          "unique_sprites": 5,
+          "fps": 12.0,
+          "duration": 0.4166666666666667,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "GetUpToIdle",
+          "frames": 14,
+          "unique_sprites": 14,
+          "fps": 12.0,
+          "duration": 1.1666666666666667,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "Challenge Start",
+          "frames": 12,
+          "unique_sprites": 9,
+          "fps": 12.0,
+          "duration": 1.0,
+          "wrap_mode": 2,
+          "events": [
+            {
+              "frame": 7,
+              "info": "",
+              "int": 0,
+              "float": 0.0
+            }
+          ]
+        },
+        {
+          "name": "Collect Magical 3b",
+          "frames": 6,
+          "unique_sprites": 6,
+          "fps": 12.0,
+          "duration": 0.5,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Challenge End",
+          "frames": 2,
+          "unique_sprites": 2,
+          "fps": 12.0,
+          "duration": 0.16666666666666666,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Collect SD 1",
+          "frames": 4,
+          "unique_sprites": 4,
+          "fps": 12.0,
+          "duration": 0.3333333333333333,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Collect SD 2",
+          "frames": 7,
+          "unique_sprites": 7,
+          "fps": 12.0,
+          "duration": 0.5833333333333334,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Collect SD 3",
+          "frames": 1,
+          "unique_sprites": 1,
+          "fps": 30.0,
+          "duration": 0.03333333333333333,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "Collect SD 4",
+          "frames": 25,
+          "unique_sprites": 7,
+          "fps": 12.0,
+          "duration": 2.0833333333333335,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Thorn Attack",
+          "frames": 6,
+          "unique_sprites": 5,
+          "fps": 20.0,
+          "duration": 0.3,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "",
+          "frames": 0,
+          "unique_sprites": 0,
+          "fps": 30.0,
+          "duration": 0.0,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "DN Slash Antic",
+          "frames": 5,
+          "unique_sprites": 5,
+          "fps": 12.0,
+          "duration": 0.4166666666666667,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "DN Slash",
+          "frames": 10,
+          "unique_sprites": 10,
+          "fps": 18.0,
+          "duration": 0.5555555555555556,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Collect Shadow",
+          "frames": 9,
+          "unique_sprites": 9,
+          "fps": 12.0,
+          "duration": 0.75,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "NA Dash Slash",
+          "frames": 5,
+          "unique_sprites": 5,
+          "fps": 20.0,
+          "duration": 0.25,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "NA Dash Slash Effect",
+          "frames": 7,
+          "unique_sprites": 7,
+          "fps": 20.0,
+          "duration": 0.35,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Slug Idle",
+          "frames": 5,
+          "unique_sprites": 5,
+          "fps": 12.0,
+          "duration": 0.4166666666666667,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "UpSlashEffect M",
+          "frames": 6,
+          "unique_sprites": 4,
+          "fps": 40.0,
+          "duration": 0.15,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "DownSlashEffect M",
+          "frames": 6,
+          "unique_sprites": 4,
+          "fps": 40.0,
+          "duration": 0.15,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "SlashEffect M",
+          "frames": 6,
+          "unique_sprites": 4,
+          "fps": 40.0,
+          "duration": 0.15,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Slug Walk Quick",
+          "frames": 6,
+          "unique_sprites": 6,
+          "fps": 30.0,
+          "duration": 0.2,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "Slug Turn",
+          "frames": 9,
+          "unique_sprites": 9,
+          "fps": 12.0,
+          "duration": 0.75,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "SlashEffectAlt M",
+          "frames": 6,
+          "unique_sprites": 4,
+          "fps": 40.0,
+          "duration": 0.15,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "SlashEffect F",
+          "frames": 7,
+          "unique_sprites": 5,
+          "fps": 40.0,
+          "duration": 0.175,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "SlashEffectAlt F",
+          "frames": 7,
+          "unique_sprites": 5,
+          "fps": 40.0,
+          "duration": 0.175,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "UpSlashEffect F",
+          "frames": 7,
+          "unique_sprites": 5,
+          "fps": 40.0,
+          "duration": 0.175,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "DownSlashEffect F",
+          "frames": 7,
+          "unique_sprites": 5,
+          "fps": 40.0,
+          "duration": 0.175,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "DN Start",
+          "frames": 4,
+          "unique_sprites": 4,
+          "fps": 12.0,
+          "duration": 0.3333333333333333,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Death Dream",
+          "frames": 8,
+          "unique_sprites": 8,
+          "fps": 12.0,
+          "duration": 0.6666666666666666,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "Dreamer Land",
+          "frames": 4,
+          "unique_sprites": 4,
+          "fps": 12.0,
+          "duration": 0.3333333333333333,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Dreamer Lift",
+          "frames": 6,
+          "unique_sprites": 6,
+          "fps": 12.0,
+          "duration": 0.5,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "SD Crys Flash",
+          "frames": 5,
+          "unique_sprites": 5,
+          "fps": 12.0,
+          "duration": 0.4166666666666667,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "SD Crys Shrink",
+          "frames": 2,
+          "unique_sprites": 2,
+          "fps": 12.0,
+          "duration": 0.16666666666666666,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "DJ Get Land",
+          "frames": 7,
+          "unique_sprites": 4,
+          "fps": 12.0,
+          "duration": 0.5833333333333334,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Collect Acid",
+          "frames": 17,
+          "unique_sprites": 13,
+          "fps": 12.0,
+          "duration": 1.4166666666666667,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "Shadow Dash Sharp",
+          "frames": 11,
+          "unique_sprites": 7,
+          "fps": 25.0,
+          "duration": 0.44,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Shadow Dash Down Sharp",
+          "frames": 11,
+          "unique_sprites": 7,
+          "fps": 25.0,
+          "duration": 0.44,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Slug Burst",
+          "frames": 8,
+          "unique_sprites": 8,
+          "fps": 12.0,
+          "duration": 0.6666666666666666,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "Slug Down",
+          "frames": 9,
+          "unique_sprites": 9,
+          "fps": 12.0,
+          "duration": 0.75,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "Slug Up",
+          "frames": 4,
+          "unique_sprites": 4,
+          "fps": 17.39130401611328,
+          "duration": 0.23000000438690194,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Slug Turn Quick",
+          "frames": 9,
+          "unique_sprites": 9,
+          "fps": 30.0,
+          "duration": 0.3,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "Slug Walk",
+          "frames": 6,
+          "unique_sprites": 6,
+          "fps": 12.0,
+          "duration": 0.5,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "Slug Idle S",
+          "frames": 5,
+          "unique_sprites": 5,
+          "fps": 12.0,
+          "duration": 0.4166666666666667,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "Slug Idle B",
+          "frames": 5,
+          "unique_sprites": 5,
+          "fps": 12.0,
+          "duration": 0.4166666666666667,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "Slug Idle BS",
+          "frames": 5,
+          "unique_sprites": 5,
+          "fps": 12.0,
+          "duration": 0.4166666666666667,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "Slug Turn B",
+          "frames": 8,
+          "unique_sprites": 8,
+          "fps": 12.0,
+          "duration": 0.6666666666666666,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "Slug Turn B Quick",
+          "frames": 8,
+          "unique_sprites": 8,
+          "fps": 30.0,
+          "duration": 0.26666666666666666,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "Slug Turn S",
+          "frames": 9,
+          "unique_sprites": 9,
+          "fps": 12.0,
+          "duration": 0.75,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "Slug Turn S Quick",
+          "frames": 9,
+          "unique_sprites": 9,
+          "fps": 30.0,
+          "duration": 0.3,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "Slug Turn BS",
+          "frames": 8,
+          "unique_sprites": 8,
+          "fps": 12.0,
+          "duration": 0.6666666666666666,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "Map Update",
+          "frames": 16,
+          "unique_sprites": 8,
+          "fps": 12.0,
+          "duration": 1.3333333333333333,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Slug Burst B",
+          "frames": 8,
+          "unique_sprites": 8,
+          "fps": 12.0,
+          "duration": 0.6666666666666666,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "Slug Burst S",
+          "frames": 8,
+          "unique_sprites": 8,
+          "fps": 12.0,
+          "duration": 0.6666666666666666,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "Slug Burst BS",
+          "frames": 8,
+          "unique_sprites": 8,
+          "fps": 12.0,
+          "duration": 0.6666666666666666,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "Slug Walk B",
+          "frames": 5,
+          "unique_sprites": 5,
+          "fps": 12.0,
+          "duration": 0.4166666666666667,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "Slug Walk B Quick",
+          "frames": 5,
+          "unique_sprites": 5,
+          "fps": 30.0,
+          "duration": 0.16666666666666666,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "Slug Walk S",
+          "frames": 6,
+          "unique_sprites": 6,
+          "fps": 12.0,
+          "duration": 0.5,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "Slug Walk S Quick",
+          "frames": 6,
+          "unique_sprites": 6,
+          "fps": 30.0,
+          "duration": 0.2,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "Sit Idle",
+          "frames": 1,
+          "unique_sprites": 1,
+          "fps": 30.0,
+          "duration": 0.03333333333333333,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "Slug Walk BS",
+          "frames": 5,
+          "unique_sprites": 5,
+          "fps": 12.0,
+          "duration": 0.4166666666666667,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "Slug Walk BS Quick",
+          "frames": 5,
+          "unique_sprites": 5,
+          "fps": 30.0,
+          "duration": 0.16666666666666666,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "Slug Turn BS Quick",
+          "frames": 8,
+          "unique_sprites": 8,
+          "fps": 30.0,
+          "duration": 0.26666666666666666,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "Collect SD 1 Back",
+          "frames": 3,
+          "unique_sprites": 3,
+          "fps": 12.0,
+          "duration": 0.25,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Collect StandToIdle",
+          "frames": 12,
+          "unique_sprites": 12,
+          "fps": 12.0,
+          "duration": 1.0,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "TurnFromBG",
+          "frames": 2,
+          "unique_sprites": 2,
+          "fps": 12.0,
+          "duration": 0.16666666666666666,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Map Turn",
+          "frames": 2,
+          "unique_sprites": 2,
+          "fps": 18.0,
+          "duration": 0.1111111111111111,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Exit",
+          "frames": 8,
+          "unique_sprites": 8,
+          "fps": 12.0,
+          "duration": 0.6666666666666666,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "Exit Door To Idle",
+          "frames": 7,
+          "unique_sprites": 7,
+          "fps": 12.0,
+          "duration": 0.5833333333333334,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Super Hard Land",
+          "frames": 4,
+          "unique_sprites": 4,
+          "fps": 12.0,
+          "duration": 0.3333333333333333,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "LookDownToIdle",
+          "frames": 10,
+          "unique_sprites": 10,
+          "fps": 12.0,
+          "duration": 0.8333333333333334,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "DG Warp Charge",
+          "frames": 9,
+          "unique_sprites": 9,
+          "fps": 12.0,
+          "duration": 0.75,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "DG Warp",
+          "frames": 5,
+          "unique_sprites": 5,
+          "fps": 15.0,
+          "duration": 0.3333333333333333,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "DG Warp Cancel",
+          "frames": 3,
+          "unique_sprites": 3,
+          "fps": 12.0,
+          "duration": 0.25,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "DG Warp In",
+          "frames": 6,
+          "unique_sprites": 6,
+          "fps": 15.0,
+          "duration": 0.4,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Surface InToIdle",
+          "frames": 13,
+          "unique_sprites": 13,
+          "fps": 12.0,
+          "duration": 1.0833333333333333,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "Surface InToSwim",
+          "frames": 9,
+          "unique_sprites": 9,
+          "fps": 12.0,
+          "duration": 0.75,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "Sprint",
+          "frames": 10,
+          "unique_sprites": 10,
+          "fps": 12.0,
+          "duration": 0.8333333333333334,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "Look At King",
+          "frames": 2,
+          "unique_sprites": 2,
+          "fps": 12.0,
+          "duration": 0.16666666666666666,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Spike Death Antic",
+          "frames": 1,
+          "unique_sprites": 1,
+          "fps": 15.0,
+          "duration": 0.06666666666666667,
+          "wrap_mode": 6,
+          "events": []
+        }
+      ]
+    },
+    {
+      "file": "resources.assets",
+      "path_id": 20584,
+      "name": "",
+      "owner": "Hatcher Baby",
+      "clips": [
+        {
+          "name": "Fly",
+          "frames": 10,
+          "unique_sprites": 10,
+          "fps": 12.0,
+          "duration": 0.8333333333333334,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "Death",
+          "frames": 5,
+          "unique_sprites": 5,
+          "fps": 18.0,
+          "duration": 0.2777777777777778,
+          "wrap_mode": 2,
+          "events": []
+        }
+      ]
+    },
+    {
+      "file": "resources.assets",
+      "path_id": 20612,
+      "name": "",
+      "owner": "HUD Anim",
+      "clips": [
+        {
+          "name": "Health Empty",
+          "frames": 1,
+          "unique_sprites": 1,
+          "fps": 30.0,
+          "duration": 0.03333333333333333,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "Health Idle",
+          "frames": 45,
+          "unique_sprites": 6,
+          "fps": 20.0,
+          "duration": 2.25,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "Health Break",
+          "frames": 6,
+          "unique_sprites": 6,
+          "fps": 20.0,
+          "duration": 0.3,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Health Refill",
+          "frames": 6,
+          "unique_sprites": 6,
+          "fps": 20.0,
+          "duration": 0.3,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Health Appear",
+          "frames": 5,
+          "unique_sprites": 5,
+          "fps": 20.0,
+          "duration": 0.25,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Health Max Up",
+          "frames": 14,
+          "unique_sprites": 14,
+          "fps": 20.0,
+          "duration": 0.7,
+          "wrap_mode": 2,
+          "events": [
+            {
+              "frame": 11,
+              "info": "",
+              "int": 0,
+              "float": 0.0
+            }
+          ]
+        },
+        {
+          "name": "Blue Appear",
+          "frames": 9,
+          "unique_sprites": 9,
+          "fps": 20.0,
+          "duration": 0.45,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Blue Idle",
+          "frames": 99,
+          "unique_sprites": 27,
+          "fps": 20.0,
+          "duration": 4.95,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "Blue Break",
+          "frames": 5,
+          "unique_sprites": 5,
+          "fps": 20.0,
+          "duration": 0.25,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Blue Flash",
+          "frames": 4,
+          "unique_sprites": 4,
+          "fps": 20.0,
+          "duration": 0.2,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Blue Break Fast",
+          "frames": 5,
+          "unique_sprites": 5,
+          "fps": 20.0,
+          "duration": 0.25,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Coin Appear",
+          "frames": 5,
+          "unique_sprites": 5,
+          "fps": 20.0,
+          "duration": 0.25,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Coin Idle",
+          "frames": 1,
+          "unique_sprites": 1,
+          "fps": 30.0,
+          "duration": 0.03333333333333333,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "Coin Get",
+          "frames": 4,
+          "unique_sprites": 4,
+          "fps": 20.0,
+          "duration": 0.2,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Coin Break",
+          "frames": 6,
+          "unique_sprites": 6,
+          "fps": 20.0,
+          "duration": 0.3,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Coin Get Loop",
+          "frames": 4,
+          "unique_sprites": 4,
+          "fps": 20.0,
+          "duration": 0.2,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "Soul Burst",
+          "frames": 5,
+          "unique_sprites": 5,
+          "fps": 20.0,
+          "duration": 0.25,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "HUD Frame",
+          "frames": 6,
+          "unique_sprites": 6,
+          "fps": 15.0,
+          "duration": 0.4,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Soul Orb Glow",
+          "frames": 1,
+          "unique_sprites": 1,
+          "fps": 12.0,
+          "duration": 0.08333333333333333,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "V_3Quarter",
+          "frames": 4,
+          "unique_sprites": 4,
+          "fps": 12.0,
+          "duration": 0.3333333333333333,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "V_Quarter",
+          "frames": 4,
+          "unique_sprites": 4,
+          "fps": 12.0,
+          "duration": 0.3333333333333333,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "V_Empty",
+          "frames": 1,
+          "unique_sprites": 1,
+          "fps": 30.0,
+          "duration": 0.03333333333333333,
+          "wrap_mode": 6,
+          "events": []
+        },
+        {
+          "name": "V_Half",
+          "frames": 1,
+          "unique_sprites": 1,
+          "fps": 30.0,
+          "duration": 0.03333333333333333,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "V_Full",
+          "frames": 10,
+          "unique_sprites": 10,
+          "fps": 12.0,
+          "duration": 0.8333333333333334,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "V_DownTo3Quarter",
+          "frames": 5,
+          "unique_sprites": 5,
+          "fps": 12.0,
+          "duration": 0.4166666666666667,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "V_DownToEmpty",
+          "frames": 3,
+          "unique_sprites": 3,
+          "fps": 12.0,
+          "duration": 0.25,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "V_DownToHalf",
+          "frames": 6,
+          "unique_sprites": 6,
+          "fps": 12.0,
+          "duration": 0.5,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "V_DownToQuarter",
+          "frames": 6,
+          "unique_sprites": 6,
+          "fps": 12.0,
+          "duration": 0.5,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "V_UpTo3Quarter",
+          "frames": 6,
+          "unique_sprites": 6,
+          "fps": 12.0,
+          "duration": 0.5,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "V_UpToFull",
+          "frames": 10,
+          "unique_sprites": 10,
+          "fps": 12.0,
+          "duration": 0.8333333333333334,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "V_UpToHalf",
+          "frames": 6,
+          "unique_sprites": 6,
+          "fps": 12.0,
+          "duration": 0.5,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "V_UpToQuarter",
+          "frames": 6,
+          "unique_sprites": 6,
+          "fps": 12.0,
+          "duration": 0.5,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "V_New",
+          "frames": 7,
+          "unique_sprites": 7,
+          "fps": 20.0,
+          "duration": 0.35,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Hive Health Idle",
+          "frames": 44,
+          "unique_sprites": 5,
+          "fps": 12.0,
+          "duration": 3.6666666666666665,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "Hive Health Break",
+          "frames": 2,
+          "unique_sprites": 2,
+          "fps": 20.0,
+          "duration": 0.1,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Hive Health Recover1",
+          "frames": 8,
+          "unique_sprites": 8,
+          "fps": 12.0,
+          "duration": 0.6666666666666666,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "Hive Health Recover2",
+          "frames": 6,
+          "unique_sprites": 6,
+          "fps": 12.0,
+          "duration": 0.5,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "Hive Health Refill",
+          "frames": 5,
+          "unique_sprites": 5,
+          "fps": 16.0,
+          "duration": 0.3125,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Soul Limiter Up",
+          "frames": 11,
+          "unique_sprites": 11,
+          "fps": 30.0,
+          "duration": 0.36666666666666664,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Hive Health Empty",
+          "frames": 1,
+          "unique_sprites": 1,
+          "fps": 20.0,
+          "duration": 0.05,
+          "wrap_mode": 6,
+          "events": []
+        },
+        {
+          "name": "Hive Health Appear",
+          "frames": 5,
+          "unique_sprites": 5,
+          "fps": 20.0,
+          "duration": 0.25,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Hive Health Appear B",
+          "frames": 5,
+          "unique_sprites": 5,
+          "fps": 20.0,
+          "duration": 0.25,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Hive Health Break B",
+          "frames": 2,
+          "unique_sprites": 2,
+          "fps": 20.0,
+          "duration": 0.1,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Hive Health Idle B",
+          "frames": 44,
+          "unique_sprites": 5,
+          "fps": 12.0,
+          "duration": 3.6666666666666665,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "Hive Health Recover1 B",
+          "frames": 8,
+          "unique_sprites": 8,
+          "fps": 12.0,
+          "duration": 0.6666666666666666,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "Hive Health Recover2 B",
+          "frames": 6,
+          "unique_sprites": 6,
+          "fps": 12.0,
+          "duration": 0.5,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "Hive Health Refill B",
+          "frames": 49,
+          "unique_sprites": 10,
+          "fps": 16.0,
+          "duration": 3.0625,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "Soul Limiter Idle",
+          "frames": 1,
+          "unique_sprites": 1,
+          "fps": 30.0,
+          "duration": 0.03333333333333333,
+          "wrap_mode": 6,
+          "events": []
+        },
+        {
+          "name": "Soul Limiter Down",
+          "frames": 10,
+          "unique_sprites": 10,
+          "fps": 30.0,
+          "duration": 0.3333333333333333,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "HUD Frame Idle",
+          "frames": 1,
+          "unique_sprites": 1,
+          "fps": 30.0,
+          "duration": 0.03333333333333333,
+          "wrap_mode": 6,
+          "events": []
+        },
+        {
+          "name": "HUD Frame Cracked",
+          "frames": 1,
+          "unique_sprites": 1,
+          "fps": 30.0,
+          "duration": 0.03333333333333333,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "HUD Frame CrackAppear",
+          "frames": 6,
+          "unique_sprites": 6,
+          "fps": 15.0,
+          "duration": 0.4,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "HUD Frame St",
+          "frames": 6,
+          "unique_sprites": 6,
+          "fps": 12.0,
+          "duration": 0.5,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "HUD Frame Idle St",
+          "frames": 1,
+          "unique_sprites": 1,
+          "fps": 30.0,
+          "duration": 0.03333333333333333,
+          "wrap_mode": 6,
+          "events": []
+        },
+        {
+          "name": "HUD Frame Cracked St",
+          "frames": 1,
+          "unique_sprites": 1,
+          "fps": 30.0,
+          "duration": 0.03333333333333333,
+          "wrap_mode": 6,
+          "events": []
+        },
+        {
+          "name": "Copy of HUD Frame Cracked",
+          "frames": 1,
+          "unique_sprites": 1,
+          "fps": 30.0,
+          "duration": 0.03333333333333333,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "HUD Frame CrackAppear St",
+          "frames": 6,
+          "unique_sprites": 6,
+          "fps": 12.0,
+          "duration": 0.5,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Health Bound",
+          "frames": 1,
+          "unique_sprites": 1,
+          "fps": 30.0,
+          "duration": 0.03333333333333333,
+          "wrap_mode": 6,
+          "events": []
+        },
+        {
+          "name": "V_Bound",
+          "frames": 1,
+          "unique_sprites": 1,
+          "fps": 30.0,
+          "duration": 0.03333333333333333,
+          "wrap_mode": 6,
+          "events": []
+        },
+        {
+          "name": "Soul Cap Full",
+          "frames": 4,
+          "unique_sprites": 4,
+          "fps": 12.0,
+          "duration": 0.3333333333333333,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Soul Cap Down",
+          "frames": 1,
+          "unique_sprites": 1,
+          "fps": 30.0,
+          "duration": 0.03333333333333333,
+          "wrap_mode": 6,
+          "events": []
+        },
+        {
+          "name": "HUD Frame GG",
+          "frames": 6,
+          "unique_sprites": 6,
+          "fps": 12.0,
+          "duration": 0.5,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "HUD Frame Idle GG",
+          "frames": 1,
+          "unique_sprites": 1,
+          "fps": 12.0,
+          "duration": 0.08333333333333333,
+          "wrap_mode": 6,
+          "events": []
+        },
+        {
+          "name": "God Finder Appear",
+          "frames": 18,
+          "unique_sprites": 12,
+          "fps": 16.0,
+          "duration": 1.125,
+          "wrap_mode": 2,
+          "events": []
+        }
+      ]
+    },
+    {
+      "file": "resources.assets",
+      "path_id": 20642,
+      "name": "",
+      "owner": "Screen Cracks",
+      "clips": [
+        {
+          "name": "Hit Crack Appear",
+          "frames": 3,
+          "unique_sprites": 3,
+          "fps": 20.0,
+          "duration": 0.15,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Death Crack",
+          "frames": 8,
+          "unique_sprites": 8,
+          "fps": 45.0,
+          "duration": 0.17777777777777778,
+          "wrap_mode": 2,
+          "events": []
+        }
+      ]
+    },
+    {
+      "file": "resources.assets",
+      "path_id": 20671,
+      "name": "",
+      "owner": "Dialogue Anim",
+      "clips": [
+        {
+          "name": "Box Up",
+          "frames": 6,
+          "unique_sprites": 1,
+          "fps": 20.0,
+          "duration": 0.3,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Box Down",
+          "frames": 7,
+          "unique_sprites": 2,
+          "fps": 20.0,
+          "duration": 0.35,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Arrow Up",
+          "frames": 14,
+          "unique_sprites": 6,
+          "fps": 15.0,
+          "duration": 0.9333333333333333,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "Arrow Down",
+          "frames": 3,
+          "unique_sprites": 3,
+          "fps": 15.0,
+          "duration": 0.2,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Stop Up",
+          "frames": 11,
+          "unique_sprites": 4,
+          "fps": 13.0,
+          "duration": 0.8461538461538461,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "Stop Down",
+          "frames": 3,
+          "unique_sprites": 3,
+          "fps": 15.0,
+          "duration": 0.2,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Pointer Up",
+          "frames": 11,
+          "unique_sprites": 11,
+          "fps": 60.0,
+          "duration": 0.18333333333333332,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Fleur Top Up",
+          "frames": 9,
+          "unique_sprites": 9,
+          "fps": 20.0,
+          "duration": 0.45,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Pointer Down",
+          "frames": 12,
+          "unique_sprites": 12,
+          "fps": 60.0,
+          "duration": 0.2,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Fleur Bot Up",
+          "frames": 9,
+          "unique_sprites": 9,
+          "fps": 20.0,
+          "duration": 0.45,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Fleur Bot Down",
+          "frames": 9,
+          "unique_sprites": 9,
+          "fps": 40.0,
+          "duration": 0.225,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Fleur Top Down",
+          "frames": 9,
+          "unique_sprites": 9,
+          "fps": 40.0,
+          "duration": 0.225,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Dream Up",
+          "frames": 5,
+          "unique_sprites": 5,
+          "fps": 20.0,
+          "duration": 0.25,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Dream Down",
+          "frames": 5,
+          "unique_sprites": 5,
+          "fps": 20.0,
+          "duration": 0.25,
+          "wrap_mode": 2,
+          "events": []
+        }
+      ]
+    },
+    {
+      "file": "resources.assets",
+      "path_id": 20790,
+      "name": "",
+      "owner": "Soulorb_fills_animation",
+      "clips": [
+        {
+          "name": "Fill",
+          "frames": 8,
+          "unique_sprites": 8,
+          "fps": 15.0,
+          "duration": 0.5333333333333333,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Idle",
+          "frames": 6,
+          "unique_sprites": 6,
+          "fps": 10.0,
+          "duration": 0.6,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "Shrink",
+          "frames": 13,
+          "unique_sprites": 13,
+          "fps": 15.0,
+          "duration": 0.8666666666666667,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "Drain",
+          "frames": 6,
+          "unique_sprites": 6,
+          "fps": 30.0,
+          "duration": 0.2,
+          "wrap_mode": 0,
+          "events": []
+        }
+      ]
+    },
+    {
+      "file": "resources.assets",
+      "path_id": 20908,
+      "name": "",
+      "owner": "HUD Extras Anim",
+      "clips": [
+        {
+          "name": "DN In",
+          "frames": 5,
+          "unique_sprites": 5,
+          "fps": 12.0,
+          "duration": 0.4166666666666667,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "DN Get",
+          "frames": 3,
+          "unique_sprites": 3,
+          "fps": 20.0,
+          "duration": 0.15,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "DN Out",
+          "frames": 2,
+          "unique_sprites": 2,
+          "fps": 12.0,
+          "duration": 0.16666666666666666,
+          "wrap_mode": 2,
+          "events": []
+        }
+      ]
+    },
+    {
+      "file": "resources.assets",
+      "path_id": 21078,
+      "name": "",
+      "owner": "Charm Effect Anim",
+      "clips": [
+        {
+          "name": "Fury Aura",
+          "frames": 6,
+          "unique_sprites": 6,
+          "fps": 20.0,
+          "duration": 0.3,
+          "wrap_mode": 1,
+          "events": []
+        }
+      ]
+    },
+    {
+      "file": "resources.assets",
+      "path_id": 21245,
+      "name": "",
+      "owner": "Strikes",
+      "clips": [
+        {
+          "name": "Sword",
+          "frames": 3,
+          "unique_sprites": 3,
+          "fps": 15.0,
+          "duration": 0.2,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Death Wave Infected",
+          "frames": 30,
+          "unique_sprites": 30,
+          "fps": 30.0,
+          "duration": 1.0,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Block",
+          "frames": 4,
+          "unique_sprites": 4,
+          "fps": 20.0,
+          "duration": 0.2,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Slash Impact 1",
+          "frames": 5,
+          "unique_sprites": 5,
+          "fps": 30.0,
+          "duration": 0.16666666666666666,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Slash Impact 2",
+          "frames": 5,
+          "unique_sprites": 5,
+          "fps": 30.0,
+          "duration": 0.16666666666666666,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Slam",
+          "frames": 6,
+          "unique_sprites": 6,
+          "fps": 18.0,
+          "duration": 0.3333333333333333,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Thunk",
+          "frames": 3,
+          "unique_sprites": 3,
+          "fps": 15.0,
+          "duration": 0.2,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Splat",
+          "frames": 6,
+          "unique_sprites": 6,
+          "fps": 24.0,
+          "duration": 0.25,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Health Get",
+          "frames": 5,
+          "unique_sprites": 5,
+          "fps": 24.0,
+          "duration": 0.20833333333333334,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Slash Ghost 1",
+          "frames": 7,
+          "unique_sprites": 7,
+          "fps": 18.0,
+          "duration": 0.3888888888888889,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Slash Ghost 2",
+          "frames": 6,
+          "unique_sprites": 6,
+          "fps": 18.0,
+          "duration": 0.3333333333333333,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Slash Shade",
+          "frames": 4,
+          "unique_sprites": 4,
+          "fps": 25.0,
+          "duration": 0.16,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Impact Lines",
+          "frames": 4,
+          "unique_sprites": 4,
+          "fps": 25.0,
+          "duration": 0.16,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Pierce Spike",
+          "frames": 7,
+          "unique_sprites": 4,
+          "fps": 24.0,
+          "duration": 0.2916666666666667,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Slash Ghost 2 Slow",
+          "frames": 6,
+          "unique_sprites": 6,
+          "fps": 20.0,
+          "duration": 0.3,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Enemy Shot",
+          "frames": 3,
+          "unique_sprites": 3,
+          "fps": 15.0,
+          "duration": 0.2,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Slam Fast",
+          "frames": 5,
+          "unique_sprites": 5,
+          "fps": 24.0,
+          "duration": 0.20833333333333334,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Thunk Fast",
+          "frames": 3,
+          "unique_sprites": 3,
+          "fps": 24.0,
+          "duration": 0.125,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Nail Clash",
+          "frames": 4,
+          "unique_sprites": 4,
+          "fps": 20.0,
+          "duration": 0.2,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Splat2",
+          "frames": 7,
+          "unique_sprites": 7,
+          "fps": 24.0,
+          "duration": 0.2916666666666667,
+          "wrap_mode": 2,
+          "events": []
+        }
+      ]
+    },
+    {
+      "file": "resources.assets",
+      "path_id": 21638,
+      "name": "",
+      "owner": "Knight Hatchling Anim",
+      "clips": [
+        {
+          "name": "Hatch",
+          "frames": 6,
+          "unique_sprites": 6,
+          "fps": 12.0,
+          "duration": 0.5,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Fly",
+          "frames": 6,
+          "unique_sprites": 6,
+          "fps": 12.0,
+          "duration": 0.5,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "Burst",
+          "frames": 6,
+          "unique_sprites": 6,
+          "fps": 20.0,
+          "duration": 0.3,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "TurnToFly",
+          "frames": 8,
+          "unique_sprites": 8,
+          "fps": 12.0,
+          "duration": 0.6666666666666666,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "Attack",
+          "frames": 4,
+          "unique_sprites": 4,
+          "fps": 12.0,
+          "duration": 0.3333333333333333,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "TurnToAttack",
+          "frames": 5,
+          "unique_sprites": 5,
+          "fps": 12.0,
+          "duration": 0.4166666666666667,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "D Hatch",
+          "frames": 6,
+          "unique_sprites": 6,
+          "fps": 12.0,
+          "duration": 0.5,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "D Fly",
+          "frames": 6,
+          "unique_sprites": 6,
+          "fps": 12.0,
+          "duration": 0.5,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "D Attack",
+          "frames": 4,
+          "unique_sprites": 4,
+          "fps": 12.0,
+          "duration": 0.3333333333333333,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "D TurnToAttack",
+          "frames": 5,
+          "unique_sprites": 5,
+          "fps": 12.0,
+          "duration": 0.4166666666666667,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "D TurnToFly",
+          "frames": 8,
+          "unique_sprites": 8,
+          "fps": 12.0,
+          "duration": 0.6666666666666666,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "Tele Start",
+          "frames": 5,
+          "unique_sprites": 5,
+          "fps": 20.0,
+          "duration": 0.25,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Tele End",
+          "frames": 4,
+          "unique_sprites": 4,
+          "fps": 15.0,
+          "duration": 0.26666666666666666,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "D Tele Start",
+          "frames": 6,
+          "unique_sprites": 6,
+          "fps": 20.0,
+          "duration": 0.3,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "D Tele End",
+          "frames": 4,
+          "unique_sprites": 4,
+          "fps": 15.0,
+          "duration": 0.26666666666666666,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Rest Start",
+          "frames": 58,
+          "unique_sprites": 6,
+          "fps": 12.0,
+          "duration": 4.833333333333333,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "Rest End",
+          "frames": 3,
+          "unique_sprites": 3,
+          "fps": 12.0,
+          "duration": 0.25,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "D Rest Start",
+          "frames": 4,
+          "unique_sprites": 4,
+          "fps": 12.0,
+          "duration": 0.3333333333333333,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "D Rest End",
+          "frames": 3,
+          "unique_sprites": 3,
+          "fps": 12.0,
+          "duration": 0.25,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Dreamgate In",
+          "frames": 4,
+          "unique_sprites": 4,
+          "fps": 20.0,
+          "duration": 0.2,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Dreamgate Out",
+          "frames": 4,
+          "unique_sprites": 4,
+          "fps": 20.0,
+          "duration": 0.2,
+          "wrap_mode": 2,
+          "events": []
+        }
+      ]
+    },
+    {
+      "file": "resources.assets",
+      "path_id": 21705,
+      "name": "",
+      "owner": "Charm Blocker Anim",
+      "clips": [
+        {
+          "name": "Appear",
+          "frames": 4,
+          "unique_sprites": 4,
+          "fps": 20.0,
+          "duration": 0.2,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Impact",
+          "frames": 3,
+          "unique_sprites": 3,
+          "fps": 18.0,
+          "duration": 0.16666666666666666,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Break",
+          "frames": 1,
+          "unique_sprites": 1,
+          "fps": 20.0,
+          "duration": 0.05,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Crack",
+          "frames": 3,
+          "unique_sprites": 3,
+          "fps": 20.0,
+          "duration": 0.15,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "UI Appear",
+          "frames": 4,
+          "unique_sprites": 4,
+          "fps": 12.0,
+          "duration": 0.3333333333333333,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "UI Break 1",
+          "frames": 2,
+          "unique_sprites": 2,
+          "fps": 12.0,
+          "duration": 0.16666666666666666,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "UI Break 2",
+          "frames": 2,
+          "unique_sprites": 2,
+          "fps": 12.0,
+          "duration": 0.16666666666666666,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "UI Break 3",
+          "frames": 2,
+          "unique_sprites": 2,
+          "fps": 12.0,
+          "duration": 0.16666666666666666,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "UI Break 4",
+          "frames": 3,
+          "unique_sprites": 3,
+          "fps": 12.0,
+          "duration": 0.25,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "",
+          "frames": 0,
+          "unique_sprites": 0,
+          "fps": 30.0,
+          "duration": 0.0,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "Disappear",
+          "frames": 3,
+          "unique_sprites": 3,
+          "fps": 20.0,
+          "duration": 0.15,
+          "wrap_mode": 2,
+          "events": []
+        }
+      ]
+    },
+    {
+      "file": "resources.assets",
+      "path_id": 21726,
+      "name": "",
+      "owner": "UI Journal Anim",
+      "clips": [
+        {
+          "name": "Entry Half",
+          "frames": 22,
+          "unique_sprites": 22,
+          "fps": 20.0,
+          "duration": 1.1,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Entry Full",
+          "frames": 19,
+          "unique_sprites": 19,
+          "fps": 20.0,
+          "duration": 0.95,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Entry Half Down",
+          "frames": 3,
+          "unique_sprites": 3,
+          "fps": 12.0,
+          "duration": 0.25,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Entry Full Down",
+          "frames": 1,
+          "unique_sprites": 1,
+          "fps": 20.0,
+          "duration": 0.05,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Journal Half",
+          "frames": 14,
+          "unique_sprites": 14,
+          "fps": 20.0,
+          "duration": 0.7,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Journal Half Down",
+          "frames": 4,
+          "unique_sprites": 4,
+          "fps": 12.0,
+          "duration": 0.3333333333333333,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Journal Full",
+          "frames": 9,
+          "unique_sprites": 9,
+          "fps": 20.0,
+          "duration": 0.45,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Journal Full Down",
+          "frames": 7,
+          "unique_sprites": 7,
+          "fps": 20.0,
+          "duration": 0.35,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Map Writing",
+          "frames": 11,
+          "unique_sprites": 11,
+          "fps": 20.0,
+          "duration": 0.55,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "Map Complete",
+          "frames": 8,
+          "unique_sprites": 8,
+          "fps": 20.0,
+          "duration": 0.4,
+          "wrap_mode": 2,
+          "events": []
+        }
+      ]
+    },
+    {
+      "file": "resources.assets",
+      "path_id": 21729,
+      "name": "",
+      "owner": "Orange Glob Anim",
+      "clips": [
+        {
+          "name": "Fall",
+          "frames": 7,
+          "unique_sprites": 7,
+          "fps": 20.0,
+          "duration": 0.35,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "Land",
+          "frames": 8,
+          "unique_sprites": 8,
+          "fps": 18.0,
+          "duration": 0.4444444444444444,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Wobble",
+          "frames": 7,
+          "unique_sprites": 7,
+          "fps": 14.0,
+          "duration": 0.5,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Break",
+          "frames": 4,
+          "unique_sprites": 4,
+          "fps": 20.0,
+          "duration": 0.2,
+          "wrap_mode": 2,
+          "events": []
+        }
+      ]
+    },
+    {
+      "file": "resources.assets",
+      "path_id": 22378,
+      "name": "",
+      "owner": "Knight Effects Anim",
+      "clips": [
+        {
+          "name": "Acid Armour",
+          "frames": 7,
+          "unique_sprites": 7,
+          "fps": 12.0,
+          "duration": 0.5833333333333334,
+          "wrap_mode": 1,
+          "events": []
+        }
+      ]
+    },
+    {
+      "file": "resources.assets",
+      "path_id": 22510,
+      "name": "",
+      "owner": "Fluke Spell Anim",
+      "clips": [
+        {
+          "name": "Air",
+          "frames": 6,
+          "unique_sprites": 6,
+          "fps": 12.0,
+          "duration": 0.5,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "Flop",
+          "frames": 12,
+          "unique_sprites": 12,
+          "fps": 12.0,
+          "duration": 1.0,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "Dung Air",
+          "frames": 7,
+          "unique_sprites": 7,
+          "fps": 12.0,
+          "duration": 0.5833333333333334,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "Dung Antic",
+          "frames": 4,
+          "unique_sprites": 4,
+          "fps": 30.0,
+          "duration": 0.13333333333333333,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "Air Black",
+          "frames": 6,
+          "unique_sprites": 6,
+          "fps": 12.0,
+          "duration": 0.5,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "Flop Black",
+          "frames": 12,
+          "unique_sprites": 12,
+          "fps": 12.0,
+          "duration": 1.0,
+          "wrap_mode": 0,
+          "events": []
+        }
+      ]
+    },
+    {
+      "file": "resources.assets",
+      "path_id": 22511,
+      "name": "",
+      "owner": "Lamp_Bug",
+      "clips": [
+        {
+          "name": "Lamp_Bug_idle",
+          "frames": 8,
+          "unique_sprites": 8,
+          "fps": 12.0,
+          "duration": 0.6666666666666666,
+          "wrap_mode": 0,
+          "events": []
+        }
+      ]
+    },
+    {
+      "file": "resources.assets",
+      "path_id": 22748,
+      "name": "",
+      "owner": "Hollow Shade",
+      "clips": [
+        {
+          "name": "Cast",
+          "frames": 8,
+          "unique_sprites": 8,
+          "fps": 12.0,
+          "duration": 0.6666666666666666,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Idle",
+          "frames": 12,
+          "unique_sprites": 12,
+          "fps": 12.0,
+          "duration": 1.0,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "Death",
+          "frames": 12,
+          "unique_sprites": 9,
+          "fps": 16.0,
+          "duration": 0.75,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Depart",
+          "frames": 9,
+          "unique_sprites": 9,
+          "fps": 12.0,
+          "duration": 0.75,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Fly",
+          "frames": 5,
+          "unique_sprites": 5,
+          "fps": 12.0,
+          "duration": 0.4166666666666667,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "Slash Effect",
+          "frames": 2,
+          "unique_sprites": 2,
+          "fps": 24.0,
+          "duration": 0.08333333333333333,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Slash",
+          "frames": 2,
+          "unique_sprites": 2,
+          "fps": 24.0,
+          "duration": 0.08333333333333333,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Startle",
+          "frames": 7,
+          "unique_sprites": 7,
+          "fps": 12.0,
+          "duration": 0.5833333333333334,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "TurnToFly",
+          "frames": 9,
+          "unique_sprites": 9,
+          "fps": 12.0,
+          "duration": 0.75,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "Slash Antic",
+          "frames": 6,
+          "unique_sprites": 5,
+          "fps": 12.0,
+          "duration": 0.5,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "",
+          "frames": 0,
+          "unique_sprites": 0,
+          "fps": 30.0,
+          "duration": 0.0,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "Slash CD",
+          "frames": 2,
+          "unique_sprites": 2,
+          "fps": 12.0,
+          "duration": 0.16666666666666666,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Cast Antic",
+          "frames": 2,
+          "unique_sprites": 2,
+          "fps": 12.0,
+          "duration": 0.16666666666666666,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Death Start",
+          "frames": 1,
+          "unique_sprites": 1,
+          "fps": 12.0,
+          "duration": 0.08333333333333333,
+          "wrap_mode": 6,
+          "events": []
+        },
+        {
+          "name": "Death Glow",
+          "frames": 5,
+          "unique_sprites": 5,
+          "fps": 24.0,
+          "duration": 0.20833333333333334,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Cast Charge",
+          "frames": 3,
+          "unique_sprites": 3,
+          "fps": 12.0,
+          "duration": 0.25,
+          "wrap_mode": 3,
+          "events": []
+        },
+        {
+          "name": "Cast Ring",
+          "frames": 8,
+          "unique_sprites": 8,
+          "fps": 20.0,
+          "duration": 0.4,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Fireball",
+          "frames": 6,
+          "unique_sprites": 6,
+          "fps": 20.0,
+          "duration": 0.3,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "Fireball End",
+          "frames": 4,
+          "unique_sprites": 4,
+          "fps": 24.0,
+          "duration": 0.16666666666666666,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Appear",
+          "frames": 44,
+          "unique_sprites": 30,
+          "fps": 20.0,
+          "duration": 2.2,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "Retreat Start",
+          "frames": 7,
+          "unique_sprites": 7,
+          "fps": 16.0,
+          "duration": 0.4375,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Quake Antic",
+          "frames": 5,
+          "unique_sprites": 5,
+          "fps": 12.0,
+          "duration": 0.4166666666666667,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "Retreat End",
+          "frames": 7,
+          "unique_sprites": 7,
+          "fps": 16.0,
+          "duration": 0.4375,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "TurnToIdle",
+          "frames": 16,
+          "unique_sprites": 16,
+          "fps": 12.0,
+          "duration": 1.3333333333333333,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "Quake Start",
+          "frames": 1,
+          "unique_sprites": 1,
+          "fps": 12.0,
+          "duration": 0.08333333333333333,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Quake",
+          "frames": 3,
+          "unique_sprites": 3,
+          "fps": 20.0,
+          "duration": 0.15,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "Quake Land",
+          "frames": 3,
+          "unique_sprites": 3,
+          "fps": 15.0,
+          "duration": 0.2,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Scream Antic",
+          "frames": 3,
+          "unique_sprites": 3,
+          "fps": 12.0,
+          "duration": 0.25,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "Scream",
+          "frames": 4,
+          "unique_sprites": 4,
+          "fps": 12.0,
+          "duration": 0.3333333333333333,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "Scream End",
+          "frames": 2,
+          "unique_sprites": 2,
+          "fps": 12.0,
+          "duration": 0.16666666666666666,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Scream Blast",
+          "frames": 11,
+          "unique_sprites": 11,
+          "fps": 20.0,
+          "duration": 0.55,
+          "wrap_mode": 2,
+          "events": []
+        }
+      ]
+    },
+    {
+      "file": "resources.assets",
+      "path_id": 23209,
+      "name": "",
+      "owner": "Fire Ball",
+      "clips": [
+        {
+          "name": "Blast",
+          "frames": 8,
+          "unique_sprites": 8,
+          "fps": 24.0,
+          "duration": 0.3333333333333333,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Ball",
+          "frames": 4,
+          "unique_sprites": 4,
+          "fps": 20.0,
+          "duration": 0.2,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "Ball End",
+          "frames": 3,
+          "unique_sprites": 3,
+          "fps": 24.0,
+          "duration": 0.125,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Impact",
+          "frames": 7,
+          "unique_sprites": 7,
+          "fps": 24.0,
+          "duration": 0.2916666666666667,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Wisp",
+          "frames": 16,
+          "unique_sprites": 16,
+          "fps": 30.0,
+          "duration": 0.5333333333333333,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Fireball Wall Impact",
+          "frames": 7,
+          "unique_sprites": 7,
+          "fps": 30.0,
+          "duration": 0.23333333333333334,
+          "wrap_mode": 2,
+          "events": []
+        }
+      ]
+    },
+    {
+      "file": "resources.assets",
+      "path_id": 23210,
+      "name": "",
+      "owner": "Spells Anim",
+      "clips": [
+        {
+          "name": "Blast",
+          "frames": 8,
+          "unique_sprites": 8,
+          "fps": 24.0,
+          "duration": 0.3333333333333333,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Ball",
+          "frames": 4,
+          "unique_sprites": 4,
+          "fps": 20.0,
+          "duration": 0.2,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "Ball End",
+          "frames": 3,
+          "unique_sprites": 3,
+          "fps": 24.0,
+          "duration": 0.125,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Impact",
+          "frames": 7,
+          "unique_sprites": 1,
+          "fps": 24.0,
+          "duration": 0.2916666666666667,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Wisp",
+          "frames": 16,
+          "unique_sprites": 16,
+          "fps": 30.0,
+          "duration": 0.5333333333333333,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Fireball Wall Impact",
+          "frames": 7,
+          "unique_sprites": 7,
+          "fps": 30.0,
+          "duration": 0.23333333333333334,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "White Wave",
+          "frames": 30,
+          "unique_sprites": 1,
+          "fps": 30.0,
+          "duration": 1.0,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Quake Blast",
+          "frames": 6,
+          "unique_sprites": 6,
+          "fps": 20.0,
+          "duration": 0.3,
+          "wrap_mode": 2,
+          "events": [
+            {
+              "frame": 2,
+              "info": "",
+              "int": 0,
+              "float": 0.0
+            },
+            {
+              "frame": 4,
+              "info": "",
+              "int": 0,
+              "float": 0.0
+            }
+          ]
+        },
+        {
+          "name": "White Wave Loop",
+          "frames": 30,
+          "unique_sprites": 30,
+          "fps": 30.0,
+          "duration": 1.0,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "Quake Charge",
+          "frames": 10,
+          "unique_sprites": 10,
+          "fps": 40.0,
+          "duration": 0.25,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Quake Dash",
+          "frames": 4,
+          "unique_sprites": 4,
+          "fps": 30.0,
+          "duration": 0.13333333333333333,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "Ball Lv2",
+          "frames": 6,
+          "unique_sprites": 6,
+          "fps": 20.0,
+          "duration": 0.3,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "Blast Lv2",
+          "frames": 10,
+          "unique_sprites": 10,
+          "fps": 24.0,
+          "duration": 0.4166666666666667,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Quake 2 Blast",
+          "frames": 6,
+          "unique_sprites": 6,
+          "fps": 20.0,
+          "duration": 0.3,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Quake 2 Mega",
+          "frames": 10,
+          "unique_sprites": 10,
+          "fps": 20.0,
+          "duration": 0.5,
+          "wrap_mode": 2,
+          "events": [
+            {
+              "frame": 2,
+              "info": "",
+              "int": 0,
+              "float": 0.0
+            },
+            {
+              "frame": 6,
+              "info": "",
+              "int": 0,
+              "float": 0.0
+            }
+          ]
+        },
+        {
+          "name": "Quake 2 Pillar",
+          "frames": 6,
+          "unique_sprites": 6,
+          "fps": 20.0,
+          "duration": 0.3,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Quake 2 Trail",
+          "frames": 3,
+          "unique_sprites": 3,
+          "fps": 20.0,
+          "duration": 0.15,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "Scream1",
+          "frames": 13,
+          "unique_sprites": 13,
+          "fps": 20.0,
+          "duration": 0.65,
+          "wrap_mode": 2,
+          "events": [
+            {
+              "frame": 1,
+              "info": "",
+              "int": 0,
+              "float": 0.0
+            },
+            {
+              "frame": 9,
+              "info": "",
+              "int": 0,
+              "float": 0.0
+            }
+          ]
+        },
+        {
+          "name": "Scream1 Base",
+          "frames": 8,
+          "unique_sprites": 8,
+          "fps": 15.0,
+          "duration": 0.5333333333333333,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Scream2",
+          "frames": 13,
+          "unique_sprites": 13,
+          "fps": 20.0,
+          "duration": 0.65,
+          "wrap_mode": 2,
+          "events": [
+            {
+              "frame": 1,
+              "info": "",
+              "int": 0,
+              "float": 0.0
+            },
+            {
+              "frame": 9,
+              "info": "",
+              "int": 0,
+              "float": 0.0
+            }
+          ]
+        },
+        {
+          "name": "Scream2 Base",
+          "frames": 10,
+          "unique_sprites": 10,
+          "fps": 15.0,
+          "duration": 0.6666666666666666,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Sharp Flash",
+          "frames": 4,
+          "unique_sprites": 4,
+          "fps": 30.0,
+          "duration": 0.13333333333333333,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "White Wave Default",
+          "frames": 30,
+          "unique_sprites": 30,
+          "fps": 30.0,
+          "duration": 1.0,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Quake 1 Pillar",
+          "frames": 6,
+          "unique_sprites": 6,
+          "fps": 15.0,
+          "duration": 0.4,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "DN Charge",
+          "frames": 7,
+          "unique_sprites": 7,
+          "fps": 12.0,
+          "duration": 0.5833333333333334,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "DN Antic",
+          "frames": 5,
+          "unique_sprites": 5,
+          "fps": 12.0,
+          "duration": 0.4166666666666667,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "DN Slash",
+          "frames": 5,
+          "unique_sprites": 5,
+          "fps": 18.0,
+          "duration": 0.2777777777777778,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Shade Quake",
+          "frames": 8,
+          "unique_sprites": 8,
+          "fps": 20.0,
+          "duration": 0.4,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "White Wave Default Q",
+          "frames": 15,
+          "unique_sprites": 15,
+          "fps": 30.0,
+          "duration": 0.5,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Sharp Shadow Impact",
+          "frames": 5,
+          "unique_sprites": 5,
+          "fps": 20.0,
+          "duration": 0.25,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "DG Set Charge",
+          "frames": 4,
+          "unique_sprites": 4,
+          "fps": 16.0,
+          "duration": 0.25,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "DG Set",
+          "frames": 2,
+          "unique_sprites": 2,
+          "fps": 16.0,
+          "duration": 0.125,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "DG Set Ready",
+          "frames": 5,
+          "unique_sprites": 5,
+          "fps": 16.0,
+          "duration": 0.3125,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "DG Warp Charge",
+          "frames": 12,
+          "unique_sprites": 12,
+          "fps": 15.0,
+          "duration": 0.8,
+          "wrap_mode": 1,
+          "events": []
+        }
+      ]
+    },
+    {
+      "file": "resources.assets",
+      "path_id": 23213,
+      "name": "",
+      "owner": "Geo",
+      "clips": [
+        {
+          "name": "Small Idle",
+          "frames": 8,
+          "unique_sprites": 8,
+          "fps": 12.0,
+          "duration": 0.6666666666666666,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "Small Air",
+          "frames": 9,
+          "unique_sprites": 9,
+          "fps": 12.0,
+          "duration": 0.75,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "Med Idle",
+          "frames": 6,
+          "unique_sprites": 6,
+          "fps": 12.0,
+          "duration": 0.5,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "Med Air",
+          "frames": 8,
+          "unique_sprites": 8,
+          "fps": 12.0,
+          "duration": 0.6666666666666666,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "Large Idle",
+          "frames": 8,
+          "unique_sprites": 8,
+          "fps": 12.0,
+          "duration": 0.6666666666666666,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "Large Air",
+          "frames": 8,
+          "unique_sprites": 8,
+          "fps": 12.0,
+          "duration": 0.6666666666666666,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "Get",
+          "frames": 4,
+          "unique_sprites": 4,
+          "fps": 25.0,
+          "duration": 0.16,
+          "wrap_mode": 2,
+          "events": []
+        }
+      ]
+    },
+    {
+      "file": "resources.assets",
+      "path_id": 23269,
+      "name": "",
+      "owner": "UI_Inventory_animations",
+      "clips": [
+        {
+          "name": "Inventory_Side_Arrow Up",
+          "frames": 11,
+          "unique_sprites": 11,
+          "fps": 55.0,
+          "duration": 0.2,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Inventory_Fleur_Bottom Up",
+          "frames": 9,
+          "unique_sprites": 9,
+          "fps": 45.0,
+          "duration": 0.2,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Inventory_Fleur_Bottom Down",
+          "frames": 9,
+          "unique_sprites": 9,
+          "fps": 45.0,
+          "duration": 0.2,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Inventory_Fleur_Corner Up",
+          "frames": 10,
+          "unique_sprites": 10,
+          "fps": 50.0,
+          "duration": 0.2,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Inventory_Fleur_Top Up",
+          "frames": 12,
+          "unique_sprites": 12,
+          "fps": 60.0,
+          "duration": 0.2,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Inventory_Fleur_Corner Down",
+          "frames": 10,
+          "unique_sprites": 10,
+          "fps": 50.0,
+          "duration": 0.2,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Inventory_Side_Arrow Down",
+          "frames": 11,
+          "unique_sprites": 11,
+          "fps": 55.0,
+          "duration": 0.2,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Inventory_Fleur_Top Down",
+          "frames": 12,
+          "unique_sprites": 12,
+          "fps": 60.0,
+          "duration": 0.2,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "",
+          "frames": 0,
+          "unique_sprites": 0,
+          "fps": 30.0,
+          "duration": 0.0,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "",
+          "frames": 0,
+          "unique_sprites": 0,
+          "fps": 30.0,
+          "duration": 0.0,
+          "wrap_mode": 0,
+          "events": []
+        }
+      ]
+    },
+    {
+      "file": "resources.assets",
+      "path_id": 23273,
+      "name": "",
+      "owner": "Compass Icon Anim",
+      "clips": [
+        {
+          "name": "Idle",
+          "frames": 6,
+          "unique_sprites": 6,
+          "fps": 12.0,
+          "duration": 0.5,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "Walk",
+          "frames": 6,
+          "unique_sprites": 6,
+          "fps": 12.0,
+          "duration": 0.5,
+          "wrap_mode": 0,
+          "events": []
+        }
+      ]
+    },
+    {
+      "file": "resources.assets",
+      "path_id": 23280,
+      "name": "",
+      "owner": "Prompts Anim",
+      "clips": [
+        {
+          "name": "Rest Up",
+          "frames": 9,
+          "unique_sprites": 9,
+          "fps": 30.0,
+          "duration": 0.3,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Rest Idle",
+          "frames": 12,
+          "unique_sprites": 12,
+          "fps": 10.0,
+          "duration": 1.2,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "Blank",
+          "frames": 1,
+          "unique_sprites": 1,
+          "fps": 30.0,
+          "duration": 0.03333333333333333,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "Rest Down",
+          "frames": 10,
+          "unique_sprites": 10,
+          "fps": 30.0,
+          "duration": 0.3333333333333333,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Ascend Idle",
+          "frames": 6,
+          "unique_sprites": 6,
+          "fps": 10.0,
+          "duration": 0.6,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "Ascend Up",
+          "frames": 10,
+          "unique_sprites": 10,
+          "fps": 30.0,
+          "duration": 0.3333333333333333,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Ascend Down",
+          "frames": 11,
+          "unique_sprites": 11,
+          "fps": 30.0,
+          "duration": 0.36666666666666664,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Enter Idle",
+          "frames": 6,
+          "unique_sprites": 6,
+          "fps": 10.0,
+          "duration": 0.6,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "Enter Up",
+          "frames": 9,
+          "unique_sprites": 9,
+          "fps": 30.0,
+          "duration": 0.3,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Enter Down",
+          "frames": 10,
+          "unique_sprites": 10,
+          "fps": 30.0,
+          "duration": 0.3333333333333333,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Warning_Fleur",
+          "frames": 9,
+          "unique_sprites": 9,
+          "fps": 15.0,
+          "duration": 0.6,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Listen Up",
+          "frames": 10,
+          "unique_sprites": 10,
+          "fps": 30.0,
+          "duration": 0.3333333333333333,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Listen Down",
+          "frames": 11,
+          "unique_sprites": 11,
+          "fps": 30.0,
+          "duration": 0.36666666666666664,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Listen Idle",
+          "frames": 6,
+          "unique_sprites": 6,
+          "fps": 12.0,
+          "duration": 0.5,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "Up",
+          "frames": 17,
+          "unique_sprites": 12,
+          "fps": 30.0,
+          "duration": 0.5666666666666667,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "Down",
+          "frames": 13,
+          "unique_sprites": 9,
+          "fps": 30.0,
+          "duration": 0.43333333333333335,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Idle",
+          "frames": 5,
+          "unique_sprites": 5,
+          "fps": 12.0,
+          "duration": 0.4166666666666667,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "Yes_No_Bottom_Fleur Up",
+          "frames": 8,
+          "unique_sprites": 8,
+          "fps": 20.0,
+          "duration": 0.4,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Yes_No_Bottom_Fleur Down",
+          "frames": 8,
+          "unique_sprites": 8,
+          "fps": 20.0,
+          "duration": 0.4,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Yes_No_Top_Fleur Up",
+          "frames": 8,
+          "unique_sprites": 8,
+          "fps": 20.0,
+          "duration": 0.4,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Yes_No_Top_Fleur Down",
+          "frames": 8,
+          "unique_sprites": 8,
+          "fps": 20.0,
+          "duration": 0.4,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Stag_Map_Selection_Cursor",
+          "frames": 5,
+          "unique_sprites": 5,
+          "fps": 15.0,
+          "duration": 0.3333333333333333,
+          "wrap_mode": 3,
+          "events": []
+        },
+        {
+          "name": "Stag_List_Selection_Cursor",
+          "frames": 5,
+          "unique_sprites": 5,
+          "fps": 15.0,
+          "duration": 0.3333333333333333,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "Stag_Border_Top Up",
+          "frames": 7,
+          "unique_sprites": 7,
+          "fps": 20.0,
+          "duration": 0.35,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Stag_Border_Top Down",
+          "frames": 8,
+          "unique_sprites": 8,
+          "fps": 30.0,
+          "duration": 0.26666666666666666,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Stag_Border_Bottom Up",
+          "frames": 7,
+          "unique_sprites": 7,
+          "fps": 20.0,
+          "duration": 0.35,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Stag_Border_Bottom Down",
+          "frames": 8,
+          "unique_sprites": 8,
+          "fps": 30.0,
+          "duration": 0.26666666666666666,
+          "wrap_mode": 2,
+          "events": []
+        }
+      ]
+    },
+    {
+      "file": "resources.assets",
+      "path_id": 23320,
+      "name": "",
+      "owner": "Dust",
+      "clips": [
+        {
+          "name": "",
+          "frames": 0,
+          "unique_sprites": 0,
+          "fps": 30.0,
+          "duration": 0.0,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "",
+          "frames": 0,
+          "unique_sprites": 0,
+          "fps": 30.0,
+          "duration": 0.0,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "Dash Puff",
+          "frames": 8,
+          "unique_sprites": 8,
+          "fps": 20.0,
+          "duration": 0.4,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Jump Puff",
+          "frames": 5,
+          "unique_sprites": 5,
+          "fps": 20.0,
+          "duration": 0.25,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Wall Puff",
+          "frames": 6,
+          "unique_sprites": 6,
+          "fps": 20.0,
+          "duration": 0.3,
+          "wrap_mode": 2,
+          "events": []
+        }
+      ]
+    },
+    {
+      "file": "resources.assets",
+      "path_id": 23391,
+      "name": "",
+      "owner": "Area Titles Anim",
+      "clips": [
+        {
+          "name": "Bottom Appear",
+          "frames": 22,
+          "unique_sprites": 22,
+          "fps": 15.0,
+          "duration": 1.4666666666666666,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Top Appear",
+          "frames": 22,
+          "unique_sprites": 22,
+          "fps": 15.0,
+          "duration": 1.4666666666666666,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Bottom Disappear",
+          "frames": 25,
+          "unique_sprites": 20,
+          "fps": 15.0,
+          "duration": 1.6666666666666667,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Idle",
+          "frames": 1,
+          "unique_sprites": 1,
+          "fps": 30.0,
+          "duration": 0.03333333333333333,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "Top Disappear",
+          "frames": 28,
+          "unique_sprites": 23,
+          "fps": 15.0,
+          "duration": 1.8666666666666667,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "",
+          "frames": 0,
+          "unique_sprites": 0,
+          "fps": 30.0,
+          "duration": 0.0,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "",
+          "frames": 0,
+          "unique_sprites": 0,
+          "fps": 30.0,
+          "duration": 0.0,
+          "wrap_mode": 0,
+          "events": []
+        }
+      ]
+    },
+    {
+      "file": "resources.assets",
+      "path_id": 23684,
+      "name": "",
+      "owner": "Light Effects",
+      "clips": [
+        {
+          "name": "Plink",
+          "frames": 11,
+          "unique_sprites": 11,
+          "fps": 24.0,
+          "duration": 0.4583333333333333,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Plink Short",
+          "frames": 8,
+          "unique_sprites": 8,
+          "fps": 24.0,
+          "duration": 0.3333333333333333,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Focus Effect",
+          "frames": 13,
+          "unique_sprites": 13,
+          "fps": 20.0,
+          "duration": 0.65,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "Focus Effect End",
+          "frames": 2,
+          "unique_sprites": 2,
+          "fps": 20.0,
+          "duration": 0.1,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Burst Effect",
+          "frames": 8,
+          "unique_sprites": 8,
+          "fps": 20.0,
+          "duration": 0.4,
+          "wrap_mode": 2,
+          "events": []
+        }
+      ]
+    },
+    {
+      "file": "resources.assets",
+      "path_id": 23767,
+      "name": "",
+      "owner": "Grubberfly Beam Anim",
+      "clips": [
+        {
+          "name": "Idle",
+          "frames": 2,
+          "unique_sprites": 2,
+          "fps": 20.0,
+          "duration": 0.1,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "End",
+          "frames": 3,
+          "unique_sprites": 3,
+          "fps": 30.0,
+          "duration": 0.1,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Impact",
+          "frames": 4,
+          "unique_sprites": 4,
+          "fps": 20.0,
+          "duration": 0.2,
+          "wrap_mode": 2,
+          "events": []
+        }
+      ]
+    },
+    {
+      "file": "resources.assets",
+      "path_id": 23821,
+      "name": "",
+      "owner": "Water_effects",
+      "clips": [
+        {
+          "name": "Ripple Acid",
+          "frames": 7,
+          "unique_sprites": 7,
+          "fps": 12.0,
+          "duration": 0.5833333333333334,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "Caustics_acid",
+          "frames": 48,
+          "unique_sprites": 48,
+          "fps": 20.0,
+          "duration": 2.4,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "Splash_out_of_water",
+          "frames": 8,
+          "unique_sprites": 8,
+          "fps": 15.0,
+          "duration": 0.5333333333333333,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Splash_into_water",
+          "frames": 7,
+          "unique_sprites": 7,
+          "fps": 15.0,
+          "duration": 0.4666666666666667,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Ripple Water",
+          "frames": 70,
+          "unique_sprites": 70,
+          "fps": 20.0,
+          "duration": 3.5,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "Splash in Black",
+          "frames": 7,
+          "unique_sprites": 7,
+          "fps": 15.0,
+          "duration": 0.4666666666666667,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Splash Out Black",
+          "frames": 8,
+          "unique_sprites": 8,
+          "fps": 15.0,
+          "duration": 0.5333333333333333,
+          "wrap_mode": 2,
+          "events": []
+        }
+      ]
+    },
+    {
+      "file": "resources.assets",
+      "path_id": 24018,
+      "name": "",
+      "owner": "Dream Effects",
+      "clips": [
+        {
+          "name": "Dream Impact",
+          "frames": 6,
+          "unique_sprites": 6,
+          "fps": 20.0,
+          "duration": 0.3,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Dream Impact Delay",
+          "frames": 7,
+          "unique_sprites": 6,
+          "fps": 20.0,
+          "duration": 0.35,
+          "wrap_mode": 2,
+          "events": []
+        }
+      ]
+    },
+    {
+      "file": "resources.assets",
+      "path_id": 25125,
+      "name": "",
+      "owner": "Grimmchild Anim",
+      "clips": [
+        {
+          "name": "Idle 4",
+          "frames": 7,
+          "unique_sprites": 7,
+          "fps": 12.0,
+          "duration": 0.5833333333333334,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "Idle 2",
+          "frames": 7,
+          "unique_sprites": 7,
+          "fps": 12.0,
+          "duration": 0.5833333333333334,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "Idle 1",
+          "frames": 6,
+          "unique_sprites": 6,
+          "fps": 12.0,
+          "duration": 0.5,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "Antic 4",
+          "frames": 4,
+          "unique_sprites": 4,
+          "fps": 16.0,
+          "duration": 0.25,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Shoot 4",
+          "frames": 2,
+          "unique_sprites": 2,
+          "fps": 12.0,
+          "duration": 0.16666666666666666,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Antic 2",
+          "frames": 4,
+          "unique_sprites": 4,
+          "fps": 16.0,
+          "duration": 0.25,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Shoot 2",
+          "frames": 3,
+          "unique_sprites": 3,
+          "fps": 12.0,
+          "duration": 0.25,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Sleep 4",
+          "frames": 3,
+          "unique_sprites": 3,
+          "fps": 12.0,
+          "duration": 0.25,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Wake 4",
+          "frames": 2,
+          "unique_sprites": 2,
+          "fps": 12.0,
+          "duration": 0.16666666666666666,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Sleep 2",
+          "frames": 3,
+          "unique_sprites": 3,
+          "fps": 12.0,
+          "duration": 0.25,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Wake 2",
+          "frames": 2,
+          "unique_sprites": 2,
+          "fps": 12.0,
+          "duration": 0.16666666666666666,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Sleep 1",
+          "frames": 3,
+          "unique_sprites": 3,
+          "fps": 12.0,
+          "duration": 0.25,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Wake 1",
+          "frames": 2,
+          "unique_sprites": 2,
+          "fps": 12.0,
+          "duration": 0.16666666666666666,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Tele Out 4",
+          "frames": 5,
+          "unique_sprites": 5,
+          "fps": 20.0,
+          "duration": 0.25,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Tele In 4",
+          "frames": 6,
+          "unique_sprites": 6,
+          "fps": 20.0,
+          "duration": 0.3,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Tele Out 2",
+          "frames": 5,
+          "unique_sprites": 5,
+          "fps": 20.0,
+          "duration": 0.25,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Tele In 2",
+          "frames": 7,
+          "unique_sprites": 7,
+          "fps": 20.0,
+          "duration": 0.35,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Tele Out 1",
+          "frames": 6,
+          "unique_sprites": 6,
+          "fps": 20.0,
+          "duration": 0.3,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Tele In 1",
+          "frames": 6,
+          "unique_sprites": 6,
+          "fps": 20.0,
+          "duration": 0.3,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "TurnToIdle 4",
+          "frames": 8,
+          "unique_sprites": 8,
+          "fps": 12.0,
+          "duration": 0.6666666666666666,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "TurnToIdle 2",
+          "frames": 8,
+          "unique_sprites": 8,
+          "fps": 12.0,
+          "duration": 0.6666666666666666,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "TurnToIdle 1",
+          "frames": 7,
+          "unique_sprites": 7,
+          "fps": 12.0,
+          "duration": 0.5833333333333334,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "Idle 3",
+          "frames": 7,
+          "unique_sprites": 7,
+          "fps": 12.0,
+          "duration": 0.5833333333333334,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "Antic 3",
+          "frames": 4,
+          "unique_sprites": 4,
+          "fps": 16.0,
+          "duration": 0.25,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Shoot 3",
+          "frames": 3,
+          "unique_sprites": 3,
+          "fps": 12.0,
+          "duration": 0.25,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Sleep 3",
+          "frames": 3,
+          "unique_sprites": 3,
+          "fps": 12.0,
+          "duration": 0.25,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Wake 3",
+          "frames": 2,
+          "unique_sprites": 2,
+          "fps": 12.0,
+          "duration": 0.16666666666666666,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Tele In 3",
+          "frames": 7,
+          "unique_sprites": 7,
+          "fps": 20.0,
+          "duration": 0.35,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Tele Out 3",
+          "frames": 5,
+          "unique_sprites": 5,
+          "fps": 20.0,
+          "duration": 0.25,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "TurnToIdle 3",
+          "frames": 8,
+          "unique_sprites": 8,
+          "fps": 12.0,
+          "duration": 0.6666666666666666,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "Fly 1",
+          "frames": 6,
+          "unique_sprites": 6,
+          "fps": 12.0,
+          "duration": 0.5,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "Fly 2",
+          "frames": 7,
+          "unique_sprites": 7,
+          "fps": 12.0,
+          "duration": 0.5833333333333334,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "Fly 3",
+          "frames": 7,
+          "unique_sprites": 7,
+          "fps": 12.0,
+          "duration": 0.5833333333333334,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "Fly 4",
+          "frames": 6,
+          "unique_sprites": 6,
+          "fps": 12.0,
+          "duration": 0.5,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "Burst",
+          "frames": 3,
+          "unique_sprites": 3,
+          "fps": 20.0,
+          "duration": 0.15,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Flameball",
+          "frames": 8,
+          "unique_sprites": 8,
+          "fps": 20.0,
+          "duration": 0.4,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "Flameball Impact",
+          "frames": 4,
+          "unique_sprites": 4,
+          "fps": 20.0,
+          "duration": 0.2,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "",
+          "frames": 0,
+          "unique_sprites": 0,
+          "fps": 30.0,
+          "duration": 0.0,
+          "wrap_mode": 0,
+          "events": []
+        }
+      ]
+    },
+    {
+      "file": "resources.assets",
+      "path_id": 25608,
+      "name": "",
+      "owner": "Weaverling Anim",
+      "clips": [
+        {
+          "name": "Run",
+          "frames": 4,
+          "unique_sprites": 4,
+          "fps": 12.0,
+          "duration": 0.3333333333333333,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "Launch",
+          "frames": 7,
+          "unique_sprites": 7,
+          "fps": 15.0,
+          "duration": 0.4666666666666667,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "TurnToRun",
+          "frames": 6,
+          "unique_sprites": 6,
+          "fps": 12.0,
+          "duration": 0.5,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "Land",
+          "frames": 1,
+          "unique_sprites": 1,
+          "fps": 12.0,
+          "duration": 0.08333333333333333,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Attack",
+          "frames": 4,
+          "unique_sprites": 3,
+          "fps": 12.0,
+          "duration": 0.3333333333333333,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Leave",
+          "frames": 4,
+          "unique_sprites": 4,
+          "fps": 15.0,
+          "duration": 0.26666666666666666,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Climb",
+          "frames": 5,
+          "unique_sprites": 5,
+          "fps": 12.0,
+          "duration": 0.4166666666666667,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "ClimbToRun",
+          "frames": 5,
+          "unique_sprites": 5,
+          "fps": 12.0,
+          "duration": 0.4166666666666667,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "Idle",
+          "frames": 1,
+          "unique_sprites": 1,
+          "fps": 12.0,
+          "duration": 0.08333333333333333,
+          "wrap_mode": 6,
+          "events": []
+        },
+        {
+          "name": "Turn",
+          "frames": 3,
+          "unique_sprites": 3,
+          "fps": 12.0,
+          "duration": 0.25,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Sleep",
+          "frames": 4,
+          "unique_sprites": 4,
+          "fps": 12.0,
+          "duration": 0.3333333333333333,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Wake",
+          "frames": 3,
+          "unique_sprites": 3,
+          "fps": 12.0,
+          "duration": 0.25,
+          "wrap_mode": 2,
+          "events": []
+        }
+      ]
+    },
+    {
+      "file": "resources.assets",
+      "path_id": 25735,
+      "name": "",
+      "owner": "Flameball Anim",
+      "clips": [
+        {
+          "name": "Idle",
+          "frames": 8,
+          "unique_sprites": 8,
+          "fps": 15.0,
+          "duration": 0.5333333333333333,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "Pillar",
+          "frames": 6,
+          "unique_sprites": 6,
+          "fps": 25.0,
+          "duration": 0.24,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Impact",
+          "frames": 4,
+          "unique_sprites": 4,
+          "fps": 16.0,
+          "duration": 0.25,
+          "wrap_mode": 2,
+          "events": []
+        }
+      ]
+    },
+    {
+      "file": "resources.assets",
+      "path_id": 25775,
+      "name": "",
+      "owner": "Orbit Shield Anim",
+      "clips": [
+        {
+          "name": "Form",
+          "frames": 8,
+          "unique_sprites": 8,
+          "fps": 12.0,
+          "duration": 0.6666666666666666,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "Disappear",
+          "frames": 5,
+          "unique_sprites": 5,
+          "fps": 15.0,
+          "duration": 0.3333333333333333,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Idle",
+          "frames": 4,
+          "unique_sprites": 4,
+          "fps": 12.0,
+          "duration": 0.3333333333333333,
+          "wrap_mode": 0,
+          "events": []
+        },
+        {
+          "name": "Block",
+          "frames": 6,
+          "unique_sprites": 6,
+          "fps": 12.0,
+          "duration": 0.5,
+          "wrap_mode": 1,
+          "events": []
+        },
+        {
+          "name": "Enemy Hit",
+          "frames": 4,
+          "unique_sprites": 4,
+          "fps": 15.0,
+          "duration": 0.26666666666666666,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Attack",
+          "frames": 3,
+          "unique_sprites": 3,
+          "fps": 12.0,
+          "duration": 0.25,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Reform",
+          "frames": 2,
+          "unique_sprites": 2,
+          "fps": 12.0,
+          "duration": 0.16666666666666666,
+          "wrap_mode": 2,
+          "events": []
+        },
+        {
+          "name": "Pulse",
+          "frames": 3,
+          "unique_sprites": 3,
+          "fps": 12.0,
+          "duration": 0.25,
+          "wrap_mode": 2,
+          "events": []
+        }
+      ]
+    }
+  ],
+  "components": [
+    {
+      "file": "resources.assets",
+      "path_id": 20551,
+      "class": "HeroAnimationController",
+      "owner": "Knight",
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 3867
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 33554432,
+          "m_PathID": 25216155648
+        },
+        "m_Name": "",
+        "animator": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "playLanding": 0,
+        "wasAttacking": 0,
+        "setEntryAnim": 0
+      }
+    },
+    {
+      "file": "resources.assets",
+      "path_id": 20787,
+      "class": "SceneColorManager",
+      "owner": "tk2dCamera",
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 4993
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 33554432,
+          "m_PathID": 28269608960
+        },
+        "m_Name": "",
+        "Factor": 0.0,
+        "SaturationA": 0.800000011920929,
+        "RedA": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "inSlope": 1.0952928066253662,
+              "outSlope": 1.0952928066253662,
+              "weightedMode": 0,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            },
+            {
+              "time": 0.47798624634742737,
+              "value": 0.523534893989563,
+              "inSlope": 0.8975181579589844,
+              "outSlope": 0.8975181579589844,
+              "weightedMode": 0,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            },
+            {
+              "time": 0.8524897694587708,
+              "value": 0.7855913043022156,
+              "inSlope": 1.0766304731369019,
+              "outSlope": 1.0766304731369019,
+              "weightedMode": 0,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            },
+            {
+              "time": 1.0,
+              "value": 1.0,
+              "inSlope": 1.4535174369812012,
+              "outSlope": 1.4535174369812012,
+              "weightedMode": 0,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "GreenA": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "inSlope": 1.0,
+              "outSlope": 1.0,
+              "weightedMode": 0,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            },
+            {
+              "time": 1.0,
+              "value": 1.0,
+              "inSlope": 1.0,
+              "outSlope": 1.0,
+              "weightedMode": 0,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "BlueA": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "inSlope": 1.5138615369796753,
+              "outSlope": 1.5138615369796753,
+              "weightedMode": 0,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            },
+            {
+              "time": 0.18167857825756073,
+              "value": 0.2750362157821655,
+              "inSlope": 1.0935022830963135,
+              "outSlope": 1.0935022830963135,
+              "weightedMode": 0,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            },
+            {
+              "time": 0.49465012550354004,
+              "value": 0.48571082949638367,
+              "inSlope": 0.8454161286354065,
+              "outSlope": 0.8454161286354065,
+              "weightedMode": 0,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            },
+            {
+              "time": 1.0,
+              "value": 1.0,
+              "inSlope": 1.0176892280578613,
+              "outSlope": 1.0176892280578613,
+              "weightedMode": 0,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "AmbientColorA": {
+          "r": 0.9768762588500977,
+          "g": 0.9117646813392639,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "AmbientIntensityA": 0.7599999904632568,
+        "HeroLightColorA": {
+          "r": 0.90257728099823,
+          "g": 0.8711613416671753,
+          "b": 0.904411792755127,
+          "a": 0.5220000147819519
+        },
+        "SaturationB": 0.0,
+        "RedB": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0,
+              "weightedMode": 0,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            },
+            {
+              "time": 1.0,
+              "value": 1.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0,
+              "weightedMode": 0,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "GreenB": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0,
+              "weightedMode": 0,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            },
+            {
+              "time": 1.0,
+              "value": 1.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0,
+              "weightedMode": 0,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "BlueB": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0,
+              "weightedMode": 0,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            },
+            {
+              "time": 1.0,
+              "value": 1.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0,
+              "weightedMode": 0,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "AmbientColorB": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "AmbientIntensityB": 1.0,
+        "HeroLightColorB": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        }
+      }
+    },
+    {
+      "file": "resources.assets",
+      "path_id": 20849,
+      "class": "CameraTarget",
+      "owner": "Camera Target",
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 4225
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 33554432,
+          "m_PathID": 44191186944
+        },
+        "m_Name": "",
+        "gm": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "hero_ctrl": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "cameraCtrl": {
+          "m_FileID": 0,
+          "m_PathID": 23935
+        },
+        "mode": 0,
+        "destination": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "xOffset": 0.0,
+        "dashOffset": 0.0,
+        "fallOffset": 0.0,
+        "fallOffset_multiplier": 5.0,
+        "xLockMin": 0.0,
+        "xLockMax": 0.0,
+        "yLockMin": 0.0,
+        "yLockMax": 0.0,
+        "enteredLeft": 0,
+        "enteredRight": 0,
+        "enteredTop": 0,
+        "enteredBot": 0,
+        "exitedLeft": 0,
+        "exitedRight": 0,
+        "exitedTop": 0,
+        "exitedBot": 0,
+        "superDashing": 0,
+        "quaking": 0,
+        "slowTime": 0.5,
+        "dampTimeNormal": 0.07500000298023224,
+        "dampTimeSlow": 0.5,
+        "xLookAhead": 1.0,
+        "dashLookAhead": 1.5,
+        "superDashLookAhead": 6.0,
+        "fallCatcher": 0.0,
+        "stickToHeroX": 0,
+        "stickToHeroY": 0,
+        "enteredFromLockZone": 0,
+        "fallStick": 0
+      }
+    },
+    {
+      "file": "resources.assets",
+      "path_id": 21611,
+      "class": "GameCameras",
+      "owner": "_GameCameras",
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 5424
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 33554432,
+          "m_PathID": 19260243968
+        },
+        "m_Name": "",
+        "hudCamera": {
+          "m_FileID": 0,
+          "m_PathID": 11763
+        },
+        "mainCamera": {
+          "m_FileID": 0,
+          "m_PathID": 11762
+        },
+        "cameraController": {
+          "m_FileID": 0,
+          "m_PathID": 23935
+        },
+        "cameraTarget": {
+          "m_FileID": 0,
+          "m_PathID": 20849
+        },
+        "forceCameraAspect": {
+          "m_FileID": 0,
+          "m_PathID": 23900
+        },
+        "cameraFadeFSM": {
+          "m_FileID": 0,
+          "m_PathID": 22452
+        },
+        "cameraShakeFSM": {
+          "m_FileID": 0,
+          "m_PathID": 22867
+        },
+        "soulOrbFSM": {
+          "m_FileID": 0,
+          "m_PathID": 21241
+        },
+        "soulVesselFSM": {
+          "m_FileID": 0,
+          "m_PathID": 23884
+        },
+        "openStagFSM": {
+          "m_FileID": 0,
+          "m_PathID": 23911
+        },
+        "colorCorrectionCurves": {
+          "m_FileID": 0,
+          "m_PathID": 23469
+        },
+        "sceneColorManager": {
+          "m_FileID": 0,
+          "m_PathID": 20787
+        },
+        "brightnessEffect": {
+          "m_FileID": 0,
+          "m_PathID": 21614
+        },
+        "sceneParticlesPrefab": {
+          "m_FileID": 0,
+          "m_PathID": 20784
+        },
+        "tk2dCam": {
+          "m_FileID": 0,
+          "m_PathID": 23573
+        },
+        "hudCanvas": {
+          "m_FileID": 0,
+          "m_PathID": 4034
+        },
+        "cameraParent": {
+          "m_FileID": 0,
+          "m_PathID": 9350
+        },
+        "geoCounter": {
+          "m_FileID": 0,
+          "m_PathID": 22873
+        }
+      }
+    },
+    {
+      "file": "resources.assets",
+      "path_id": 23573,
+      "class": "tk2dCamera",
+      "owner": "tk2dCamera",
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 4993
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 33554432,
+          "m_PathID": 48553263104
+        },
+        "m_Name": "",
+        "version": 1,
+        "cameraSettings": {
+          "projection": 1,
+          "orthographicSize": 10.0,
+          "orthographicPixelsPerMeter": 64.0,
+          "orthographicOrigin": 0,
+          "orthographicType": 0,
+          "transparencySortMode": 2,
+          "fieldOfView": 24.0,
+          "rect": {
+            "x": 0.0,
+            "y": 0.0,
+            "width": 1.0,
+            "height": 1.0
+          }
+        },
+        "resolutionOverride": [
+          {
+            "name": "Override",
+            "matchBy": 2,
+            "width": 0,
+            "height": 0,
+            "aspectRatioNumerator": 4.0,
+            "aspectRatioDenominator": 3.0,
+            "scale": 1.0,
+            "offsetPixels": {
+              "x": 0.0,
+              "y": 0.0
+            },
+            "autoScaleMode": 3,
+            "fitMode": 1
+          }
+        ],
+        "inheritSettings": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "nativeResolutionWidth": 1920,
+        "nativeResolutionHeight": 1080,
+        "_unityCamera": {
+          "m_FileID": 0,
+          "m_PathID": 11762
+        },
+        "viewportClippingEnabled": 0,
+        "viewportRegion": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 100.0,
+          "w": 100.0
+        },
+        "zoomFactor": 1.0,
+        "forceResolutionInEditor": 1,
+        "forceResolution": {
+          "x": 1280.0,
+          "y": 720.0
+        }
+      }
+    },
+    {
+      "file": "resources.assets",
+      "path_id": 23900,
+      "class": "ForceCameraAspect",
+      "owner": "tk2dCamera",
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 4993
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 33554432,
+          "m_PathID": 6761218048
+        },
+        "m_Name": "",
+        "anchorTopLeft": {
+          "m_FileID": 0,
+          "m_PathID": 11746
+        },
+        "clearCamera": {
+          "m_FileID": 0,
+          "m_PathID": 11765
+        }
+      }
+    },
+    {
+      "file": "resources.assets",
+      "path_id": 23935,
+      "class": "CameraController",
+      "owner": "tk2dCamera",
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 4993
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 33554432,
+          "m_PathID": 36926652416
+        },
+        "m_Name": "",
+        "mode": 0,
+        "atSceneBounds": 1,
+        "atHorizontalSceneBounds": 0,
+        "lastFramePosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "lastLockPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "dampTime": 0.15000000596046448,
+        "dampTimeX": 0.15000000596046448,
+        "dampTimeY": 0.15000000596046448,
+        "dampTimeFalling": 0.15000000596046448,
+        "heroBotYLimit": 0.0,
+        "fallOffset": 0.0,
+        "fallOffset_multiplier": 0.0,
+        "destination": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "maxVelocity": 30.0,
+        "maxVelocityFalling": 25.0,
+        "lookOffset": 0.0,
+        "panToTarget": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "sceneWidth": 250.0,
+        "sceneHeight": 250.0,
+        "xLimit": 235.5489959716797,
+        "yLimit": 241.89999389648438,
+        "cam": {
+          "m_FileID": 0,
+          "m_PathID": 11762
+        },
+        "tilemap": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "camTarget": {
+          "m_FileID": 0,
+          "m_PathID": 20849
+        },
+        "lockZoneList": [],
+        "xLockMin": 30.0,
+        "xLockMax": 9999.0,
+        "yLockMin": 14.109999656677246,
+        "yLockMax": 9999.0
+      }
+    },
+    {
+      "file": "resources.assets",
+      "path_id": 26653,
+      "class": "LightBlurredBackground",
+      "owner": "_GameCameras",
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 5424
+        },
+        "m_Enabled": 0,
+        "m_Script": {
+          "m_FileID": 33554432,
+          "m_PathID": 15518924800
+        },
+        "m_Name": "",
+        "distantFarClipPlane": 600.0,
+        "renderTextureHeight": 360,
+        "blitMaterial": {
+          "m_FileID": 0,
+          "m_PathID": 178
+        },
+        "clipEpsilon": 0.009999999776482582
+      }
+    }
+  ],
+  "errors": [
+    {
+      "file": "resources.assets",
+      "path_id": 20549,
+      "error": "Expected to read 9308 bytes, but only read 9256 bytes"
+    }
+  ]
+}

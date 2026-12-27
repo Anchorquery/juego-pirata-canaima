@@ -1,0 +1,2511 @@
+{
+ "Knight/Roar Lock/22424": {
+  "name": "Roar Lock",
+  "start": "Init",
+  "states": [
+   {
+    "name": "Detect",
+    "tr": [
+     [
+      "ROAR ENTER",
+      "Roar Allowed?"
+     ]
+    ],
+    "actions": [
+     {
+      "t": "Trigger2dEvent",
+      "p": {
+       "trigger": 1,
+       "collideTag": "Roar",
+       "collideLayer": "",
+       "sendEvent": "ROAR ENTER",
+       "storeCollider": {
+        "var": "Roar Object",
+        "v": null
+       }
+      }
+     }
+    ]
+   },
+   {
+    "name": "Lock Start",
+    "tr": [
+     [
+      "FLIP",
+      "Flip"
+     ],
+     [
+      "FINISHED",
+      "Set Push Direction"
+     ]
+    ],
+    "actions": [
+     {
+      "t": "SendEventByName",
+      "p": {
+       "eventTarget": {
+        "target": 1,
+        "fsm": ""
+       },
+       "sendEvent": "FSM CANCEL",
+       "delay": 0.0,
+       "everyFrame": false
+      }
+     },
+     {
+      "t": "SendEventByName",
+      "p": {
+       "eventTarget": {
+        "target": 4,
+        "fsm": ""
+       },
+       "sendEvent": "HERO ROAR LOCKED",
+       "delay": 0.0,
+       "everyFrame": false
+      }
+     },
+     {
+      "t": "SendMessage",
+      "p": {
+       "gameObject": "OWNER",
+       "delivery": 0,
+       "options": 1,
+       "functionCall": "FunctionCall"
+      }
+     },
+     {
+      "t": "SendMessage",
+      "p": {
+       "gameObject": "OWNER",
+       "delivery": 0,
+       "options": 1,
+       "functionCall": "FunctionCall"
+      }
+     },
+     {
+      "t": "SendMessage",
+      "p": {
+       "gameObject": "OWNER",
+       "delivery": 0,
+       "options": 1,
+       "functionCall": "FunctionCall"
+      }
+     },
+     {
+      "t": "CallMethodProper",
+      "p": {
+       "gameObject": "OWNER",
+       "behaviour": "HeroController",
+       "methodName": "GetState",
+       "parameters": {
+        "array": 1
+       },
+       "": 0.0,
+       "storeResult": {
+        "var": "Facing Right"
+       }
+      }
+     },
+     {
+      "t": "GameObjectIsNull",
+      "p": {
+       "gameObject": {
+        "var": "Roar Object",
+        "v": null
+       },
+       "isNull": "FINISHED",
+       "isNotNull": "",
+       "storeResult": false,
+       "everyFrame": false
+      }
+     },
+     {
+      "t": "CheckTargetDirection",
+      "p": {
+       "gameObject": "OWNER",
+       "target": {
+        "var": "Roar Object",
+        "v": null
+       },
+       "aboveEvent": "",
+       "belowEvent": "",
+       "rightEvent": "",
+       "leftEvent": "",
+       "aboveBool": false,
+       "belowBool": false,
+       "rightBool": {
+        "var": "Roar is Right",
+        "v": 0
+       },
+       "leftBool": {
+        "var": "Roar is Left",
+        "v": 0
+       },
+       "everyFrame": false
+      }
+     },
+     {
+      "t": "BoolAllTrue",
+      "p": {
+       "boolVariables": {
+        "array": 2
+       },
+       "": [
+        {
+         "var": "Roar is Left",
+         "v": 0
+        },
+        {
+         "var": "Facing Right",
+         "v": 0
+        }
+       ],
+       "sendEvent": "FLIP",
+       "storeResult": false,
+       "everyFrame": false
+      }
+     },
+     {
+      "t": "BoolTestMulti",
+      "p": {
+       "boolVariables": {
+        "array": 2
+       },
+       "": [
+        {
+         "var": "Facing Right",
+         "v": 0
+        },
+        {
+         "var": "Roar is Right",
+         "v": 0
+        },
+        false,
+        true
+       ],
+       "boolStates": {
+        "array": 2
+       },
+       "trueEvent": "FLIP",
+       "falseEvent": "",
+       "storeResult": false,
+       "everyFrame": false
+      }
+     }
+    ]
+   },
+   {
+    "name": "Flip",
+    "tr": [
+     [
+      "FINISHED",
+      "Set Push Direction"
+     ]
+    ],
+    "actions": [
+     {
+      "t": "CallMethodProper",
+      "p": {
+       "gameObject": "OWNER",
+       "behaviour": "HeroController",
+       "methodName": "FlipSprite",
+       "parameters": {
+        "array": 0
+       },
+       "storeResult": 0.0
+      }
+     },
+     {
+      "t": "BoolFlip",
+      "p": {
+       "boolVariable": {
+        "var": "Facing Right",
+        "v": 0
+       }
+      }
+     }
+    ]
+   },
+   {
+    "name": "Check On Ground",
+    "tr": [
+     [
+      "GROUNDED",
+      "Lock Grounded"
+     ],
+     [
+      "UNGROUNDED",
+      "Lock Air"
+     ]
+    ],
+    "actions": [
+     {
+      "t": "SetVelocity2d",
+      "p": {
+       "gameObject": "OWNER",
+       "vector": [
+        0.0,
+        0.0
+       ],
+       "x": 0.0,
+       "y": 0.0,
+       "everyFrame": false
+      }
+     },
+     {
+      "t": "CallMethodProper",
+      "p": {
+       "gameObject": "OWNER",
+       "behaviour": "HeroController",
+       "methodName": "GetState",
+       "parameters": {
+        "array": 1
+       },
+       "": 0.0,
+       "storeResult": {
+        "var": "On Ground"
+       }
+      }
+     },
+     {
+      "t": "BoolTest",
+      "p": {
+       "boolVariable": {
+        "var": "On Ground",
+        "v": 0
+       },
+       "isTrue": "GROUNDED",
+       "isFalse": "UNGROUNDED",
+       "everyFrame": false
+      }
+     }
+    ]
+   },
+   {
+    "name": "Lock Grounded",
+    "tr": [
+     [
+      "ROAR EXIT",
+      "Regain Control"
+     ],
+     [
+      "LEFT GROUND",
+      "Lock Air"
+     ],
+     [
+      "ROAR EXIT SCENE",
+      "Cancel Effects"
+     ]
+    ],
+    "actions": [
+     {
+      "t": "SetParticleEmissionRate",
+      "p": {
+       "gameObject": {
+        "var": "Roar Dust"
+       },
+       "emissionRate": 65.0,
+       "everyFrame": false
+      }
+     },
+     {
+      "t": "SetParticleEmissionRate",
+      "p": {
+       "gameObject": {
+        "var": "Roar Dust Lil"
+       },
+       "emissionRate": 20.0,
+       "everyFrame": false
+      }
+     },
+     {
+      "t": "Tk2dPlayAnimation",
+      "p": {
+       "gameObject": "OWNER",
+       "animLibName": "",
+       "clipName": "Roar Lock"
+      }
+     },
+     {
+      "t": "SetVelocity2d",
+      "p": {
+       "gameObject": "OWNER",
+       "vector": [
+        0.0,
+        0.0
+       ],
+       "x": 0.0,
+       "y": 0.0,
+       "everyFrame": true
+      }
+     },
+     {
+      "t": "Trigger2dEvent",
+      "p": {
+       "trigger": 2,
+       "collideTag": "Roar",
+       "collideLayer": "",
+       "sendEvent": "ROAR EXIT",
+       "storeCollider": null
+      }
+     }
+    ]
+   },
+   {
+    "name": "Set Push Direction",
+    "tr": [
+     [
+      "FINISHED",
+      "Check On Ground"
+     ]
+    ],
+    "actions": [
+     {
+      "t": "SetRotation",
+      "p": {
+       "gameObject": {
+        "var": "Roar Dust"
+       },
+       "quaternion": "FsmQuaternion",
+       "vector": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "xAngle": 0.0,
+       "yAngle": 180.0,
+       "zAngle": 0.0,
+       "space": 0,
+       "everyFrame": false,
+       "lateUpdate": false
+      }
+     },
+     {
+      "t": "SetFloatValue",
+      "p": {
+       "floatVariable": {
+        "var": "Current Push Strength",
+        "v": 0.0
+       },
+       "floatValue": {
+        "var": "Push Strength",
+        "v": 1.0
+       },
+       "everyFrame": false
+      }
+     },
+     {
+      "t": "SetFloatValue",
+      "p": {
+       "floatVariable": {
+        "var": "Push Strength Air",
+        "v": 0.0
+       },
+       "floatValue": {
+        "var": "Push Strength",
+        "v": 1.0
+       },
+       "everyFrame": false
+      }
+     },
+     {
+      "t": "FloatMultiply",
+      "p": {
+       "floatVariable": {
+        "var": "Push Strength Air",
+        "v": 0.0
+       },
+       "multiplyBy": 5.0,
+       "everyFrame": false
+      }
+     },
+     {
+      "t": "BoolTest",
+      "p": {
+       "boolVariable": {
+        "var": "Facing Right",
+        "v": 0
+       },
+       "isTrue": "",
+       "isFalse": "FINISHED",
+       "everyFrame": false
+      }
+     },
+     {
+      "t": "FloatMultiply",
+      "p": {
+       "floatVariable": {
+        "var": "Current Push Strength",
+        "v": 0.0
+       },
+       "multiplyBy": -1.0,
+       "everyFrame": false
+      }
+     },
+     {
+      "t": "FloatMultiply",
+      "p": {
+       "floatVariable": {
+        "var": "Push Strength Air",
+        "v": 0.0
+       },
+       "multiplyBy": -1.0,
+       "everyFrame": false
+      }
+     },
+     {
+      "t": "SetRotation",
+      "p": {
+       "gameObject": {
+        "var": "Roar Dust"
+       },
+       "quaternion": "FsmQuaternion",
+       "vector": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "xAngle": 0.0,
+       "yAngle": 0.0,
+       "zAngle": 0.0,
+       "space": 0,
+       "everyFrame": false,
+       "lateUpdate": false
+      }
+     }
+    ]
+   },
+   {
+    "name": "Regain Control",
+    "tr": [
+     [
+      "FINISHED",
+      "Cancel Effects"
+     ]
+    ],
+    "actions": [
+     {
+      "t": "SendMessage",
+      "p": {
+       "gameObject": "OWNER",
+       "delivery": 0,
+       "options": 1,
+       "functionCall": "FunctionCall"
+      }
+     },
+     {
+      "t": "SendMessage",
+      "p": {
+       "gameObject": "OWNER",
+       "delivery": 0,
+       "options": 1,
+       "functionCall": "FunctionCall"
+      }
+     },
+     {
+      "t": "SendEventToRegister",
+      "p": {
+       "eventName": "KNIGHT EXITED ROAR"
+      }
+     }
+    ]
+   },
+   {
+    "name": "Init",
+    "tr": [
+     [
+      "FINISHED",
+      "Detect"
+     ]
+    ],
+    "actions": [
+     {
+      "t": "FindChild",
+      "p": {
+       "gameObject": "OWNER",
+       "childName": "Effects",
+       "storeResult": {
+        "var": "Effects Folder",
+        "v": null
+       }
+      }
+     },
+     {
+      "t": "FindChild",
+      "p": {
+       "gameObject": {
+        "var": "Effects Folder"
+       },
+       "childName": "Roar Dust",
+       "storeResult": {
+        "var": "Roar Dust",
+        "v": null
+       }
+      }
+     },
+     {
+      "t": "FindChild",
+      "p": {
+       "gameObject": {
+        "var": "Effects Folder"
+       },
+       "childName": "Roar Dust Lil",
+       "storeResult": {
+        "var": "Roar Dust Lil",
+        "v": null
+       }
+      }
+     }
+    ]
+   },
+   {
+    "name": "Cancel Effects",
+    "tr": [
+     [
+      "FINISHED",
+      "Detect"
+     ]
+    ],
+    "actions": [
+     {
+      "t": "SetParticleEmissionRate",
+      "p": {
+       "gameObject": {
+        "var": "Roar Dust Lil"
+       },
+       "emissionRate": 0.0,
+       "everyFrame": false
+      }
+     },
+     {
+      "t": "SetParticleEmissionRate",
+      "p": {
+       "gameObject": {
+        "var": "Roar Dust"
+       },
+       "emissionRate": 0.0,
+       "everyFrame": false
+      }
+     }
+    ]
+   },
+   {
+    "name": "Lock Air",
+    "tr": [
+     [
+      "ROAR EXIT",
+      "Regain Control"
+     ],
+     [
+      "HERO LANDED",
+      "Lock Grounded"
+     ]
+    ],
+    "actions": [
+     {
+      "t": "SetParticleEmissionRate",
+      "p": {
+       "gameObject": {
+        "var": "Roar Dust Lil"
+       },
+       "emissionRate": 0.0,
+       "everyFrame": false
+      }
+     },
+     {
+      "t": "SetParticleEmissionRate",
+      "p": {
+       "gameObject": {
+        "var": "Roar Dust"
+       },
+       "emissionRate": 0.0,
+       "everyFrame": false
+      }
+     },
+     {
+      "t": "Tk2dPlayAnimation",
+      "p": {
+       "gameObject": "OWNER",
+       "animLibName": "",
+       "clipName": "Fall"
+      }
+     },
+     {
+      "t": "SetVelocity2d",
+      "p": {
+       "gameObject": "OWNER",
+       "vector": [
+        0.0,
+        0.0
+       ],
+       "x": {
+        "var": "Push Strength Air",
+        "v": 0.0
+       },
+       "y": 0.0,
+       "everyFrame": true
+      }
+     },
+     {
+      "t": "Trigger2dEvent",
+      "p": {
+       "trigger": 2,
+       "collideTag": "Roar",
+       "collideLayer": "",
+       "sendEvent": "ROAR EXIT",
+       "storeCollider": null
+      }
+     }
+    ]
+   },
+   {
+    "name": "Roar Allowed?",
+    "tr": [
+     [
+      "FINISHED",
+      "Lock Start"
+     ],
+     [
+      "CANCEL",
+      "Detect"
+     ]
+    ],
+    "actions": [
+     {
+      "t": "BoolTest",
+      "p": {
+       "boolVariable": {
+        "var": "No Roar",
+        "v": 0
+       },
+       "isTrue": "CANCEL",
+       "isFalse": "FINISHED",
+       "everyFrame": false
+      }
+     }
+    ]
+   }
+  ],
+  "global": [
+   [
+    "HERO DAMAGED",
+    "Cancel Effects"
+   ],
+   [
+    "LEAVING SCENE",
+    "Cancel Effects"
+   ],
+   [
+    "LEVEL LOADED",
+    "Cancel Effects"
+   ]
+  ],
+  "events": [
+   "FINISHED",
+   "LEVEL LOADED",
+   "CANCEL",
+   "FLIP",
+   "GROUNDED",
+   "HERO DAMAGED",
+   "HERO LANDED",
+   "LEAVING SCENE",
+   "LEFT",
+   "LEFT GROUND",
+   "RIGHT",
+   "ROAR ENTER",
+   "ROAR EXIT",
+   "ROAR EXIT SCENE",
+   "UNGROUNDED"
+  ],
+  "vars": {
+   "Current Push Strength": 0.0,
+   "Push Strength": 1.0,
+   "Push Strength Air": 0.0,
+   "Facing Right": 0,
+   "No Roar": 0,
+   "On Ground": 0,
+   "Roar is Left": 0,
+   "Roar is Right": 0,
+   "Effects Folder": null,
+   "Roar Dust": null,
+   "Roar Dust Lil": null,
+   "Roar Object": null
+  }
+ },
+ "CameraParent/CameraShake/22867": {
+  "name": "CameraShake",
+  "start": "Init",
+  "states": [
+   {
+    "name": "Normal",
+    "tr": [
+     [
+      "SmallShake",
+      "ShakingSmall"
+     ],
+     [
+      "SmallRumble",
+      "RumblingSmall"
+     ],
+     [
+      "MedRumble",
+      "RumblingMed"
+     ],
+     [
+      "FocusRumble",
+      "RumblingFocus"
+     ],
+     [
+      "Fall Rumble",
+      "RumblingFall"
+     ],
+     [
+      "FocusRumble2",
+      "RumblingFocus 2"
+     ],
+     [
+      "BigRumble",
+      "RumblingBig"
+     ],
+     [
+      "HugeRumble",
+      "RumblingHuge"
+     ]
+    ],
+    "actions": [
+     {
+      "t": "SetFloatValue",
+      "p": {
+       "floatVariable": {
+        "var": "Priority",
+        "v": 0.0
+       },
+       "floatValue": 0.0,
+       "everyFrame": false
+      }
+     },
+     {
+      "t": "BoolTest",
+      "p": {
+       "boolVariable": {
+        "var": "RumblingHuge",
+        "v": 0
+       },
+       "isTrue": "HugeRumble",
+       "isFalse": "",
+       "everyFrame": true
+      }
+     },
+     {
+      "t": "BoolTest",
+      "p": {
+       "boolVariable": {
+        "var": "RumblingBig",
+        "v": 0
+       },
+       "isTrue": "BigRumble",
+       "isFalse": "",
+       "everyFrame": true
+      }
+     },
+     {
+      "t": "BoolTest",
+      "p": {
+       "boolVariable": {
+        "var": "RumblingMed",
+        "v": 0
+       },
+       "isTrue": "MedRumble",
+       "isFalse": "",
+       "everyFrame": true
+      }
+     },
+     {
+      "t": "BoolTest",
+      "p": {
+       "boolVariable": {
+        "var": "RumblingSmall",
+        "v": 0
+       },
+       "isTrue": "SmallRumble",
+       "isFalse": "",
+       "everyFrame": true
+      }
+     },
+     {
+      "t": "BoolTest",
+      "p": {
+       "boolVariable": {
+        "var": "RumblingFocus",
+        "v": 0
+       },
+       "isTrue": "FocusRumble",
+       "isFalse": "",
+       "everyFrame": true
+      }
+     },
+     {
+      "t": "BoolTest",
+      "p": {
+       "boolVariable": {
+        "var": "RumblingFocus2",
+        "v": 0
+       },
+       "isTrue": "FocusRumble2",
+       "isFalse": "",
+       "everyFrame": true
+      }
+     },
+     {
+      "t": "BoolTest",
+      "p": {
+       "boolVariable": {
+        "var": "RumblingFall",
+        "v": 0
+       },
+       "isTrue": "Fall Rumble",
+       "isFalse": "",
+       "everyFrame": true
+      }
+     },
+     {
+      "t": "SetPosition",
+      "p": {
+       "gameObject": "OWNER",
+       "vector": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "x": 0.0,
+       "y": 0.0,
+       "z": 0.0,
+       "space": 0,
+       "everyFrame": false,
+       "lateUpdate": false
+      }
+     }
+    ]
+   },
+   {
+    "name": "ShakingBig",
+    "tr": [
+     [
+      "DoneShaking",
+      "Normal"
+     ]
+    ],
+    "actions": [
+     {
+      "t": "SetFloatValue",
+      "p": {
+       "floatVariable": {
+        "var": "Priority",
+        "v": 0.0
+       },
+       "floatValue": 10.0,
+       "everyFrame": false
+      }
+     },
+     {
+      "t": "ShakePositionV2",
+      "p": {
+       "Target": "OWNER",
+       "Extents": {
+        "var": "BigShake",
+        "v": {
+         "x": 0.5,
+         "y": 0.5,
+         "z": 0.0
+        }
+       },
+       "Duration": 1.0,
+       "IsLooping": false,
+       "StopEvent": "DoneShaking",
+       "FpsLimit": {
+        "var": "FPS Limit",
+        "v": 60.0
+       },
+       "IsCameraShake": true
+      }
+     },
+     {
+      "t": "SetPosition",
+      "p": {
+       "gameObject": "OWNER",
+       "vector": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "x": 0.0,
+       "y": 0.0,
+       "z": 0.0,
+       "space": 0,
+       "everyFrame": false,
+       "lateUpdate": false
+      }
+     },
+     {
+      "t": "FloatAdd",
+      "p": {
+       "floatVariable": {
+        "var": "Big Shake Time",
+        "v": 0.0
+       },
+       "add": -1.0,
+       "everyFrame": true,
+       "perSecond": true
+      }
+     },
+     {
+      "t": "FloatCompare",
+      "p": {
+       "float1": {
+        "var": "Big Shake Time",
+        "v": 0.0
+       },
+       "float2": 0.0,
+       "tolerance": 0.0,
+       "equal": "DoneShaking",
+       "lessThan": "DoneShaking",
+       "greaterThan": "",
+       "everyFrame": true
+      }
+     },
+     {
+      "t": "PlayVibration",
+      "p": {
+       "lowFidelityVibration": {
+        "enum": "LowFidelityVibrations",
+        "i": 0
+       },
+       "highFidelityVibration": "TextAsset:shake_loop",
+       "motors": {
+        "enum": "VibrationMotors",
+        "i": 3
+       },
+       "loopTime": 0.0,
+       "isLooping": false,
+       "tag": "",
+       "gamepadVibration": "MonoBehaviour:LargeRumble"
+      },
+      "off": true
+     },
+     {
+      "t": "PlayVibrationV2",
+      "p": {
+       "vibrationDataAsset": "MonoBehaviour:camera_shake_big",
+       "motors": {
+        "enum": "VibrationMotors",
+        "i": 3
+       },
+       "loopTime": 0.15,
+       "loopAuto": false,
+       "tag": {
+        "var": "Camera Shake Vibration Tag",
+        "v": "Camera Shake"
+       },
+       "stopOnStateExit": false
+      }
+     }
+    ]
+   },
+   {
+    "name": "ShakingAverage",
+    "tr": [
+     [
+      "DoneShaking",
+      "Normal"
+     ]
+    ],
+    "actions": [
+     {
+      "t": "SetFloatValue",
+      "p": {
+       "floatVariable": {
+        "var": "Priority",
+        "v": 0.0
+       },
+       "floatValue": 7.0,
+       "everyFrame": false
+      }
+     },
+     {
+      "t": "ShakePositionV2",
+      "p": {
+       "Target": "OWNER",
+       "Extents": {
+        "var": "AverageShake",
+        "v": {
+         "x": 0.15000000596046448,
+         "y": 0.15000000596046448,
+         "z": 0.0
+        }
+       },
+       "Duration": 1.0,
+       "IsLooping": false,
+       "StopEvent": "DoneShaking",
+       "FpsLimit": {
+        "var": "FPS Limit",
+        "v": 60.0
+       },
+       "IsCameraShake": true
+      }
+     },
+     {
+      "t": "SetPosition",
+      "p": {
+       "gameObject": "OWNER",
+       "vector": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "x": 0.0,
+       "y": 0.0,
+       "z": 0.0,
+       "space": 0,
+       "everyFrame": false,
+       "lateUpdate": false
+      }
+     },
+     {
+      "t": "PlayVibration",
+      "p": {
+       "lowFidelityVibration": {
+        "enum": "LowFidelityVibrations",
+        "i": 0
+       },
+       "highFidelityVibration": "TextAsset:mid_hit_enemy_death",
+       "motors": {
+        "enum": "VibrationMotors",
+        "i": 3
+       },
+       "loopTime": 0.0,
+       "isLooping": false,
+       "tag": "",
+       "gamepadVibration": "MonoBehaviour:SmallRumble"
+      },
+      "off": true
+     },
+     {
+      "t": "PlayVibrationV2",
+      "p": {
+       "vibrationDataAsset": "MonoBehaviour:camera_shake_medium",
+       "motors": {
+        "enum": "VibrationMotors",
+        "i": 3
+       },
+       "loopTime": 0.15,
+       "loopAuto": false,
+       "tag": {
+        "var": "Camera Shake Vibration Tag",
+        "v": "Camera Shake"
+       },
+       "stopOnStateExit": false
+      }
+     }
+    ]
+   },
+   {
+    "name": "ShakingSmall",
+    "tr": [
+     [
+      "DoneShaking",
+      "Normal"
+     ]
+    ],
+    "actions": [
+     {
+      "t": "SetFloatValue",
+      "p": {
+       "floatVariable": {
+        "var": "Priority",
+        "v": 0.0
+       },
+       "floatValue": 3.0,
+       "everyFrame": false
+      }
+     },
+     {
+      "t": "ShakePositionV2",
+      "p": {
+       "Target": "OWNER",
+       "Extents": {
+        "var": "SmallShake",
+        "v": {
+         "x": 0.07999999821186066,
+         "y": 0.07999999821186066,
+         "z": 0.0
+        }
+       },
+       "Duration": 0.5,
+       "IsLooping": false,
+       "StopEvent": "DoneShaking",
+       "FpsLimit": {
+        "var": "FPS Limit",
+        "v": 60.0
+       },
+       "IsCameraShake": true
+      }
+     },
+     {
+      "t": "PlayVibration",
+      "p": {
+       "lowFidelityVibration": {
+        "enum": "LowFidelityVibrations",
+        "i": 0
+       },
+       "highFidelityVibration": "TextAsset:low_hit_nail_impact",
+       "motors": {
+        "enum": "VibrationMotors",
+        "i": 3
+       },
+       "loopTime": 0.0,
+       "isLooping": false,
+       "tag": "",
+       "gamepadVibration": "MonoBehaviour:SmallImpact"
+      },
+      "off": true
+     },
+     {
+      "t": "PlayVibrationV2",
+      "p": {
+       "vibrationDataAsset": "MonoBehaviour:camera_shake_small",
+       "motors": {
+        "enum": "VibrationMotors",
+        "i": 3
+       },
+       "loopTime": 0.15,
+       "loopAuto": false,
+       "tag": {
+        "var": "Camera Shake Vibration Tag",
+        "v": "Camera Shake"
+       },
+       "stopOnStateExit": false
+      }
+     }
+    ]
+   },
+   {
+    "name": "ShakingKill",
+    "tr": [
+     [
+      "DoneShaking",
+      "Normal"
+     ]
+    ],
+    "actions": [
+     {
+      "t": "SetFloatValue",
+      "p": {
+       "floatVariable": {
+        "var": "Priority",
+        "v": 0.0
+       },
+       "floatValue": 6.0,
+       "everyFrame": false
+      }
+     },
+     {
+      "t": "ShakePositionV2",
+      "p": {
+       "Target": "OWNER",
+       "Extents": {
+        "var": "EnemyKillShake",
+        "v": {
+         "x": 0.10499999672174454,
+         "y": 0.10499999672174454,
+         "z": 0.0
+        }
+       },
+       "Duration": 0.5,
+       "IsLooping": false,
+       "StopEvent": "DoneShaking",
+       "FpsLimit": {
+        "var": "FPS Limit",
+        "v": 60.0
+       },
+       "IsCameraShake": true
+      }
+     },
+     {
+      "t": "SetPosition",
+      "p": {
+       "gameObject": "OWNER",
+       "vector": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "x": 0.0,
+       "y": 0.0,
+       "z": 0.0,
+       "space": 0,
+       "everyFrame": false,
+       "lateUpdate": false
+      }
+     },
+     {
+      "t": "PlayVibration",
+      "p": {
+       "lowFidelityVibration": {
+        "enum": "LowFidelityVibrations",
+        "i": 0
+       },
+       "highFidelityVibration": "TextAsset:low_hit_nail_impact",
+       "motors": {
+        "enum": "VibrationMotors",
+        "i": 3
+       },
+       "loopTime": 0.0,
+       "isLooping": false,
+       "tag": "",
+       "gamepadVibration": "MonoBehaviour:SmallImpact"
+      },
+      "off": true
+     },
+     {
+      "t": "PlayVibrationV2",
+      "p": {
+       "vibrationDataAsset": "MonoBehaviour:camera_shake_small",
+       "motors": {
+        "enum": "VibrationMotors",
+        "i": 3
+       },
+       "loopTime": 0.15,
+       "loopAuto": false,
+       "tag": {
+        "var": "Camera Shake Vibration Tag",
+        "v": "Camera Shake"
+       },
+       "stopOnStateExit": false
+      }
+     }
+    ]
+   },
+   {
+    "name": "RumblingSmall",
+    "tr": [
+     [
+      "StopRumble",
+      "Normal"
+     ]
+    ],
+    "actions": [
+     {
+      "t": "SetFloatValue",
+      "p": {
+       "floatVariable": {
+        "var": "Priority",
+        "v": 0.0
+       },
+       "floatValue": 0.0,
+       "everyFrame": false
+      }
+     },
+     {
+      "t": "ShakePositionV2",
+      "p": {
+       "Target": "OWNER",
+       "Extents": {
+        "var": "SmallShake",
+        "v": {
+         "x": 0.07999999821186066,
+         "y": 0.07999999821186066,
+         "z": 0.0
+        }
+       },
+       "Duration": 1.0,
+       "IsLooping": true,
+       "StopEvent": "",
+       "FpsLimit": {
+        "var": "FPS Limit",
+        "v": 60.0
+       },
+       "IsCameraShake": true
+      }
+     },
+     {
+      "t": "BoolTest",
+      "p": {
+       "boolVariable": {
+        "var": "RumblingSmall",
+        "v": 0
+       },
+       "isTrue": "",
+       "isFalse": "StopRumble",
+       "everyFrame": true
+      }
+     },
+     {
+      "t": "PlayVibration",
+      "p": {
+       "lowFidelityVibration": {
+        "enum": "LowFidelityVibrations",
+        "i": 0
+       },
+       "highFidelityVibration": "TextAsset:low_hit_nail_impact",
+       "motors": {
+        "enum": "VibrationMotors",
+        "i": 3
+       },
+       "loopTime": 0.15,
+       "isLooping": false,
+       "tag": "",
+       "gamepadVibration": "MonoBehaviour:SmallRumble"
+      },
+      "off": true
+     },
+     {
+      "t": "PlayVibrationV2",
+      "p": {
+       "vibrationDataAsset": "MonoBehaviour:camera_rumble_small",
+       "motors": {
+        "enum": "VibrationMotors",
+        "i": 3
+       },
+       "loopTime": 0.15,
+       "loopAuto": false,
+       "tag": {
+        "var": "Camera Shake Vibration Tag",
+        "v": "Camera Shake"
+       },
+       "stopOnStateExit": true
+      }
+     }
+    ]
+   },
+   {
+    "name": "To Big Shake",
+    "tr": [
+     [
+      "FINISHED",
+      "ShakingBig"
+     ]
+    ],
+    "actions": [
+     {
+      "t": "SetFloatValue",
+      "p": {
+       "floatVariable": {
+        "var": "Big Shake Time",
+        "v": 0.0
+       },
+       "floatValue": 1.0,
+       "everyFrame": false
+      }
+     },
+     {
+      "t": "FloatCompare",
+      "p": {
+       "float1": {
+        "var": "Priority",
+        "v": 0.0
+       },
+       "float2": 10.0,
+       "tolerance": 0.0,
+       "equal": "",
+       "lessThan": "FINISHED",
+       "greaterThan": "",
+       "everyFrame": false
+      }
+     },
+     {
+      "t": "GotoPreviousState",
+      "p": {}
+     }
+    ]
+   },
+   {
+    "name": "To Average Shake",
+    "tr": [
+     [
+      "FINISHED",
+      "ShakingAverage"
+     ]
+    ],
+    "actions": [
+     {
+      "t": "FloatCompare",
+      "p": {
+       "float1": {
+        "var": "Priority",
+        "v": 0.0
+       },
+       "float2": 7.0,
+       "tolerance": 0.0,
+       "equal": "",
+       "lessThan": "FINISHED",
+       "greaterThan": "",
+       "everyFrame": false
+      }
+     },
+     {
+      "t": "GotoPreviousState",
+      "p": {}
+     }
+    ]
+   },
+   {
+    "name": "To Kill Shake",
+    "tr": [
+     [
+      "FINISHED",
+      "ShakingKill"
+     ]
+    ],
+    "actions": [
+     {
+      "t": "FloatCompare",
+      "p": {
+       "float1": {
+        "var": "Priority",
+        "v": 0.0
+       },
+       "float2": 6.0,
+       "tolerance": 0.0,
+       "equal": "",
+       "lessThan": "FINISHED",
+       "greaterThan": "",
+       "everyFrame": false
+      }
+     },
+     {
+      "t": "GotoPreviousState",
+      "p": {}
+     }
+    ]
+   },
+   {
+    "name": "To Small Shake",
+    "tr": [
+     [
+      "FINISHED",
+      "ShakingSmall"
+     ]
+    ],
+    "actions": [
+     {
+      "t": "FloatCompare",
+      "p": {
+       "float1": {
+        "var": "Priority",
+        "v": 0.0
+       },
+       "float2": 3.0,
+       "tolerance": 0.0,
+       "equal": "",
+       "lessThan": "FINISHED",
+       "greaterThan": "",
+       "everyFrame": false
+      }
+     },
+     {
+      "t": "GotoPreviousState",
+      "p": {}
+     }
+    ]
+   },
+   {
+    "name": "RumblingMed",
+    "tr": [
+     [
+      "StopRumble",
+      "Normal"
+     ]
+    ],
+    "actions": [
+     {
+      "t": "SetFloatValue",
+      "p": {
+       "floatVariable": {
+        "var": "Priority",
+        "v": 0.0
+       },
+       "floatValue": 0.0,
+       "everyFrame": false
+      }
+     },
+     {
+      "t": "ShakePositionV2",
+      "p": {
+       "Target": "OWNER",
+       "Extents": {
+        "var": "AverageShake",
+        "v": {
+         "x": 0.15000000596046448,
+         "y": 0.15000000596046448,
+         "z": 0.0
+        }
+       },
+       "Duration": 1.0,
+       "IsLooping": true,
+       "StopEvent": "",
+       "FpsLimit": {
+        "var": "FPS Limit",
+        "v": 60.0
+       },
+       "IsCameraShake": true
+      }
+     },
+     {
+      "t": "BoolTest",
+      "p": {
+       "boolVariable": {
+        "var": "RumblingMed",
+        "v": 0
+       },
+       "isTrue": "",
+       "isFalse": "StopRumble",
+       "everyFrame": true
+      }
+     },
+     {
+      "t": "PlayVibration",
+      "p": {
+       "lowFidelityVibration": {
+        "enum": "LowFidelityVibrations",
+        "i": 0
+       },
+       "highFidelityVibration": "TextAsset:mid_hit_enemy_death",
+       "motors": {
+        "enum": "VibrationMotors",
+        "i": 3
+       },
+       "loopTime": 0.3,
+       "isLooping": false,
+       "tag": "",
+       "gamepadVibration": "MonoBehaviour:SmallRumble"
+      },
+      "off": true
+     },
+     {
+      "t": "PlayVibrationV2",
+      "p": {
+       "vibrationDataAsset": "MonoBehaviour:camera_rumble_medium",
+       "motors": {
+        "enum": "VibrationMotors",
+        "i": 3
+       },
+       "loopTime": 0.3,
+       "loopAuto": false,
+       "tag": {
+        "var": "Camera Shake Vibration Tag",
+        "v": "Camera Shake"
+       },
+       "stopOnStateExit": true
+      }
+     }
+    ]
+   },
+   {
+    "name": "RumblingFocus",
+    "tr": [
+     [
+      "StopRumble",
+      "Normal"
+     ]
+    ],
+    "actions": [
+     {
+      "t": "SetFloatValue",
+      "p": {
+       "floatVariable": {
+        "var": "Priority",
+        "v": 0.0
+       },
+       "floatValue": 0.0,
+       "everyFrame": false
+      }
+     },
+     {
+      "t": "ShakePositionV2",
+      "p": {
+       "Target": "OWNER",
+       "Extents": [
+        0.015,
+        0.015,
+        0.0
+       ],
+       "Duration": 1.0,
+       "IsLooping": true,
+       "StopEvent": "",
+       "FpsLimit": {
+        "var": "FPS Limit",
+        "v": 60.0
+       },
+       "IsCameraShake": true
+      }
+     },
+     {
+      "t": "BoolTest",
+      "p": {
+       "boolVariable": {
+        "var": "RumblingFocus",
+        "v": 0
+       },
+       "isTrue": "",
+       "isFalse": "StopRumble",
+       "everyFrame": true
+      }
+     },
+     {
+      "t": "PlayVibration",
+      "p": {
+       "lowFidelityVibration": {
+        "enum": "LowFidelityVibrations",
+        "i": 0
+       },
+       "highFidelityVibration": "TextAsset:low_hit_nail_impact",
+       "motors": {
+        "enum": "VibrationMotors",
+        "i": 3
+       },
+       "loopTime": 0.15,
+       "isLooping": false,
+       "tag": "",
+       "gamepadVibration": "MonoBehaviour:SmallRumble"
+      },
+      "off": true
+     },
+     {
+      "t": "PlayVibrationV2",
+      "p": {
+       "vibrationDataAsset": "MonoBehaviour:camera_rumble_small",
+       "motors": {
+        "enum": "VibrationMotors",
+        "i": 3
+       },
+       "loopTime": 0.15,
+       "loopAuto": false,
+       "tag": {
+        "var": "Camera Shake Vibration Tag",
+        "v": "Camera Shake"
+       },
+       "stopOnStateExit": true
+      }
+     }
+    ]
+   },
+   {
+    "name": "RumblingFall",
+    "tr": [
+     [
+      "StopRumble",
+      "Normal"
+     ]
+    ],
+    "actions": [
+     {
+      "t": "SetFloatValue",
+      "p": {
+       "floatVariable": {
+        "var": "Priority",
+        "v": 0.0
+       },
+       "floatValue": 0.0,
+       "everyFrame": false
+      }
+     },
+     {
+      "t": "ShakePositionV2",
+      "p": {
+       "Target": "OWNER",
+       "Extents": [
+        0.015,
+        0.015,
+        0.0
+       ],
+       "Duration": 1.0,
+       "IsLooping": true,
+       "StopEvent": "",
+       "FpsLimit": {
+        "var": "FPS Limit",
+        "v": 60.0
+       },
+       "IsCameraShake": true
+      }
+     },
+     {
+      "t": "BoolTest",
+      "p": {
+       "boolVariable": {
+        "var": "RumblingFall",
+        "v": 0
+       },
+       "isTrue": "",
+       "isFalse": "StopRumble",
+       "everyFrame": true
+      }
+     }
+    ]
+   },
+   {
+    "name": "Init",
+    "tr": [
+     [
+      "FINISHED",
+      "Normal"
+     ]
+    ],
+    "actions": [
+     {
+      "t": "GetOwner",
+      "p": {
+       "storeGameObject": {
+        "var": "Self",
+        "v": null
+       }
+      }
+     },
+     {
+      "t": "SetGameObject",
+      "p": {
+       "variable": {
+        "var": "CameraParent",
+        "v": null
+       },
+       "gameObject": {
+        "var": "Self",
+        "v": null
+       },
+       "everyFrame": false
+      }
+     }
+    ]
+   },
+   {
+    "name": "RumblingFocus 2",
+    "tr": [
+     [
+      "StopRumble",
+      "Normal"
+     ]
+    ],
+    "actions": [
+     {
+      "t": "SetFloatValue",
+      "p": {
+       "floatVariable": {
+        "var": "Priority",
+        "v": 0.0
+       },
+       "floatValue": 0.0,
+       "everyFrame": false
+      }
+     },
+     {
+      "t": "ShakePositionV2",
+      "p": {
+       "Target": "OWNER",
+       "Extents": [
+        0.03,
+        0.03,
+        0.0
+       ],
+       "Duration": 1.0,
+       "IsLooping": true,
+       "StopEvent": "",
+       "FpsLimit": {
+        "var": "FPS Limit",
+        "v": 60.0
+       },
+       "IsCameraShake": true
+      }
+     },
+     {
+      "t": "BoolTest",
+      "p": {
+       "boolVariable": {
+        "var": "RumblingFocus2",
+        "v": 0
+       },
+       "isTrue": "",
+       "isFalse": "StopRumble",
+       "everyFrame": true
+      }
+     },
+     {
+      "t": "PlayVibration",
+      "p": {
+       "lowFidelityVibration": {
+        "enum": "LowFidelityVibrations",
+        "i": 0
+       },
+       "highFidelityVibration": "TextAsset:low_hit_nail_impact",
+       "motors": {
+        "enum": "VibrationMotors",
+        "i": 3
+       },
+       "loopTime": 0.15,
+       "isLooping": false,
+       "tag": "",
+       "gamepadVibration": "MonoBehaviour:SmallRumble"
+      },
+      "off": true
+     },
+     {
+      "t": "PlayVibrationV2",
+      "p": {
+       "vibrationDataAsset": "MonoBehaviour:camera_rumble_small",
+       "motors": {
+        "enum": "VibrationMotors",
+        "i": 3
+       },
+       "loopTime": 0.15,
+       "loopAuto": false,
+       "tag": {
+        "var": "Camera Shake Vibration Tag",
+        "v": "Camera Shake"
+       },
+       "stopOnStateExit": true
+      }
+     }
+    ]
+   },
+   {
+    "name": "To SD Shake",
+    "tr": [
+     [
+      "FINISHED",
+      "Shaking Super Dash"
+     ]
+    ],
+    "actions": [
+     {
+      "t": "FloatCompare",
+      "p": {
+       "float1": {
+        "var": "Priority",
+        "v": 0.0
+       },
+       "float2": 8.0,
+       "tolerance": 0.0,
+       "equal": "",
+       "lessThan": "FINISHED",
+       "greaterThan": "",
+       "everyFrame": false
+      }
+     },
+     {
+      "t": "GotoPreviousState",
+      "p": {}
+     }
+    ]
+   },
+   {
+    "name": "Shaking Super Dash",
+    "tr": [
+     [
+      "DoneShaking",
+      "Normal"
+     ]
+    ],
+    "actions": [
+     {
+      "t": "SetFloatValue",
+      "p": {
+       "floatVariable": {
+        "var": "Priority",
+        "v": 0.0
+       },
+       "floatValue": 8.0,
+       "everyFrame": false
+      }
+     },
+     {
+      "t": "ShakePositionV2",
+      "p": {
+       "Target": "OWNER",
+       "Extents": [
+        0.25,
+        0.25,
+        0.0
+       ],
+       "Duration": 1.0,
+       "IsLooping": false,
+       "StopEvent": "DoneShaking",
+       "FpsLimit": {
+        "var": "FPS Limit",
+        "v": 60.0
+       },
+       "IsCameraShake": true
+      }
+     }
+    ]
+   },
+   {
+    "name": "Tram Shake",
+    "tr": [
+     [
+      "DoneShaking",
+      "Normal"
+     ]
+    ],
+    "actions": [
+     {
+      "t": "ShakePositionV2",
+      "p": {
+       "Target": "OWNER",
+       "Extents": [
+        0.075,
+        0.075,
+        0.0
+       ],
+       "Duration": 2.5,
+       "IsLooping": false,
+       "StopEvent": "DoneShaking",
+       "FpsLimit": {
+        "var": "FPS Limit",
+        "v": 60.0
+       },
+       "IsCameraShake": true
+      }
+     },
+     {
+      "t": "PlayVibration",
+      "p": {
+       "lowFidelityVibration": {
+        "enum": "LowFidelityVibrations",
+        "i": 0
+       },
+       "highFidelityVibration": "TextAsset:mid_hit_enemy_death",
+       "motors": {
+        "enum": "VibrationMotors",
+        "i": 3
+       },
+       "loopTime": 0.5,
+       "isLooping": false,
+       "tag": "",
+       "gamepadVibration": "MonoBehaviour:SmallRumble"
+      },
+      "off": true
+     },
+     {
+      "t": "PlayVibrationV2",
+      "p": {
+       "vibrationDataAsset": "MonoBehaviour:camera_shake_medium",
+       "motors": {
+        "enum": "VibrationMotors",
+        "i": 3
+       },
+       "loopTime": 0.5,
+       "loopAuto": false,
+       "tag": {
+        "var": "Camera Shake Vibration Tag",
+        "v": "Camera Shake"
+       },
+       "stopOnStateExit": true
+      }
+     }
+    ]
+   },
+   {
+    "name": "New Scene Reset",
+    "tr": [
+     [
+      "FINISHED",
+      "Init"
+     ]
+    ],
+    "actions": [
+     {
+      "t": "SetBoolValue",
+      "p": {
+       "boolVariable": {
+        "var": "RumblingFall",
+        "v": 0
+       },
+       "boolValue": false,
+       "everyFrame": false
+      }
+     },
+     {
+      "t": "SetBoolValue",
+      "p": {
+       "boolVariable": {
+        "var": "RumblingFocus",
+        "v": 0
+       },
+       "boolValue": false,
+       "everyFrame": false
+      }
+     },
+     {
+      "t": "SetBoolValue",
+      "p": {
+       "boolVariable": {
+        "var": "RumblingFocus2",
+        "v": 0
+       },
+       "boolValue": false,
+       "everyFrame": false
+      }
+     },
+     {
+      "t": "SetBoolValue",
+      "p": {
+       "boolVariable": {
+        "var": "RumblingMed",
+        "v": 0
+       },
+       "boolValue": false,
+       "everyFrame": false
+      }
+     },
+     {
+      "t": "SetBoolValue",
+      "p": {
+       "boolVariable": {
+        "var": "RumblingSmall",
+        "v": 0
+       },
+       "boolValue": false,
+       "everyFrame": false
+      }
+     }
+    ]
+   },
+   {
+    "name": "RumblingBig",
+    "tr": [
+     [
+      "StopRumble",
+      "Normal"
+     ]
+    ],
+    "actions": [
+     {
+      "t": "SetFloatValue",
+      "p": {
+       "floatVariable": {
+        "var": "Priority",
+        "v": 0.0
+       },
+       "floatValue": 0.0,
+       "everyFrame": false
+      }
+     },
+     {
+      "t": "ShakePositionV2",
+      "p": {
+       "Target": "OWNER",
+       "Extents": {
+        "var": "BigShake",
+        "v": {
+         "x": 0.5,
+         "y": 0.5,
+         "z": 0.0
+        }
+       },
+       "Duration": 1.0,
+       "IsLooping": true,
+       "StopEvent": "",
+       "FpsLimit": {
+        "var": "FPS Limit",
+        "v": 60.0
+       },
+       "IsCameraShake": true
+      }
+     },
+     {
+      "t": "BoolTest",
+      "p": {
+       "boolVariable": {
+        "var": "RumblingBig",
+        "v": 0
+       },
+       "isTrue": "",
+       "isFalse": "StopRumble",
+       "everyFrame": true
+      }
+     },
+     {
+      "t": "PlayVibration",
+      "p": {
+       "lowFidelityVibration": {
+        "enum": "LowFidelityVibrations",
+        "i": 0
+       },
+       "highFidelityVibration": "TextAsset:mid_hit_enemy_death",
+       "motors": {
+        "enum": "VibrationMotors",
+        "i": 3
+       },
+       "loopTime": 0.4,
+       "isLooping": false,
+       "tag": "",
+       "gamepadVibration": "MonoBehaviour:LargeRumble"
+      },
+      "off": true
+     },
+     {
+      "t": "PlayVibrationV2",
+      "p": {
+       "vibrationDataAsset": "MonoBehaviour:camera_rumble_big",
+       "motors": {
+        "enum": "VibrationMotors",
+        "i": 3
+       },
+       "loopTime": 0.4,
+       "loopAuto": false,
+       "tag": {
+        "var": "Camera Shake Vibration Tag",
+        "v": "Camera Shake"
+       },
+       "stopOnStateExit": true
+      }
+     }
+    ]
+   },
+   {
+    "name": "Blizzard Shake",
+    "tr": [
+     [
+      "DoneShaking",
+      "Normal"
+     ]
+    ],
+    "actions": [
+     {
+      "t": "ShakePositionV2",
+      "p": {
+       "Target": "OWNER",
+       "Extents": {
+        "var": "AverageShake",
+        "v": {
+         "x": 0.15000000596046448,
+         "y": 0.15000000596046448,
+         "z": 0.0
+        }
+       },
+       "Duration": 3.0,
+       "IsLooping": false,
+       "StopEvent": "DoneShaking",
+       "FpsLimit": {
+        "var": "FPS Limit",
+        "v": 60.0
+       },
+       "IsCameraShake": true
+      }
+     }
+    ]
+   },
+   {
+    "name": "RumblingHuge",
+    "tr": [
+     [
+      "StopRumble",
+      "Normal"
+     ]
+    ],
+    "actions": [
+     {
+      "t": "SetFloatValue",
+      "p": {
+       "floatVariable": {
+        "var": "Priority",
+        "v": 0.0
+       },
+       "floatValue": 0.0,
+       "everyFrame": false
+      }
+     },
+     {
+      "t": "ShakePositionV2",
+      "p": {
+       "Target": "OWNER",
+       "Extents": [
+        1.0,
+        1.0,
+        0.0
+       ],
+       "Duration": 1.0,
+       "IsLooping": true,
+       "StopEvent": "",
+       "FpsLimit": {
+        "var": "FPS Limit",
+        "v": 60.0
+       },
+       "IsCameraShake": true
+      }
+     },
+     {
+      "t": "BoolTest",
+      "p": {
+       "boolVariable": {
+        "var": "RumblingHuge",
+        "v": 0
+       },
+       "isTrue": "",
+       "isFalse": "StopRumble",
+       "everyFrame": true
+      }
+     },
+     {
+      "t": "PlayVibration",
+      "p": {
+       "lowFidelityVibration": {
+        "enum": "LowFidelityVibrations",
+        "i": 0
+       },
+       "highFidelityVibration": "TextAsset:mid_hit_enemy_death",
+       "motors": {
+        "enum": "VibrationMotors",
+        "i": 3
+       },
+       "loopTime": 0.4,
+       "isLooping": false,
+       "tag": "",
+       "gamepadVibration": "MonoBehaviour:LargeRumble"
+      },
+      "off": true
+     },
+     {
+      "t": "PlayVibrationV2",
+      "p": {
+       "vibrationDataAsset": "MonoBehaviour:camera_rumble_huge",
+       "motors": {
+        "enum": "VibrationMotors",
+        "i": 3
+       },
+       "loopTime": 0.4,
+       "loopAuto": false,
+       "tag": {
+        "var": "Camera Shake Vibration Tag",
+        "v": "Camera Shake"
+       },
+       "stopOnStateExit": true
+      }
+     }
+    ]
+   },
+   {
+    "name": "CancelAllShake",
+    "tr": [
+     [
+      "RESUME SHAKE",
+      "Normal"
+     ]
+    ],
+    "actions": [
+     {
+      "t": "SetFloatValue",
+      "p": {
+       "floatVariable": {
+        "var": "Priority",
+        "v": 0.0
+       },
+       "floatValue": 0.0,
+       "everyFrame": false
+      }
+     },
+     {
+      "t": "SetPosition",
+      "p": {
+       "gameObject": "OWNER",
+       "vector": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "x": 0.0,
+       "y": 0.0,
+       "z": 0.0,
+       "space": 0,
+       "everyFrame": false,
+       "lateUpdate": false
+      }
+     },
+     {
+      "t": "StopVibrationV2",
+      "p": {
+       "tag": {
+        "var": "Camera Shake Vibration Tag",
+        "v": "Camera Shake"
+       },
+       "fadeTime": 0.0,
+       "waitUntilFinish": false
+      }
+     }
+    ]
+   },
+   {
+    "name": "ShakingHuge",
+    "tr": [
+     [
+      "DoneShaking",
+      "Normal"
+     ]
+    ],
+    "actions": [
+     {
+      "t": "SetFloatValue",
+      "p": {
+       "floatVariable": {
+        "var": "Priority",
+        "v": 0.0
+       },
+       "floatValue": 12.0,
+       "everyFrame": false
+      }
+     },
+     {
+      "t": "ShakePositionV2",
+      "p": {
+       "Target": "OWNER",
+       "Extents": [
+        0.65,
+        0.65,
+        0.0
+       ],
+       "Duration": 1.0,
+       "IsLooping": false,
+       "StopEvent": "DoneShaking",
+       "FpsLimit": {
+        "var": "FPS Limit",
+        "v": 60.0
+       },
+       "IsCameraShake": true
+      }
+     },
+     {
+      "t": "SetPosition",
+      "p": {
+       "gameObject": "OWNER",
+       "vector": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "x": 0.0,
+       "y": 0.0,
+       "z": 0.0,
+       "space": 0,
+       "everyFrame": false,
+       "lateUpdate": false
+      }
+     },
+     {
+      "t": "PlayVibration",
+      "p": {
+       "lowFidelityVibration": {
+        "enum": "LowFidelityVibrations",
+        "i": 0
+       },
+       "highFidelityVibration": "TextAsset:shake_loop",
+       "motors": {
+        "enum": "VibrationMotors",
+        "i": 3
+       },
+       "loopTime": 0.0,
+       "isLooping": false,
+       "tag": "",
+       "gamepadVibration": "MonoBehaviour:LargeRumble"
+      },
+      "off": true
+     },
+     {
+      "t": "PlayVibrationV2",
+      "p": {
+       "vibrationDataAsset": "MonoBehaviour:camera_shake_big",
+       "motors": {
+        "enum": "VibrationMotors",
+        "i": 3
+       },
+       "loopTime": 0.15,
+       "loopAuto": false,
+       "tag": {
+        "var": "Camera Shake Vibration Tag",
+        "v": "Camera Shake"
+       },
+       "stopOnStateExit": false
+      }
+     }
+    ]
+   }
+  ],
+  "global": [
+   [
+    "BigShake",
+    "To Big Shake"
+   ],
+   [
+    "AverageShake",
+    "To Average Shake"
+   ],
+   [
+    "EnemyKillShake",
+    "To Kill Shake"
+   ],
+   [
+    "SmallShake",
+    "To Small Shake"
+   ],
+   [
+    "SuperDashShake",
+    "To SD Shake"
+   ],
+   [
+    "TramShake",
+    "Tram Shake"
+   ],
+   [
+    "LEVEL LOADED",
+    "New Scene Reset"
+   ],
+   [
+    "BlizzardShake",
+    "Blizzard Shake"
+   ],
+   [
+    "HugeShake",
+    "ShakingHuge"
+   ],
+   [
+    "CANCEL SHAKE",
+    "CancelAllShake"
+   ]
+  ],
+  "events": [
+   "FINISHED",
+   "LEVEL LOADED",
+   "AverageShake",
+   "BigRumble",
+   "BigShake",
+   "BlizzardShake",
+   "CANCEL SHAKE",
+   "DoneShaking",
+   "EnemyKillShake",
+   "Fall Rumble",
+   "FallRumble",
+   "FocusRumble",
+   "FocusRumble2",
+   "HugeRumble",
+   "HugeShake",
+   "MedRumble",
+   "RESUME SHAKE",
+   "SmallRumble",
+   "SmallShake",
+   "StopRumble",
+   "SuperDashShake",
+   "TramShake"
+  ],
+  "vars": {
+   "Big Shake Time": 0.0,
+   "FPS Limit": 60.0,
+   "Priority": 0.0,
+   "RumblingBig": 0,
+   "RumblingFall": 0,
+   "RumblingFocus": 0,
+   "RumblingFocus2": 0,
+   "RumblingHuge": 0,
+   "RumblingMed": 0,
+   "RumblingSmall": 0,
+   "Camera Shake Vibration Tag": "Camera Shake",
+   "Self": null
+  }
+ }
+}

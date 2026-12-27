@@ -1,0 +1,550 @@
+{
+  "counts": {
+    "GameObject": 105,
+    "Transform": 23,
+    "Camera": 2,
+    "MeshRenderer": 2,
+    "MeshFilter": 2,
+    "AudioListener": 1,
+    "AudioSource": 1,
+    "Animator": 37,
+    "RenderSettings": 1,
+    "LightmapSettings": 1,
+    "NavMeshSettings": 1,
+    "ParticleSystem": 2,
+    "ParticleSystemRenderer": 2,
+    "SpriteRenderer": 12,
+    "CanvasRenderer": 77,
+    "Canvas": 1,
+    "RectTransform": 82,
+    "CanvasGroup": 2,
+    "MonoBehaviour": 116
+  },
+  "selected_names": [
+    {
+      "id": 1,
+      "name": "controller_dialogue_vignette",
+      "layer": 0
+    },
+    {
+      "id": 2,
+      "name": "AspectBorders",
+      "layer": 0
+    },
+    {
+      "id": 3,
+      "name": "Camera",
+      "layer": 0
+    },
+    {
+      "id": 4,
+      "name": "BrazilianPortugeseButton",
+      "layer": 27
+    },
+    {
+      "id": 5,
+      "name": "CursorLeft",
+      "layer": 27
+    },
+    {
+      "id": 6,
+      "name": "Text",
+      "layer": 5
+    },
+    {
+      "id": 7,
+      "name": "Slider",
+      "layer": 5
+    },
+    {
+      "id": 8,
+      "name": "Text",
+      "layer": 27
+    },
+    {
+      "id": 9,
+      "name": "CursorLeft",
+      "layer": 27
+    },
+    {
+      "id": 10,
+      "name": "CursorRight",
+      "layer": 27
+    },
+    {
+      "id": 11,
+      "name": "Text",
+      "layer": 27
+    },
+    {
+      "id": 12,
+      "name": "LanguageConfirm",
+      "layer": 5
+    },
+    {
+      "id": 13,
+      "name": "CursorRight",
+      "layer": 27
+    },
+    {
+      "id": 14,
+      "name": "CursorRight",
+      "layer": 27
+    },
+    {
+      "id": 15,
+      "name": "FlashEffect",
+      "layer": 27
+    },
+    {
+      "id": 16,
+      "name": "controller_image",
+      "layer": 0
+    },
+    {
+      "id": 17,
+      "name": "Text",
+      "layer": 5
+    },
+    {
+      "id": 18,
+      "name": "EventSystem",
+      "layer": 0
+    },
+    {
+      "id": 19,
+      "name": "FlashEffect",
+      "layer": 27
+    },
+    {
+      "id": 20,
+      "name": "EnglishButton",
+      "layer": 27
+    },
+    {
+      "id": 21,
+      "name": "Text",
+      "layer": 27
+    },
+    {
+      "id": 22,
+      "name": "Background",
+      "layer": 5
+    },
+    {
+      "id": 23,
+      "name": "Text",
+      "layer": 27
+    },
+    {
+      "id": 24,
+      "name": "Canvas",
+      "layer": 5
+    },
+    {
+      "id": 25,
+      "name": "Particles FG",
+      "layer": 0
+    },
+    {
+      "id": 26,
+      "name": "Particles BG",
+      "layer": 0
+    },
+    {
+      "id": 27,
+      "name": "CursorRight",
+      "layer": 27
+    },
+    {
+      "id": 28,
+      "name": "CursorLeft",
+      "layer": 27
+    },
+    {
+      "id": 29,
+      "name": "ZH",
+      "layer": 5
+    },
+    {
+      "id": 30,
+      "name": "CancelButton",
+      "layer": 5
+    },
+    {
+      "id": 31,
+      "name": "CursorRight",
+      "layer": 27
+    },
+    {
+      "id": 32,
+      "name": "KO",
+      "layer": 5
+    },
+    {
+      "id": 33,
+      "name": "FR",
+      "layer": 5
+    },
+    {
+      "id": 34,
+      "name": "Panel",
+      "layer": 5
+    },
+    {
+      "id": 35,
+      "name": "CursorRight",
+      "layer": 27
+    },
+    {
+      "id": 36,
+      "name": "Text",
+      "layer": 27
+    },
+    {
+      "id": 37,
+      "name": "UIAudioPlayer",
+      "layer": 27
+    },
+    {
+      "id": 38,
+      "name": "black fade up",
+      "layer": 0
+    },
+    {
+      "id": 39,
+      "name": "Text",
+      "layer": 5
+    },
+    {
+      "id": 40,
+      "name": "Fill Area",
+      "layer": 5
+    },
+    {
+      "id": 41,
+      "name": "FlashEffect",
+      "layer": 27
+    },
+    {
+      "id": 42,
+      "name": "text box",
+      "layer": 0
+    },
+    {
+      "id": 43,
+      "name": "DE",
+      "layer": 5
+    },
+    {
+      "id": 44,
+      "name": "LanguageSelect",
+      "layer": 5
+    },
+    {
+      "id": 45,
+      "name": "CursorLeft",
+      "layer": 27
+    },
+    {
+      "id": 46,
+      "name": "Background",
+      "layer": 5
+    },
+    {
+      "id": 47,
+      "name": "1 - Team Cherry Logo",
+      "layer": 5
+    },
+    {
+      "id": 48,
+      "name": "CursorRight",
+      "layer": 27
+    },
+    {
+      "id": 49,
+      "name": "Fill",
+      "layer": 5
+    },
+    {
+      "id": 50,
+      "name": "CursorLeft",
+      "layer": 27
+    },
+    {
+      "id": 51,
+      "name": "EN",
+      "layer": 5
+    },
+    {
+      "id": 52,
+      "name": "PT",
+      "layer": 5
+    },
+    {
+      "id": 53,
+      "name": "FlashEffect",
+      "layer": 27
+    },
+    {
+      "id": 54,
+      "name": "controller_prompt_bg",
+      "layer": 0
+    },
+    {
+      "id": 55,
+      "name": "SpanishButton",
+      "layer": 27
+    },
+    {
+      "id": 56,
+      "name": "fleur bottom",
+      "layer": 0
+    },
+    {
+      "id": 57,
+      "name": "ChineseButton",
+      "layer": 27
+    },
+    {
+      "id": 58,
+      "name": "3 - Starting Quote",
+      "layer": 0
+    },
+    {
+      "id": 59,
+      "name": "FlashEffect",
+      "layer": 27
+    },
+    {
+      "id": 60,
+      "name": "FrenchButton",
+      "layer": 27
+    },
+    {
+      "id": 61,
+      "name": "fleur top",
+      "layer": 0
+    },
+    {
+      "id": 62,
+      "name": "CursorLeft",
+      "layer": 27
+    },
+    {
+      "id": 63,
+      "name": "FlashEffect",
+      "layer": 27
+    },
+    {
+      "id": 64,
+      "name": "ConfirmButton",
+      "layer": 5
+    },
+    {
+      "id": 65,
+      "name": "CursorRight",
+      "layer": 27
+    },
+    {
+      "id": 66,
+      "name": "CursorLeft",
+      "layer": 27
+    },
+    {
+      "id": 67,
+      "name": "Text",
+      "layer": 27
+    },
+    {
+      "id": 68,
+      "name": "CursorRight",
+      "layer": 27
+    },
+    {
+      "id": 69,
+      "name": "ES",
+      "layer": 5
+    },
+    {
+      "id": 70,
+      "name": "GermanButton",
+      "layer": 27
+    },
+    {
+      "id": 71,
+      "name": "StartManager",
+      "layer": 0
+    },
+    {
+      "id": 72,
+      "name": "CursorLeft",
+      "layer": 27
+    },
+    {
+      "id": 73,
+      "name": "FlashEffect",
+      "layer": 27
+    },
+    {
+      "id": 74,
+      "name": "FlashEffect",
+      "layer": 27
+    },
+    {
+      "id": 75,
+      "name": "Text",
+      "layer": 27
+    },
+    {
+      "id": 76,
+      "name": "3 - Loading Anim",
+      "layer": 0
+    },
+    {
+      "id": 77,
+      "name": "KoreanButton",
+      "layer": 27
+    },
+    {
+      "id": 78,
+      "name": "CursorLeft",
+      "layer": 27
+    },
+    {
+      "id": 79,
+      "name": "FlashEffect",
+      "layer": 27
+    },
+    {
+      "id": 80,
+      "name": "JA",
+      "layer": 5
+    },
+    {
+      "id": 81,
+      "name": "Text",
+      "layer": 27
+    },
+    {
+      "id": 82,
+      "name": "text box",
+      "layer": 0
+    },
+    {
+      "id": 83,
+      "name": "save_icon",
+      "layer": 0
+    },
+    {
+      "id": 84,
+      "name": "Text",
+      "layer": 27
+    },
+    {
+      "id": 85,
+      "name": "fleur top",
+      "layer": 0
+    },
+    {
+      "id": 86,
+      "name": "RussianButton",
+      "layer": 27
+    },
+    {
+      "id": 87,
+      "name": "2 - Controller Notice",
+      "layer": 0
+    },
+    {
+      "id": 88,
+      "name": "RU",
+      "layer": 5
+    },
+    {
+      "id": 89,
+      "name": "TextMeshPro",
+      "layer": 0
+    },
+    {
+      "id": 90,
+      "name": "CursorRight",
+      "layer": 27
+    },
+    {
+      "id": 91,
+      "name": "CursorRight",
+      "layer": 27
+    },
+    {
+      "id": 92,
+      "name": "TextMeshPro",
+      "layer": 0
+    },
+    {
+      "id": 93,
+      "name": "CursorLeft",
+      "layer": 27
+    },
+    {
+      "id": 94,
+      "name": "controller_prompt_bg",
+      "layer": 0
+    },
+    {
+      "id": 95,
+      "name": "IT",
+      "layer": 5
+    },
+    {
+      "id": 96,
+      "name": "FlashEffect",
+      "layer": 27
+    },
+    {
+      "id": 97,
+      "name": "Text",
+      "layer": 27
+    },
+    {
+      "id": 98,
+      "name": "ItalianButton",
+      "layer": 27
+    },
+    {
+      "id": 99,
+      "name": "JapaneseButton",
+      "layer": 27
+    },
+    {
+      "id": 100,
+      "name": "CursorRight",
+      "layer": 27
+    },
+    {
+      "id": 101,
+      "name": "FlashEffect",
+      "layer": 27
+    },
+    {
+      "id": 102,
+      "name": "FlashEffect",
+      "layer": 27
+    },
+    {
+      "id": 103,
+      "name": "CursorLeft",
+      "layer": 27
+    },
+    {
+      "id": 104,
+      "name": "CursorLeft",
+      "layer": 27
+    },
+    {
+      "id": 105,
+      "name": "fleur bottom",
+      "layer": 0
+    }
+  ]
+}

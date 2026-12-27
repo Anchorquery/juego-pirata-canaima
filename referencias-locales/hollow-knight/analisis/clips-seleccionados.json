@@ -1,0 +1,345 @@
+{
+  "knight": {
+    "file": "resources.assets",
+    "path_id": 20547,
+    "total_slots": 214,
+    "nonempty": 207,
+    "clips": [
+      {
+        "name": "Idle",
+        "frames": 9,
+        "unique_sprites": 9,
+        "fps": 12.0,
+        "loop_start": 0,
+        "wrap_mode": 0,
+        "hold_runs": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "Dash",
+        "frames": 12,
+        "unique_sprites": 7,
+        "fps": 25.0,
+        "loop_start": 0,
+        "wrap_mode": 2,
+        "hold_runs": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          6
+        ]
+      },
+      {
+        "name": "SlashAlt",
+        "frames": 15,
+        "unique_sprites": 5,
+        "fps": 20.0,
+        "loop_start": 0,
+        "wrap_mode": 2,
+        "hold_runs": [
+          1,
+          1,
+          1,
+          2,
+          10
+        ]
+      },
+      {
+        "name": "Run",
+        "frames": 13,
+        "unique_sprites": 13,
+        "fps": 12.0,
+        "loop_start": 6,
+        "wrap_mode": 1,
+        "hold_runs": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "Slash",
+        "frames": 15,
+        "unique_sprites": 5,
+        "fps": 20.0,
+        "loop_start": 0,
+        "wrap_mode": 2,
+        "hold_runs": [
+          1,
+          1,
+          1,
+          2,
+          10
+        ]
+      },
+      {
+        "name": "SlashEffect",
+        "frames": 6,
+        "unique_sprites": 4,
+        "fps": 40.0,
+        "loop_start": 0,
+        "wrap_mode": 2,
+        "hold_runs": [
+          1,
+          1,
+          2,
+          2
+        ]
+      },
+      {
+        "name": "UpSlash",
+        "frames": 15,
+        "unique_sprites": 5,
+        "fps": 20.0,
+        "loop_start": 0,
+        "wrap_mode": 2,
+        "hold_runs": [
+          1,
+          1,
+          1,
+          2,
+          10
+        ]
+      },
+      {
+        "name": "DownSlash",
+        "frames": 15,
+        "unique_sprites": 5,
+        "fps": 20.0,
+        "loop_start": 0,
+        "wrap_mode": 2,
+        "hold_runs": [
+          1,
+          1,
+          1,
+          2,
+          10
+        ]
+      },
+      {
+        "name": "Land",
+        "frames": 3,
+        "unique_sprites": 3,
+        "fps": 12.0,
+        "loop_start": 0,
+        "wrap_mode": 2,
+        "hold_runs": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "Turn",
+        "frames": 2,
+        "unique_sprites": 2,
+        "fps": 20.0,
+        "loop_start": 0,
+        "wrap_mode": 2,
+        "hold_runs": [
+          1,
+          1
+        ]
+      },
+      {
+        "name": "Run To Idle",
+        "frames": 6,
+        "unique_sprites": 6,
+        "fps": 24.0,
+        "loop_start": 0,
+        "wrap_mode": 2,
+        "hold_runs": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "Fall",
+        "frames": 6,
+        "unique_sprites": 6,
+        "fps": 12.0,
+        "loop_start": 3,
+        "wrap_mode": 1,
+        "hold_runs": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "Fireball1 Cast",
+        "frames": 6,
+        "unique_sprites": 6,
+        "fps": 20.0,
+        "loop_start": 0,
+        "wrap_mode": 2,
+        "hold_runs": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "Dash To Idle",
+        "frames": 4,
+        "unique_sprites": 4,
+        "fps": 20.0,
+        "loop_start": 0,
+        "wrap_mode": 2,
+        "hold_runs": [
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  "enemy": {
+    "owner": "Moss Walker (3)",
+    "animator_scene_file": "level128",
+    "animator_path_id": 7461,
+    "library_file": "sharedassets128.assets",
+    "library_path_id": 222,
+    "clips": [
+      {
+        "name": "Walk",
+        "frames": 4,
+        "unique_sprites": 3,
+        "fps": 12.0,
+        "loop_start": 0,
+        "wrap_mode": 0,
+        "hold_runs": [
+          1,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "Bury",
+        "frames": 5,
+        "unique_sprites": 5,
+        "fps": 12.0,
+        "loop_start": 0,
+        "wrap_mode": 2,
+        "hold_runs": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "Appear",
+        "frames": 5,
+        "unique_sprites": 5,
+        "fps": 10.0,
+        "loop_start": 0,
+        "wrap_mode": 2,
+        "hold_runs": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "Turn",
+        "frames": 3,
+        "unique_sprites": 3,
+        "fps": 12.0,
+        "loop_start": 0,
+        "wrap_mode": 2,
+        "hold_runs": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "Death Air",
+        "frames": 4,
+        "unique_sprites": 4,
+        "fps": 12.0,
+        "loop_start": 0,
+        "wrap_mode": 0,
+        "hold_runs": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "Death Land",
+        "frames": 2,
+        "unique_sprites": 2,
+        "fps": 12.0,
+        "loop_start": 0,
+        "wrap_mode": 2,
+        "hold_runs": [
+          1,
+          1
+        ]
+      },
+      {
+        "name": "Rest",
+        "frames": 1,
+        "unique_sprites": 1,
+        "fps": 30.0,
+        "loop_start": 0,
+        "wrap_mode": 6,
+        "hold_runs": [
+          1
+        ]
+      },
+      {
+        "name": "Shake",
+        "frames": 3,
+        "unique_sprites": 3,
+        "fps": 12.0,
+        "loop_start": 0,
+        "wrap_mode": 0,
+        "hold_runs": [
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  }
+}

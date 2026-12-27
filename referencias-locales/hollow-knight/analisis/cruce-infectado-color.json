@@ -1,0 +1,1084 @@
+[
+ {
+  "sala": "Crossroads_01",
+  "sano": {
+   "saturacion": 0.7,
+   "ambiente": [
+    0.426,
+    0.585,
+    0.743
+   ],
+   "intensidad": 0.7,
+   "luz_heroe": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "infectado": [
+   {
+    "clase": "GradeOverride",
+    "ruta": "Infected Parent/Infected Grade",
+    "saturacion": 0.7,
+    "ambiente": [
+     0.969,
+     0.78,
+     0.631
+    ],
+    "intensidad": 0.8,
+    "luz_heroe": [
+     1.0,
+     0.808,
+     0.522
+    ]
+   }
+  ]
+ },
+ {
+  "sala": "Crossroads_02",
+  "sano": {
+   "saturacion": 0.7,
+   "ambiente": [
+    0.426,
+    0.585,
+    0.743
+   ],
+   "intensidad": 0.7,
+   "luz_heroe": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "infectado": [
+   {
+    "clase": "GradeOverride",
+    "ruta": "Infected Parent/Infected Grade",
+    "saturacion": 0.7,
+    "ambiente": [
+     0.969,
+     0.78,
+     0.631
+    ],
+    "intensidad": 0.8,
+    "luz_heroe": [
+     1.0,
+     0.808,
+     0.522
+    ]
+   }
+  ]
+ },
+ {
+  "sala": "Crossroads_03",
+  "sano": {
+   "saturacion": 0.7,
+   "ambiente": [
+    0.426,
+    0.585,
+    0.743
+   ],
+   "intensidad": 0.7,
+   "luz_heroe": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "infectado": [
+   {
+    "clase": "GradeOverride",
+    "ruta": "Infected_event/Infected Grade",
+    "saturacion": 0.7,
+    "ambiente": [
+     0.969,
+     0.78,
+     0.631
+    ],
+    "intensidad": 0.8,
+    "luz_heroe": [
+     1.0,
+     0.808,
+     0.522
+    ]
+   }
+  ]
+ },
+ {
+  "sala": "Crossroads_04",
+  "sano": {
+   "saturacion": 0.7,
+   "ambiente": [
+    0.426,
+    0.585,
+    0.743
+   ],
+   "intensidad": 0.7,
+   "luz_heroe": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "infectado": [
+   {
+    "clase": "GradeOverride",
+    "ruta": "Infected Parent/Infected Grade",
+    "saturacion": 0.7,
+    "ambiente": [
+     0.969,
+     0.78,
+     0.631
+    ],
+    "intensidad": 0.8,
+    "luz_heroe": [
+     1.0,
+     0.808,
+     0.522
+    ]
+   }
+  ]
+ },
+ {
+  "sala": "Crossroads_05",
+  "sano": {
+   "saturacion": 0.7,
+   "ambiente": [
+    0.426,
+    0.585,
+    0.743
+   ],
+   "intensidad": 0.7,
+   "luz_heroe": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "infectado": [
+   {
+    "clase": "GradeOverride",
+    "ruta": "Infected Parent/Infected Grade",
+    "saturacion": 0.7,
+    "ambiente": [
+     0.969,
+     0.78,
+     0.631
+    ],
+    "intensidad": 0.8,
+    "luz_heroe": [
+     1.0,
+     0.808,
+     0.522
+    ]
+   }
+  ]
+ },
+ {
+  "sala": "Crossroads_06",
+  "sano": {
+   "saturacion": 0.7,
+   "ambiente": [
+    0.426,
+    0.585,
+    0.743
+   ],
+   "intensidad": 0.7,
+   "luz_heroe": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "infectado": [
+   {
+    "clase": "GradeOverride",
+    "ruta": "Infected Parent/Infected Grade",
+    "saturacion": 0.7,
+    "ambiente": [
+     0.969,
+     0.78,
+     0.631
+    ],
+    "intensidad": 0.8,
+    "luz_heroe": [
+     1.0,
+     0.808,
+     0.522
+    ]
+   }
+  ]
+ },
+ {
+  "sala": "Crossroads_07",
+  "sano": {
+   "saturacion": 0.7,
+   "ambiente": [
+    0.426,
+    0.585,
+    0.743
+   ],
+   "intensidad": 0.7,
+   "luz_heroe": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "infectado": [
+   {
+    "clase": "GradeMarker",
+    "ruta": "Uninfected Parent/GradeMarker",
+    "saturacion": 0.7,
+    "ambiente": [
+     0.426,
+     0.73,
+     0.743
+    ],
+    "intensidad": 0.7,
+    "luz_heroe": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "clase": "GradeOverride",
+    "ruta": "Infected Parent/Infected Grade",
+    "saturacion": 0.7,
+    "ambiente": [
+     0.969,
+     0.78,
+     0.631
+    ],
+    "intensidad": 0.8,
+    "luz_heroe": [
+     1.0,
+     0.808,
+     0.522
+    ]
+   }
+  ]
+ },
+ {
+  "sala": "Crossroads_08",
+  "sano": {
+   "saturacion": 0.7,
+   "ambiente": [
+    0.426,
+    0.585,
+    0.743
+   ],
+   "intensidad": 0.7,
+   "luz_heroe": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "infectado": [
+   {
+    "clase": "GradeOverride",
+    "ruta": "Infected Parent/Infected Grade",
+    "saturacion": 0.7,
+    "ambiente": [
+     0.969,
+     0.78,
+     0.631
+    ],
+    "intensidad": 0.8,
+    "luz_heroe": [
+     1.0,
+     0.808,
+     0.522
+    ]
+   }
+  ]
+ },
+ {
+  "sala": "Crossroads_10",
+  "sano": {
+   "saturacion": 0.7,
+   "ambiente": [
+    0.426,
+    0.585,
+    0.743
+   ],
+   "intensidad": 0.7,
+   "luz_heroe": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "infectado": [
+   {
+    "clase": "GradeOverride",
+    "ruta": "infected_event/Infected Grade",
+    "saturacion": 0.7,
+    "ambiente": [
+     0.969,
+     0.78,
+     0.631
+    ],
+    "intensidad": 0.8,
+    "luz_heroe": [
+     1.0,
+     0.808,
+     0.522
+    ]
+   }
+  ]
+ },
+ {
+  "sala": "Crossroads_12",
+  "sano": {
+   "saturacion": 0.7,
+   "ambiente": [
+    0.426,
+    0.585,
+    0.743
+   ],
+   "intensidad": 0.7,
+   "luz_heroe": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "infectado": [
+   {
+    "clase": "GradeOverride",
+    "ruta": "Infected Parent/Infected Grade",
+    "saturacion": 0.7,
+    "ambiente": [
+     0.969,
+     0.78,
+     0.631
+    ],
+    "intensidad": 0.8,
+    "luz_heroe": [
+     1.0,
+     0.808,
+     0.522
+    ]
+   }
+  ]
+ },
+ {
+  "sala": "Crossroads_13",
+  "sano": {
+   "saturacion": 0.7,
+   "ambiente": [
+    0.426,
+    0.585,
+    0.743
+   ],
+   "intensidad": 0.7,
+   "luz_heroe": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "infectado": [
+   {
+    "clase": "GradeOverride",
+    "ruta": "Infected Parent/Infected Grade",
+    "saturacion": 0.7,
+    "ambiente": [
+     0.969,
+     0.78,
+     0.631
+    ],
+    "intensidad": 0.8,
+    "luz_heroe": [
+     1.0,
+     0.808,
+     0.522
+    ]
+   }
+  ]
+ },
+ {
+  "sala": "Crossroads_14",
+  "sano": {
+   "saturacion": 0.7,
+   "ambiente": [
+    0.426,
+    0.585,
+    0.743
+   ],
+   "intensidad": 0.7,
+   "luz_heroe": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "infectado": [
+   {
+    "clase": "GradeOverride",
+    "ruta": "Infected Parent/Infected Grade",
+    "saturacion": 0.7,
+    "ambiente": [
+     0.969,
+     0.78,
+     0.631
+    ],
+    "intensidad": 0.8,
+    "luz_heroe": [
+     1.0,
+     0.808,
+     0.522
+    ]
+   }
+  ]
+ },
+ {
+  "sala": "Crossroads_15",
+  "sano": {
+   "saturacion": 0.7,
+   "ambiente": [
+    0.426,
+    0.585,
+    0.743
+   ],
+   "intensidad": 0.7,
+   "luz_heroe": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "infectado": [
+   {
+    "clase": "GradeOverride",
+    "ruta": "Infected Parent/Infected Grade",
+    "saturacion": 0.7,
+    "ambiente": [
+     0.969,
+     0.78,
+     0.631
+    ],
+    "intensidad": 0.8,
+    "luz_heroe": [
+     1.0,
+     0.808,
+     0.522
+    ]
+   }
+  ]
+ },
+ {
+  "sala": "Crossroads_16",
+  "sano": {
+   "saturacion": 0.7,
+   "ambiente": [
+    0.426,
+    0.585,
+    0.743
+   ],
+   "intensidad": 0.7,
+   "luz_heroe": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "infectado": [
+   {
+    "clase": "GradeOverride",
+    "ruta": "infected_event/Infected Grade",
+    "saturacion": 0.7,
+    "ambiente": [
+     0.969,
+     0.78,
+     0.631
+    ],
+    "intensidad": 0.8,
+    "luz_heroe": [
+     1.0,
+     0.808,
+     0.522
+    ]
+   }
+  ]
+ },
+ {
+  "sala": "Crossroads_19",
+  "sano": {
+   "saturacion": 0.7,
+   "ambiente": [
+    0.426,
+    0.585,
+    0.743
+   ],
+   "intensidad": 0.7,
+   "luz_heroe": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "infectado": [
+   {
+    "clase": "GradeOverride",
+    "ruta": "Infected Parent/Infected Grade",
+    "saturacion": 0.7,
+    "ambiente": [
+     0.969,
+     0.78,
+     0.631
+    ],
+    "intensidad": 0.8,
+    "luz_heroe": [
+     1.0,
+     0.808,
+     0.522
+    ]
+   }
+  ]
+ },
+ {
+  "sala": "Crossroads_21",
+  "sano": {
+   "saturacion": 0.7,
+   "ambiente": [
+    0.426,
+    0.585,
+    0.743
+   ],
+   "intensidad": 0.7,
+   "luz_heroe": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "infectado": [
+   {
+    "clase": "GradeOverride",
+    "ruta": "infected_event/Infected Grade",
+    "saturacion": 0.7,
+    "ambiente": [
+     0.969,
+     0.78,
+     0.631
+    ],
+    "intensidad": 0.8,
+    "luz_heroe": [
+     1.0,
+     0.808,
+     0.522
+    ]
+   }
+  ]
+ },
+ {
+  "sala": "Crossroads_25",
+  "sano": {
+   "saturacion": 0.7,
+   "ambiente": [
+    0.426,
+    0.585,
+    0.743
+   ],
+   "intensidad": 0.55,
+   "luz_heroe": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "infectado": [
+   {
+    "clase": "GradeMarker",
+    "ruta": "Infected_Parent/GradeMarker",
+    "saturacion": 0.7,
+    "ambiente": [
+     0.426,
+     0.585,
+     0.743
+    ],
+    "intensidad": 0.6,
+    "luz_heroe": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  ]
+ },
+ {
+  "sala": "Crossroads_27",
+  "sano": {
+   "saturacion": 0.7,
+   "ambiente": [
+    0.426,
+    0.585,
+    0.743
+   ],
+   "intensidad": 0.7,
+   "luz_heroe": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "infectado": [
+   {
+    "clase": "GradeOverride",
+    "ruta": "Infected Parent/Infected Grade",
+    "saturacion": 0.7,
+    "ambiente": [
+     0.969,
+     0.78,
+     0.631
+    ],
+    "intensidad": 0.8,
+    "luz_heroe": [
+     1.0,
+     0.808,
+     0.522
+    ]
+   }
+  ]
+ },
+ {
+  "sala": "Crossroads_30",
+  "sano": {
+   "saturacion": 0.7,
+   "ambiente": [
+    0.426,
+    0.585,
+    0.743
+   ],
+   "intensidad": 0.667,
+   "luz_heroe": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "infectado": [
+   {
+    "clase": "GradeMarker",
+    "ruta": "Infected_Parent/GradeMarker",
+    "saturacion": 0.7,
+    "ambiente": [
+     0.426,
+     0.585,
+     0.743
+    ],
+    "intensidad": 0.8,
+    "luz_heroe": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  ]
+ },
+ {
+  "sala": "Crossroads_31",
+  "sano": {
+   "saturacion": 0.7,
+   "ambiente": [
+    0.426,
+    0.585,
+    0.743
+   ],
+   "intensidad": 0.7,
+   "luz_heroe": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "infectado": [
+   {
+    "clase": "GradeOverride",
+    "ruta": "Infected Parent/Infected Grade",
+    "saturacion": 0.7,
+    "ambiente": [
+     0.969,
+     0.78,
+     0.631
+    ],
+    "intensidad": 0.8,
+    "luz_heroe": [
+     1.0,
+     0.808,
+     0.522
+    ]
+   }
+  ]
+ },
+ {
+  "sala": "Crossroads_33",
+  "sano": {
+   "saturacion": 0.7,
+   "ambiente": [
+    0.426,
+    0.585,
+    0.743
+   ],
+   "intensidad": 0.7,
+   "luz_heroe": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "infectado": [
+   {
+    "clase": "GradeOverride",
+    "ruta": "Infected_Parent/Infected Grade",
+    "saturacion": 0.7,
+    "ambiente": [
+     0.969,
+     0.78,
+     0.631
+    ],
+    "intensidad": 0.8,
+    "luz_heroe": [
+     1.0,
+     0.808,
+     0.522
+    ]
+   }
+  ]
+ },
+ {
+  "sala": "Crossroads_38",
+  "sano": {
+   "saturacion": 0.7,
+   "ambiente": [
+    0.426,
+    0.585,
+    0.743
+   ],
+   "intensidad": 0.7,
+   "luz_heroe": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "infectado": [
+   {
+    "clase": "GradeMarker",
+    "ruta": "Infected_Parent/GradeMarker",
+    "saturacion": 0.7,
+    "ambiente": [
+     0.426,
+     0.585,
+     0.743
+    ],
+    "intensidad": 0.8,
+    "luz_heroe": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  ]
+ },
+ {
+  "sala": "Crossroads_39",
+  "sano": {
+   "saturacion": 0.7,
+   "ambiente": [
+    0.426,
+    0.585,
+    0.743
+   ],
+   "intensidad": 0.7,
+   "luz_heroe": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "infectado": [
+   {
+    "clase": "GradeOverride",
+    "ruta": "infected_event/Infected Grade",
+    "saturacion": 0.7,
+    "ambiente": [
+     0.969,
+     0.78,
+     0.631
+    ],
+    "intensidad": 0.8,
+    "luz_heroe": [
+     1.0,
+     0.808,
+     0.522
+    ]
+   }
+  ]
+ },
+ {
+  "sala": "Crossroads_40",
+  "sano": {
+   "saturacion": 0.7,
+   "ambiente": [
+    0.426,
+    0.585,
+    0.743
+   ],
+   "intensidad": 0.7,
+   "luz_heroe": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "infectado": [
+   {
+    "clase": "GradeOverride",
+    "ruta": "Infected Parent/Infected Grade",
+    "saturacion": 0.7,
+    "ambiente": [
+     0.969,
+     0.78,
+     0.631
+    ],
+    "intensidad": 0.8,
+    "luz_heroe": [
+     1.0,
+     0.808,
+     0.522
+    ]
+   }
+  ]
+ },
+ {
+  "sala": "Crossroads_42",
+  "sano": {
+   "saturacion": 0.7,
+   "ambiente": [
+    0.426,
+    0.585,
+    0.743
+   ],
+   "intensidad": 0.7,
+   "luz_heroe": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "infectado": [
+   {
+    "clase": "GradeOverride",
+    "ruta": "Infected Parent/Infected Grade",
+    "saturacion": 0.7,
+    "ambiente": [
+     0.969,
+     0.78,
+     0.631
+    ],
+    "intensidad": 0.8,
+    "luz_heroe": [
+     1.0,
+     0.808,
+     0.522
+    ]
+   }
+  ]
+ },
+ {
+  "sala": "Crossroads_43",
+  "sano": {
+   "saturacion": 0.7,
+   "ambiente": [
+    0.426,
+    0.585,
+    0.743
+   ],
+   "intensidad": 0.7,
+   "luz_heroe": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "infectado": [
+   {
+    "clase": "GradeOverride",
+    "ruta": "infected_event/Infected Grade",
+    "saturacion": 0.7,
+    "ambiente": [
+     0.969,
+     0.78,
+     0.631
+    ],
+    "intensidad": 0.8,
+    "luz_heroe": [
+     1.0,
+     0.808,
+     0.522
+    ]
+   }
+  ]
+ },
+ {
+  "sala": "Crossroads_46",
+  "sano": {
+   "saturacion": 0.7,
+   "ambiente": [
+    0.426,
+    0.585,
+    0.743
+   ],
+   "intensidad": 0.7,
+   "luz_heroe": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "infectado": [
+   {
+    "clase": "GradeMarker",
+    "ruta": "Uninfected Parent/GradeMarker",
+    "saturacion": 0.7,
+    "ambiente": [
+     0.536,
+     0.67,
+     0.801
+    ],
+    "intensidad": 0.7,
+    "luz_heroe": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "clase": "GradeMarker",
+    "ruta": "Infected_Parent/GradeMarker (1)",
+    "saturacion": 0.7,
+    "ambiente": [
+     0.426,
+     0.585,
+     0.743
+    ],
+    "intensidad": 0.7,
+    "luz_heroe": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  ]
+ },
+ {
+  "sala": "Crossroads_49",
+  "sano": {
+   "saturacion": 0.7,
+   "ambiente": [
+    0.426,
+    0.585,
+    0.743
+   ],
+   "intensidad": 0.7,
+   "luz_heroe": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "infectado": [
+   {
+    "clase": "GradeMarker",
+    "ruta": "Infected_Parent/GradeMarker",
+    "saturacion": 0.7,
+    "ambiente": [
+     0.426,
+     0.585,
+     0.743
+    ],
+    "intensidad": 0.7,
+    "luz_heroe": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  ]
+ },
+ {
+  "sala": "Crossroads_50",
+  "sano": {
+   "saturacion": 0.7,
+   "ambiente": [
+    0.904,
+    0.931,
+    0.931
+   ],
+   "intensidad": 0.7,
+   "luz_heroe": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "infectado": [
+   {
+    "clase": "GradeMarker",
+    "ruta": "Infected Parent/GradeMarker",
+    "saturacion": 0.7,
+    "ambiente": [
+     0.447,
+     0.641,
+     0.868
+    ],
+    "intensidad": 0.7,
+    "luz_heroe": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  ]
+ },
+ {
+  "sala": "Room_temple",
+  "sano": {
+   "saturacion": 0.7,
+   "ambiente": [
+    0.426,
+    0.585,
+    0.743
+   ],
+   "intensidad": 0.7,
+   "luz_heroe": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "infectado": [
+   {
+    "clase": "GradeOverride",
+    "ruta": "Infected_Parent/Infected Grade",
+    "saturacion": 0.7,
+    "ambiente": [
+     0.969,
+     0.78,
+     0.631
+    ],
+    "intensidad": 0.8,
+    "luz_heroe": [
+     1.0,
+     0.808,
+     0.522
+    ]
+   }
+  ]
+ }
+]

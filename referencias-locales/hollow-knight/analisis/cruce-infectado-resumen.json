@@ -1,0 +1,742 @@
+{
+ "salas": {
+  "con_cambios": 33,
+  "musica": 31,
+  "total_cruce": 43,
+  "sin_cambios": [
+   "Crossroads_22",
+   "Crossroads_30",
+   "Crossroads_36",
+   "Crossroads_37",
+   "Crossroads_45",
+   "Crossroads_46b",
+   "Crossroads_ShamanTemple",
+   "Crossroads_48",
+   "Crossroads_49b",
+   "Crossroads_52"
+  ]
+ },
+ "totales": {
+  "aparece": {
+   "descendientes": 4992,
+   "sprites": 2618,
+   "mallas": 1339,
+   "particulas": 143,
+   "audio": 685,
+   "colisiones": 734,
+   "danio": 51,
+   "enemigos": 51
+  },
+  "desaparece": {
+   "descendientes": 241,
+   "sprites": 0,
+   "mallas": 35,
+   "particulas": 83,
+   "audio": 34,
+   "colisiones": 102,
+   "danio": 35,
+   "enemigos": 33
+  }
+ },
+ "nombres_frecuentes": {
+  "aparece": [
+   [
+    "infected_small_blob_",
+    1195
+   ],
+   [
+    "splat effect",
+    639
+   ],
+   [
+    "spit effect",
+    639
+   ],
+   [
+    "infected_large_blob_",
+    517
+   ],
+   [
+    "effects",
+    504
+   ],
+   [
+    "infected_large_blob_sil",
+    301
+   ],
+   [
+    "infected_vine_03 sil",
+    62
+   ],
+   [
+    "drip anim",
+    58
+   ],
+   [
+    "infected_vine_",
+    58
+   ],
+   [
+    "spawn point",
+    52
+   ],
+   [
+    "infected_floor_goop_",
+    49
+   ],
+   [
+    "idle anim",
+    34
+   ],
+   [
+    "wispy smoke bg",
+    17
+   ],
+   [
+    "particle system dots",
+    12
+   ],
+   [
+    "infected_orange_drip_",
+    9
+   ],
+   [
+    "infected_parent",
+    8
+   ],
+   [
+    "bursting bouncer",
+    6
+   ],
+   [
+    "infected_crossroads_particles",
+    6
+   ],
+   [
+    "grademarker",
+    5
+   ],
+   [
+    "infected flag",
+    4
+   ],
+   [
+    "black_solid",
+    3
+   ],
+   [
+    "infected_particles through door",
+    3
+   ],
+   [
+    "angry buzzer",
+    2
+   ],
+   [
+    "alert range new",
+    2
+   ],
+   [
+    "infected parent",
+    2
+   ],
+   [
+    "wispy smoke fg",
+    2
+   ],
+   [
+    "infected event",
+    1
+   ],
+   [
+    "infected_event",
+    1
+   ],
+   [
+    "wispy smoke fg left",
+    1
+   ]
+  ],
+  "desaparece": [
+   [
+    "fg_swarm_",
+    34
+   ],
+   [
+    "bg_swarm_",
+    28
+   ],
+   [
+    "particle",
+    22
+   ],
+   [
+    "uninfected parent",
+    20
+   ],
+   [
+    "attack range",
+    13
+   ],
+   [
+    "buzzer",
+    10
+   ],
+   [
+    "tiledetector",
+    10
+   ],
+   [
+    "alert range",
+    10
+   ],
+   [
+    "alert range new",
+    10
+   ],
+   [
+    "stopper",
+    10
+   ],
+   [
+    "enemydetector",
+    10
+   ],
+   [
+    "fly",
+    9
+   ],
+   [
+    "charge dust",
+    8
+   ],
+   [
+    "zombie runner",
+    6
+   ],
+   [
+    "non_infected_event",
+    4
+   ],
+   [
+    "noninfected parent",
+    3
+   ],
+   [
+    "zombie barger",
+    2
+   ],
+   [
+    "glow_bug_swarm_fg",
+    2
+   ],
+   [
+    "land dust",
+    2
+   ],
+   [
+    "zombie leaper",
+    2
+   ],
+   [
+    "particle system well",
+    1
+   ],
+   [
+    "crawler",
+    1
+   ],
+   [
+    "glow_bug_swarm",
+    1
+   ],
+   [
+    "zombie guard",
+    1
+   ],
+   [
+    "dream gate set lock",
+    1
+   ],
+   [
+    "stomp dust",
+    1
+   ],
+   [
+    "swipe",
+    1
+   ],
+   [
+    "hero solid",
+    1
+   ],
+   [
+    "overhead detect",
+    1
+   ],
+   [
+    "burst rocks stomp",
+    1
+   ],
+   [
+    "uninfected_parent",
+    1
+   ],
+   [
+    "grademarker",
+    1
+   ]
+  ]
+ },
+ "enemigos": {
+  "aparece": [
+   [
+    "angry buzzer",
+    21
+   ],
+   [
+    "bursting zombie",
+    12
+   ],
+   [
+    "spitting zombie",
+    9
+   ],
+   [
+    "bursting bouncer",
+    7
+   ],
+   [
+    "spitter",
+    1
+   ],
+   [
+    "hatcher",
+    1
+   ]
+  ],
+  "desaparece": [
+   [
+    "fly",
+    10
+   ],
+   [
+    "buzzer",
+    9
+   ],
+   [
+    "zombie runner",
+    7
+   ],
+   [
+    "zombie leaper",
+    3
+   ],
+   [
+    "zombie barger",
+    2
+   ],
+   [
+    "crawler",
+    1
+   ],
+   [
+    "zombie guard",
+    1
+   ]
+  ]
+ },
+ "por_sala": [
+  {
+   "sala": "Crossroads_01",
+   "aparece": 268,
+   "desaparece": 8,
+   "enemigos_aparecen": 2,
+   "enemigos_desaparecen": 1,
+   "renderers_sala": 1052,
+   "particulas_sala": 54
+  },
+  {
+   "sala": "Crossroads_02",
+   "aparece": 248,
+   "desaparece": 7,
+   "enemigos_aparecen": 0,
+   "enemigos_desaparecen": 0,
+   "renderers_sala": 593,
+   "particulas_sala": 60
+  },
+  {
+   "sala": "Crossroads_03",
+   "aparece": 303,
+   "desaparece": 13,
+   "enemigos_aparecen": 3,
+   "enemigos_desaparecen": 1,
+   "renderers_sala": 1088,
+   "particulas_sala": 51
+  },
+  {
+   "sala": "Crossroads_04",
+   "aparece": 139,
+   "desaparece": 11,
+   "enemigos_aparecen": 5,
+   "enemigos_desaparecen": 2,
+   "renderers_sala": 1132,
+   "particulas_sala": 76
+  },
+  {
+   "sala": "Crossroads_05",
+   "aparece": 224,
+   "desaparece": 12,
+   "enemigos_aparecen": 4,
+   "enemigos_desaparecen": 3,
+   "renderers_sala": 795,
+   "particulas_sala": 52
+  },
+  {
+   "sala": "Crossroads_06",
+   "aparece": 179,
+   "desaparece": 2,
+   "enemigos_aparecen": 0,
+   "enemigos_desaparecen": 0,
+   "renderers_sala": 745,
+   "particulas_sala": 68
+  },
+  {
+   "sala": "Crossroads_07",
+   "aparece": 209,
+   "desaparece": 35,
+   "enemigos_aparecen": 6,
+   "enemigos_desaparecen": 9,
+   "renderers_sala": 1278,
+   "particulas_sala": 187
+  },
+  {
+   "sala": "Crossroads_08",
+   "aparece": 145,
+   "desaparece": 4,
+   "enemigos_aparecen": 3,
+   "enemigos_desaparecen": 0,
+   "renderers_sala": 849,
+   "particulas_sala": 60
+  },
+  {
+   "sala": "Crossroads_09",
+   "aparece": 4,
+   "desaparece": 0,
+   "enemigos_aparecen": 0,
+   "enemigos_desaparecen": 0,
+   "renderers_sala": 412,
+   "particulas_sala": 41
+  },
+  {
+   "sala": "Crossroads_10",
+   "aparece": 389,
+   "desaparece": 4,
+   "enemigos_aparecen": 0,
+   "enemigos_desaparecen": 0,
+   "renderers_sala": 1957,
+   "particulas_sala": 114
+  },
+  {
+   "sala": "Crossroads_11_alt",
+   "aparece": 60,
+   "desaparece": 0,
+   "enemigos_aparecen": 2,
+   "enemigos_desaparecen": 0,
+   "renderers_sala": 1081,
+   "particulas_sala": 46
+  },
+  {
+   "sala": "Crossroads_12",
+   "aparece": 93,
+   "desaparece": 5,
+   "enemigos_aparecen": 1,
+   "enemigos_desaparecen": 0,
+   "renderers_sala": 780,
+   "particulas_sala": 23
+  },
+  {
+   "sala": "Crossroads_13",
+   "aparece": 250,
+   "desaparece": 11,
+   "enemigos_aparecen": 3,
+   "enemigos_desaparecen": 2,
+   "renderers_sala": 1518,
+   "particulas_sala": 104
+  },
+  {
+   "sala": "Crossroads_14",
+   "aparece": 148,
+   "desaparece": 4,
+   "enemigos_aparecen": 1,
+   "enemigos_desaparecen": 0,
+   "renderers_sala": 596,
+   "particulas_sala": 37
+  },
+  {
+   "sala": "Crossroads_15",
+   "aparece": 106,
+   "desaparece": 4,
+   "enemigos_aparecen": 2,
+   "enemigos_desaparecen": 0,
+   "renderers_sala": 355,
+   "particulas_sala": 30
+  },
+  {
+   "sala": "Crossroads_16",
+   "aparece": 220,
+   "desaparece": 16,
+   "enemigos_aparecen": 3,
+   "enemigos_desaparecen": 3,
+   "renderers_sala": 721,
+   "particulas_sala": 22
+  },
+  {
+   "sala": "Crossroads_18",
+   "aparece": 145,
+   "desaparece": 4,
+   "enemigos_aparecen": 0,
+   "enemigos_desaparecen": 0,
+   "renderers_sala": 1057,
+   "particulas_sala": 48
+  },
+  {
+   "sala": "Crossroads_19",
+   "aparece": 221,
+   "desaparece": 11,
+   "enemigos_aparecen": 0,
+   "enemigos_desaparecen": 0,
+   "renderers_sala": 944,
+   "particulas_sala": 59
+  },
+  {
+   "sala": "Crossroads_21",
+   "aparece": 306,
+   "desaparece": 22,
+   "enemigos_aparecen": 4,
+   "enemigos_desaparecen": 3,
+   "renderers_sala": 1174,
+   "particulas_sala": 51
+  },
+  {
+   "sala": "Crossroads_22",
+   "aparece": 0,
+   "desaparece": 0,
+   "enemigos_aparecen": 0,
+   "enemigos_desaparecen": 0,
+   "renderers_sala": 1286,
+   "particulas_sala": 28
+  },
+  {
+   "sala": "Crossroads_25",
+   "aparece": 31,
+   "desaparece": 4,
+   "enemigos_aparecen": 1,
+   "enemigos_desaparecen": 1,
+   "renderers_sala": 471,
+   "particulas_sala": 16
+  },
+  {
+   "sala": "Crossroads_27",
+   "aparece": 131,
+   "desaparece": 5,
+   "enemigos_aparecen": 0,
+   "enemigos_desaparecen": 0,
+   "renderers_sala": 818,
+   "particulas_sala": 42
+  },
+  {
+   "sala": "Crossroads_30",
+   "aparece": 0,
+   "desaparece": 0,
+   "enemigos_aparecen": 0,
+   "enemigos_desaparecen": 0,
+   "renderers_sala": 326,
+   "particulas_sala": 22
+  },
+  {
+   "sala": "Crossroads_31",
+   "aparece": 43,
+   "desaparece": 4,
+   "enemigos_aparecen": 0,
+   "enemigos_desaparecen": 0,
+   "renderers_sala": 467,
+   "particulas_sala": 27
+  },
+  {
+   "sala": "Crossroads_33",
+   "aparece": 160,
+   "desaparece": 4,
+   "enemigos_aparecen": 0,
+   "enemigos_desaparecen": 0,
+   "renderers_sala": 930,
+   "particulas_sala": 43
+  },
+  {
+   "sala": "Crossroads_35",
+   "aparece": 59,
+   "desaparece": 0,
+   "enemigos_aparecen": 1,
+   "enemigos_desaparecen": 0,
+   "renderers_sala": 950,
+   "particulas_sala": 48
+  },
+  {
+   "sala": "Crossroads_36",
+   "aparece": 0,
+   "desaparece": 0,
+   "enemigos_aparecen": 0,
+   "enemigos_desaparecen": 0,
+   "renderers_sala": 1183,
+   "particulas_sala": 22
+  },
+  {
+   "sala": "Crossroads_37",
+   "aparece": 0,
+   "desaparece": 0,
+   "enemigos_aparecen": 0,
+   "enemigos_desaparecen": 0,
+   "renderers_sala": 951,
+   "particulas_sala": 66
+  },
+  {
+   "sala": "Crossroads_38",
+   "aparece": 5,
+   "desaparece": 2,
+   "enemigos_aparecen": 0,
+   "enemigos_desaparecen": 0,
+   "renderers_sala": 464,
+   "particulas_sala": 29
+  },
+  {
+   "sala": "Crossroads_39",
+   "aparece": 239,
+   "desaparece": 10,
+   "enemigos_aparecen": 3,
+   "enemigos_desaparecen": 2,
+   "renderers_sala": 663,
+   "particulas_sala": 40
+  },
+  {
+   "sala": "Crossroads_40",
+   "aparece": 177,
+   "desaparece": 13,
+   "enemigos_aparecen": 4,
+   "enemigos_desaparecen": 3,
+   "renderers_sala": 704,
+   "particulas_sala": 49
+  },
+  {
+   "sala": "Crossroads_42",
+   "aparece": 278,
+   "desaparece": 15,
+   "enemigos_aparecen": 3,
+   "enemigos_desaparecen": 3,
+   "renderers_sala": 1332,
+   "particulas_sala": 61
+  },
+  {
+   "sala": "Crossroads_43",
+   "aparece": 160,
+   "desaparece": 4,
+   "enemigos_aparecen": 0,
+   "enemigos_desaparecen": 0,
+   "renderers_sala": 846,
+   "particulas_sala": 24
+  },
+  {
+   "sala": "Crossroads_45",
+   "aparece": 0,
+   "desaparece": 0,
+   "enemigos_aparecen": 0,
+   "enemigos_desaparecen": 0,
+   "renderers_sala": 775,
+   "particulas_sala": 34
+  },
+  {
+   "sala": "Crossroads_46",
+   "aparece": 6,
+   "desaparece": 3,
+   "enemigos_aparecen": 0,
+   "enemigos_desaparecen": 0,
+   "renderers_sala": 372,
+   "particulas_sala": 7
+  },
+  {
+   "sala": "Crossroads_46b",
+   "aparece": 0,
+   "desaparece": 0,
+   "enemigos_aparecen": 0,
+   "enemigos_desaparecen": 0,
+   "renderers_sala": 346,
+   "particulas_sala": 4
+  },
+  {
+   "sala": "Crossroads_ShamanTemple",
+   "aparece": 0,
+   "desaparece": 0,
+   "enemigos_aparecen": 0,
+   "enemigos_desaparecen": 0,
+   "renderers_sala": 2873,
+   "particulas_sala": 665
+  },
+  {
+   "sala": "Crossroads_47",
+   "aparece": 6,
+   "desaparece": 4,
+   "enemigos_aparecen": 0,
+   "enemigos_desaparecen": 0,
+   "renderers_sala": 219,
+   "particulas_sala": 23
+  },
+  {
+   "sala": "Crossroads_48",
+   "aparece": 0,
+   "desaparece": 0,
+   "enemigos_aparecen": 0,
+   "enemigos_desaparecen": 0,
+   "renderers_sala": 295,
+   "particulas_sala": 28
+  },
+  {
+   "sala": "Crossroads_49",
+   "aparece": 35,
+   "desaparece": 0,
+   "enemigos_aparecen": 0,
+   "enemigos_desaparecen": 0,
+   "renderers_sala": 255,
+   "particulas_sala": 12
+  },
+  {
+   "sala": "Crossroads_49b",
+   "aparece": 0,
+   "desaparece": 0,
+   "enemigos_aparecen": 0,
+   "enemigos_desaparecen": 0,
+   "renderers_sala": 207,
+   "particulas_sala": 7
+  },
+  {
+   "sala": "Crossroads_50",
+   "aparece": 5,
+   "desaparece": 0,
+   "enemigos_aparecen": 0,
+   "enemigos_desaparecen": 0,
+   "renderers_sala": 1013,
+   "particulas_sala": 24
+  },
+  {
+   "sala": "Crossroads_52",
+   "aparece": 0,
+   "desaparece": 0,
+   "enemigos_aparecen": 0,
+   "enemigos_desaparecen": 0,
+   "renderers_sala": 301,
+   "particulas_sala": 5
+  }
+ ],
+ "totales_salas": {
+  "renderers": 36174,
+  "particulas": 2509
+ }
+}

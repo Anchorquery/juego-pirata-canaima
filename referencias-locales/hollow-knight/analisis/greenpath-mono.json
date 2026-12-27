@@ -1,0 +1,350 @@
+{
+  "classes": {
+    "tk2dSprite": 28,
+    "tk2dSpriteAnimator": 27,
+    "tk2dTileMap": 1,
+    "PlayMakerFSM": 70,
+    "NonBouncer": 22,
+    "NonSlider": 10,
+    "PlayMakerFixedUpdate": 17,
+    "SetZ": 15,
+    "SpriteFlash": 8,
+    "FSMActivator": 4,
+    "HazardRespawnMarker": 7,
+    "GateSnap": 2,
+    "ParticleSystemCollisionLagFix": 3,
+    "SetParticleScale": 8,
+    "PlayMakerUnity2DProxy": 3,
+    "HazardRespawnTrigger": 5,
+    "PlayMakerUnity2d": 1,
+    "PrefabSwapper": 1,
+    "ParallaxSorter": 1,
+    "PlayMakerCollisionEnter2D": 39,
+    "GrassCut": 61,
+    "PlayMakerCollisionStay2D": 14,
+    "PlayMakerTriggerStay": 3,
+    "GrassBehaviour": 61,
+    "ParticleSystemAutoRecycle": 40,
+    "PlayMakerTriggerEnter2D": 1,
+    "DeactivateInDarknessWithoutLantern": 5,
+    "PlayMakerTriggerExit2D": 1,
+    "PlayMakerCollisionExit2D": 1,
+    "PlayMakerTriggerStay2D": 1,
+    "BlurPlane": 1,
+    "DamageHero": 12,
+    "Recoil": 7,
+    "Walker": 3,
+    "DustyPlatform": 7,
+    "TriggerEnterEvent": 2,
+    "EnemyDeathEffects": 8,
+    "LineOfSightDetector": 3,
+    "Breakable": 10,
+    "InfectedEnemyEffects": 8,
+    "KeepWorldScalePositive": 1,
+    "HealthManager": 16,
+    "DeactivateAfter2dtkAnimation": 10,
+    "ExtraDamageable": 13,
+    "EnemyDreamnailReaction": 8,
+    "GrassSpriteBehaviour": 14,
+    "AlertRange": 3,
+    "EnemyDeathEffectsNoEffect": 8,
+    "AcidCorpseSplash": 2,
+    "Roof": 10,
+    "AreaTitleController": 1,
+    "SetMaterialPropertyBlocks": 2,
+    "SceneManager": 1,
+    "CameraLockArea": 3,
+    "TransitionPoint": 2,
+    "GeoRock": 1,
+    "PersistentBoolItem": 5,
+    "ObjectBounce": 1
+  },
+  "selected": [
+    {
+      "id": 7892,
+      "class": "BlurPlane",
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 962
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 35265708032
+        },
+        "m_Name": ""
+      }
+    },
+    {
+      "id": 8041,
+      "class": "SceneManager",
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 2248
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 43704647680
+        },
+        "m_Name": "",
+        "sceneType": 0,
+        "mapZone": 6,
+        "isWindy": 0,
+        "isTremorZone": 0,
+        "environmentType": 1,
+        "darknessLevel": 0,
+        "noLantern": 0,
+        "saturation": 0.8999999761581421,
+        "ignorePlatformSaturationModifiers": 0,
+        "redChannel": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "inSlope": 1.0,
+              "outSlope": 1.0,
+              "weightedMode": 0,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            },
+            {
+              "time": 1.0,
+              "value": 1.0,
+              "inSlope": 1.0,
+              "outSlope": 1.0,
+              "weightedMode": 0,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "greenChannel": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "inSlope": 1.137109637260437,
+              "outSlope": 1.137109637260437,
+              "weightedMode": 0,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            },
+            {
+              "time": 0.43236708641052246,
+              "value": 0.49164876341819763,
+              "inSlope": 0.962993860244751,
+              "outSlope": 0.962993860244751,
+              "weightedMode": 0,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            },
+            {
+              "time": 0.7677719593048096,
+              "value": 0.7562423348426819,
+              "inSlope": 0.9192630052566528,
+              "outSlope": 0.9192630052566528,
+              "weightedMode": 0,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            },
+            {
+              "time": 1.0,
+              "value": 1.0,
+              "inSlope": 1.0496478080749512,
+              "outSlope": 1.0496478080749512,
+              "weightedMode": 0,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "blueChannel": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "inSlope": 1.4182301759719849,
+              "outSlope": 1.4182301759719849,
+              "weightedMode": 0,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            },
+            {
+              "time": 0.19824174046516418,
+              "value": 0.2811524271965027,
+              "inSlope": 1.1051599979400635,
+              "outSlope": 1.1051599979400635,
+              "weightedMode": 0,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            },
+            {
+              "time": 0.6492394804954529,
+              "value": 0.638383150100708,
+              "inSlope": 0.9115203022956848,
+              "outSlope": 0.9115203022956848,
+              "weightedMode": 0,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            },
+            {
+              "time": 1.0,
+              "value": 1.0,
+              "inSlope": 1.0309507846832275,
+              "outSlope": 1.0309507846832275,
+              "weightedMode": 0,
+              "inWeight": 0.0,
+              "outWeight": 0.0
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "defaultColor": {
+          "r": 0.5661764740943909,
+          "g": 0.875,
+          "b": 0.6322007775306702,
+          "a": 1.0
+        },
+        "defaultIntensity": 0.800000011920929,
+        "heroLightColor": {
+          "r": 0.77032870054245,
+          "g": 1.0073529481887817,
+          "b": 0.8409251570701599,
+          "a": 0.7720000147819519
+        },
+        "noParticles": 0,
+        "overrideParticlesWith": 0,
+        "atmosCue": {
+          "m_FileID": 3,
+          "m_PathID": 174
+        },
+        "musicCue": {
+          "m_FileID": 4,
+          "m_PathID": 27
+        },
+        "infectedMusicCue": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "musicSnapshot": {
+          "m_FileID": 7,
+          "m_PathID": 3807
+        },
+        "musicDelayTime": 2.0,
+        "musicTransitionTime": 0.10000000149011612,
+        "atmosSnapshot": {
+          "m_FileID": 7,
+          "m_PathID": 3815
+        },
+        "enviroSnapshot": {
+          "m_FileID": 7,
+          "m_PathID": 3838
+        },
+        "actorSnapshot": {
+          "m_FileID": 7,
+          "m_PathID": 3803
+        },
+        "shadeSnapshot": {
+          "m_FileID": 7,
+          "m_PathID": 3808
+        },
+        "transitionTime": 0.5,
+        "borderPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 4411
+        },
+        "sceneBordersMask": -1,
+        "manualMapTrigger": 0,
+        "hollowShadeObject": {
+          "m_FileID": 7,
+          "m_PathID": 4492
+        },
+        "dreamgateObject": {
+          "m_FileID": 7,
+          "m_PathID": 7495
+        }
+      }
+    },
+    {
+      "id": 8042,
+      "class": "CameraLockArea",
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 192
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 44493176832
+        },
+        "m_Name": "",
+        "cameraXMin": -1.0,
+        "cameraYMin": 11.399999618530273,
+        "cameraXMax": -1.0,
+        "cameraYMax": -1.0,
+        "preventLookUp": 0,
+        "preventLookDown": 1,
+        "maxPriority": 0
+      }
+    },
+    {
+      "id": 8043,
+      "class": "CameraLockArea",
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 1134
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 44493176832
+        },
+        "m_Name": "",
+        "cameraXMin": -1.0,
+        "cameraYMin": 9.800000190734863,
+        "cameraXMax": -1.0,
+        "cameraYMax": -1.0,
+        "preventLookUp": 0,
+        "preventLookDown": 1,
+        "maxPriority": 0
+      }
+    },
+    {
+      "id": 8044,
+      "class": "CameraLockArea",
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 1117
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 44493176832
+        },
+        "m_Name": "",
+        "cameraXMin": -1.0,
+        "cameraYMin": 10.399999618530273,
+        "cameraXMax": -1.0,
+        "cameraYMax": -1.0,
+        "preventLookUp": 0,
+        "preventLookDown": 1,
+        "maxPriority": 0
+      }
+    }
+  ],
+  "errors": []
+}

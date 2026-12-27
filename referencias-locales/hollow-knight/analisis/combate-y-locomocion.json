@@ -1,0 +1,4096 @@
+{
+  "scene": [
+    {
+      "file": "level128",
+      "path_id": 7507,
+      "class": "SpriteFlash",
+      "owner": "Moss Walker (3)",
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 363
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 39694893056
+        },
+        "m_Name": ""
+      }
+    },
+    {
+      "file": "level128",
+      "path_id": 7534,
+      "class": "SpriteFlash",
+      "owner": "Moss Walker (2)",
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 677
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 39694893056
+        },
+        "m_Name": ""
+      }
+    },
+    {
+      "file": "level128",
+      "path_id": 7537,
+      "class": "SpriteFlash",
+      "owner": "Mossman_Runner",
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 736
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 39694893056
+        },
+        "m_Name": ""
+      }
+    },
+    {
+      "file": "level128",
+      "path_id": 7569,
+      "class": "SpriteFlash",
+      "owner": "Plant Trap",
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 1272
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 39694893056
+        },
+        "m_Name": ""
+      }
+    },
+    {
+      "file": "level128",
+      "path_id": 7575,
+      "class": "SpriteFlash",
+      "owner": "Mossman_Shaker (1)",
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 1282
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 39694893056
+        },
+        "m_Name": ""
+      }
+    },
+    {
+      "file": "level128",
+      "path_id": 7583,
+      "class": "SpriteFlash",
+      "owner": "Moss Walker",
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 1410
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 39694893056
+        },
+        "m_Name": ""
+      }
+    },
+    {
+      "file": "level128",
+      "path_id": 7629,
+      "class": "SpriteFlash",
+      "owner": "Mossman_Shaker",
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 1593
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 39694893056
+        },
+        "m_Name": ""
+      }
+    },
+    {
+      "file": "level128",
+      "path_id": 7645,
+      "class": "SpriteFlash",
+      "owner": "Moss Walker (1)",
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 2074
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 39694893056
+        },
+        "m_Name": ""
+      }
+    },
+    {
+      "file": "level128",
+      "path_id": 7895,
+      "class": "Recoil",
+      "owner": "Moss Walker (3)",
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 363
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 6241124352
+        },
+        "m_Name": "",
+        "freezeInPlace": 0,
+        "stopVelocityXWhenRecoilingUp": 0,
+        "preventRecoilUp": 0,
+        "recoilSpeedBase": 15.0,
+        "recoilDuration": 0.15000000596046448
+      }
+    },
+    {
+      "file": "level128",
+      "path_id": 7896,
+      "class": "Recoil",
+      "owner": "Moss Walker (2)",
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 677
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 6241124352
+        },
+        "m_Name": "",
+        "freezeInPlace": 0,
+        "stopVelocityXWhenRecoilingUp": 0,
+        "preventRecoilUp": 0,
+        "recoilSpeedBase": 15.0,
+        "recoilDuration": 0.15000000596046448
+      }
+    },
+    {
+      "file": "level128",
+      "path_id": 7897,
+      "class": "Recoil",
+      "owner": "Moss Walker",
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 1410
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 6241124352
+        },
+        "m_Name": "",
+        "freezeInPlace": 0,
+        "stopVelocityXWhenRecoilingUp": 0,
+        "preventRecoilUp": 0,
+        "recoilSpeedBase": 15.0,
+        "recoilDuration": 0.15000000596046448
+      }
+    },
+    {
+      "file": "level128",
+      "path_id": 7898,
+      "class": "Recoil",
+      "owner": "Moss Walker (1)",
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 2074
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 6241124352
+        },
+        "m_Name": "",
+        "freezeInPlace": 0,
+        "stopVelocityXWhenRecoilingUp": 0,
+        "preventRecoilUp": 0,
+        "recoilSpeedBase": 15.0,
+        "recoilDuration": 0.15000000596046448
+      }
+    },
+    {
+      "file": "level128",
+      "path_id": 7899,
+      "class": "Walker",
+      "owner": "Mossman_Shaker",
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 1593
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 25669140480
+        },
+        "m_Name": "",
+        "lineOfSightDetector": {
+          "m_FileID": 0,
+          "m_PathID": 7960
+        },
+        "alertRange": {
+          "m_FileID": 0,
+          "m_PathID": 7999
+        },
+        "ambush": 0,
+        "idleClip": "Idle",
+        "turnClip": "Turn",
+        "walkClip": "Walk",
+        "edgeXAdjuster": 0.0,
+        "preventScaleChange": 0,
+        "preventTurn": 0,
+        "pauseTimeMin": 2.5,
+        "pauseTimeMax": 1.5,
+        "pauseWaitMin": 4.0,
+        "pauseWaitMax": 1.5,
+        "pauses": 1,
+        "rightScale": -1.0,
+        "startInactive": 0,
+        "turnAfterIdlePercentage": 0,
+        "turnPause": 1.0,
+        "waitForHeroX": 0,
+        "waitHeroX": 0.0,
+        "walkSpeedL": -2.0,
+        "walkSpeedR": 2.0,
+        "ignoreHoles": 0,
+        "preventTurningToFaceHero": 0
+      }
+    },
+    {
+      "file": "level128",
+      "path_id": 7900,
+      "class": "Walker",
+      "owner": "Mossman_Shaker (1)",
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 1282
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 25669140480
+        },
+        "m_Name": "",
+        "lineOfSightDetector": {
+          "m_FileID": 0,
+          "m_PathID": 7959
+        },
+        "alertRange": {
+          "m_FileID": 0,
+          "m_PathID": 8000
+        },
+        "ambush": 0,
+        "idleClip": "Idle",
+        "turnClip": "Turn",
+        "walkClip": "Walk",
+        "edgeXAdjuster": 0.0,
+        "preventScaleChange": 0,
+        "preventTurn": 0,
+        "pauseTimeMin": 2.5,
+        "pauseTimeMax": 1.5,
+        "pauseWaitMin": 4.0,
+        "pauseWaitMax": 1.5,
+        "pauses": 1,
+        "rightScale": -1.0,
+        "startInactive": 0,
+        "turnAfterIdlePercentage": 0,
+        "turnPause": 1.0,
+        "waitForHeroX": 0,
+        "waitHeroX": 0.0,
+        "walkSpeedL": -2.0,
+        "walkSpeedR": 2.0,
+        "ignoreHoles": 0,
+        "preventTurningToFaceHero": 0
+      }
+    },
+    {
+      "file": "level128",
+      "path_id": 7904,
+      "class": "EnemyDeathEffects",
+      "owner": "Moss Walker (1)",
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 2074
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 28538044416
+        },
+        "m_Name": "",
+        "corpsePrefab": {
+          "m_FileID": 3,
+          "m_PathID": 46
+        },
+        "isCorpseRecyclable": 0,
+        "corpseFacesRight": 0,
+        "corpseFlingSpeed": 15.0,
+        "corpseSpawnPoint": {
+          "x": 0.0,
+          "y": 0.5,
+          "z": 0.0
+        },
+        "deathBroadcastEvent": "",
+        "effectOrigin": {
+          "x": 0.0,
+          "y": -0.20000000298023224,
+          "z": 0.0
+        },
+        "lowCorpseArc": 0,
+        "playerDataName": "MossWalker",
+        "recycle": 0,
+        "rotateCorpse": 0,
+        "audioSnapshotOnDeath": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "journalUpdateMessagePrefab": {
+          "m_FileID": 7,
+          "m_PathID": 4227
+        },
+        "enemyDeathType": 0,
+        "audioPlayerPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 13871
+        },
+        "enemyDeathSwordAudio": {
+          "Clip": {
+            "m_FileID": 7,
+            "m_PathID": 1266
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 1.0
+        },
+        "enemyDamageAudio": {
+          "Clip": {
+            "m_FileID": 7,
+            "m_PathID": 1206
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 1.0
+        },
+        "enemyDeathSwordClip": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "enemyDamageClip": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "deathWaveInfectedPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 4627
+        },
+        "deathWaveInfectedSmallPrefab": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "spatterOrangePrefab": {
+          "m_FileID": 7,
+          "m_PathID": 5554
+        },
+        "deathPuffMedPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 6471
+        },
+        "deathPuffLargePrefab": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "dreamEssenceCorpseGetPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 7307
+        },
+        "doKillFreeze": 1
+      }
+    },
+    {
+      "file": "level128",
+      "path_id": 7905,
+      "class": "EnemyDeathEffects",
+      "owner": "Moss Walker",
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 1410
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 28538044416
+        },
+        "m_Name": "",
+        "corpsePrefab": {
+          "m_FileID": 3,
+          "m_PathID": 46
+        },
+        "isCorpseRecyclable": 0,
+        "corpseFacesRight": 0,
+        "corpseFlingSpeed": 15.0,
+        "corpseSpawnPoint": {
+          "x": 0.0,
+          "y": 0.5,
+          "z": 0.0
+        },
+        "deathBroadcastEvent": "",
+        "effectOrigin": {
+          "x": 0.0,
+          "y": -0.20000000298023224,
+          "z": 0.0
+        },
+        "lowCorpseArc": 0,
+        "playerDataName": "MossWalker",
+        "recycle": 0,
+        "rotateCorpse": 0,
+        "audioSnapshotOnDeath": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "journalUpdateMessagePrefab": {
+          "m_FileID": 7,
+          "m_PathID": 4227
+        },
+        "enemyDeathType": 0,
+        "audioPlayerPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 13871
+        },
+        "enemyDeathSwordAudio": {
+          "Clip": {
+            "m_FileID": 7,
+            "m_PathID": 1266
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 1.0
+        },
+        "enemyDamageAudio": {
+          "Clip": {
+            "m_FileID": 7,
+            "m_PathID": 1206
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 1.0
+        },
+        "enemyDeathSwordClip": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "enemyDamageClip": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "deathWaveInfectedPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 4627
+        },
+        "deathWaveInfectedSmallPrefab": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "spatterOrangePrefab": {
+          "m_FileID": 7,
+          "m_PathID": 5554
+        },
+        "deathPuffMedPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 6471
+        },
+        "deathPuffLargePrefab": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "dreamEssenceCorpseGetPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 7307
+        },
+        "doKillFreeze": 1
+      }
+    },
+    {
+      "file": "level128",
+      "path_id": 7906,
+      "class": "EnemyDeathEffects",
+      "owner": "Moss Walker (2)",
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 677
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 28538044416
+        },
+        "m_Name": "",
+        "corpsePrefab": {
+          "m_FileID": 3,
+          "m_PathID": 46
+        },
+        "isCorpseRecyclable": 0,
+        "corpseFacesRight": 0,
+        "corpseFlingSpeed": 15.0,
+        "corpseSpawnPoint": {
+          "x": 0.0,
+          "y": 0.5,
+          "z": 0.0
+        },
+        "deathBroadcastEvent": "",
+        "effectOrigin": {
+          "x": 0.0,
+          "y": -0.20000000298023224,
+          "z": 0.0
+        },
+        "lowCorpseArc": 0,
+        "playerDataName": "MossWalker",
+        "recycle": 0,
+        "rotateCorpse": 0,
+        "audioSnapshotOnDeath": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "journalUpdateMessagePrefab": {
+          "m_FileID": 7,
+          "m_PathID": 4227
+        },
+        "enemyDeathType": 0,
+        "audioPlayerPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 13871
+        },
+        "enemyDeathSwordAudio": {
+          "Clip": {
+            "m_FileID": 7,
+            "m_PathID": 1266
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 1.0
+        },
+        "enemyDamageAudio": {
+          "Clip": {
+            "m_FileID": 7,
+            "m_PathID": 1206
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 1.0
+        },
+        "enemyDeathSwordClip": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "enemyDamageClip": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "deathWaveInfectedPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 4627
+        },
+        "deathWaveInfectedSmallPrefab": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "spatterOrangePrefab": {
+          "m_FileID": 7,
+          "m_PathID": 5554
+        },
+        "deathPuffMedPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 6471
+        },
+        "deathPuffLargePrefab": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "dreamEssenceCorpseGetPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 7307
+        },
+        "doKillFreeze": 1
+      }
+    },
+    {
+      "file": "level128",
+      "path_id": 7907,
+      "class": "EnemyDeathEffects",
+      "owner": "Moss Walker (3)",
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 363
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 28538044416
+        },
+        "m_Name": "",
+        "corpsePrefab": {
+          "m_FileID": 3,
+          "m_PathID": 46
+        },
+        "isCorpseRecyclable": 0,
+        "corpseFacesRight": 0,
+        "corpseFlingSpeed": 15.0,
+        "corpseSpawnPoint": {
+          "x": 0.0,
+          "y": 0.5,
+          "z": 0.0
+        },
+        "deathBroadcastEvent": "",
+        "effectOrigin": {
+          "x": 0.0,
+          "y": -0.20000000298023224,
+          "z": 0.0
+        },
+        "lowCorpseArc": 0,
+        "playerDataName": "MossWalker",
+        "recycle": 0,
+        "rotateCorpse": 0,
+        "audioSnapshotOnDeath": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "journalUpdateMessagePrefab": {
+          "m_FileID": 7,
+          "m_PathID": 4227
+        },
+        "enemyDeathType": 0,
+        "audioPlayerPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 13871
+        },
+        "enemyDeathSwordAudio": {
+          "Clip": {
+            "m_FileID": 7,
+            "m_PathID": 1266
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 1.0
+        },
+        "enemyDamageAudio": {
+          "Clip": {
+            "m_FileID": 7,
+            "m_PathID": 1206
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 1.0
+        },
+        "enemyDeathSwordClip": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "enemyDamageClip": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "deathWaveInfectedPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 4627
+        },
+        "deathWaveInfectedSmallPrefab": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "spatterOrangePrefab": {
+          "m_FileID": 7,
+          "m_PathID": 5554
+        },
+        "deathPuffMedPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 6471
+        },
+        "deathPuffLargePrefab": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "dreamEssenceCorpseGetPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 7307
+        },
+        "doKillFreeze": 1
+      }
+    },
+    {
+      "file": "level128",
+      "path_id": 7910,
+      "class": "EnemyDeathEffects",
+      "owner": "Mossman_Runner",
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 736
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 28538044416
+        },
+        "m_Name": "",
+        "corpsePrefab": {
+          "m_FileID": 3,
+          "m_PathID": 49
+        },
+        "isCorpseRecyclable": 0,
+        "corpseFacesRight": 0,
+        "corpseFlingSpeed": 15.0,
+        "corpseSpawnPoint": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "deathBroadcastEvent": "",
+        "effectOrigin": {
+          "x": 0.0,
+          "y": -0.20000000298023224,
+          "z": 0.0
+        },
+        "lowCorpseArc": 0,
+        "playerDataName": "MossmanRunner",
+        "recycle": 0,
+        "rotateCorpse": 0,
+        "audioSnapshotOnDeath": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "journalUpdateMessagePrefab": {
+          "m_FileID": 7,
+          "m_PathID": 4227
+        },
+        "enemyDeathType": 0,
+        "audioPlayerPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 13871
+        },
+        "enemyDeathSwordAudio": {
+          "Clip": {
+            "m_FileID": 7,
+            "m_PathID": 1266
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 1.0
+        },
+        "enemyDamageAudio": {
+          "Clip": {
+            "m_FileID": 7,
+            "m_PathID": 1206
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 1.0
+        },
+        "enemyDeathSwordClip": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "enemyDamageClip": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "deathWaveInfectedPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 4627
+        },
+        "deathWaveInfectedSmallPrefab": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "spatterOrangePrefab": {
+          "m_FileID": 7,
+          "m_PathID": 5554
+        },
+        "deathPuffMedPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 6471
+        },
+        "deathPuffLargePrefab": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "dreamEssenceCorpseGetPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 7307
+        },
+        "doKillFreeze": 1
+      }
+    },
+    {
+      "file": "level128",
+      "path_id": 7917,
+      "class": "HealthManager",
+      "owner": "Moss Walker",
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 1410
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 47076868096
+        },
+        "m_Name": "",
+        "audioPlayerPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 13871
+        },
+        "regularInvincibleAudio": {
+          "Clip": {
+            "m_FileID": 7,
+            "m_PathID": 1236
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 0.0
+        },
+        "blockHitPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 4907
+        },
+        "strikeNailPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 7232
+        },
+        "slashImpactPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 3957
+        },
+        "fireballHitPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 6311
+        },
+        "sharpShadowImpactPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 4768
+        },
+        "corpseSplatPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 6488
+        },
+        "enemyDeathSwordAudio": {
+          "Clip": {
+            "m_FileID": 7,
+            "m_PathID": 1266
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 0.0
+        },
+        "enemyDamageAudio": {
+          "Clip": {
+            "m_FileID": 7,
+            "m_PathID": 1206
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 0.0
+        },
+        "smallGeoPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 5687
+        },
+        "mediumGeoPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 6346
+        },
+        "largeGeoPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 6327
+        },
+        "hp": 10,
+        "enemyType": 0,
+        "effectOrigin": {
+          "x": 0.0,
+          "y": -0.20000000298023224,
+          "z": 0.0
+        },
+        "ignoreKillAll": 0,
+        "hpScale": {
+          "level1": 0,
+          "level2": 0,
+          "level3": 0
+        },
+        "battleScene": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "sendHitTo": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "sendKilledToObject": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "sendKilledToName": "",
+        "smallGeoDrops": 2,
+        "mediumGeoDrops": 0,
+        "largeGeoDrops": 0,
+        "megaFlingGeo": 0,
+        "hasAlternateHitAnimation": 0,
+        "alternateHitAnimation": "False",
+        "invincible": 1,
+        "invincibleFromDirection": 0,
+        "preventInvincibleEffect": 1,
+        "hasAlternateInvincibleSound": 0,
+        "alternateInvincibleSound": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "deathAudioSnapshot": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "hasSpecialDeath": 0,
+        "deathReset": 0,
+        "damageOverride": 0,
+        "ignoreAcid": 0,
+        "showGodfinderIcon": 0,
+        "showGodFinderDelay": 7.0,
+        "unlockBossScene": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "ignoreHazards": 0,
+        "ignoreWater": 0,
+        "invulnerableTime": 0.25,
+        "semiPersistent": 0,
+        "isDead": 0
+      }
+    },
+    {
+      "file": "level128",
+      "path_id": 7918,
+      "class": "HealthManager",
+      "owner": "Moss Walker (1)",
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 2074
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 47076868096
+        },
+        "m_Name": "",
+        "audioPlayerPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 13871
+        },
+        "regularInvincibleAudio": {
+          "Clip": {
+            "m_FileID": 7,
+            "m_PathID": 1236
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 0.0
+        },
+        "blockHitPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 4907
+        },
+        "strikeNailPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 7232
+        },
+        "slashImpactPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 3957
+        },
+        "fireballHitPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 6311
+        },
+        "sharpShadowImpactPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 4768
+        },
+        "corpseSplatPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 6488
+        },
+        "enemyDeathSwordAudio": {
+          "Clip": {
+            "m_FileID": 7,
+            "m_PathID": 1266
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 0.0
+        },
+        "enemyDamageAudio": {
+          "Clip": {
+            "m_FileID": 7,
+            "m_PathID": 1206
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 0.0
+        },
+        "smallGeoPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 5687
+        },
+        "mediumGeoPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 6346
+        },
+        "largeGeoPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 6327
+        },
+        "hp": 10,
+        "enemyType": 0,
+        "effectOrigin": {
+          "x": 0.0,
+          "y": -0.20000000298023224,
+          "z": 0.0
+        },
+        "ignoreKillAll": 0,
+        "hpScale": {
+          "level1": 0,
+          "level2": 0,
+          "level3": 0
+        },
+        "battleScene": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "sendHitTo": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "sendKilledToObject": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "sendKilledToName": "",
+        "smallGeoDrops": 2,
+        "mediumGeoDrops": 0,
+        "largeGeoDrops": 0,
+        "megaFlingGeo": 0,
+        "hasAlternateHitAnimation": 0,
+        "alternateHitAnimation": "False",
+        "invincible": 1,
+        "invincibleFromDirection": 0,
+        "preventInvincibleEffect": 1,
+        "hasAlternateInvincibleSound": 0,
+        "alternateInvincibleSound": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "deathAudioSnapshot": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "hasSpecialDeath": 0,
+        "deathReset": 0,
+        "damageOverride": 0,
+        "ignoreAcid": 0,
+        "showGodfinderIcon": 0,
+        "showGodFinderDelay": 7.0,
+        "unlockBossScene": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "ignoreHazards": 0,
+        "ignoreWater": 0,
+        "invulnerableTime": 0.25,
+        "semiPersistent": 0,
+        "isDead": 0
+      }
+    },
+    {
+      "file": "level128",
+      "path_id": 7919,
+      "class": "HealthManager",
+      "owner": "Moss Walker (3)",
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 363
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 47076868096
+        },
+        "m_Name": "",
+        "audioPlayerPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 13871
+        },
+        "regularInvincibleAudio": {
+          "Clip": {
+            "m_FileID": 7,
+            "m_PathID": 1236
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 0.0
+        },
+        "blockHitPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 4907
+        },
+        "strikeNailPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 7232
+        },
+        "slashImpactPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 3957
+        },
+        "fireballHitPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 6311
+        },
+        "sharpShadowImpactPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 4768
+        },
+        "corpseSplatPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 6488
+        },
+        "enemyDeathSwordAudio": {
+          "Clip": {
+            "m_FileID": 7,
+            "m_PathID": 1266
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 0.0
+        },
+        "enemyDamageAudio": {
+          "Clip": {
+            "m_FileID": 7,
+            "m_PathID": 1206
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 0.0
+        },
+        "smallGeoPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 5687
+        },
+        "mediumGeoPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 6346
+        },
+        "largeGeoPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 6327
+        },
+        "hp": 10,
+        "enemyType": 0,
+        "effectOrigin": {
+          "x": 0.0,
+          "y": -0.20000000298023224,
+          "z": 0.0
+        },
+        "ignoreKillAll": 0,
+        "hpScale": {
+          "level1": 0,
+          "level2": 0,
+          "level3": 0
+        },
+        "battleScene": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "sendHitTo": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "sendKilledToObject": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "sendKilledToName": "",
+        "smallGeoDrops": 2,
+        "mediumGeoDrops": 0,
+        "largeGeoDrops": 0,
+        "megaFlingGeo": 0,
+        "hasAlternateHitAnimation": 0,
+        "alternateHitAnimation": "False",
+        "invincible": 1,
+        "invincibleFromDirection": 0,
+        "preventInvincibleEffect": 1,
+        "hasAlternateInvincibleSound": 0,
+        "alternateInvincibleSound": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "deathAudioSnapshot": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "hasSpecialDeath": 0,
+        "deathReset": 0,
+        "damageOverride": 0,
+        "ignoreAcid": 0,
+        "showGodfinderIcon": 0,
+        "showGodFinderDelay": 7.0,
+        "unlockBossScene": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "ignoreHazards": 0,
+        "ignoreWater": 0,
+        "invulnerableTime": 0.25,
+        "semiPersistent": 0,
+        "isDead": 0
+      }
+    },
+    {
+      "file": "level128",
+      "path_id": 7920,
+      "class": "HealthManager",
+      "owner": "Moss Walker (2)",
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 677
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 47076868096
+        },
+        "m_Name": "",
+        "audioPlayerPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 13871
+        },
+        "regularInvincibleAudio": {
+          "Clip": {
+            "m_FileID": 7,
+            "m_PathID": 1236
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 0.0
+        },
+        "blockHitPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 4907
+        },
+        "strikeNailPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 7232
+        },
+        "slashImpactPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 3957
+        },
+        "fireballHitPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 6311
+        },
+        "sharpShadowImpactPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 4768
+        },
+        "corpseSplatPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 6488
+        },
+        "enemyDeathSwordAudio": {
+          "Clip": {
+            "m_FileID": 7,
+            "m_PathID": 1266
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 0.0
+        },
+        "enemyDamageAudio": {
+          "Clip": {
+            "m_FileID": 7,
+            "m_PathID": 1206
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 0.0
+        },
+        "smallGeoPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 5687
+        },
+        "mediumGeoPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 6346
+        },
+        "largeGeoPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 6327
+        },
+        "hp": 10,
+        "enemyType": 0,
+        "effectOrigin": {
+          "x": 0.0,
+          "y": -0.20000000298023224,
+          "z": 0.0
+        },
+        "ignoreKillAll": 0,
+        "hpScale": {
+          "level1": 0,
+          "level2": 0,
+          "level3": 0
+        },
+        "battleScene": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "sendHitTo": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "sendKilledToObject": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "sendKilledToName": "",
+        "smallGeoDrops": 2,
+        "mediumGeoDrops": 0,
+        "largeGeoDrops": 0,
+        "megaFlingGeo": 0,
+        "hasAlternateHitAnimation": 0,
+        "alternateHitAnimation": "False",
+        "invincible": 1,
+        "invincibleFromDirection": 0,
+        "preventInvincibleEffect": 1,
+        "hasAlternateInvincibleSound": 0,
+        "alternateInvincibleSound": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "deathAudioSnapshot": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "hasSpecialDeath": 0,
+        "deathReset": 0,
+        "damageOverride": 0,
+        "ignoreAcid": 0,
+        "showGodfinderIcon": 0,
+        "showGodFinderDelay": 7.0,
+        "unlockBossScene": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "ignoreHazards": 0,
+        "ignoreWater": 0,
+        "invulnerableTime": 0.25,
+        "semiPersistent": 0,
+        "isDead": 0
+      }
+    },
+    {
+      "file": "level128",
+      "path_id": 7921,
+      "class": "Recoil",
+      "owner": "Mossman_Shaker (1)",
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 1282
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 6241124352
+        },
+        "m_Name": "",
+        "freezeInPlace": 0,
+        "stopVelocityXWhenRecoilingUp": 1,
+        "preventRecoilUp": 0,
+        "recoilSpeedBase": 10.0,
+        "recoilDuration": 0.15000000596046448
+      }
+    },
+    {
+      "file": "level128",
+      "path_id": 7922,
+      "class": "Recoil",
+      "owner": "Mossman_Shaker",
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 1593
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 6241124352
+        },
+        "m_Name": "",
+        "freezeInPlace": 0,
+        "stopVelocityXWhenRecoilingUp": 1,
+        "preventRecoilUp": 0,
+        "recoilSpeedBase": 10.0,
+        "recoilDuration": 0.15000000596046448
+      }
+    },
+    {
+      "file": "level128",
+      "path_id": 7923,
+      "class": "HealthManager",
+      "owner": "Mossman_Runner",
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 736
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 47076868096
+        },
+        "m_Name": "",
+        "audioPlayerPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 13871
+        },
+        "regularInvincibleAudio": {
+          "Clip": {
+            "m_FileID": 7,
+            "m_PathID": 1236
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 0.0
+        },
+        "blockHitPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 4907
+        },
+        "strikeNailPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 7232
+        },
+        "slashImpactPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 3957
+        },
+        "fireballHitPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 6311
+        },
+        "sharpShadowImpactPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 4768
+        },
+        "corpseSplatPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 6488
+        },
+        "enemyDeathSwordAudio": {
+          "Clip": {
+            "m_FileID": 7,
+            "m_PathID": 1266
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 0.0
+        },
+        "enemyDamageAudio": {
+          "Clip": {
+            "m_FileID": 7,
+            "m_PathID": 1206
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 0.0
+        },
+        "smallGeoPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 5687
+        },
+        "mediumGeoPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 6346
+        },
+        "largeGeoPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 6327
+        },
+        "hp": 15,
+        "enemyType": 0,
+        "effectOrigin": {
+          "x": 0.0,
+          "y": -0.20000000298023224,
+          "z": 0.0
+        },
+        "ignoreKillAll": 0,
+        "hpScale": {
+          "level1": 0,
+          "level2": 0,
+          "level3": 0
+        },
+        "battleScene": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "sendHitTo": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "sendKilledToObject": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "sendKilledToName": "",
+        "smallGeoDrops": 3,
+        "mediumGeoDrops": 0,
+        "largeGeoDrops": 0,
+        "megaFlingGeo": 0,
+        "hasAlternateHitAnimation": 0,
+        "alternateHitAnimation": "False",
+        "invincible": 0,
+        "invincibleFromDirection": 0,
+        "preventInvincibleEffect": 0,
+        "hasAlternateInvincibleSound": 0,
+        "alternateInvincibleSound": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "deathAudioSnapshot": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "hasSpecialDeath": 0,
+        "deathReset": 0,
+        "damageOverride": 0,
+        "ignoreAcid": 0,
+        "showGodfinderIcon": 0,
+        "showGodFinderDelay": 7.0,
+        "unlockBossScene": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "ignoreHazards": 0,
+        "ignoreWater": 0,
+        "invulnerableTime": 0.25,
+        "semiPersistent": 0,
+        "isDead": 0
+      }
+    },
+    {
+      "file": "level128",
+      "path_id": 7963,
+      "class": "HealthManager",
+      "owner": "Pigeon (4)",
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 2142
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 47076868096
+        },
+        "m_Name": "",
+        "audioPlayerPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 13871
+        },
+        "regularInvincibleAudio": {
+          "Clip": {
+            "m_FileID": 7,
+            "m_PathID": 1236
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 0.0
+        },
+        "blockHitPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 4907
+        },
+        "strikeNailPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 7232
+        },
+        "slashImpactPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 3957
+        },
+        "fireballHitPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 6311
+        },
+        "sharpShadowImpactPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 4768
+        },
+        "corpseSplatPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 6488
+        },
+        "enemyDeathSwordAudio": {
+          "Clip": {
+            "m_FileID": 7,
+            "m_PathID": 1266
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 0.0
+        },
+        "enemyDamageAudio": {
+          "Clip": {
+            "m_FileID": 7,
+            "m_PathID": 1206
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 0.0
+        },
+        "smallGeoPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 5687
+        },
+        "mediumGeoPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 6346
+        },
+        "largeGeoPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 6327
+        },
+        "hp": 1,
+        "enemyType": 0,
+        "effectOrigin": {
+          "x": 0.0,
+          "y": -0.20000000298023224,
+          "z": 0.0
+        },
+        "ignoreKillAll": 0,
+        "hpScale": {
+          "level1": 0,
+          "level2": 0,
+          "level3": 0
+        },
+        "battleScene": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "sendHitTo": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "sendKilledToObject": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "sendKilledToName": "",
+        "smallGeoDrops": 0,
+        "mediumGeoDrops": 0,
+        "largeGeoDrops": 0,
+        "megaFlingGeo": 0,
+        "hasAlternateHitAnimation": 0,
+        "alternateHitAnimation": "False",
+        "invincible": 0,
+        "invincibleFromDirection": 0,
+        "preventInvincibleEffect": 0,
+        "hasAlternateInvincibleSound": 0,
+        "alternateInvincibleSound": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "deathAudioSnapshot": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "hasSpecialDeath": 0,
+        "deathReset": 0,
+        "damageOverride": 0,
+        "ignoreAcid": 0,
+        "showGodfinderIcon": 0,
+        "showGodFinderDelay": 7.0,
+        "unlockBossScene": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "ignoreHazards": 0,
+        "ignoreWater": 0,
+        "invulnerableTime": 0.25,
+        "semiPersistent": 0,
+        "isDead": 0
+      }
+    },
+    {
+      "file": "level128",
+      "path_id": 7964,
+      "class": "HealthManager",
+      "owner": "Pigeon (7)",
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 1211
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 47076868096
+        },
+        "m_Name": "",
+        "audioPlayerPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 13871
+        },
+        "regularInvincibleAudio": {
+          "Clip": {
+            "m_FileID": 7,
+            "m_PathID": 1236
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 0.0
+        },
+        "blockHitPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 4907
+        },
+        "strikeNailPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 7232
+        },
+        "slashImpactPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 3957
+        },
+        "fireballHitPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 6311
+        },
+        "sharpShadowImpactPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 4768
+        },
+        "corpseSplatPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 6488
+        },
+        "enemyDeathSwordAudio": {
+          "Clip": {
+            "m_FileID": 7,
+            "m_PathID": 1266
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 0.0
+        },
+        "enemyDamageAudio": {
+          "Clip": {
+            "m_FileID": 7,
+            "m_PathID": 1206
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 0.0
+        },
+        "smallGeoPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 5687
+        },
+        "mediumGeoPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 6346
+        },
+        "largeGeoPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 6327
+        },
+        "hp": 1,
+        "enemyType": 0,
+        "effectOrigin": {
+          "x": 0.0,
+          "y": -0.20000000298023224,
+          "z": 0.0
+        },
+        "ignoreKillAll": 0,
+        "hpScale": {
+          "level1": 0,
+          "level2": 0,
+          "level3": 0
+        },
+        "battleScene": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "sendHitTo": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "sendKilledToObject": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "sendKilledToName": "",
+        "smallGeoDrops": 0,
+        "mediumGeoDrops": 0,
+        "largeGeoDrops": 0,
+        "megaFlingGeo": 0,
+        "hasAlternateHitAnimation": 0,
+        "alternateHitAnimation": "False",
+        "invincible": 0,
+        "invincibleFromDirection": 0,
+        "preventInvincibleEffect": 0,
+        "hasAlternateInvincibleSound": 0,
+        "alternateInvincibleSound": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "deathAudioSnapshot": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "hasSpecialDeath": 0,
+        "deathReset": 0,
+        "damageOverride": 0,
+        "ignoreAcid": 0,
+        "showGodfinderIcon": 0,
+        "showGodFinderDelay": 7.0,
+        "unlockBossScene": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "ignoreHazards": 0,
+        "ignoreWater": 0,
+        "invulnerableTime": 0.25,
+        "semiPersistent": 0,
+        "isDead": 0
+      }
+    },
+    {
+      "file": "level128",
+      "path_id": 7965,
+      "class": "HealthManager",
+      "owner": "Pigeon",
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 1530
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 47076868096
+        },
+        "m_Name": "",
+        "audioPlayerPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 13871
+        },
+        "regularInvincibleAudio": {
+          "Clip": {
+            "m_FileID": 7,
+            "m_PathID": 1236
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 0.0
+        },
+        "blockHitPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 4907
+        },
+        "strikeNailPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 7232
+        },
+        "slashImpactPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 3957
+        },
+        "fireballHitPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 6311
+        },
+        "sharpShadowImpactPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 4768
+        },
+        "corpseSplatPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 6488
+        },
+        "enemyDeathSwordAudio": {
+          "Clip": {
+            "m_FileID": 7,
+            "m_PathID": 1266
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 0.0
+        },
+        "enemyDamageAudio": {
+          "Clip": {
+            "m_FileID": 7,
+            "m_PathID": 1206
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 0.0
+        },
+        "smallGeoPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 5687
+        },
+        "mediumGeoPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 6346
+        },
+        "largeGeoPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 6327
+        },
+        "hp": 1,
+        "enemyType": 0,
+        "effectOrigin": {
+          "x": 0.0,
+          "y": -0.20000000298023224,
+          "z": 0.0
+        },
+        "ignoreKillAll": 0,
+        "hpScale": {
+          "level1": 0,
+          "level2": 0,
+          "level3": 0
+        },
+        "battleScene": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "sendHitTo": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "sendKilledToObject": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "sendKilledToName": "",
+        "smallGeoDrops": 0,
+        "mediumGeoDrops": 0,
+        "largeGeoDrops": 0,
+        "megaFlingGeo": 0,
+        "hasAlternateHitAnimation": 0,
+        "alternateHitAnimation": "False",
+        "invincible": 0,
+        "invincibleFromDirection": 0,
+        "preventInvincibleEffect": 0,
+        "hasAlternateInvincibleSound": 0,
+        "alternateInvincibleSound": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "deathAudioSnapshot": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "hasSpecialDeath": 0,
+        "deathReset": 0,
+        "damageOverride": 0,
+        "ignoreAcid": 0,
+        "showGodfinderIcon": 0,
+        "showGodFinderDelay": 7.0,
+        "unlockBossScene": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "ignoreHazards": 0,
+        "ignoreWater": 0,
+        "invulnerableTime": 0.25,
+        "semiPersistent": 0,
+        "isDead": 0
+      }
+    },
+    {
+      "file": "level128",
+      "path_id": 7966,
+      "class": "HealthManager",
+      "owner": "Pigeon (6)",
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 1602
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 47076868096
+        },
+        "m_Name": "",
+        "audioPlayerPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 13871
+        },
+        "regularInvincibleAudio": {
+          "Clip": {
+            "m_FileID": 7,
+            "m_PathID": 1236
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 0.0
+        },
+        "blockHitPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 4907
+        },
+        "strikeNailPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 7232
+        },
+        "slashImpactPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 3957
+        },
+        "fireballHitPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 6311
+        },
+        "sharpShadowImpactPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 4768
+        },
+        "corpseSplatPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 6488
+        },
+        "enemyDeathSwordAudio": {
+          "Clip": {
+            "m_FileID": 7,
+            "m_PathID": 1266
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 0.0
+        },
+        "enemyDamageAudio": {
+          "Clip": {
+            "m_FileID": 7,
+            "m_PathID": 1206
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 0.0
+        },
+        "smallGeoPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 5687
+        },
+        "mediumGeoPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 6346
+        },
+        "largeGeoPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 6327
+        },
+        "hp": 1,
+        "enemyType": 0,
+        "effectOrigin": {
+          "x": 0.0,
+          "y": -0.20000000298023224,
+          "z": 0.0
+        },
+        "ignoreKillAll": 0,
+        "hpScale": {
+          "level1": 0,
+          "level2": 0,
+          "level3": 0
+        },
+        "battleScene": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "sendHitTo": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "sendKilledToObject": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "sendKilledToName": "",
+        "smallGeoDrops": 0,
+        "mediumGeoDrops": 0,
+        "largeGeoDrops": 0,
+        "megaFlingGeo": 0,
+        "hasAlternateHitAnimation": 0,
+        "alternateHitAnimation": "False",
+        "invincible": 0,
+        "invincibleFromDirection": 0,
+        "preventInvincibleEffect": 0,
+        "hasAlternateInvincibleSound": 0,
+        "alternateInvincibleSound": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "deathAudioSnapshot": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "hasSpecialDeath": 0,
+        "deathReset": 0,
+        "damageOverride": 0,
+        "ignoreAcid": 0,
+        "showGodfinderIcon": 0,
+        "showGodFinderDelay": 7.0,
+        "unlockBossScene": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "ignoreHazards": 0,
+        "ignoreWater": 0,
+        "invulnerableTime": 0.25,
+        "semiPersistent": 0,
+        "isDead": 0
+      }
+    },
+    {
+      "file": "level128",
+      "path_id": 7967,
+      "class": "HealthManager",
+      "owner": "Pigeon (5)",
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 608
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 47076868096
+        },
+        "m_Name": "",
+        "audioPlayerPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 13871
+        },
+        "regularInvincibleAudio": {
+          "Clip": {
+            "m_FileID": 7,
+            "m_PathID": 1236
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 0.0
+        },
+        "blockHitPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 4907
+        },
+        "strikeNailPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 7232
+        },
+        "slashImpactPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 3957
+        },
+        "fireballHitPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 6311
+        },
+        "sharpShadowImpactPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 4768
+        },
+        "corpseSplatPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 6488
+        },
+        "enemyDeathSwordAudio": {
+          "Clip": {
+            "m_FileID": 7,
+            "m_PathID": 1266
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 0.0
+        },
+        "enemyDamageAudio": {
+          "Clip": {
+            "m_FileID": 7,
+            "m_PathID": 1206
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 0.0
+        },
+        "smallGeoPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 5687
+        },
+        "mediumGeoPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 6346
+        },
+        "largeGeoPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 6327
+        },
+        "hp": 1,
+        "enemyType": 0,
+        "effectOrigin": {
+          "x": 0.0,
+          "y": -0.20000000298023224,
+          "z": 0.0
+        },
+        "ignoreKillAll": 0,
+        "hpScale": {
+          "level1": 0,
+          "level2": 0,
+          "level3": 0
+        },
+        "battleScene": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "sendHitTo": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "sendKilledToObject": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "sendKilledToName": "",
+        "smallGeoDrops": 0,
+        "mediumGeoDrops": 0,
+        "largeGeoDrops": 0,
+        "megaFlingGeo": 0,
+        "hasAlternateHitAnimation": 0,
+        "alternateHitAnimation": "False",
+        "invincible": 0,
+        "invincibleFromDirection": 0,
+        "preventInvincibleEffect": 0,
+        "hasAlternateInvincibleSound": 0,
+        "alternateInvincibleSound": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "deathAudioSnapshot": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "hasSpecialDeath": 0,
+        "deathReset": 0,
+        "damageOverride": 0,
+        "ignoreAcid": 0,
+        "showGodfinderIcon": 0,
+        "showGodFinderDelay": 7.0,
+        "unlockBossScene": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "ignoreHazards": 0,
+        "ignoreWater": 0,
+        "invulnerableTime": 0.25,
+        "semiPersistent": 0,
+        "isDead": 0
+      }
+    },
+    {
+      "file": "level128",
+      "path_id": 7968,
+      "class": "HealthManager",
+      "owner": "Pigeon (2)",
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 756
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 47076868096
+        },
+        "m_Name": "",
+        "audioPlayerPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 13871
+        },
+        "regularInvincibleAudio": {
+          "Clip": {
+            "m_FileID": 7,
+            "m_PathID": 1236
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 0.0
+        },
+        "blockHitPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 4907
+        },
+        "strikeNailPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 7232
+        },
+        "slashImpactPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 3957
+        },
+        "fireballHitPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 6311
+        },
+        "sharpShadowImpactPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 4768
+        },
+        "corpseSplatPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 6488
+        },
+        "enemyDeathSwordAudio": {
+          "Clip": {
+            "m_FileID": 7,
+            "m_PathID": 1266
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 0.0
+        },
+        "enemyDamageAudio": {
+          "Clip": {
+            "m_FileID": 7,
+            "m_PathID": 1206
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 0.0
+        },
+        "smallGeoPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 5687
+        },
+        "mediumGeoPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 6346
+        },
+        "largeGeoPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 6327
+        },
+        "hp": 1,
+        "enemyType": 0,
+        "effectOrigin": {
+          "x": 0.0,
+          "y": -0.20000000298023224,
+          "z": 0.0
+        },
+        "ignoreKillAll": 0,
+        "hpScale": {
+          "level1": 0,
+          "level2": 0,
+          "level3": 0
+        },
+        "battleScene": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "sendHitTo": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "sendKilledToObject": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "sendKilledToName": "",
+        "smallGeoDrops": 0,
+        "mediumGeoDrops": 0,
+        "largeGeoDrops": 0,
+        "megaFlingGeo": 0,
+        "hasAlternateHitAnimation": 0,
+        "alternateHitAnimation": "False",
+        "invincible": 0,
+        "invincibleFromDirection": 0,
+        "preventInvincibleEffect": 0,
+        "hasAlternateInvincibleSound": 0,
+        "alternateInvincibleSound": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "deathAudioSnapshot": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "hasSpecialDeath": 0,
+        "deathReset": 0,
+        "damageOverride": 0,
+        "ignoreAcid": 0,
+        "showGodfinderIcon": 0,
+        "showGodFinderDelay": 7.0,
+        "unlockBossScene": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "ignoreHazards": 0,
+        "ignoreWater": 0,
+        "invulnerableTime": 0.25,
+        "semiPersistent": 0,
+        "isDead": 0
+      }
+    },
+    {
+      "file": "level128",
+      "path_id": 7969,
+      "class": "HealthManager",
+      "owner": "Pigeon (3)",
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 1053
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 47076868096
+        },
+        "m_Name": "",
+        "audioPlayerPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 13871
+        },
+        "regularInvincibleAudio": {
+          "Clip": {
+            "m_FileID": 7,
+            "m_PathID": 1236
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 0.0
+        },
+        "blockHitPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 4907
+        },
+        "strikeNailPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 7232
+        },
+        "slashImpactPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 3957
+        },
+        "fireballHitPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 6311
+        },
+        "sharpShadowImpactPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 4768
+        },
+        "corpseSplatPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 6488
+        },
+        "enemyDeathSwordAudio": {
+          "Clip": {
+            "m_FileID": 7,
+            "m_PathID": 1266
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 0.0
+        },
+        "enemyDamageAudio": {
+          "Clip": {
+            "m_FileID": 7,
+            "m_PathID": 1206
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 0.0
+        },
+        "smallGeoPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 5687
+        },
+        "mediumGeoPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 6346
+        },
+        "largeGeoPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 6327
+        },
+        "hp": 1,
+        "enemyType": 0,
+        "effectOrigin": {
+          "x": 0.0,
+          "y": -0.20000000298023224,
+          "z": 0.0
+        },
+        "ignoreKillAll": 0,
+        "hpScale": {
+          "level1": 0,
+          "level2": 0,
+          "level3": 0
+        },
+        "battleScene": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "sendHitTo": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "sendKilledToObject": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "sendKilledToName": "",
+        "smallGeoDrops": 0,
+        "mediumGeoDrops": 0,
+        "largeGeoDrops": 0,
+        "megaFlingGeo": 0,
+        "hasAlternateHitAnimation": 0,
+        "alternateHitAnimation": "False",
+        "invincible": 0,
+        "invincibleFromDirection": 0,
+        "preventInvincibleEffect": 0,
+        "hasAlternateInvincibleSound": 0,
+        "alternateInvincibleSound": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "deathAudioSnapshot": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "hasSpecialDeath": 0,
+        "deathReset": 0,
+        "damageOverride": 0,
+        "ignoreAcid": 0,
+        "showGodfinderIcon": 0,
+        "showGodFinderDelay": 7.0,
+        "unlockBossScene": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "ignoreHazards": 0,
+        "ignoreWater": 0,
+        "invulnerableTime": 0.25,
+        "semiPersistent": 0,
+        "isDead": 0
+      }
+    },
+    {
+      "file": "level128",
+      "path_id": 7970,
+      "class": "HealthManager",
+      "owner": "Pigeon (1)",
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 231
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 47076868096
+        },
+        "m_Name": "",
+        "audioPlayerPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 13871
+        },
+        "regularInvincibleAudio": {
+          "Clip": {
+            "m_FileID": 7,
+            "m_PathID": 1236
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 0.0
+        },
+        "blockHitPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 4907
+        },
+        "strikeNailPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 7232
+        },
+        "slashImpactPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 3957
+        },
+        "fireballHitPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 6311
+        },
+        "sharpShadowImpactPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 4768
+        },
+        "corpseSplatPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 6488
+        },
+        "enemyDeathSwordAudio": {
+          "Clip": {
+            "m_FileID": 7,
+            "m_PathID": 1266
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 0.0
+        },
+        "enemyDamageAudio": {
+          "Clip": {
+            "m_FileID": 7,
+            "m_PathID": 1206
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 0.0
+        },
+        "smallGeoPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 5687
+        },
+        "mediumGeoPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 6346
+        },
+        "largeGeoPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 6327
+        },
+        "hp": 1,
+        "enemyType": 0,
+        "effectOrigin": {
+          "x": 0.0,
+          "y": -0.20000000298023224,
+          "z": 0.0
+        },
+        "ignoreKillAll": 0,
+        "hpScale": {
+          "level1": 0,
+          "level2": 0,
+          "level3": 0
+        },
+        "battleScene": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "sendHitTo": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "sendKilledToObject": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "sendKilledToName": "",
+        "smallGeoDrops": 0,
+        "mediumGeoDrops": 0,
+        "largeGeoDrops": 0,
+        "megaFlingGeo": 0,
+        "hasAlternateHitAnimation": 0,
+        "alternateHitAnimation": "False",
+        "invincible": 0,
+        "invincibleFromDirection": 0,
+        "preventInvincibleEffect": 0,
+        "hasAlternateInvincibleSound": 0,
+        "alternateInvincibleSound": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "deathAudioSnapshot": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "hasSpecialDeath": 0,
+        "deathReset": 0,
+        "damageOverride": 0,
+        "ignoreAcid": 0,
+        "showGodfinderIcon": 0,
+        "showGodFinderDelay": 7.0,
+        "unlockBossScene": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "ignoreHazards": 0,
+        "ignoreWater": 0,
+        "invulnerableTime": 0.25,
+        "semiPersistent": 0,
+        "isDead": 0
+      }
+    },
+    {
+      "file": "level128",
+      "path_id": 7973,
+      "class": "Recoil",
+      "owner": "Mossman_Runner",
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 736
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 6241124352
+        },
+        "m_Name": "",
+        "freezeInPlace": 0,
+        "stopVelocityXWhenRecoilingUp": 1,
+        "preventRecoilUp": 0,
+        "recoilSpeedBase": 10.0,
+        "recoilDuration": 0.15000000596046448
+      }
+    },
+    {
+      "file": "level128",
+      "path_id": 8002,
+      "class": "EnemyDeathEffects",
+      "owner": "Plant Trap",
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 1272
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 28538044416
+        },
+        "m_Name": "",
+        "corpsePrefab": {
+          "m_FileID": 3,
+          "m_PathID": 51
+        },
+        "isCorpseRecyclable": 0,
+        "corpseFacesRight": 0,
+        "corpseFlingSpeed": 10.0,
+        "corpseSpawnPoint": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "deathBroadcastEvent": "",
+        "effectOrigin": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "lowCorpseArc": 0,
+        "playerDataName": "SnapperTrap",
+        "recycle": 0,
+        "rotateCorpse": 1,
+        "audioSnapshotOnDeath": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "journalUpdateMessagePrefab": {
+          "m_FileID": 7,
+          "m_PathID": 4227
+        },
+        "enemyDeathType": 0,
+        "audioPlayerPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 13871
+        },
+        "enemyDeathSwordAudio": {
+          "Clip": {
+            "m_FileID": 7,
+            "m_PathID": 1266
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 1.0
+        },
+        "enemyDamageAudio": {
+          "Clip": {
+            "m_FileID": 7,
+            "m_PathID": 1206
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 1.0
+        },
+        "enemyDeathSwordClip": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "enemyDamageClip": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "deathWaveInfectedPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 4627
+        },
+        "deathWaveInfectedSmallPrefab": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "spatterOrangePrefab": {
+          "m_FileID": 7,
+          "m_PathID": 5554
+        },
+        "deathPuffMedPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 6471
+        },
+        "deathPuffLargePrefab": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "dreamEssenceCorpseGetPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 7307
+        },
+        "doKillFreeze": 1
+      }
+    },
+    {
+      "file": "level128",
+      "path_id": 8013,
+      "class": "EnemyDeathEffects",
+      "owner": "Mossman_Shaker",
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 1593
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 28538044416
+        },
+        "m_Name": "",
+        "corpsePrefab": {
+          "m_FileID": 3,
+          "m_PathID": 24
+        },
+        "isCorpseRecyclable": 0,
+        "corpseFacesRight": 0,
+        "corpseFlingSpeed": 15.0,
+        "corpseSpawnPoint": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "deathBroadcastEvent": "",
+        "effectOrigin": {
+          "x": 0.0,
+          "y": -0.20000000298023224,
+          "z": 0.0
+        },
+        "lowCorpseArc": 0,
+        "playerDataName": "MossmanShaker",
+        "recycle": 0,
+        "rotateCorpse": 0,
+        "audioSnapshotOnDeath": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "journalUpdateMessagePrefab": {
+          "m_FileID": 7,
+          "m_PathID": 4227
+        },
+        "enemyDeathType": 0,
+        "audioPlayerPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 13871
+        },
+        "enemyDeathSwordAudio": {
+          "Clip": {
+            "m_FileID": 7,
+            "m_PathID": 1266
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 1.0
+        },
+        "enemyDamageAudio": {
+          "Clip": {
+            "m_FileID": 7,
+            "m_PathID": 1206
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 1.0
+        },
+        "enemyDeathSwordClip": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "enemyDamageClip": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "deathWaveInfectedPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 4627
+        },
+        "deathWaveInfectedSmallPrefab": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "spatterOrangePrefab": {
+          "m_FileID": 7,
+          "m_PathID": 5554
+        },
+        "deathPuffMedPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 6471
+        },
+        "deathPuffLargePrefab": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "dreamEssenceCorpseGetPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 7307
+        },
+        "doKillFreeze": 1
+      }
+    },
+    {
+      "file": "level128",
+      "path_id": 8014,
+      "class": "EnemyDeathEffects",
+      "owner": "Mossman_Shaker (1)",
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 1282
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 28538044416
+        },
+        "m_Name": "",
+        "corpsePrefab": {
+          "m_FileID": 3,
+          "m_PathID": 24
+        },
+        "isCorpseRecyclable": 0,
+        "corpseFacesRight": 0,
+        "corpseFlingSpeed": 15.0,
+        "corpseSpawnPoint": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "deathBroadcastEvent": "",
+        "effectOrigin": {
+          "x": 0.0,
+          "y": -0.20000000298023224,
+          "z": 0.0
+        },
+        "lowCorpseArc": 0,
+        "playerDataName": "MossmanShaker",
+        "recycle": 0,
+        "rotateCorpse": 0,
+        "audioSnapshotOnDeath": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "journalUpdateMessagePrefab": {
+          "m_FileID": 7,
+          "m_PathID": 4227
+        },
+        "enemyDeathType": 0,
+        "audioPlayerPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 13871
+        },
+        "enemyDeathSwordAudio": {
+          "Clip": {
+            "m_FileID": 7,
+            "m_PathID": 1266
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 1.0
+        },
+        "enemyDamageAudio": {
+          "Clip": {
+            "m_FileID": 7,
+            "m_PathID": 1206
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 1.0
+        },
+        "enemyDeathSwordClip": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "enemyDamageClip": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "deathWaveInfectedPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 4627
+        },
+        "deathWaveInfectedSmallPrefab": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "spatterOrangePrefab": {
+          "m_FileID": 7,
+          "m_PathID": 5554
+        },
+        "deathPuffMedPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 6471
+        },
+        "deathPuffLargePrefab": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "dreamEssenceCorpseGetPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 7307
+        },
+        "doKillFreeze": 1
+      }
+    },
+    {
+      "file": "level128",
+      "path_id": 8020,
+      "class": "Walker",
+      "owner": "Mossman_Runner",
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 736
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 25669140480
+        },
+        "m_Name": "",
+        "lineOfSightDetector": {
+          "m_FileID": 0,
+          "m_PathID": 7908
+        },
+        "alertRange": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "ambush": 0,
+        "idleClip": "Idle",
+        "turnClip": "Turn",
+        "walkClip": "Walk",
+        "edgeXAdjuster": 0.0,
+        "preventScaleChange": 0,
+        "preventTurn": 0,
+        "pauseTimeMin": 2.5,
+        "pauseTimeMax": 1.5,
+        "pauseWaitMin": 4.0,
+        "pauseWaitMax": 1.5,
+        "pauses": 1,
+        "rightScale": -1.0,
+        "startInactive": 0,
+        "turnAfterIdlePercentage": 0,
+        "turnPause": 1.0,
+        "waitForHeroX": 0,
+        "waitHeroX": 0.0,
+        "walkSpeedL": -1.5,
+        "walkSpeedR": 1.5,
+        "ignoreHoles": 0,
+        "preventTurningToFaceHero": 0
+      }
+    },
+    {
+      "file": "level128",
+      "path_id": 8021,
+      "class": "HealthManager",
+      "owner": "Plant Trap",
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 1272
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 47076868096
+        },
+        "m_Name": "",
+        "audioPlayerPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 13871
+        },
+        "regularInvincibleAudio": {
+          "Clip": {
+            "m_FileID": 7,
+            "m_PathID": 1236
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 0.0
+        },
+        "blockHitPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 4907
+        },
+        "strikeNailPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 7232
+        },
+        "slashImpactPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 3957
+        },
+        "fireballHitPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 6311
+        },
+        "sharpShadowImpactPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 4768
+        },
+        "corpseSplatPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 6488
+        },
+        "enemyDeathSwordAudio": {
+          "Clip": {
+            "m_FileID": 7,
+            "m_PathID": 1266
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 0.0
+        },
+        "enemyDamageAudio": {
+          "Clip": {
+            "m_FileID": 7,
+            "m_PathID": 1206
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 0.0
+        },
+        "smallGeoPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 5687
+        },
+        "mediumGeoPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 6346
+        },
+        "largeGeoPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 6327
+        },
+        "hp": 16,
+        "enemyType": 0,
+        "effectOrigin": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "ignoreKillAll": 0,
+        "hpScale": {
+          "level1": 0,
+          "level2": 0,
+          "level3": 0
+        },
+        "battleScene": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "sendHitTo": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "sendKilledToObject": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "sendKilledToName": "",
+        "smallGeoDrops": 9,
+        "mediumGeoDrops": 0,
+        "largeGeoDrops": 0,
+        "megaFlingGeo": 0,
+        "hasAlternateHitAnimation": 0,
+        "alternateHitAnimation": "False",
+        "invincible": 0,
+        "invincibleFromDirection": 0,
+        "preventInvincibleEffect": 0,
+        "hasAlternateInvincibleSound": 0,
+        "alternateInvincibleSound": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "deathAudioSnapshot": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "hasSpecialDeath": 0,
+        "deathReset": 0,
+        "damageOverride": 0,
+        "ignoreAcid": 0,
+        "showGodfinderIcon": 0,
+        "showGodFinderDelay": 7.0,
+        "unlockBossScene": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "ignoreHazards": 0,
+        "ignoreWater": 0,
+        "invulnerableTime": 0.25,
+        "semiPersistent": 0,
+        "isDead": 0
+      }
+    },
+    {
+      "file": "level128",
+      "path_id": 8034,
+      "class": "HealthManager",
+      "owner": "Mossman_Shaker",
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 1593
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 47076868096
+        },
+        "m_Name": "",
+        "audioPlayerPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 13871
+        },
+        "regularInvincibleAudio": {
+          "Clip": {
+            "m_FileID": 7,
+            "m_PathID": 1236
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 0.0
+        },
+        "blockHitPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 4907
+        },
+        "strikeNailPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 7232
+        },
+        "slashImpactPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 3957
+        },
+        "fireballHitPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 6311
+        },
+        "sharpShadowImpactPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 4768
+        },
+        "corpseSplatPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 6488
+        },
+        "enemyDeathSwordAudio": {
+          "Clip": {
+            "m_FileID": 7,
+            "m_PathID": 1266
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 0.0
+        },
+        "enemyDamageAudio": {
+          "Clip": {
+            "m_FileID": 7,
+            "m_PathID": 1206
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 0.0
+        },
+        "smallGeoPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 5687
+        },
+        "mediumGeoPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 6346
+        },
+        "largeGeoPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 6327
+        },
+        "hp": 15,
+        "enemyType": 0,
+        "effectOrigin": {
+          "x": 0.0,
+          "y": -0.20000000298023224,
+          "z": 0.0
+        },
+        "ignoreKillAll": 0,
+        "hpScale": {
+          "level1": 0,
+          "level2": 0,
+          "level3": 0
+        },
+        "battleScene": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "sendHitTo": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "sendKilledToObject": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "sendKilledToName": "",
+        "smallGeoDrops": 5,
+        "mediumGeoDrops": 0,
+        "largeGeoDrops": 0,
+        "megaFlingGeo": 0,
+        "hasAlternateHitAnimation": 0,
+        "alternateHitAnimation": "False",
+        "invincible": 0,
+        "invincibleFromDirection": 0,
+        "preventInvincibleEffect": 0,
+        "hasAlternateInvincibleSound": 0,
+        "alternateInvincibleSound": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "deathAudioSnapshot": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "hasSpecialDeath": 0,
+        "deathReset": 0,
+        "damageOverride": 0,
+        "ignoreAcid": 0,
+        "showGodfinderIcon": 0,
+        "showGodFinderDelay": 7.0,
+        "unlockBossScene": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "ignoreHazards": 0,
+        "ignoreWater": 0,
+        "invulnerableTime": 0.25,
+        "semiPersistent": 0,
+        "isDead": 0
+      }
+    },
+    {
+      "file": "level128",
+      "path_id": 8035,
+      "class": "HealthManager",
+      "owner": "Mossman_Shaker (1)",
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 1282
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 47076868096
+        },
+        "m_Name": "",
+        "audioPlayerPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 13871
+        },
+        "regularInvincibleAudio": {
+          "Clip": {
+            "m_FileID": 7,
+            "m_PathID": 1236
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 0.0
+        },
+        "blockHitPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 4907
+        },
+        "strikeNailPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 7232
+        },
+        "slashImpactPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 3957
+        },
+        "fireballHitPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 6311
+        },
+        "sharpShadowImpactPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 4768
+        },
+        "corpseSplatPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 6488
+        },
+        "enemyDeathSwordAudio": {
+          "Clip": {
+            "m_FileID": 7,
+            "m_PathID": 1266
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 0.0
+        },
+        "enemyDamageAudio": {
+          "Clip": {
+            "m_FileID": 7,
+            "m_PathID": 1206
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 0.0
+        },
+        "smallGeoPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 5687
+        },
+        "mediumGeoPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 6346
+        },
+        "largeGeoPrefab": {
+          "m_FileID": 7,
+          "m_PathID": 6327
+        },
+        "hp": 15,
+        "enemyType": 0,
+        "effectOrigin": {
+          "x": 0.0,
+          "y": -0.20000000298023224,
+          "z": 0.0
+        },
+        "ignoreKillAll": 0,
+        "hpScale": {
+          "level1": 0,
+          "level2": 0,
+          "level3": 0
+        },
+        "battleScene": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "sendHitTo": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "sendKilledToObject": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "sendKilledToName": "",
+        "smallGeoDrops": 5,
+        "mediumGeoDrops": 0,
+        "largeGeoDrops": 0,
+        "megaFlingGeo": 0,
+        "hasAlternateHitAnimation": 0,
+        "alternateHitAnimation": "False",
+        "invincible": 0,
+        "invincibleFromDirection": 0,
+        "preventInvincibleEffect": 0,
+        "hasAlternateInvincibleSound": 0,
+        "alternateInvincibleSound": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "deathAudioSnapshot": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "hasSpecialDeath": 0,
+        "deathReset": 0,
+        "damageOverride": 0,
+        "ignoreAcid": 0,
+        "showGodfinderIcon": 0,
+        "showGodFinderDelay": 7.0,
+        "unlockBossScene": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "ignoreHazards": 0,
+        "ignoreWater": 0,
+        "invulnerableTime": 0.25,
+        "semiPersistent": 0,
+        "isDead": 0
+      }
+    }
+  ],
+  "slash_prefabs": [
+    {
+      "file": "resources.assets",
+      "path_id": 20927,
+      "class": "NailSlash",
+      "owner": "DownSlash",
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 4734
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 33554432,
+          "m_PathID": 54895050752
+        },
+        "m_Name": "",
+        "animName": "DownSlashEffect",
+        "scale": {
+          "x": 1.125,
+          "y": 1.280019998550415,
+          "z": 1.0
+        }
+      }
+    },
+    {
+      "file": "resources.assets",
+      "path_id": 21620,
+      "class": "NailSlash",
+      "owner": "WallSlash",
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 4189
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 33554432,
+          "m_PathID": 54895050752
+        },
+        "m_Name": "",
+        "animName": "SlashEffect",
+        "scale": {
+          "x": -1.6200000047683716,
+          "y": 1.6452440023422241,
+          "z": 1.0
+        }
+      }
+    },
+    {
+      "file": "resources.assets",
+      "path_id": 21961,
+      "class": "NailSlash",
+      "owner": "AltSlash",
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 5053
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 33554432,
+          "m_PathID": 54895050752
+        },
+        "m_Name": "",
+        "animName": "SlashEffectAlt",
+        "scale": {
+          "x": 1.2569700479507446,
+          "y": 1.4224339723587036,
+          "z": 0.0
+        }
+      }
+    },
+    {
+      "file": "resources.assets",
+      "path_id": 24128,
+      "class": "NailSlash",
+      "owner": "UpSlash",
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 6396
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 33554432,
+          "m_PathID": 54895050752
+        },
+        "m_Name": "",
+        "animName": "UpSlashEffect",
+        "scale": {
+          "x": 1.149999976158142,
+          "y": 1.399999976158142,
+          "z": 1.0
+        }
+      }
+    },
+    {
+      "file": "resources.assets",
+      "path_id": 24236,
+      "class": "NailSlash",
+      "owner": "Slash",
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 4834
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 33554432,
+          "m_PathID": 54895050752
+        },
+        "m_Name": "",
+        "animName": "SlashEffect",
+        "scale": {
+          "x": 1.6010780334472656,
+          "y": 1.6452440023422241,
+          "z": 0.0
+        }
+      }
+    }
+  ],
+  "time_manager": [
+    {
+      "file": "globalgamemanagers",
+      "path_id": 8,
+      "data": {
+        "Fixed Timestep": {
+          "m_Count": 2822399,
+          "m_Rate": {
+            "m_Denominator": 1,
+            "m_Numerator": 141120000
+          }
+        },
+        "Maximum Allowed Timestep": 0.3333333432674408,
+        "m_TimeScale": 1.0,
+        "Maximum Particle Timestep": 0.029999999329447746
+      }
+    }
+  ],
+  "errors": [],
+  "class_counts": {
+    "level128": {
+      "tk2dSprite": 28,
+      "tk2dSpriteAnimator": 27,
+      "tk2dTileMap": 1,
+      "PlayMakerFSM": 70,
+      "NonBouncer": 22,
+      "NonSlider": 10,
+      "PlayMakerFixedUpdate": 17,
+      "SetZ": 15,
+      "SpriteFlash": 8,
+      "FSMActivator": 4,
+      "HazardRespawnMarker": 7,
+      "GateSnap": 2,
+      "ParticleSystemCollisionLagFix": 3,
+      "SetParticleScale": 8,
+      "PlayMakerUnity2DProxy": 3,
+      "HazardRespawnTrigger": 5,
+      "PlayMakerUnity2d": 1,
+      "PrefabSwapper": 1,
+      "ParallaxSorter": 1,
+      "PlayMakerCollisionEnter2D": 39,
+      "GrassCut": 61,
+      "PlayMakerCollisionStay2D": 14,
+      "PlayMakerTriggerStay": 3,
+      "GrassBehaviour": 61,
+      "ParticleSystemAutoRecycle": 40,
+      "PlayMakerTriggerEnter2D": 1,
+      "DeactivateInDarknessWithoutLantern": 5,
+      "PlayMakerTriggerExit2D": 1,
+      "PlayMakerCollisionExit2D": 1,
+      "PlayMakerTriggerStay2D": 1,
+      "BlurPlane": 1,
+      "DamageHero": 12,
+      "Recoil": 7,
+      "Walker": 3,
+      "DustyPlatform": 7,
+      "TriggerEnterEvent": 2,
+      "EnemyDeathEffects": 8,
+      "LineOfSightDetector": 3,
+      "Breakable": 10,
+      "InfectedEnemyEffects": 8,
+      "KeepWorldScalePositive": 1,
+      "HealthManager": 16,
+      "DeactivateAfter2dtkAnimation": 10,
+      "ExtraDamageable": 13,
+      "EnemyDreamnailReaction": 8,
+      "GrassSpriteBehaviour": 14,
+      "AlertRange": 3,
+      "EnemyDeathEffectsNoEffect": 8,
+      "AcidCorpseSplash": 2,
+      "Roof": 10,
+      "AreaTitleController": 1,
+      "SetMaterialPropertyBlocks": 2,
+      "SceneManager": 1,
+      "CameraLockArea": 3,
+      "TransitionPoint": 2,
+      "GeoRock": 1,
+      "PersistentBoolItem": 5,
+      "ObjectBounce": 1
+    },
+    "resources.assets": {
+      "ThemeStyleSheet": 2,
+      "MusicCue": 1,
+      "RandomAudioClipTable": 1,
+      "GamepadVibration": 29,
+      "PS5VibrationData": 36,
+      "VibrationDataAsset": 44,
+      "AchievementsList": 1,
+      "BossScene": 63,
+      "CleanScenePrefabs": 1,
+      "GameConfig": 1,
+      "GameVersionData": 1,
+      "SceneDefaultSettings": 1,
+      "TMP_FontAsset": 3,
+      "LocalizationSettings": 1,
+      "LocalizationProjectSettings": 1,
+      "PlayMakerPrefs": 1,
+      "FsmTemplate": 52,
+      "PlayMakerGlobals": 1,
+      "PanelSettings": 1,
+      "BossSequence": 6,
+      "AchievementIDMap": 3,
+      "References": 1,
+      "SceneTeleportMap": 1,
+      "TMP_SpriteAsset": 1,
+      "TMP_StyleSheet": 1,
+      "TMP_Settings": 1,
+      "WorldInfo": 1,
+      "StyleSheet": 2,
+      "VisualTreeAsset": 1,
+      "PlayMakerFixedUpdate": 122,
+      "VibrationPlayer": 16,
+      "DisableAfterTime": 1,
+      "GameManager": 1,
+      "PlayMakerFSM": 1040,
+      "tk2dSpriteCollectionData": 39,
+      "tk2dSpriteAnimator": 353,
+      "tk2dSpriteAnimation": 33,
+      "PlayMakerUnity2d": 1,
+      "HeroController": 1,
+      "tk2dSprite": 367,
+      "HeroAnimationController": 1,
+      "TextContainer": 472,
+      "MenuScreen": 21,
+      "KeepWorldScalePositive": 41,
+      "Image": 607,
+      "AutoLocalizeTextUI": 193,
+      "SetParticleScale": 122,
+      "TextMeshPro": 472,
+      "EventTrigger": 70,
+      "Text": 408,
+      "SetTextMeshProGameText": 387,
+      "FixVerticalAlign": 204,
+      "ZeroAlphaOnStart": 75,
+      "ParticleSystemAutoDestroy": 8,
+      "CharmItem": 41,
+      "NonBouncer": 15,
+      "SpriteFlash": 27,
+      "ContentSizeFitter": 91,
+      "InvulnerablePulse": 1,
+      "ParticleSystemAutoRecycle": 31,
+      "MenuSetting": 19,
+      "EventSystem": 1,
+      "SetZ": 7,
+      "SceneParticlesController": 1,
+      "SceneColorManager": 1,
+      "ObjectBounce": 17,
+      "SaveSlotButton": 4,
+      "MenuButton": 70,
+      "CameraTarget": 1,
+      "Slider": 5,
+      "FastNoise": 1,
+      "ActiveRegion": 1,
+      "JournalEntryStats": 170,
+      "NailSlash": 5,
+      "SceneManager": 1,
+      "ClearSaveButton": 4,
+      "ActionButtonIcon": 32,
+      "ConveyorMovement": 2,
+      "ConveyorMovementHero": 1,
+      "VerticalLayoutGroup": 12,
+      "TimeScaleIndependentUpdate": 1,
+      "InputHandler": 1,
+      "CharmIconList": 1,
+      "MeshSortingOrder": 240,
+      "GameCameras": 1,
+      "BrightnessEffect": 1,
+      "OverscanSetting": 1,
+      "OnScreenDebugInfo": 1,
+      "PlayMakerUnity2DProxy": 2,
+      "SetVersionNumber": 1,
+      "SaveProfileMPSlots": 4,
+      "RemoteDisableChild": 1,
+      "PreselectOption": 9,
+      "MenuOptionHorizontal": 16,
+      "MenuPreventDeselect": 7,
+      "SaveProfileHealthBar": 4,
+      "ObjectPool": 1,
+      "GameMap": 1,
+      "Mask": 2,
+      "HeroAudioController": 1,
+      "BloomOptimized": 1,
+      "MainMenuOptions": 1,
+      "UIButtonSkins": 1,
+      "BrightnessSetting": 1,
+      "MenuAudioSlider": 3,
+      "SpriteTweenColorNeutral": 1,
+      "AutoRecycleSelf": 35,
+      "AudioSourcePitchRandomizer": 1,
+      "GeoCounter": 1,
+      "DamageEffectTicker": 7,
+      "JournalList": 1,
+      "DialogueBox": 2,
+      "SaveSlotBackgrounds": 1,
+      "MenuAchievementsList": 1,
+      "UIManager": 1,
+      "MenuAudioController": 1,
+      "ResolutionCountdownTimer": 1,
+      "ColorCorrectionCurves": 1,
+      "CameraFade": 1,
+      "MenuResolutionSetting": 1,
+      "RecyclableScrollRect": 1,
+      "MenuLanguageSetting": 1,
+      "tk2dCamera": 1,
+      "MenuScroller": 1,
+      "HeroBox": 1,
+      "BuildEquippedCharms": 1,
+      "ForceCameraAspect": 1,
+      "CameraController": 1,
+      "Button": 1,
+      "InputModuleActionAdaptor": 1,
+      "CanvasScaler": 4,
+      "PersonalObjectPool": 2,
+      "RoughMapRoom": 101,
+      "ChangeFontByLanguage": 348,
+      "RecycleAfter2dtkAnimation": 20,
+      "ReduceParticleEffects": 77,
+      "SimpleSpriteFade": 11,
+      "PauseMenuButton": 3,
+      "MappableKey": 13,
+      "PlayMakerCollisionEnter2D": 49,
+      "MappableControllerButton": 12,
+      "FlamePin": 18,
+      "GrubPin": 44,
+      "DeactivateAfterDelay": 8,
+      "GetTMProLeftVertex": 6,
+      "SpinSelfSimple": 5,
+      "DeactivateAfter2dtkAnimation": 91,
+      "ActiveRecycler": 2,
+      "BrummFlamePin": 2,
+      "FaceAngleSimple": 2,
+      "PlayMakerTriggerExit2D": 1,
+      "MenuStyleSetting": 1,
+      "AudioLoopMaster": 1,
+      "SplashAnimator": 6,
+      "SetAngleToVelocity": 2,
+      "GrimmEnemyRange": 1,
+      "PlayAudioAndRecycle": 3,
+      "ControllerDetect": 1,
+      "GeoControl": 3,
+      "UnboldIfCJK": 1,
+      "PlayMakerTriggerEnter2D": 1,
+      "PlayMakerTriggerStay": 1,
+      "SpatterOrange": 4,
+      "VideoMenuOptions": 1,
+      "WaveEffectControl": 6,
+      "MenuFrameCapSetting": 1,
+      "KeepInScene": 1,
+      "AchievementHandler": 1,
+      "SetZRandom": 3,
+      "GameMenuOptions": 1,
+      "SpinSelf": 1,
+      "PlayMakerCollisionExit2D": 1,
+      "HUDCamera": 1,
+      "PlayMakerCollisionStay2D": 1,
+      "PlayMakerTriggerStay2D": 1,
+      "InvCharmBackboard": 40,
+      "InvAnimateUpAndDown": 10,
+      "PlatformSpecificLocalisation": 10,
+      "FadeGroup": 22,
+      "Throbber": 12,
+      "CharmDisplay": 40,
+      "DeactivateGameObjectPerBuildType": 2,
+      "EventRegister": 54,
+      "DashEffect": 1,
+      "GlobalPrefabDefaults": 1,
+      "SimpleFadeOut": 84,
+      "MapNextAreaDisplay": 71,
+      "InventoryArrowContainer": 2,
+      "CollisionEnterEvent": 1,
+      "InvItemDisplay": 6,
+      "RandomRotationRange": 6,
+      "InvMarker": 24,
+      "DisplayOnWorldMapOnly": 14,
+      "KillOnContact": 1,
+      "KnightHatchling": 1,
+      "LinkRendererState": 4,
+      "EnemyHitEffectsShade": 1,
+      "TriggerEnterEvent": 5,
+      "EngagedUserPanel": 2,
+      "RectMask2D": 3,
+      "LogoLanguage": 1,
+      "PushableRubble": 4,
+      "GodfinderGateIcon": 5,
+      "JumpEffects": 1,
+      "GodfinderGateIconManager": 1,
+      "MenuButtonChineseListCondition": 4,
+      "MenuButtonList": 10,
+      "SoulOrb": 1,
+      "InvMarkerCollide": 1,
+      "TMP_SubMesh": 4,
+      "AudioManager": 1,
+      "SetPosIfPlayerdataBool": 8,
+      "LimitSendEvents": 5,
+      "InvNailArtBackboard": 1,
+      "MenuButtonIcon": 6,
+      "Recoil": 1,
+      "Scrollbar": 2,
+      "DisplayItemAmount": 9,
+      "RawImage": 3,
+      "HealthManager": 1,
+      "ConnectControllerPanel": 2,
+      "MenuButtonGraphicsListCondition": 1,
+      "StartGameEventTrigger": 3,
+      "HollowKnightInputModule": 1,
+      "MenuButtonControllerListCondition": 1,
+      "DamageHero": 6,
+      "ContentPackDetailsUI": 1,
+      "LoadingCanvas": 1,
+      "EnemyDeathEffects": 1,
+      "LoadingSpinner": 4,
+      "ProgressSaveMessagePanel": 1,
+      "AchievementPopup": 1,
+      "GodfinderIcon": 1,
+      "SpellFluke": 2,
+      "MapMarkerButton": 3,
+      "ParticleSystemCollisionLagFix": 1,
+      "DeactivateIfPlayerdataFalse": 4,
+      "DebrisParticle": 4,
+      "LayoutElement": 2,
+      "AchievementPopupHandler": 1,
+      "MapMarkerMenu": 1,
+      "MenuScrollerBasic": 1,
+      "CinematicSkipPopup": 1,
+      "ScrollBarHandle": 2,
+      "FinishingRigidBody": 3,
+      "BlurManager": 1,
+      "MenuButtonQuitListCondition": 1,
+      "LightBlurredBackground": 1,
+      "ScrollRect": 1,
+      "GameCameraTextureDisplay": 1,
+      "HardLandEffect": 1,
+      "DeactivateIfPlayerdataTrue": 3,
+      "HorizontalLayoutGroup": 1,
+      "SoftMaskScript": 1,
+      "EngagementPromptPanel": 1,
+      "GlobControl": 1,
+      "MenuButtonListPlatformCondition": 4,
+      "MenuButtonSwitchUserListCondition": 1,
+      "CharmVibrations": 1,
+      "PromptMarker": 1,
+      "AlertRange": 1,
+      "DamageEnemies": 1,
+      "WeaverlingEnemyList": 1,
+      "MenuButtonKeyboardListCondition": 1,
+      "InvNailSprite": 1,
+      "RandomScale": 1,
+      "SoftLandEffect": 1,
+      "GraphicRaycaster": 1,
+      "CheckpointSprite": 1,
+      "InvVesselFragments": 1,
+      "GodfinderInvIcon": 1,
+      "SpriteFadePulse": 1,
+      "InvRelicBackboard": 1,
+      "LineOfSightDetector": 1,
+      "AreaTitle": 1,
+      "RandomRotation": 2,
+      "ControllerButtonLabel": 117,
+      "ControllerButtonPositions": 9,
+      "MenuButtonAdvancedControllerListCondition": 2,
+      "TextMeshProUGUI": 20,
+      "DisplayFrozenCamera": 1,
+      "VibrationLocalisation": 2,
+      "CameraRenderScaled": 1,
+      "CameraRenderScaledApply": 1,
+      "MenuButtonSaveImportCondition": 1,
+      "HeroVibrationController": 1,
+      "MaskerBlackout": 1,
+      "NestedFadeGroupSpriteRenderer": 2,
+      "NestedFadeGroup": 2,
+      "MenuButtonAchievementListCondition": 2,
+      "MenuButtonSaveImport": 1,
+      "DarknessCameraEffect": 1,
+      "CheatCodeListener": 1,
+      "MenuAchievement": 1,
+      "HudGlobalHide": 1,
+      "DebandEffect": 1,
+      "PlayMakerLateUpdate": 1,
+      "NestedFadeGroupFloatEvent": 1,
+      "MenuButtonLimitedGraphicsCondition": 1,
+      "NativeInputModuleManager": 1,
+      "InControlManager": 1
+    },
+    "globalgamemanagers": {}
+  }
+}

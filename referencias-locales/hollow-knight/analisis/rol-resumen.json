@@ -1,0 +1,544 @@
+{
+ "amuletos": [
+  {
+   "id": 1,
+   "nombre": "Enjambre recolector",
+   "muescas": 1
+  },
+  {
+   "id": 2,
+   "nombre": "Brújula caprichosa",
+   "muescas": 1
+  },
+  {
+   "id": 3,
+   "nombre": "Canción de larvas",
+   "muescas": 1
+  },
+  {
+   "id": 4,
+   "nombre": "Coraza robusta",
+   "muescas": 2
+  },
+  {
+   "id": 5,
+   "nombre": "Coraza de baldur",
+   "muescas": 2
+  },
+  {
+   "id": 6,
+   "nombre": "Furia de los caídos",
+   "muescas": 2
+  },
+  {
+   "id": 7,
+   "nombre": "Concentración rápida",
+   "muescas": 3
+  },
+  {
+   "id": 8,
+   "nombre": "Corazón de saviavida",
+   "muescas": 2
+  },
+  {
+   "id": 9,
+   "nombre": "Núcleo de saviavida",
+   "muescas": 3
+  },
+  {
+   "id": 10,
+   "nombre": "Blasón del defensor",
+   "muescas": 1
+  },
+  {
+   "id": 11,
+   "nombre": "Tremanido",
+   "muescas": 3
+  },
+  {
+   "id": 12,
+   "nombre": "Espinas de agonía",
+   "muescas": 1
+  },
+  {
+   "id": 13,
+   "nombre": "Marca de orgullo",
+   "muescas": 3
+  },
+  {
+   "id": 14,
+   "nombre": "Cuerpo firme",
+   "muescas": 1
+  },
+  {
+   "id": 15,
+   "nombre": "Duro golpe",
+   "muescas": 2
+  },
+  {
+   "id": 16,
+   "nombre": "Sombra afilada",
+   "muescas": 2
+  },
+  {
+   "id": 17,
+   "nombre": "Hongo con esporas",
+   "muescas": 1
+  },
+  {
+   "id": 18,
+   "nombre": "Largoaguijón",
+   "muescas": 2
+  },
+  {
+   "id": 19,
+   "nombre": "Piedra de chamán",
+   "muescas": 3
+  },
+  {
+   "id": 20,
+   "nombre": "Atrapaalmas",
+   "muescas": 2
+  },
+  {
+   "id": 21,
+   "nombre": "Devoraalmas",
+   "muescas": 4
+  },
+  {
+   "id": 22,
+   "nombre": "Útero brillante",
+   "muescas": 2
+  },
+  {
+   "id": 23,
+   "nombre": "Corazón frágil",
+   "muescas": 2
+  },
+  {
+   "id": 24,
+   "nombre": "Codicia frágil",
+   "muescas": 2
+  },
+  {
+   "id": 25,
+   "nombre": "Fuerza frágil",
+   "muescas": 3
+  },
+  {
+   "id": 26,
+   "nombre": "Gloria del Maestro de aguijones",
+   "muescas": 1
+  },
+  {
+   "id": 27,
+   "nombre": "Bendición de Joni",
+   "muescas": 4
+  },
+  {
+   "id": 28,
+   "nombre": "Forma de Unn",
+   "muescas": 2
+  },
+  {
+   "id": 29,
+   "nombre": "Sangrecolmena",
+   "muescas": 4
+  },
+  {
+   "id": 30,
+   "nombre": "Portador onírico",
+   "muescas": 1
+  },
+  {
+   "id": 31,
+   "nombre": "Maestro de las embestidas",
+   "muescas": 2
+  },
+  {
+   "id": 32,
+   "nombre": "Corte rápido",
+   "muescas": 3
+  },
+  {
+   "id": 33,
+   "nombre": "Tuercehechizos",
+   "muescas": 2
+  },
+  {
+   "id": 34,
+   "nombre": "Concentración profunda",
+   "muescas": 4
+  },
+  {
+   "id": 35,
+   "nombre": "Elegía de la Larvamosca",
+   "muescas": 3
+  },
+  {
+   "id": 36,
+   "nombre": "Corazón del vacío / Alma de rey (cambia)",
+   "muescas": 5
+  },
+  {
+   "id": 37,
+   "nombre": "Maestro de Sprints",
+   "muescas": 1
+  },
+  {
+   "id": 38,
+   "nombre": "Escudo Onírico",
+   "muescas": 3
+  },
+  {
+   "id": 39,
+   "nombre": "Canción de Tejedora",
+   "muescas": 2
+  },
+  {
+   "id": 40,
+   "nombre": "Niño de Grimm",
+   "muescas": 2
+  }
+ ],
+ "distribucion_muescas": {
+  "1": 10,
+  "2": 16,
+  "3": 9,
+  "4": 4,
+  "5": 1
+ },
+ "muescas_totales_amuletos": 85,
+ "enemigos_instancias": 1479,
+ "enemigos_tipos": 170,
+ "golpes_para_matar": {
+  "5": {
+   "mediana": 4,
+   "p75": 6,
+   "max": 90,
+   "un_golpe": 0.037,
+   "hasta_3": 0.434
+  },
+  "9": {
+   "mediana": 3,
+   "p75": 4,
+   "max": 50,
+   "un_golpe": 0.118,
+   "hasta_3": 0.709
+  },
+  "13": {
+   "mediana": 2,
+   "p75": 3,
+   "max": 35,
+   "un_golpe": 0.247,
+   "hasta_3": 0.828
+  },
+  "17": {
+   "mediana": 2,
+   "p75": 2,
+   "max": 27,
+   "un_golpe": 0.451,
+   "hasta_3": 0.934
+  },
+  "21": {
+   "mediana": 1,
+   "p75": 2,
+   "max": 22,
+   "un_golpe": 0.596,
+   "hasta_3": 0.947
+  }
+ },
+ "geo_total_enemigos_una_vez": 14637,
+ "geo_por_hp_mediana": 0.3,
+ "geo_por_area": {
+  "Deepnest": {
+   "enemigos": 271,
+   "geo": 3297
+  },
+  "Mines": {
+   "enemigos": 107,
+   "geo": 1781
+  },
+  "Crossroads": {
+   "enemigos": 190,
+   "geo": 1589
+  },
+  "Fungus1": {
+   "enemigos": 168,
+   "geo": 1436
+  },
+  "Ruins1": {
+   "enemigos": 116,
+   "geo": 1208
+  },
+  "Fungus3": {
+   "enemigos": 164,
+   "geo": 1184
+  },
+  "Ruins2": {
+   "enemigos": 74,
+   "geo": 1000
+  },
+  "Fungus2": {
+   "enemigos": 151,
+   "geo": 998
+  },
+  "Abyss": {
+   "enemigos": 75,
+   "geo": 518
+  },
+  "Ruins": {
+   "enemigos": 6,
+   "geo": 508
+  },
+  "Hive": {
+   "enemigos": 24,
+   "geo": 416
+  },
+  "Waterways": {
+   "enemigos": 63,
+   "geo": 394
+  },
+  "RestingGrounds": {
+   "enemigos": 7,
+   "geo": 132
+  },
+  "Cliffs": {
+   "enemigos": 44,
+   "geo": 114
+  },
+  "Room": {
+   "enemigos": 12,
+   "geo": 45
+  },
+  "Tutorial": {
+   "enemigos": 7,
+   "geo": 17
+  }
+ },
+ "precios_por_categoria": {
+  "Otros": {
+   "n": 13,
+   "min": 50,
+   "max": 4500,
+   "suma": 13176,
+   "items": {
+    "CITY_LIFT_1": 150,
+    "TUK_RANCIDEGG_MIN": 80,
+    "TUK_RANCIDEGG_MAX": 100,
+    "BANK_TRANSACTION_AMOUNT": 50,
+    "BANK_THEFT_LIMIT": 2500,
+    "SIMPLE_KEY_SLY": 950,
+    "WISH_FOUNTAIN": 3000,
+    "RANCID_EGG_SLY": 60,
+    "NAILMASTER_ORO": 800,
+    "BANK_LIMIT": 4500,
+    "SALUBRA_BLESSING": 800,
+    "BANK_OPEN_ACCT": 100,
+    "LEGEATER_SOMETHING": 86
+   }
+  },
+  "Muescas": {
+   "n": 4,
+   "min": 120,
+   "max": 1400,
+   "suma": 2920,
+   "items": {
+    "NOTCH_SALUBRA_4": 1400,
+    "NOTCH_SALUBRA_1": 120,
+    "NOTCH_SALUBRA_2": 500,
+    "NOTCH_SALUBRA_3": 900
+   }
+  },
+  "Amuletos": {
+   "n": 13,
+   "min": 120,
+   "max": 800,
+   "suma": 4360,
+   "items": {
+    "CHARM_NORECOIL": 120,
+    "CHARM_BLUEHEALTHSMALL": 250,
+    "CHARM_GEODROPUP": 200,
+    "CHARM_LONGNAIL": 300,
+    "CHARM_HATCHLING": 200,
+    "CHARM_COMPASS": 220,
+    "CHARM_ENEMYRECOILUP": 350,
+    "CHARM_QUICKFOCUS": 800,
+    "CHARM_SOULDRAIN": 800,
+    "CHARM_SPRINTMASTER": 400,
+    "CHARM_GEOGATHERER": 300,
+    "CHARM_STALWARTSHELL": 200,
+    "CHARM_SPELLDMGUP": 220
+   }
+  },
+  "Peajes": {
+   "n": 6,
+   "min": 50,
+   "max": 250,
+   "suma": 710,
+   "items": {
+    "TOLL_BENCH_ROYALGARDENS": 150,
+    "TOLL_BENCH_RUINS_1": 150,
+    "TOLL_GATE_MINES": 50,
+    "TOLL_GATE_DEEPNEST": 50,
+    "TOLL_GATE_GREENPATH": 60,
+    "TOLL_BENCH_ABYSS": 250
+   }
+  },
+  "Coliseo (entrada)": {
+   "n": 3,
+   "min": 100,
+   "max": 800,
+   "suma": 1350,
+   "items": {
+    "COLOSSEUM_SILVER": 450,
+    "COLOSSEUM_BRONZE": 100,
+    "COLOSSEUM_GOLD": 800
+   }
+  },
+  "Estaciones de ciervo": {
+   "n": 9,
+   "min": 50,
+   "max": 300,
+   "suma": 1610,
+   "items": {
+    "STAGWAY_GREENPATH": 140,
+    "STAGWAY_CROSSROADS": 50,
+    "STAGWAY_ROYAL_GARDENS": 200,
+    "STAGWAY_HIDDEN": 300,
+    "STAGWAY_RUINS_2": 300,
+    "STAGWAY_RUINS_1": 200,
+    "STAGWAY_FUNGUS_STATION": 120,
+    "STAGWAY_DEEPNEST": 250,
+    "STAGWAY_RESTING_GROUNDS": 50
+   }
+  },
+  "Marcas de mapa": {
+   "n": 12,
+   "min": 100,
+   "max": 210,
+   "suma": 1440,
+   "items": {
+    "PIN_DREAMPLANT": 150,
+    "PIN_SPA": 100,
+    "PIN_STAG": 100,
+    "MARKER_Y": 100,
+    "MARKER_R": 100,
+    "MARKER_W": 210,
+    "PIN_GHOST": 180,
+    "PIN_COCOON": 100,
+    "PIN_BENCH": 100,
+    "PIN_TRAM": 100,
+    "PIN_SHOP": 100,
+    "MARKER_B": 100
+   }
+  },
+  "Amuletos frágiles": {
+   "n": 6,
+   "min": 150,
+   "max": 600,
+   "suma": 1900,
+   "items": {
+    "CHARM_GLASS_HP_BRK": 200,
+    "CHARM_GLASS_ATTACK_BRK": 350,
+    "CHARM_GLASS_GEO": 250,
+    "CHARM_GLASS_ATTACK": 600,
+    "CHARM_GLASS_GEO_BRK": 150,
+    "CHARM_GLASS_HP": 350
+   }
+  },
+  "Mapas": {
+   "n": 13,
+   "min": 40,
+   "max": 200,
+   "suma": 1515,
+   "items": {
+    "MAP_DEEPNEST": 50,
+    "MAP_RESTING_GROUNDS": 75,
+    "MAP_ROYAL_GARDENS": 200,
+    "MAP_CLIFFS": 100,
+    "MAP_FOG_CANYON": 200,
+    "MAP_GREENPATH": 80,
+    "MAP_WATERWAYS": 100,
+    "MAP_ABYSS": 150,
+    "MAP_CROSSROADS": 40,
+    "MAP_MINES": 150,
+    "MAP_FUNGAL_WASTES": 100,
+    "MAP_CITY": 120,
+    "MAP_OUTSKIRTS": 150
+   }
+  },
+  "Fragmentos de máscara": {
+   "n": 4,
+   "min": 150,
+   "max": 1500,
+   "suma": 2950,
+   "items": {
+    "HEARTPIECE_SLY_1": 150,
+    "HEARTPIECE_SLY_3": 800,
+    "HEARTPIECE_SLY_2": 500,
+    "HEARTPIECE_SLY_4": 1500
+   }
+  },
+  "Objetos": {
+   "n": 3,
+   "min": 120,
+   "max": 1800,
+   "suma": 2720,
+   "items": {
+    "ITEM_ELEGANTKEY": 800,
+    "ITEM_QUILL": 120,
+    "ITEM_LANTERN": 1800
+   }
+  },
+  "Mejoras de aguijón": {
+   "n": 4,
+   "min": 250,
+   "max": 4000,
+   "suma": 7050,
+   "items": {
+    "NAIL_UPGRADE_4": 4000,
+    "NAIL_UPGRADE_2": 800,
+    "NAIL_UPGRADE_3": 2000,
+    "NAIL_UPGRADE_1": 250
+   }
+  },
+  "Amuletos irrompibles": {
+   "n": 3,
+   "min": 9000,
+   "max": 15000,
+   "suma": 36000,
+   "items": {
+    "UNBREAKABLE_STRENGTH": 15000,
+    "UNBREAKABLE_HEART": 12000,
+    "UNBREAKABLE_GREED": 9000
+   }
+  },
+  "Reliquias (venta)": {
+   "n": 4,
+   "min": 200,
+   "max": 1200,
+   "suma": 2650,
+   "items": {
+    "RELIC_4": 1200,
+    "RELIC_3": 800,
+    "RELIC_2": 450,
+    "RELIC_1": 200
+   }
+  },
+  "Fragmentos de vasija": {
+   "n": 4,
+   "min": 550,
+   "max": 2200,
+   "suma": 5050,
+   "items": {
+    "SOULPIECE_SLY_4": 2200,
+    "SOULPIECE_SLY_2": 900,
+    "SOULPIECE_SLY_3": 1400,
+    "SOULPIECE_SLY_1": 550
+   }
+  }
+ },
+ "bancos": 47,
+ "suma_compras_principales": 29905
+}

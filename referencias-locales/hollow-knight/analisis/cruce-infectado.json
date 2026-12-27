@@ -1,0 +1,7552 @@
+{
+ "Crossroads_01": {
+  "indice": 37,
+  "escena": {
+   "saturation": 0.699999988079071,
+   "musica_infectada": true,
+   "color": {
+    "r": 0.4259299337863922,
+    "g": 0.5853806734085083,
+    "b": 0.7426470518112183,
+    "a": 1.0
+   },
+   "intensidad": 0.699999988079071,
+   "luz_heroe": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 0.658823549747467
+   }
+  },
+  "cambios": [
+   {
+    "objeto": "Uninfected Parent",
+    "componente": "PlayMakerFSM",
+    "fsm": "Activate Infected",
+    "modo": "desaparece",
+    "descendientes": 8,
+    "enemigos": [
+     "Zombie Runner 1"
+    ],
+    "sprites": 0,
+    "mallas": 1,
+    "particulas": 4,
+    "audio": 1,
+    "colisiones": 2,
+    "danio": 1,
+    "clases": {
+     "PlayMakerFSM": 3,
+     "ParticleSystem": 4,
+     "ParticleSystemRenderer": 4,
+     "MeshRenderer": 1,
+     "MeshFilter": 1,
+     "Rigidbody2D": 1,
+     "BoxCollider2D": 2,
+     "AudioSource": 1,
+     "tk2dSprite": 1,
+     "tk2dSpriteAnimator": 1,
+     "SetZ": 1,
+     "PlayMakerFixedUpdate": 1,
+     "SpriteFlash": 1,
+     "DamageHero": 1,
+     "ExtraDamageable": 1,
+     "HealthManager": 1,
+     "LineOfSightDetector": 1,
+     "InfectedEnemyEffects": 1,
+     "EnemyDreamnailReaction": 1,
+     "Recoil": 1,
+     "EnemyDeathEffects": 1,
+     "Walker": 1,
+     "PersistentBoolItem": 1,
+     "SetParticleScale": 1,
+     "PlayMakerUnity2DProxy": 1,
+     "PlayMakerTriggerStay": 1,
+     "AlertRange": 1
+    },
+    "nombres": [
+     [
+      "Uninfected Parent",
+      1
+     ],
+     [
+      "FG_swarm_01",
+      1
+     ],
+     [
+      "BG_swarm_01",
+      1
+     ],
+     [
+      "particle",
+      1
+     ],
+     [
+      "Particle System Well",
+      1
+     ],
+     [
+      "Zombie Runner 1",
+      1
+     ],
+     [
+      "Charge Dust",
+      1
+     ],
+     [
+      "Attack Range",
+      1
+     ]
+    ],
+    "tokens": [
+     "FINISHED",
+     "FINISHED",
+     "TRUE",
+     "FALSE",
+     "HutongGames.PlayMaker.Actions.PlayerDataBoolTest",
+     "PD Bool Name",
+     "TRUEFALSE",
+     "ACTIVE"
+    ]
+   },
+   {
+    "objeto": "Infected Parent",
+    "componente": "PlayMakerFSM",
+    "fsm": "Activate Infected",
+    "modo": "aparece",
+    "descendientes": 268,
+    "enemigos": [
+     "Angry Buzzer",
+     "Bursting Zombie"
+    ],
+    "sprites": 149,
+    "mallas": 68,
+    "particulas": 4,
+    "audio": 37,
+    "colisiones": 38,
+    "danio": 2,
+    "clases": {
+     "PlayMakerFSM": 6,
+     "GradeOverride": 1,
+     "AudioSource": 37,
+     "ParticleSystem": 4,
+     "ParticleSystemRenderer": 4,
+     "ReduceParticleEffects": 4,
+     "CircleCollider2D": 25,
+     "Animator": 118,
+     "SpriteRenderer": 149,
+     "PlayFromRandomFrameMecanim": 111,
+     "InfectedBurstLarge": 24,
+     "VibrationPlayer": 33,
+     "MeshRenderer": 68,
+     "MeshFilter": 68,
+     "tk2dSprite": 68,
+     "tk2dSpriteAnimator": 68,
+     "SetZ": 50,
+     "DeactivateAfter2dtkAnimation": 66,
+     "BoxCollider2D": 13,
+     "BreakableInfectedVine": 9,
+     "NonBouncer": 9,
+     "Drip": 7,
+     "Rigidbody2D": 2,
+     "SpriteFlash": 2,
+     "PlayMakerFixedUpdate": 2,
+     "FSMActivator": 1,
+     "PlayMakerCollisionStay2D": 2,
+     "PlayMakerCollisionEnter2D": 2,
+     "EnemyDeathEffects": 2,
+     "Walker": 1,
+     "EnemyDreamnailReaction": 2,
+     "Recoil": 2,
+     "DamageHero": 2,
+     "ExtraDamageable": 2,
+     "HealthManager": 2,
+     "InfectedEnemyEffects": 2,
+     "PersistentBoolItem": 2,
+     "LineOfSightDetector": 1,
+     "PlayMakerUnity2DProxy": 1,
+     "PlayMakerTriggerStay": 1,
+     "AlertRange": 1
+    },
+    "nombres": [
+     [
+      "Splat Effect",
+      33
+     ],
+     [
+      "Spit Effect",
+      33
+     ],
+     [
+      "infected_small_blob_010000",
+      29
+     ],
+     [
+      "infected_small_blob_020000",
+      27
+     ],
+     [
+      "Effects",
+      24
+     ],
+     [
+      "infected_small_blob_030000",
+      17
+     ],
+     [
+      "infected_large_blob_020000",
+      15
+     ],
+     [
+      "infected_large_blob_sil",
+      14
+     ],
+     [
+      "infected_large_blob_030000",
+      9
+     ],
+     [
+      "Drip Anim",
+      7
+     ],
+     [
+      "Spawn Point",
+      7
+     ],
+     [
+      "Idle Anim",
+      7
+     ]
+    ],
+    "tokens": [
+     "FINISHED",
+     "FINISHED",
+     "TRUE",
+     "FALSE",
+     "HutongGames.PlayMaker.Actions.PlayerDataBoolTest",
+     "PD Bool Name",
+     "TRUEFALSE",
+     "ACTIVE"
+    ]
+   }
+  ]
+ },
+ "Crossroads_02": {
+  "indice": 38,
+  "escena": {
+   "saturation": 0.699999988079071,
+   "musica_infectada": true,
+   "color": {
+    "r": 0.4259299337863922,
+    "g": 0.5853806734085083,
+    "b": 0.7426470518112183,
+    "a": 1.0
+   },
+   "intensidad": 0.699999988079071,
+   "luz_heroe": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 0.658823549747467
+   }
+  },
+  "cambios": [
+   {
+    "objeto": "Uninfected Parent",
+    "componente": "PlayMakerFSM",
+    "fsm": "Activate Infected",
+    "modo": "desaparece",
+    "descendientes": 7,
+    "enemigos": [],
+    "sprites": 0,
+    "mallas": 0,
+    "particulas": 4,
+    "audio": 0,
+    "colisiones": 0,
+    "danio": 0,
+    "clases": {
+     "PlayMakerFSM": 3,
+     "ParticleSystem": 4,
+     "ParticleSystemRenderer": 4
+    },
+    "nombres": [
+     [
+      "BG_swarm_01",
+      2
+     ],
+     [
+      "Uninfected Parent",
+      1
+     ],
+     [
+      "FG_swarm_02",
+      1
+     ],
+     [
+      "FG_swarm_01",
+      1
+     ],
+     [
+      "BG_swarm_02",
+      1
+     ],
+     [
+      "particle",
+      1
+     ]
+    ],
+    "tokens": [
+     "FINISHED",
+     "FINISHED",
+     "TRUE",
+     "FALSE",
+     "HutongGames.PlayMaker.Actions.PlayerDataBoolTest",
+     "PD Bool Name",
+     "TRUEFALSE",
+     "ACTIVE"
+    ]
+   },
+   {
+    "objeto": "Infected Parent",
+    "componente": "PlayMakerFSM",
+    "fsm": "Activate Infected",
+    "modo": "aparece",
+    "descendientes": 248,
+    "enemigos": [],
+    "sprites": 136,
+    "mallas": 72,
+    "particulas": 10,
+    "audio": 37,
+    "colisiones": 34,
+    "danio": 0,
+    "clases": {
+     "PlayMakerFSM": 1,
+     "ParticleSystem": 10,
+     "ParticleSystemRenderer": 10,
+     "BoxCollider2D": 11,
+     "AudioSource": 37,
+     "SpriteRenderer": 136,
+     "NonBouncer": 11,
+     "BreakableInfectedVine": 11,
+     "VibrationPlayer": 36,
+     "MeshRenderer": 72,
+     "MeshFilter": 72,
+     "tk2dSprite": 72,
+     "tk2dSpriteAnimator": 72,
+     "DeactivateAfter2dtkAnimation": 72,
+     "Animator": 114,
+     "PlayFromRandomFrameMecanim": 114,
+     "InfectedBurstLarge": 25,
+     "SetZ": 50,
+     "CircleCollider2D": 23,
+     "GradeOverride": 1,
+     "ReduceParticleEffects": 9
+    },
+    "nombres": [
+     [
+      "Spit Effect",
+      36
+     ],
+     [
+      "Splat Effect",
+      36
+     ],
+     [
+      "infected_large_blob_030000",
+      35
+     ],
+     [
+      "infected_small_blob_010000",
+      30
+     ],
+     [
+      "infected_small_blob_020000",
+      28
+     ],
+     [
+      "Effects",
+      25
+     ],
+     [
+      "infected_small_blob_030000",
+      8
+     ],
+     [
+      "infected_large_blob_020000",
+      7
+     ],
+     [
+      "infected_vine_03",
+      6
+     ],
+     [
+      "infected_large_blob_010000",
+      6
+     ],
+     [
+      "infected_vine_04",
+      5
+     ],
+     [
+      "infected_floor_goop_01",
+      4
+     ]
+    ],
+    "tokens": [
+     "FINISHED",
+     "FINISHED",
+     "TRUE",
+     "FALSE",
+     "HutongGames.PlayMaker.Actions.PlayerDataBoolTest",
+     "PD Bool Name",
+     "TRUEFALSE",
+     "ACTIVE"
+    ]
+   }
+  ]
+ },
+ "Crossroads_03": {
+  "indice": 39,
+  "escena": {
+   "saturation": 0.699999988079071,
+   "musica_infectada": true,
+   "color": {
+    "r": 0.4259299337863922,
+    "g": 0.5853806734085083,
+    "b": 0.7426470518112183,
+    "a": 1.0
+   },
+   "intensidad": 0.699999988079071,
+   "luz_heroe": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 0.658823549747467
+   }
+  },
+  "cambios": [
+   {
+    "objeto": "Infected_event",
+    "componente": "PlayMakerFSM",
+    "fsm": "Activate Infected",
+    "modo": "aparece",
+    "descendientes": 303,
+    "enemigos": [
+     "Angry Buzzer",
+     "Angry Buzzer (1)",
+     "Angry Buzzer (2)"
+    ],
+    "sprites": 181,
+    "mallas": 73,
+    "particulas": 4,
+    "audio": 39,
+    "colisiones": 42,
+    "danio": 3,
+    "clases": {
+     "PlayMakerFSM": 5,
+     "SpriteRenderer": 181,
+     "Animator": 149,
+     "PlayFromRandomFrameMecanim": 143,
+     "BoxCollider2D": 13,
+     "AudioSource": 39,
+     "VibrationPlayer": 35,
+     "NonBouncer": 9,
+     "BreakableInfectedVine": 9,
+     "MeshRenderer": 73,
+     "MeshFilter": 73,
+     "tk2dSprite": 73,
+     "tk2dSpriteAnimator": 73,
+     "DeactivateAfter2dtkAnimation": 70,
+     "GradeOverride": 1,
+     "ParticleSystem": 4,
+     "ParticleSystemRenderer": 4,
+     "ReduceParticleEffects": 4,
+     "CircleCollider2D": 29,
+     "InfectedBurstLarge": 26,
+     "SetZ": 55,
+     "Drip": 5,
+     "Rigidbody2D": 3,
+     "PlayMakerFixedUpdate": 3,
+     "SpriteFlash": 3,
+     "PlayMakerCollisionEnter2D": 3,
+     "PlayMakerCollisionStay2D": 3,
+     "EnemyDeathEffects": 3,
+     "HealthManager": 3,
+     "EnemyDreamnailReaction": 3,
+     "ExtraDamageable": 3,
+     "LineOfSightDetector": 3,
+     "InfectedEnemyEffects": 3,
+     "Recoil": 3,
+     "DamageHero": 3,
+     "PersistentBoolItem": 3,
+     "PlayMakerUnity2DProxy": 3,
+     "PlayMakerTriggerStay": 3,
+     "AlertRange": 3
+    },
+    "nombres": [
+     [
+      "infected_small_blob_010000",
+      35
+     ],
+     [
+      "Splat Effect",
+      35
+     ],
+     [
+      "Spit Effect",
+      35
+     ],
+     [
+      "infected_small_blob_020000",
+      32
+     ],
+     [
+      "Effects",
+      26
+     ],
+     [
+      "infected_large_blob_sil",
+      23
+     ],
+     [
+      "infected_small_blob_030000",
+      19
+     ],
+     [
+      "infected_large_blob_030000",
+      16
+     ],
+     [
+      "infected_large_blob_010000",
+      14
+     ],
+     [
+      "infected_vine_01",
+      6
+     ],
+     [
+      "infected_floor_goop_02",
+      6
+     ],
+     [
+      "infected_vine_03 sil",
+      5
+     ]
+    ],
+    "tokens": [
+     "FINISHED",
+     "FINISHED",
+     "TRUE",
+     "FALSE",
+     "HutongGames.PlayMaker.Actions.PlayerDataBoolTest",
+     "PD Bool Name",
+     "TRUEFALSE",
+     "ACTIVE"
+    ]
+   },
+   {
+    "objeto": "Uninfected Parent",
+    "componente": "PlayMakerFSM",
+    "fsm": "Activate Infected",
+    "modo": "desaparece",
+    "descendientes": 13,
+    "enemigos": [
+     "Buzzer"
+    ],
+    "sprites": 0,
+    "mallas": 2,
+    "particulas": 3,
+    "audio": 2,
+    "colisiones": 8,
+    "danio": 2,
+    "clases": {
+     "PlayMakerFSM": 6,
+     "ParticleSystem": 3,
+     "ParticleSystemRenderer": 3,
+     "MeshRenderer": 2,
+     "MeshFilter": 2,
+     "Rigidbody2D": 2,
+     "BoxCollider2D": 4,
+     "AudioSource": 2,
+     "tk2dSprite": 2,
+     "tk2dSpriteAnimator": 2,
+     "SetZ": 2,
+     "SpriteFlash": 2,
+     "DamageHero": 2,
+     "PlayMakerFixedUpdate": 2,
+     "ExtraDamageable": 2,
+     "LineOfSightDetector": 2,
+     "EnemyDreamnailReaction": 2,
+     "HealthManager": 2,
+     "EnemyKillEventListener": 2,
+     "EventRegister": 2,
+     "EnemyDeathEffects": 2,
+     "InfectedEnemyEffects": 2,
+     "Recoil": 2,
+     "CircleCollider2D": 4,
+     "PlayMakerUnity2DProxy": 4,
+     "PlayMakerTriggerStay": 4,
+     "AlertRange": 4
+    },
+    "nombres": [
+     [
+      "Buzzer",
+      2
+     ],
+     [
+      "TileDetector",
+      2
+     ],
+     [
+      "Alert Range",
+      2
+     ],
+     [
+      "Alert Range New",
+      2
+     ],
+     [
+      "Uninfected Parent",
+      1
+     ],
+     [
+      "FG_swarm_02",
+      1
+     ],
+     [
+      "FG_swarm_01",
+      1
+     ],
+     [
+      "BG_swarm_01",
+      1
+     ],
+     [
+      "particle",
+      1
+     ]
+    ],
+    "tokens": [
+     "FINISHED",
+     "FINISHED",
+     "TRUE",
+     "FALSE",
+     "HutongGames.PlayMaker.Actions.PlayerDataBoolTest",
+     "PD Bool Name",
+     "TRUEFALSE",
+     "ACTIVE"
+    ]
+   }
+  ]
+ },
+ "Crossroads_04": {
+  "indice": 40,
+  "escena": {
+   "saturation": 0.699999988079071,
+   "musica_infectada": true,
+   "color": {
+    "r": 0.4259299337863922,
+    "g": 0.5853806734085083,
+    "b": 0.7426470518112183,
+    "a": 1.0
+   },
+   "intensidad": 0.699999988079071,
+   "luz_heroe": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 0.658823549747467
+   }
+  },
+  "cambios": [
+   {
+    "objeto": "Infected Parent",
+    "componente": "PlayMakerFSM",
+    "fsm": "Activate Infected",
+    "modo": "aparece",
+    "descendientes": 139,
+    "enemigos": [
+     "Angry Buzzer",
+     "Bursting Zombie",
+     "Bursting Zombie (1)",
+     "Spitting Zombie",
+     "Spitting Zombie (1)"
+    ],
+    "sprites": 50,
+    "mallas": 49,
+    "particulas": 4,
+    "audio": 26,
+    "colisiones": 33,
+    "danio": 5,
+    "clases": {
+     "PlayMakerFSM": 15,
+     "Drip": 2,
+     "Animator": 36,
+     "SpriteRenderer": 50,
+     "MeshRenderer": 49,
+     "MeshFilter": 49,
+     "Rigidbody2D": 5,
+     "BoxCollider2D": 13,
+     "AudioSource": 26,
+     "tk2dSprite": 49,
+     "tk2dSpriteAnimator": 49,
+     "SetZ": 43,
+     "FSMActivator": 4,
+     "PlayMakerFixedUpdate": 5,
+     "SpriteFlash": 5,
+     "PlayMakerCollisionEnter2D": 5,
+     "PlayMakerCollisionStay2D": 5,
+     "HealthManager": 5,
+     "Recoil": 5,
+     "InfectedEnemyEffects": 5,
+     "EnemyDreamnailReaction": 5,
+     "DamageHero": 5,
+     "EnemyDeathEffects": 5,
+     "Walker": 4,
+     "ExtraDamageable": 5,
+     "PersonalObjectPool": 2,
+     "PersistentBoolItem": 5,
+     "GradeOverride": 1,
+     "ParticleSystem": 4,
+     "ParticleSystemRenderer": 4,
+     "PlayFromRandomFrameMecanim": 34,
+     "CircleCollider2D": 20,
+     "InfectedBurstLarge": 19,
+     "VibrationPlayer": 21,
+     "DeactivateAfter2dtkAnimation": 42,
+     "NonBouncer": 2,
+     "BreakableInfectedVine": 2,
+     "LineOfSightDetector": 1,
+     "PlayMakerUnity2DProxy": 1,
+     "PlayMakerTriggerStay": 1,
+     "AlertRange": 1
+    },
+    "nombres": [
+     [
+      "Splat Effect",
+      21
+     ],
+     [
+      "Spit Effect",
+      21
+     ],
+     [
+      "Effects",
+      19
+     ],
+     [
+      "infected_large_blob_030000",
+      11
+     ],
+     [
+      "infected_large_blob_sil",
+      7
+     ],
+     [
+      "infected_floor_goop_01",
+      6
+     ],
+     [
+      "infected_large_blob_020000",
+      5
+     ],
+     [
+      "Spawn Point",
+      4
+     ],
+     [
+      "infected_small_blob_030000",
+      4
+     ],
+     [
+      "infected_small_blob_020000",
+      4
+     ],
+     [
+      "infected_floor_goop_03",
+      3
+     ],
+     [
+      "infected_large_blob_010000",
+      3
+     ]
+    ],
+    "tokens": [
+     "FINISHED",
+     "FINISHED",
+     "TRUE",
+     "FALSE",
+     "HutongGames.PlayMaker.Actions.PlayerDataBoolTest",
+     "PD Bool Name",
+     "TRUEFALSE",
+     "ACTIVE"
+    ]
+   },
+   {
+    "objeto": "UnInfected Parent",
+    "componente": "PlayMakerFSM",
+    "fsm": "Activate Infected",
+    "modo": "desaparece",
+    "descendientes": 11,
+    "enemigos": [
+     "Zombie Barger",
+     "Zombie Runner"
+    ],
+    "sprites": 0,
+    "mallas": 2,
+    "particulas": 5,
+    "audio": 2,
+    "colisiones": 4,
+    "danio": 2,
+    "clases": {
+     "PlayMakerFSM": 4,
+     "MeshRenderer": 2,
+     "MeshFilter": 2,
+     "Rigidbody2D": 2,
+     "BoxCollider2D": 4,
+     "AudioSource": 2,
+     "tk2dSprite": 2,
+     "tk2dSpriteAnimator": 2,
+     "SpriteFlash": 2,
+     "SetZ": 2,
+     "PlayMakerFixedUpdate": 2,
+     "DamageHero": 2,
+     "ExtraDamageable": 2,
+     "HealthManager": 2,
+     "LineOfSightDetector": 2,
+     "InfectedEnemyEffects": 2,
+     "EnemyDreamnailReaction": 2,
+     "Recoil": 2,
+     "EnemyDeathEffects": 2,
+     "Walker": 2,
+     "PersistentBoolItem": 2,
+     "ParticleSystem": 5,
+     "ParticleSystemRenderer": 5,
+     "SetParticleScale": 2,
+     "PlayMakerUnity2DProxy": 2,
+     "PlayMakerTriggerStay": 2,
+     "AlertRange": 2
+    },
+    "nombres": [
+     [
+      "Charge Dust",
+      2
+     ],
+     [
+      "Attack Range",
+      2
+     ],
+     [
+      "UnInfected Parent",
+      1
+     ],
+     [
+      "Zombie Runner",
+      1
+     ],
+     [
+      "Zombie Barger",
+      1
+     ],
+     [
+      "FG_swarm_02",
+      1
+     ],
+     [
+      "FG_swarm_01",
+      1
+     ],
+     [
+      "BG_swarm_01",
+      1
+     ],
+     [
+      "particle",
+      1
+     ]
+    ],
+    "tokens": [
+     "FINISHED",
+     "FINISHED",
+     "TRUE",
+     "FALSE",
+     "HutongGames.PlayMaker.Actions.PlayerDataBoolTest",
+     "PD Bool Name",
+     "TRUEFALSE",
+     "ACTIVE"
+    ]
+   }
+  ]
+ },
+ "Crossroads_05": {
+  "indice": 41,
+  "escena": {
+   "saturation": 0.699999988079071,
+   "musica_infectada": true,
+   "color": {
+    "r": 0.4259299337863922,
+    "g": 0.5853806734085083,
+    "b": 0.7426470518112183,
+    "a": 1.0
+   },
+   "intensidad": 0.699999988079071,
+   "luz_heroe": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 0.658823549747467
+   }
+  },
+  "cambios": [
+   {
+    "objeto": "Uninfected Parent",
+    "componente": "PlayMakerFSM",
+    "fsm": "Activate Infected",
+    "modo": "desaparece",
+    "descendientes": 12,
+    "enemigos": [
+     "Buzzer",
+     "Crawler",
+     "Zombie Runner"
+    ],
+    "sprites": 0,
+    "mallas": 3,
+    "particulas": 3,
+    "audio": 3,
+    "colisiones": 7,
+    "danio": 3,
+    "clases": {
+     "PlayMakerFSM": 6,
+     "ParticleSystem": 3,
+     "ParticleSystemRenderer": 3,
+     "MeshRenderer": 3,
+     "MeshFilter": 3,
+     "Rigidbody2D": 3,
+     "BoxCollider2D": 5,
+     "AudioSource": 3,
+     "tk2dSprite": 3,
+     "tk2dSpriteAnimator": 3,
+     "SetZ": 4,
+     "SpriteFlash": 3,
+     "DamageHero": 3,
+     "PlayMakerFixedUpdate": 3,
+     "ExtraDamageable": 3,
+     "LineOfSightDetector": 2,
+     "EnemyDreamnailReaction": 3,
+     "HealthManager": 3,
+     "EnemyKillEventListener": 1,
+     "EventRegister": 1,
+     "EnemyDeathEffects": 3,
+     "InfectedEnemyEffects": 3,
+     "Recoil": 3,
+     "CircleCollider2D": 2,
+     "PlayMakerUnity2DProxy": 3,
+     "PlayMakerTriggerStay": 3,
+     "AlertRange": 3,
+     "PlayMakerCollisionEnter2D": 1,
+     "PlayMakerCollisionStay2D": 1,
+     "Walker": 1,
+     "PersistentBoolItem": 1,
+     "SetParticleScale": 1
+    },
+    "nombres": [
+     [
+      "Uninfected Parent",
+      1
+     ],
+     [
+      "FG_swarm_01",
+      1
+     ],
+     [
+      "Buzzer",
+      1
+     ],
+     [
+      "TileDetector",
+      1
+     ],
+     [
+      "Alert Range",
+      1
+     ],
+     [
+      "Alert Range New",
+      1
+     ],
+     [
+      "Crawler",
+      1
+     ],
+     [
+      "Zombie Runner",
+      1
+     ],
+     [
+      "Charge Dust",
+      1
+     ],
+     [
+      "Attack Range",
+      1
+     ],
+     [
+      "BG_swarm_01",
+      1
+     ],
+     [
+      "particle",
+      1
+     ]
+    ],
+    "tokens": [
+     "FINISHED",
+     "FINISHED",
+     "TRUE",
+     "FALSE",
+     "HutongGames.PlayMaker.Actions.PlayerDataBoolTest",
+     "PD Bool Name",
+     "TRUEFALSE",
+     "ACTIVE"
+    ]
+   },
+   {
+    "objeto": "Infected Parent",
+    "componente": "PlayMakerFSM",
+    "fsm": "Activate Infected",
+    "modo": "aparece",
+    "descendientes": 224,
+    "enemigos": [
+     "Angry Buzzer",
+     "Angry Buzzer (1)",
+     "Bursting Zombie",
+     "Bursting Zombie (1)"
+    ],
+    "sprites": 120,
+    "mallas": 58,
+    "particulas": 4,
+    "audio": 30,
+    "colisiones": 36,
+    "danio": 4,
+    "clases": {
+     "PlayMakerFSM": 10,
+     "Animator": 99,
+     "SpriteRenderer": 120,
+     "PlayFromRandomFrameMecanim": 92,
+     "GradeOverride": 1,
+     "CircleCollider2D": 19,
+     "AudioSource": 30,
+     "InfectedBurstLarge": 17,
+     "VibrationPlayer": 27,
+     "MeshRenderer": 58,
+     "MeshFilter": 58,
+     "tk2dSprite": 58,
+     "tk2dSpriteAnimator": 58,
+     "SetZ": 40,
+     "DeactivateAfter2dtkAnimation": 54,
+     "Rigidbody2D": 4,
+     "BoxCollider2D": 17,
+     "FSMActivator": 2,
+     "SpriteFlash": 4,
+     "PlayMakerFixedUpdate": 4,
+     "PlayMakerCollisionStay2D": 4,
+     "PlayMakerCollisionEnter2D": 4,
+     "EnemyDeathEffects": 4,
+     "Walker": 2,
+     "EnemyDreamnailReaction": 4,
+     "Recoil": 4,
+     "DamageHero": 4,
+     "ExtraDamageable": 4,
+     "HealthManager": 4,
+     "InfectedEnemyEffects": 4,
+     "PersistentBoolItem": 4,
+     "LineOfSightDetector": 2,
+     "PlayMakerUnity2DProxy": 2,
+     "PlayMakerTriggerStay": 2,
+     "AlertRange": 2,
+     "Drip": 7,
+     "ParticleSystem": 4,
+     "ParticleSystemRenderer": 4,
+     "ReduceParticleEffects": 4,
+     "BreakableInfectedVine": 9,
+     "NonBouncer": 9
+    },
+    "nombres": [
+     [
+      "Splat Effect",
+      27
+     ],
+     [
+      "Spit Effect",
+      27
+     ],
+     [
+      "infected_small_blob_010000",
+      26
+     ],
+     [
+      "infected_small_blob_020000",
+      24
+     ],
+     [
+      "Effects",
+      18
+     ],
+     [
+      "infected_large_blob_030000",
+      12
+     ],
+     [
+      "infected_large_blob_sil",
+      11
+     ],
+     [
+      "infected_small_blob_030000",
+      9
+     ],
+     [
+      "infected_large_blob_020000",
+      9
+     ],
+     [
+      "Idle Anim",
+      7
+     ],
+     [
+      "Spawn Point",
+      7
+     ],
+     [
+      "Drip Anim",
+      7
+     ]
+    ],
+    "tokens": [
+     "FINISHED",
+     "FINISHED",
+     "TRUE",
+     "FALSE",
+     "HutongGames.PlayMaker.Actions.PlayerDataBoolTest",
+     "PD Bool Name",
+     "TRUEFALSE",
+     "ACTIVE"
+    ]
+   }
+  ]
+ },
+ "Crossroads_06": {
+  "indice": 42,
+  "escena": {
+   "saturation": 0.699999988079071,
+   "musica_infectada": false,
+   "color": {
+    "r": 0.4259299337863922,
+    "g": 0.5853806734085083,
+    "b": 0.7426470518112183,
+    "a": 1.0
+   },
+   "intensidad": 0.699999988079071,
+   "luz_heroe": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 0.658823549747467
+   }
+  },
+  "cambios": [
+   {
+    "objeto": "Noninfected Parent",
+    "componente": "PlayMakerFSM",
+    "fsm": "Activate Infected",
+    "modo": "desaparece",
+    "descendientes": 2,
+    "enemigos": [],
+    "sprites": 0,
+    "mallas": 0,
+    "particulas": 1,
+    "audio": 0,
+    "colisiones": 0,
+    "danio": 0,
+    "clases": {
+     "PlayMakerFSM": 1,
+     "ParticleSystem": 1,
+     "ParticleSystemRenderer": 1
+    },
+    "nombres": [
+     [
+      "Noninfected Parent",
+      1
+     ],
+     [
+      "FG_swarm_02",
+      1
+     ]
+    ],
+    "tokens": [
+     "FINISHED",
+     "FINISHED",
+     "TRUE",
+     "FALSE",
+     "HutongGames.PlayMaker.Actions.PlayerDataBoolTest",
+     "PD Bool Name",
+     "TRUEFALSE",
+     "ACTIVE"
+    ]
+   },
+   {
+    "objeto": "Infected Parent",
+    "componente": "PlayMakerFSM",
+    "fsm": "Activate Infected",
+    "modo": "aparece",
+    "descendientes": 179,
+    "enemigos": [],
+    "sprites": 98,
+    "mallas": 48,
+    "particulas": 4,
+    "audio": 13,
+    "colisiones": 12,
+    "danio": 0,
+    "clases": {
+     "PlayMakerFSM": 2,
+     "ParticleSystem": 4,
+     "ParticleSystemRenderer": 4,
+     "ReduceParticleEffects": 4,
+     "Animator": 84,
+     "SpriteRenderer": 98,
+     "PlayFromRandomFrameMecanim": 83,
+     "BoxCollider2D": 5,
+     "AudioSource": 13,
+     "VibrationPlayer": 24,
+     "NonBouncer": 4,
+     "BreakableInfectedVine": 4,
+     "MeshRenderer": 48,
+     "MeshFilter": 48,
+     "tk2dSprite": 48,
+     "tk2dSpriteAnimator": 48,
+     "DeactivateAfter2dtkAnimation": 48,
+     "SetZ": 40,
+     "CircleCollider2D": 7,
+     "InfectedBurstLarge": 9,
+     "Drip": 1,
+     "GradeOverride": 1
+    },
+    "nombres": [
+     [
+      "Splat Effect",
+      24
+     ],
+     [
+      "Spit Effect",
+      24
+     ],
+     [
+      "infected_small_blob_010000",
+      23
+     ],
+     [
+      "Effects",
+      20
+     ],
+     [
+      "infected_small_blob_020000",
+      19
+     ],
+     [
+      "infected_large_blob_030000",
+      14
+     ],
+     [
+      "infected_large_blob_sil",
+      10
+     ],
+     [
+      "infected_small_blob_030000",
+      9
+     ],
+     [
+      "infected_large_blob_020000",
+      7
+     ],
+     [
+      "infected_vine_03 sil",
+      5
+     ],
+     [
+      "black_solid 414",
+      3
+     ],
+     [
+      "infected_vine_03",
+      2
+     ]
+    ],
+    "tokens": [
+     "FINISHED",
+     "FINISHED",
+     "TRUE",
+     "FALSE",
+     "HutongGames.PlayMaker.Actions.PlayerDataBoolTest",
+     "PD Bool Name",
+     "TRUEFALSE",
+     "ACTIVE"
+    ]
+   },
+   {
+    "objeto": "_Scenery/Raising Pillar",
+    "componente": "DeactivateIfPlayerdataTrue",
+    "fsm": "crossroadsInfected",
+    "modo": "desaparece?",
+    "descendientes": 7,
+    "enemigos": [],
+    "sprites": 0,
+    "mallas": 1,
+    "particulas": 6,
+    "audio": 0,
+    "colisiones": 1,
+    "danio": 0,
+    "clases": {
+     "MeshRenderer": 1,
+     "MeshFilter": 1,
+     "BoxCollider2D": 1,
+     "tk2dSprite": 1,
+     "tk2dSpriteAnimator": 1,
+     "PlayMakerFSM": 1,
+     "DeactivateIfPlayerdataTrue": 1,
+     "PersistentBoolItem": 1,
+     "ParticleSystem": 6,
+     "ParticleSystemRenderer": 6,
+     "ParticleSystemAutoDestroy": 5
+    },
+    "nombres": [
+     [
+      "Raising Pillar",
+      1
+     ],
+     [
+      "Rocks",
+      1
+     ],
+     [
+      "Stream",
+      1
+     ],
+     [
+      "shake_dust2",
+      1
+     ],
+     [
+      "top dust",
+      1
+     ],
+     [
+      "bot dust",
+      1
+     ],
+     [
+      "shake_dust",
+      1
+     ]
+    ],
+    "tokens": []
+   }
+  ]
+ },
+ "Crossroads_07": {
+  "indice": 43,
+  "escena": {
+   "saturation": 0.699999988079071,
+   "musica_infectada": true,
+   "color": {
+    "r": 0.4259299337863922,
+    "g": 0.5853806734085083,
+    "b": 0.7426470518112183,
+    "a": 1.0
+   },
+   "intensidad": 0.699999988079071,
+   "luz_heroe": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 0.658823549747467
+   }
+  },
+  "cambios": [
+   {
+    "objeto": "Uninfected Parent",
+    "componente": "PlayMakerFSM",
+    "fsm": "Activate Infected",
+    "modo": "desaparece",
+    "descendientes": 35,
+    "enemigos": [
+     "Fly",
+     "Fly 1",
+     "Fly 10",
+     "Fly 2",
+     "Fly 3",
+     "Fly 4",
+     "Fly 5",
+     "Fly 6",
+     "Fly 7"
+    ],
+    "sprites": 0,
+    "mallas": 9,
+    "particulas": 4,
+    "audio": 9,
+    "colisiones": 27,
+    "danio": 9,
+    "clases": {
+     "PlayMakerFSM": 12,
+     "MeshRenderer": 9,
+     "MeshFilter": 9,
+     "Rigidbody2D": 9,
+     "BoxCollider2D": 27,
+     "AudioSource": 9,
+     "tk2dSprite": 9,
+     "tk2dSpriteAnimator": 9,
+     "FSMActivator": 9,
+     "SetZ": 9,
+     "SpriteFlash": 9,
+     "PlayMakerFixedUpdate": 9,
+     "PlayMakerCollisionEnter2D": 9,
+     "PlayMakerCollisionStay": 9,
+     "PlayMakerCollisionStay2D": 9,
+     "DamageHero": 9,
+     "ExtraDamageable": 9,
+     "Recoil": 9,
+     "InfectedEnemyEffects": 9,
+     "HealthManager": 9,
+     "EnemyDreamnailReaction": 9,
+     "EnemyDeathEffects": 9,
+     "ParticleSystem": 4,
+     "ParticleSystemRenderer": 4,
+     "GradeMarker": 1
+    },
+    "nombres": [
+     [
+      "Stopper",
+      9
+     ],
+     [
+      "EnemyDetector",
+      9
+     ],
+     [
+      "BG_swarm_01",
+      2
+     ],
+     [
+      "Uninfected Parent",
+      1
+     ],
+     [
+      "Fly 10",
+      1
+     ],
+     [
+      "Fly 6",
+      1
+     ],
+     [
+      "Fly 7",
+      1
+     ],
+     [
+      "Fly 5",
+      1
+     ],
+     [
+      "Fly 4",
+      1
+     ],
+     [
+      "Fly 2",
+      1
+     ],
+     [
+      "Fly 3",
+      1
+     ],
+     [
+      "Fly 1",
+      1
+     ]
+    ],
+    "tokens": [
+     "FINISHED",
+     "FINISHED",
+     "TRUE",
+     "FALSE",
+     "HutongGames.PlayMaker.Actions.PlayerDataBoolTest",
+     "PD Bool Name",
+     "TRUEFALSE",
+     "ACTIVE"
+    ]
+   },
+   {
+    "objeto": "Infected Parent",
+    "componente": "PlayMakerFSM",
+    "fsm": "Activate Infected",
+    "modo": "aparece",
+    "descendientes": 209,
+    "enemigos": [
+     "Bursting Bouncer",
+     "Bursting Bouncer (1)",
+     "Bursting Bouncer (2)",
+     "Bursting Bouncer (3)",
+     "Bursting Bouncer (4)",
+     "Bursting Bouncer (5)"
+    ],
+    "sprites": 115,
+    "mallas": 58,
+    "particulas": 4,
+    "audio": 32,
+    "colisiones": 33,
+    "danio": 6,
+    "clases": {
+     "PlayMakerFSM": 14,
+     "BoxCollider2D": 15,
+     "AudioSource": 32,
+     "SpriteRenderer": 115,
+     "VibrationPlayer": 26,
+     "NonBouncer": 8,
+     "BreakableInfectedVine": 8,
+     "MeshRenderer": 58,
+     "MeshFilter": 58,
+     "tk2dSprite": 58,
+     "tk2dSpriteAnimator": 58,
+     "DeactivateAfter2dtkAnimation": 52,
+     "Animator": 93,
+     "PlayFromRandomFrameMecanim": 88,
+     "ParticleSystem": 4,
+     "ParticleSystemRenderer": 4,
+     "ReduceParticleEffects": 4,
+     "GradeOverride": 1,
+     "Rigidbody2D": 6,
+     "SetZ": 42,
+     "FSMActivator": 6,
+     "PlayMakerFixedUpdate": 6,
+     "SpriteFlash": 6,
+     "PlayMakerCollisionStay2D": 6,
+     "PlayMakerCollisionEnter2D": 6,
+     "PlayMakerCollisionStay": 6,
+     "HealthManager": 6,
+     "Recoil": 6,
+     "EnemyDreamnailReaction": 6,
+     "DamageHero": 6,
+     "ExtraDamageable": 6,
+     "EnemyDeathEffects": 6,
+     "InfectedEnemyEffects": 6,
+     "PersonalObjectPool": 6,
+     "PersistentBoolItem": 6,
+     "CircleCollider2D": 18,
+     "InfectedBurstLarge": 18,
+     "Drip": 5,
+     "DustyPlatform": 1
+    },
+    "nombres": [
+     [
+      "Splat Effect",
+      26
+     ],
+     [
+      "Spit Effect",
+      26
+     ],
+     [
+      "infected_large_blob_sil",
+      22
+     ],
+     [
+      "infected_small_blob_020000",
+      18
+     ],
+     [
+      "Effects",
+      18
+     ],
+     [
+      "infected_small_blob_010000",
+      18
+     ],
+     [
+      "infected_small_blob_030000",
+      12
+     ],
+     [
+      "infected_large_blob_030000",
+      9
+     ],
+     [
+      "infected_large_blob_020000",
+      8
+     ],
+     [
+      "Bursting Bouncer",
+      6
+     ],
+     [
+      "infected_vine_03",
+      5
+     ],
+     [
+      "Drip Anim",
+      5
+     ]
+    ],
+    "tokens": [
+     "FINISHED",
+     "FINISHED",
+     "TRUE",
+     "FALSE",
+     "HutongGames.PlayMaker.Actions.PlayerDataBoolTest",
+     "PD Bool Name",
+     "TRUEFALSE",
+     "ACTIVE"
+    ]
+   }
+  ]
+ },
+ "Crossroads_08": {
+  "indice": 44,
+  "escena": {
+   "saturation": 0.699999988079071,
+   "musica_infectada": true,
+   "color": {
+    "r": 0.4259299337863922,
+    "g": 0.5853806734085083,
+    "b": 0.7426470518112183,
+    "a": 1.0
+   },
+   "intensidad": 0.699999988079071,
+   "luz_heroe": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 0.658823549747467
+   }
+  },
+  "cambios": [
+   {
+    "objeto": "Infected Parent",
+    "componente": "PlayMakerFSM",
+    "fsm": "Activate Infected",
+    "modo": "aparece",
+    "descendientes": 145,
+    "enemigos": [
+     "Bursting Zombie",
+     "Spitter",
+     "Spitting Zombie"
+    ],
+    "sprites": 79,
+    "mallas": 39,
+    "particulas": 4,
+    "audio": 20,
+    "colisiones": 27,
+    "danio": 3,
+    "clases": {
+     "PlayMakerFSM": 11,
+     "CircleCollider2D": 13,
+     "AudioSource": 20,
+     "Animator": 69,
+     "SpriteRenderer": 79,
+     "PlayFromRandomFrameMecanim": 69,
+     "InfectedBurstLarge": 11,
+     "VibrationPlayer": 17,
+     "MeshRenderer": 39,
+     "MeshFilter": 39,
+     "tk2dSprite": 39,
+     "tk2dSpriteAnimator": 38,
+     "SetZ": 25,
+     "DeactivateAfter2dtkAnimation": 34,
+     "BoxCollider2D": 14,
+     "NonBouncer": 6,
+     "BreakableInfectedVine": 6,
+     "Rigidbody2D": 3,
+     "FSMActivator": 3,
+     "SpriteFlash": 3,
+     "PlayMakerFixedUpdate": 3,
+     "PlayMakerCollisionStay2D": 3,
+     "PlayMakerCollisionEnter2D": 3,
+     "EnemyDeathEffects": 3,
+     "Walker": 2,
+     "EnemyDreamnailReaction": 3,
+     "Recoil": 3,
+     "DamageHero": 3,
+     "ExtraDamageable": 3,
+     "HealthManager": 3,
+     "InfectedEnemyEffects": 3,
+     "PersistentBoolItem": 2,
+     "PersonalObjectPool": 2,
+     "LineOfSightDetector": 1,
+     "AlertRange": 1,
+     "ParticleSystem": 4,
+     "ParticleSystemRenderer": 4,
+     "GradeOverride": 1
+    },
+    "nombres": [
+     [
+      "infected_small_blob_020000",
+      20
+     ],
+     [
+      "Splat Effect",
+      17
+     ],
+     [
+      "Spit Effect",
+      17
+     ],
+     [
+      "infected_small_blob_030000",
+      16
+     ],
+     [
+      "infected_small_blob_010000",
+      12
+     ],
+     [
+      "Effects",
+      11
+     ],
+     [
+      "infected_large_blob_sil",
+      10
+     ],
+     [
+      "infected_vine_01",
+      6
+     ],
+     [
+      "infected_large_blob_030000",
+      5
+     ],
+     [
+      "infected_vine_03 sil",
+      4
+     ],
+     [
+      "infected_large_blob_010000",
+      3
+     ],
+     [
+      "infected_large_blob_020000",
+      3
+     ]
+    ],
+    "tokens": [
+     "FINISHED",
+     "FINISHED",
+     "TRUE",
+     "FALSE",
+     "HutongGames.PlayMaker.Actions.PlayerDataBoolTest",
+     "PD Bool Name",
+     "TRUEFALSE",
+     "ACTIVE"
+    ]
+   },
+   {
+    "objeto": "UnInfected Parent",
+    "componente": "PlayMakerFSM",
+    "fsm": "Activate Infected",
+    "modo": "desaparece",
+    "descendientes": 4,
+    "enemigos": [],
+    "sprites": 0,
+    "mallas": 0,
+    "particulas": 2,
+    "audio": 0,
+    "colisiones": 0,
+    "danio": 0,
+    "clases": {
+     "PlayMakerFSM": 2,
+     "ParticleSystem": 2,
+     "ParticleSystemRenderer": 2
+    },
+    "nombres": [
+     [
+      "UnInfected Parent",
+      1
+     ],
+     [
+      "FG_swarm_01",
+      1
+     ],
+     [
+      "BG_swarm_01",
+      1
+     ],
+     [
+      "particle",
+      1
+     ]
+    ],
+    "tokens": [
+     "FINISHED",
+     "FINISHED",
+     "TRUE",
+     "FALSE",
+     "HutongGames.PlayMaker.Actions.PlayerDataBoolTest",
+     "PD Bool Name",
+     "TRUEFALSE",
+     "ACTIVE"
+    ]
+   }
+  ]
+ },
+ "Crossroads_09": {
+  "indice": 45,
+  "escena": {
+   "saturation": 0.699999988079071,
+   "musica_infectada": true,
+   "color": {
+    "r": 0.4259299337863922,
+    "g": 0.5853806734085083,
+    "b": 0.7426470518112183,
+    "a": 1.0
+   },
+   "intensidad": 0.699999988079071,
+   "luz_heroe": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 0.658823549747467
+   }
+  },
+  "cambios": [
+   {
+    "objeto": "Infected_Parent",
+    "componente": "PlayMakerFSM",
+    "fsm": "Activate Infected",
+    "modo": "aparece",
+    "descendientes": 4,
+    "enemigos": [],
+    "sprites": 0,
+    "mallas": 0,
+    "particulas": 2,
+    "audio": 0,
+    "colisiones": 0,
+    "danio": 0,
+    "clases": {
+     "PlayMakerFSM": 1,
+     "ParticleSystem": 2,
+     "ParticleSystemRenderer": 2
+    },
+    "nombres": [
+     [
+      "Infected_Parent",
+      1
+     ],
+     [
+      "infected_particles through door",
+      1
+     ],
+     [
+      "Particle System dots",
+      1
+     ],
+     [
+      "wispy smoke BG",
+      1
+     ]
+    ],
+    "tokens": [
+     "FINISHED",
+     "FINISHED",
+     "TRUE",
+     "FALSE",
+     "HutongGames.PlayMaker.Actions.PlayerDataBoolTest",
+     "PD Bool Name",
+     "TRUEFALSE",
+     "ACTIVE"
+    ]
+   }
+  ]
+ },
+ "Crossroads_10": {
+  "indice": 46,
+  "escena": {
+   "saturation": 0.699999988079071,
+   "musica_infectada": false,
+   "color": {
+    "r": 0.4259299337863922,
+    "g": 0.5853806734085083,
+    "b": 0.7426470518112183,
+    "a": 1.0
+   },
+   "intensidad": 0.699999988079071,
+   "luz_heroe": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 0.658823549747467
+   }
+  },
+  "cambios": [
+   {
+    "objeto": "infected_event",
+    "componente": "PlayMakerFSM",
+    "fsm": "Activate Infected",
+    "modo": "aparece",
+    "descendientes": 389,
+    "enemigos": [],
+    "sprites": 202,
+    "mallas": 114,
+    "particulas": 4,
+    "audio": 58,
+    "colisiones": 59,
+    "danio": 0,
+    "clases": {
+     "PlayMakerFSM": 2,
+     "ParticleSystem": 4,
+     "ParticleSystemRenderer": 4,
+     "ReduceParticleEffects": 4,
+     "AudioSource": 58,
+     "GradeOverride": 1,
+     "Animator": 164,
+     "SpriteRenderer": 202,
+     "PlayFromRandomFrameMecanim": 156,
+     "BoxCollider2D": 12,
+     "VibrationPlayer": 57,
+     "NonBouncer": 10,
+     "BreakableInfectedVine": 10,
+     "MeshRenderer": 114,
+     "MeshFilter": 114,
+     "tk2dSprite": 114,
+     "tk2dSpriteAnimator": 114,
+     "DeactivateAfter2dtkAnimation": 114,
+     "Drip": 8,
+     "CircleCollider2D": 47,
+     "InfectedBurstLarge": 47,
+     "SetZ": 94
+    },
+    "nombres": [
+     [
+      "Splat Effect",
+      57
+     ],
+     [
+      "Spit Effect",
+      57
+     ],
+     [
+      "Effects",
+      47
+     ],
+     [
+      "infected_small_blob_020000",
+      30
+     ],
+     [
+      "infected_small_blob_030000",
+      29
+     ],
+     [
+      "infected_large_blob_sil",
+      25
+     ],
+     [
+      "infected_small_blob_010000",
+      25
+     ],
+     [
+      "infected_large_blob_030000",
+      19
+     ],
+     [
+      "infected_large_blob_010000",
+      16
+     ],
+     [
+      "infected_large_blob_020000",
+      12
+     ],
+     [
+      "Idle Anim",
+      8
+     ],
+     [
+      "Spawn Point",
+      8
+     ]
+    ],
+    "tokens": [
+     "FINISHED",
+     "FINISHED",
+     "TRUE",
+     "FALSE",
+     "HutongGames.PlayMaker.Actions.PlayerDataBoolTest",
+     "PD Bool Name",
+     "TRUEFALSE",
+     "ACTIVE"
+    ]
+   },
+   {
+    "objeto": "non_infected_event",
+    "componente": "PlayMakerFSM",
+    "fsm": "Activate Infected",
+    "modo": "desaparece",
+    "descendientes": 4,
+    "enemigos": [],
+    "sprites": 0,
+    "mallas": 0,
+    "particulas": 2,
+    "audio": 0,
+    "colisiones": 0,
+    "danio": 0,
+    "clases": {
+     "PlayMakerFSM": 2,
+     "ParticleSystem": 2,
+     "ParticleSystemRenderer": 2
+    },
+    "nombres": [
+     [
+      "non_infected_event",
+      1
+     ],
+     [
+      "BG_swarm_01",
+      1
+     ],
+     [
+      "particle",
+      1
+     ],
+     [
+      "FG_swarm_02",
+      1
+     ]
+    ],
+    "tokens": [
+     "FINISHED",
+     "FINISHED",
+     "TRUE",
+     "FALSE",
+     "HutongGames.PlayMaker.Actions.PlayerDataBoolTest",
+     "PD Bool Name",
+     "TRUEFALSE",
+     "ACTIVE"
+    ]
+   }
+  ]
+ },
+ "Crossroads_10_preload": {
+  "indice": 47,
+  "escena": null,
+  "cambios": []
+ },
+ "Crossroads_10_boss": {
+  "indice": 48,
+  "escena": null,
+  "cambios": []
+ },
+ "Crossroads_10_boss_defeated": {
+  "indice": 49,
+  "escena": null,
+  "cambios": []
+ },
+ "Crossroads_11_alt": {
+  "indice": 50,
+  "escena": {
+   "saturation": 0.699999988079071,
+   "musica_infectada": false,
+   "color": {
+    "r": 0.49286335706710815,
+    "g": 0.7675545811653137,
+    "b": 0.779411792755127,
+    "a": 1.0
+   },
+   "intensidad": 0.8500000238418579,
+   "luz_heroe": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 0.658823549747467
+   }
+  },
+  "cambios": [
+   {
+    "objeto": "Infected Event",
+    "componente": "PlayMakerFSM",
+    "fsm": "Activate Infected",
+    "modo": "aparece",
+    "descendientes": 55,
+    "enemigos": [
+     "Angry Buzzer (1)",
+     "Angry Buzzer (2)"
+    ],
+    "sprites": 24,
+    "mallas": 16,
+    "particulas": 4,
+    "audio": 9,
+    "colisiones": 11,
+    "danio": 2,
+    "clases": {
+     "PlayMakerFSM": 4,
+     "MeshRenderer": 16,
+     "MeshFilter": 16,
+     "Rigidbody2D": 2,
+     "BoxCollider2D": 2,
+     "AudioSource": 9,
+     "tk2dSprite": 16,
+     "tk2dSpriteAnimator": 16,
+     "SetZ": 16,
+     "SpriteFlash": 2,
+     "PlayMakerFixedUpdate": 2,
+     "PlayMakerCollisionEnter2D": 2,
+     "PlayMakerCollisionStay2D": 2,
+     "EnemyDeathEffects": 2,
+     "HealthManager": 2,
+     "EnemyDreamnailReaction": 2,
+     "ExtraDamageable": 2,
+     "LineOfSightDetector": 2,
+     "InfectedEnemyEffects": 2,
+     "Recoil": 2,
+     "DamageHero": 2,
+     "PersistentBoolItem": 2,
+     "CircleCollider2D": 9,
+     "PlayMakerUnity2DProxy": 2,
+     "PlayMakerTriggerStay": 2,
+     "AlertRange": 2,
+     "Animator": 22,
+     "SpriteRenderer": 24,
+     "PlayFromRandomFrameMecanim": 22,
+     "InfectedBurstLarge": 7,
+     "VibrationPlayer": 7,
+     "DeactivateAfter2dtkAnimation": 14,
+     "ParticleSystem": 4,
+     "ParticleSystemRenderer": 4,
+     "ReduceParticleEffects": 4
+    },
+    "nombres": [
+     [
+      "Effects",
+      7
+     ],
+     [
+      "Splat Effect",
+      7
+     ],
+     [
+      "Spit Effect",
+      7
+     ],
+     [
+      "infected_large_blob_030000",
+      5
+     ],
+     [
+      "infected_small_blob_010000",
+      5
+     ],
+     [
+      "infected_large_blob_sil",
+      4
+     ],
+     [
+      "infected_small_blob_030000",
+      3
+     ],
+     [
+      "infected_small_blob_020000",
+      3
+     ],
+     [
+      "Angry Buzzer",
+      2
+     ],
+     [
+      "Alert Range New",
+      2
+     ],
+     [
+      "infected_large_blob_020000",
+      2
+     ],
+     [
+      "Infected Event",
+      1
+     ]
+    ],
+    "tokens": [
+     "FINISHED",
+     "FINISHED",
+     "TRUE",
+     "FALSE",
+     "HutongGames.PlayMaker.Actions.PlayerDataBoolTest",
+     "PD Bool Name",
+     "TRUEFALSE",
+     "ACTIVE"
+    ]
+   },
+   {
+    "objeto": "_Areas/Music Region (1)",
+    "componente": "DeactivateIfPlayerdataTrue",
+    "fsm": "crossroadsInfected",
+    "modo": "desaparece?",
+    "descendientes": 1,
+    "enemigos": [],
+    "sprites": 0,
+    "mallas": 0,
+    "particulas": 0,
+    "audio": 0,
+    "colisiones": 1,
+    "danio": 0,
+    "clases": {
+     "BoxCollider2D": 1,
+     "MusicRegion": 1,
+     "DeactivateIfPlayerdataTrue": 1
+    },
+    "nombres": [
+     [
+      "Music Region",
+      1
+     ]
+    ],
+    "tokens": []
+   },
+   {
+    "objeto": "Infected_Parent",
+    "componente": "PlayMakerFSM",
+    "fsm": "Activate Infected",
+    "modo": "aparece",
+    "descendientes": 5,
+    "enemigos": [],
+    "sprites": 0,
+    "mallas": 0,
+    "particulas": 3,
+    "audio": 0,
+    "colisiones": 0,
+    "danio": 0,
+    "clases": {
+     "PlayMakerFSM": 1,
+     "ParticleSystem": 3,
+     "ParticleSystemRenderer": 3
+    },
+    "nombres": [
+     [
+      "wispy smoke BG",
+      2
+     ],
+     [
+      "Infected_Parent",
+      1
+     ],
+     [
+      "infected_crossroads_particles",
+      1
+     ],
+     [
+      "Particle System dots",
+      1
+     ]
+    ],
+    "tokens": [
+     "FINISHED",
+     "FINISHED",
+     "TRUE",
+     "FALSE",
+     "HutongGames.PlayMaker.Actions.PlayerDataBoolTest",
+     "PD Bool Name",
+     "TRUEFALSE",
+     "ACTIVE"
+    ]
+   }
+  ]
+ },
+ "Crossroads_12": {
+  "indice": 51,
+  "escena": {
+   "saturation": 0.699999988079071,
+   "musica_infectada": true,
+   "color": {
+    "r": 0.4259299337863922,
+    "g": 0.5853806734085083,
+    "b": 0.7426470518112183,
+    "a": 1.0
+   },
+   "intensidad": 0.699999988079071,
+   "luz_heroe": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 0.658823549747467
+   }
+  },
+  "cambios": [
+   {
+    "objeto": "UnInfected Parent",
+    "componente": "PlayMakerFSM",
+    "fsm": "Activate Infected",
+    "modo": "desaparece",
+    "descendientes": 5,
+    "enemigos": [],
+    "sprites": 0,
+    "mallas": 0,
+    "particulas": 3,
+    "audio": 0,
+    "colisiones": 0,
+    "danio": 0,
+    "clases": {
+     "PlayMakerFSM": 2,
+     "ParticleSystem": 3,
+     "ParticleSystemRenderer": 3
+    },
+    "nombres": [
+     [
+      "UnInfected Parent",
+      1
+     ],
+     [
+      "FG_swarm_02",
+      1
+     ],
+     [
+      "FG_swarm_01",
+      1
+     ],
+     [
+      "BG_swarm_01",
+      1
+     ],
+     [
+      "particle",
+      1
+     ]
+    ],
+    "tokens": [
+     "FINISHED",
+     "FINISHED",
+     "TRUE",
+     "FALSE",
+     "HutongGames.PlayMaker.Actions.PlayerDataBoolTest",
+     "PD Bool Name",
+     "TRUEFALSE",
+     "ACTIVE"
+    ]
+   },
+   {
+    "objeto": "Infected Parent",
+    "componente": "PlayMakerFSM",
+    "fsm": "Activate Infected",
+    "modo": "aparece",
+    "descendientes": 93,
+    "enemigos": [
+     "Angry Buzzer"
+    ],
+    "sprites": 49,
+    "mallas": 21,
+    "particulas": 4,
+    "audio": 11,
+    "colisiones": 12,
+    "danio": 1,
+    "clases": {
+     "PlayMakerFSM": 3,
+     "CircleCollider2D": 11,
+     "AudioSource": 11,
+     "Animator": 40,
+     "SpriteRenderer": 49,
+     "PlayFromRandomFrameMecanim": 38,
+     "InfectedBurstLarge": 10,
+     "VibrationPlayer": 10,
+     "MeshRenderer": 21,
+     "MeshFilter": 21,
+     "tk2dSprite": 21,
+     "tk2dSpriteAnimator": 21,
+     "SetZ": 21,
+     "DeactivateAfter2dtkAnimation": 20,
+     "Rigidbody2D": 1,
+     "BoxCollider2D": 1,
+     "SpriteFlash": 1,
+     "PlayMakerFixedUpdate": 1,
+     "PlayMakerCollisionEnter2D": 1,
+     "PlayMakerCollisionStay2D": 1,
+     "EnemyDeathEffects": 1,
+     "HealthManager": 1,
+     "EnemyDreamnailReaction": 1,
+     "ExtraDamageable": 1,
+     "LineOfSightDetector": 1,
+     "InfectedEnemyEffects": 1,
+     "Recoil": 1,
+     "DamageHero": 1,
+     "PersistentBoolItem": 1,
+     "PlayMakerUnity2DProxy": 1,
+     "PlayMakerTriggerStay": 1,
+     "AlertRange": 1,
+     "Drip": 2,
+     "ParticleSystem": 4,
+     "ParticleSystemRenderer": 4,
+     "GradeOverride": 1
+    },
+    "nombres": [
+     [
+      "Effects",
+      10
+     ],
+     [
+      "Splat Effect",
+      10
+     ],
+     [
+      "Spit Effect",
+      10
+     ],
+     [
+      "infected_large_blob_sil",
+      10
+     ],
+     [
+      "infected_small_blob_010000",
+      9
+     ],
+     [
+      "infected_large_blob_020000",
+      6
+     ],
+     [
+      "infected_small_blob_020000",
+      6
+     ],
+     [
+      "infected_large_blob_030000",
+      4
+     ],
+     [
+      "infected_vine_03 sil",
+      3
+     ],
+     [
+      "infected_small_blob_030000",
+      3
+     ],
+     [
+      "infected_orange_drip_020000",
+      2
+     ],
+     [
+      "Drip Anim",
+      2
+     ]
+    ],
+    "tokens": [
+     "FINISHED",
+     "FINISHED",
+     "TRUE",
+     "FALSE",
+     "HutongGames.PlayMaker.Actions.PlayerDataBoolTest",
+     "PD Bool Name",
+     "TRUEFALSE",
+     "ACTIVE"
+    ]
+   }
+  ]
+ },
+ "Crossroads_13": {
+  "indice": 52,
+  "escena": {
+   "saturation": 0.699999988079071,
+   "musica_infectada": true,
+   "color": {
+    "r": 0.4259299337863922,
+    "g": 0.5853806734085083,
+    "b": 0.7426470518112183,
+    "a": 1.0
+   },
+   "intensidad": 0.699999988079071,
+   "luz_heroe": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 0.658823549747467
+   }
+  },
+  "cambios": [
+   {
+    "objeto": "UnInfected Parent",
+    "componente": "PlayMakerFSM",
+    "fsm": "Activate Infected",
+    "modo": "desaparece",
+    "descendientes": 11,
+    "enemigos": [
+     "Buzzer",
+     "Zombie Barger"
+    ],
+    "sprites": 0,
+    "mallas": 2,
+    "particulas": 3,
+    "audio": 2,
+    "colisiones": 6,
+    "danio": 2,
+    "clases": {
+     "PlayMakerFSM": 5,
+     "ParticleSystem": 3,
+     "ParticleSystemRenderer": 3,
+     "MeshRenderer": 2,
+     "MeshFilter": 2,
+     "Rigidbody2D": 2,
+     "BoxCollider2D": 4,
+     "AudioSource": 2,
+     "tk2dSprite": 2,
+     "tk2dSpriteAnimator": 2,
+     "SetZ": 2,
+     "SpriteFlash": 2,
+     "DamageHero": 2,
+     "PlayMakerFixedUpdate": 2,
+     "ExtraDamageable": 2,
+     "LineOfSightDetector": 2,
+     "EnemyDreamnailReaction": 2,
+     "HealthManager": 2,
+     "EnemyKillEventListener": 1,
+     "EventRegister": 1,
+     "EnemyDeathEffects": 2,
+     "InfectedEnemyEffects": 2,
+     "Recoil": 2,
+     "CircleCollider2D": 2,
+     "PlayMakerUnity2DProxy": 3,
+     "PlayMakerTriggerStay": 3,
+     "AlertRange": 3,
+     "Walker": 1,
+     "PersistentBoolItem": 1,
+     "SetParticleScale": 1
+    },
+    "nombres": [
+     [
+      "UnInfected Parent",
+      1
+     ],
+     [
+      "FG_swarm_01",
+      1
+     ],
+     [
+      "Buzzer",
+      1
+     ],
+     [
+      "TileDetector",
+      1
+     ],
+     [
+      "Alert Range",
+      1
+     ],
+     [
+      "Alert Range New",
+      1
+     ],
+     [
+      "Zombie Barger",
+      1
+     ],
+     [
+      "Attack Range",
+      1
+     ],
+     [
+      "Charge Dust",
+      1
+     ],
+     [
+      "BG_swarm_01",
+      1
+     ],
+     [
+      "particle",
+      1
+     ]
+    ],
+    "tokens": [
+     "FINISHED",
+     "FINISHED",
+     "TRUE",
+     "FALSE",
+     "HutongGames.PlayMaker.Actions.PlayerDataBoolTest",
+     "PD Bool Name",
+     "TRUEFALSE",
+     "ACTIVE"
+    ]
+   },
+   {
+    "objeto": "Infected Parent",
+    "componente": "PlayMakerFSM",
+    "fsm": "Activate Infected",
+    "modo": "aparece",
+    "descendientes": 250,
+    "enemigos": [
+     "Angry Buzzer",
+     "Angry Buzzer (1)",
+     "Bursting Zombie"
+    ],
+    "sprites": 146,
+    "mallas": 63,
+    "particulas": 4,
+    "audio": 33,
+    "colisiones": 37,
+    "danio": 3,
+    "clases": {
+     "PlayMakerFSM": 7,
+     "MeshRenderer": 63,
+     "MeshFilter": 63,
+     "Rigidbody2D": 3,
+     "BoxCollider2D": 14,
+     "AudioSource": 33,
+     "tk2dSprite": 63,
+     "tk2dSpriteAnimator": 63,
+     "SetZ": 45,
+     "SpriteFlash": 3,
+     "PlayMakerFixedUpdate": 3,
+     "PlayMakerCollisionEnter2D": 3,
+     "PlayMakerCollisionStay2D": 3,
+     "EnemyDeathEffects": 3,
+     "HealthManager": 3,
+     "EnemyDreamnailReaction": 3,
+     "ExtraDamageable": 3,
+     "LineOfSightDetector": 2,
+     "InfectedEnemyEffects": 3,
+     "Recoil": 3,
+     "DamageHero": 3,
+     "PersistentBoolItem": 3,
+     "CircleCollider2D": 23,
+     "PlayMakerUnity2DProxy": 2,
+     "PlayMakerTriggerStay": 2,
+     "AlertRange": 2,
+     "Animator": 122,
+     "SpriteRenderer": 146,
+     "PlayFromRandomFrameMecanim": 118,
+     "InfectedBurstLarge": 21,
+     "VibrationPlayer": 30,
+     "DeactivateAfter2dtkAnimation": 60,
+     "Drip": 4,
+     "NonBouncer": 9,
+     "BreakableInfectedVine": 9,
+     "FSMActivator": 1,
+     "Walker": 1,
+     "ParticleSystem": 4,
+     "ParticleSystemRenderer": 4,
+     "GradeOverride": 1
+    },
+    "nombres": [
+     [
+      "infected_small_blob_020000",
+      34
+     ],
+     [
+      "Splat Effect",
+      30
+     ],
+     [
+      "Spit Effect",
+      30
+     ],
+     [
+      "infected_small_blob_030000",
+      26
+     ],
+     [
+      "infected_small_blob_010000",
+      24
+     ],
+     [
+      "Effects",
+      21
+     ],
+     [
+      "infected_large_blob_sil",
+      13
+     ],
+     [
+      "infected_large_blob_020000",
+      11
+     ],
+     [
+      "infected_vine_01",
+      9
+     ],
+     [
+      "infected_large_blob_030000",
+      8
+     ],
+     [
+      "infected_vine_03 sil",
+      8
+     ],
+     [
+      "Drip Anim",
+      4
+     ]
+    ],
+    "tokens": [
+     "FINISHED",
+     "FINISHED",
+     "TRUE",
+     "FALSE",
+     "HutongGames.PlayMaker.Actions.PlayerDataBoolTest",
+     "PD Bool Name",
+     "TRUEFALSE",
+     "ACTIVE"
+    ]
+   }
+  ]
+ },
+ "Crossroads_14": {
+  "indice": 53,
+  "escena": {
+   "saturation": 0.699999988079071,
+   "musica_infectada": true,
+   "color": {
+    "r": 0.4259299337863922,
+    "g": 0.5853806734085083,
+    "b": 0.7426470518112183,
+    "a": 1.0
+   },
+   "intensidad": 0.699999988079071,
+   "luz_heroe": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 0.658823549747467
+   }
+  },
+  "cambios": [
+   {
+    "objeto": "Noninfected Parent",
+    "componente": "PlayMakerFSM",
+    "fsm": "Activate Infected",
+    "modo": "desaparece",
+    "descendientes": 4,
+    "enemigos": [],
+    "sprites": 0,
+    "mallas": 0,
+    "particulas": 2,
+    "audio": 0,
+    "colisiones": 0,
+    "danio": 0,
+    "clases": {
+     "PlayMakerFSM": 2,
+     "ParticleSystem": 2,
+     "ParticleSystemRenderer": 2
+    },
+    "nombres": [
+     [
+      "Noninfected Parent",
+      1
+     ],
+     [
+      "FG_swarm_01",
+      1
+     ],
+     [
+      "BG_swarm_01",
+      1
+     ],
+     [
+      "particle",
+      1
+     ]
+    ],
+    "tokens": [
+     "FINISHED",
+     "FINISHED",
+     "TRUE",
+     "FALSE",
+     "HutongGames.PlayMaker.Actions.PlayerDataBoolTest",
+     "PD Bool Name",
+     "TRUEFALSE",
+     "ACTIVE"
+    ]
+   },
+   {
+    "objeto": "Infected Parent",
+    "componente": "PlayMakerFSM",
+    "fsm": "Activate Infected",
+    "modo": "aparece",
+    "descendientes": 148,
+    "enemigos": [
+     "Angry Buzzer"
+    ],
+    "sprites": 80,
+    "mallas": 33,
+    "particulas": 12,
+    "audio": 17,
+    "colisiones": 18,
+    "danio": 1,
+    "clases": {
+     "PlayMakerFSM": 4,
+     "CircleCollider2D": 12,
+     "AudioSource": 17,
+     "Animator": 64,
+     "SpriteRenderer": 80,
+     "PlayFromRandomFrameMecanim": 61,
+     "InfectedBurstLarge": 11,
+     "VibrationPlayer": 16,
+     "MeshRenderer": 33,
+     "MeshFilter": 33,
+     "tk2dSprite": 33,
+     "tk2dSpriteAnimator": 33,
+     "SetZ": 23,
+     "DeactivateAfter2dtkAnimation": 32,
+     "ParticleSystem": 12,
+     "ParticleSystemRenderer": 12,
+     "ReduceParticleEffects": 8,
+     "Rigidbody2D": 1,
+     "BoxCollider2D": 6,
+     "PlayMakerFixedUpdate": 1,
+     "SpriteFlash": 1,
+     "PlayMakerCollisionEnter2D": 1,
+     "PlayMakerCollisionStay2D": 1,
+     "EnemyDeathEffects": 1,
+     "HealthManager": 1,
+     "EnemyDreamnailReaction": 1,
+     "ExtraDamageable": 1,
+     "LineOfSightDetector": 1,
+     "InfectedEnemyEffects": 1,
+     "Recoil": 1,
+     "DamageHero": 1,
+     "PersistentBoolItem": 1,
+     "PlayMakerUnity2DProxy": 1,
+     "PlayMakerTriggerStay": 1,
+     "AlertRange": 1,
+     "NonBouncer": 5,
+     "BreakableInfectedVine": 5,
+     "Drip": 3,
+     "GradeOverride": 1
+    },
+    "nombres": [
+     [
+      "infected_small_blob_010000",
+      17
+     ],
+     [
+      "Splat Effect",
+      16
+     ],
+     [
+      "Spit Effect",
+      16
+     ],
+     [
+      "infected_small_blob_020000",
+      15
+     ],
+     [
+      "Effects",
+      11
+     ],
+     [
+      "infected_small_blob_030000",
+      11
+     ],
+     [
+      "infected_large_blob_sil",
+      7
+     ],
+     [
+      "infected_large_blob_030000",
+      6
+     ],
+     [
+      "wispy smoke BG",
+      5
+     ],
+     [
+      "Particle System dots",
+      3
+     ],
+     [
+      "infected_large_blob_020000",
+      3
+     ],
+     [
+      "infected_vine_03 sil",
+      3
+     ]
+    ],
+    "tokens": [
+     "FINISHED",
+     "FINISHED",
+     "TRUE",
+     "FALSE",
+     "HutongGames.PlayMaker.Actions.PlayerDataBoolTest",
+     "PD Bool Name",
+     "TRUEFALSE",
+     "ACTIVE"
+    ]
+   },
+   {
+    "objeto": "Scuttler Spawn 1 (2)",
+    "componente": "PlayMakerFSM",
+    "fsm": "FSM",
+    "modo": "desaparece?",
+    "descendientes": 19,
+    "enemigos": [],
+    "sprites": 0,
+    "mallas": 6,
+    "particulas": 0,
+    "audio": 6,
+    "colisiones": 25,
+    "danio": 0,
+    "clases": {
+     "BoxCollider2D": 25,
+     "PlayMakerFSM": 2,
+     "MeshRenderer": 6,
+     "MeshFilter": 6,
+     "Rigidbody2D": 6,
+     "AudioSource": 6,
+     "tk2dSprite": 6,
+     "tk2dSpriteAnimator": 6,
+     "SetZ": 6,
+     "ScuttlerControl": 6,
+     "DestroyOutOfBounds": 6,
+     "EnemyDreamnailReaction": 6,
+     "CollisionEnterEvent": 6,
+     "ObjectBounce": 6,
+     "TriggerEnterEvent": 6
+    },
+    "nombres": [
+     [
+      "Orange Scuttler",
+      6
+     ],
+     [
+      "Hero Alert",
+      6
+     ],
+     [
+      "Bouncer",
+      6
+     ],
+     [
+      "Scuttler Spawn 1",
+      1
+     ]
+    ],
+    "tokens": [
+     "FSM",
+     "FINISHED",
+     "FINISHED",
+     "DEACTIVATE",
+     "HutongGames.PlayMaker.Actions.PlayerDataBoolTest",
+     "DEACTIVATE",
+     "FINISHED",
+     "DEACTIVATE"
+    ]
+   }
+  ]
+ },
+ "Crossroads_15": {
+  "indice": 54,
+  "escena": {
+   "saturation": 0.699999988079071,
+   "musica_infectada": true,
+   "color": {
+    "r": 0.4259299337863922,
+    "g": 0.5853806734085083,
+    "b": 0.7426470518112183,
+    "a": 1.0
+   },
+   "intensidad": 0.699999988079071,
+   "luz_heroe": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 0.658823549747467
+   }
+  },
+  "cambios": [
+   {
+    "objeto": "Infected Parent",
+    "componente": "PlayMakerFSM",
+    "fsm": "Activate Infected",
+    "modo": "aparece",
+    "descendientes": 106,
+    "enemigos": [
+     "Spitting Zombie",
+     "Spitting Zombie (1)"
+    ],
+    "sprites": 42,
+    "mallas": 32,
+    "particulas": 4,
+    "audio": 16,
+    "colisiones": 18,
+    "danio": 2,
+    "clases": {
+     "PlayMakerFSM": 8,
+     "Animator": 29,
+     "SpriteRenderer": 42,
+     "PlayFromRandomFrameMecanim": 25,
+     "CircleCollider2D": 12,
+     "AudioSource": 16,
+     "InfectedBurstLarge": 12,
+     "VibrationPlayer": 14,
+     "MeshRenderer": 32,
+     "MeshFilter": 32,
+     "tk2dSprite": 32,
+     "tk2dSpriteAnimator": 32,
+     "SetZ": 26,
+     "DeactivateAfter2dtkAnimation": 28,
+     "BoxCollider2D": 6,
+     "NonBouncer": 2,
+     "BreakableInfectedVine": 2,
+     "Drip": 4,
+     "GradeOverride": 1,
+     "ParticleSystem": 4,
+     "ParticleSystemRenderer": 4,
+     "ReduceParticleEffects": 4,
+     "Rigidbody2D": 2,
+     "SpriteFlash": 2,
+     "PlayMakerFixedUpdate": 2,
+     "FSMActivator": 2,
+     "PlayMakerCollisionEnter2D": 2,
+     "PlayMakerCollisionStay2D": 2,
+     "HealthManager": 2,
+     "Recoil": 2,
+     "InfectedEnemyEffects": 2,
+     "EnemyDreamnailReaction": 2,
+     "DamageHero": 2,
+     "EnemyDeathEffects": 2,
+     "Walker": 2,
+     "ExtraDamageable": 2,
+     "PersonalObjectPool": 2,
+     "PersistentBoolItem": 2
+    },
+    "nombres": [
+     [
+      "Splat Effect",
+      14
+     ],
+     [
+      "Spit Effect",
+      14
+     ],
+     [
+      "Effects",
+      12
+     ],
+     [
+      "Spawn Point",
+      6
+     ],
+     [
+      "infected_large_blob_sil",
+      5
+     ],
+     [
+      "infected_large_blob_030000",
+      5
+     ],
+     [
+      "infected_large_blob_010000",
+      5
+     ],
+     [
+      "infected_small_blob_030000",
+      4
+     ],
+     [
+      "infected_small_blob_020000",
+      4
+     ],
+     [
+      "Idle Anim",
+      4
+     ],
+     [
+      "Drip Anim",
+      4
+     ],
+     [
+      "infected_floor_goop_01",
+      4
+     ]
+    ],
+    "tokens": [
+     "FINISHED",
+     "FINISHED",
+     "TRUE",
+     "FALSE",
+     "HutongGames.PlayMaker.Actions.PlayerDataBoolTest",
+     "PD Bool Name",
+     "TRUEFALSE",
+     "ACTIVE"
+    ]
+   },
+   {
+    "objeto": "Noninfected Parent",
+    "componente": "PlayMakerFSM",
+    "fsm": "Activate Infected",
+    "modo": "desaparece",
+    "descendientes": 4,
+    "enemigos": [],
+    "sprites": 0,
+    "mallas": 0,
+    "particulas": 2,
+    "audio": 0,
+    "colisiones": 0,
+    "danio": 0,
+    "clases": {
+     "PlayMakerFSM": 2,
+     "ParticleSystem": 2,
+     "ParticleSystemRenderer": 2
+    },
+    "nombres": [
+     [
+      "Noninfected Parent",
+      1
+     ],
+     [
+      "FG_swarm_01",
+      1
+     ],
+     [
+      "BG_swarm_01",
+      1
+     ],
+     [
+      "particle",
+      1
+     ]
+    ],
+    "tokens": [
+     "FINISHED",
+     "FINISHED",
+     "TRUE",
+     "FALSE",
+     "HutongGames.PlayMaker.Actions.PlayerDataBoolTest",
+     "PD Bool Name",
+     "TRUEFALSE",
+     "ACTIVE"
+    ]
+   }
+  ]
+ },
+ "Crossroads_16": {
+  "indice": 55,
+  "escena": {
+   "saturation": 0.699999988079071,
+   "musica_infectada": true,
+   "color": {
+    "r": 0.4259299337863922,
+    "g": 0.5853806734085083,
+    "b": 0.7426470518112183,
+    "a": 1.0
+   },
+   "intensidad": 0.699999988079071,
+   "luz_heroe": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 0.658823549747467
+   }
+  },
+  "cambios": [
+   {
+    "objeto": "Uninfected Parent",
+    "componente": "PlayMakerFSM",
+    "fsm": "Activate Infected",
+    "modo": "desaparece",
+    "descendientes": 16,
+    "enemigos": [
+     "Buzzer",
+     "Buzzer 1",
+     "Buzzer 2"
+    ],
+    "sprites": 0,
+    "mallas": 3,
+    "particulas": 2,
+    "audio": 3,
+    "colisiones": 12,
+    "danio": 3,
+    "clases": {
+     "PlayMakerFSM": 8,
+     "MeshRenderer": 3,
+     "MeshFilter": 3,
+     "Rigidbody2D": 3,
+     "BoxCollider2D": 6,
+     "AudioSource": 3,
+     "tk2dSprite": 3,
+     "tk2dSpriteAnimator": 3,
+     "SetZ": 3,
+     "SpriteFlash": 3,
+     "DamageHero": 3,
+     "PlayMakerFixedUpdate": 3,
+     "ExtraDamageable": 3,
+     "LineOfSightDetector": 3,
+     "EnemyDreamnailReaction": 3,
+     "HealthManager": 3,
+     "EnemyKillEventListener": 3,
+     "EventRegister": 3,
+     "EnemyDeathEffects": 3,
+     "InfectedEnemyEffects": 3,
+     "Recoil": 3,
+     "CircleCollider2D": 6,
+     "PlayMakerUnity2DProxy": 6,
+     "PlayMakerTriggerStay": 6,
+     "AlertRange": 6,
+     "ParticleSystem": 2,
+     "ParticleSystemRenderer": 2
+    },
+    "nombres": [
+     [
+      "TileDetector",
+      3
+     ],
+     [
+      "Alert Range",
+      3
+     ],
+     [
+      "Alert Range New",
+      3
+     ],
+     [
+      "Uninfected Parent",
+      1
+     ],
+     [
+      "Buzzer 2",
+      1
+     ],
+     [
+      "Buzzer 1",
+      1
+     ],
+     [
+      "Buzzer",
+      1
+     ],
+     [
+      "FG_swarm_01",
+      1
+     ],
+     [
+      "BG_swarm_01",
+      1
+     ],
+     [
+      "particle",
+      1
+     ]
+    ],
+    "tokens": [
+     "FINISHED",
+     "FINISHED",
+     "TRUE",
+     "FALSE",
+     "HutongGames.PlayMaker.Actions.PlayerDataBoolTest",
+     "PD Bool Name",
+     "TRUEFALSE",
+     "ACTIVE"
+    ]
+   },
+   {
+    "objeto": "infected_event",
+    "componente": "PlayMakerFSM",
+    "fsm": "Activate Infected",
+    "modo": "aparece",
+    "descendientes": 220,
+    "enemigos": [
+     "Angry Buzzer",
+     "Angry Buzzer (1)",
+     "Angry Buzzer (2)"
+    ],
+    "sprites": 121,
+    "mallas": 59,
+    "particulas": 4,
+    "audio": 31,
+    "colisiones": 34,
+    "danio": 3,
+    "clases": {
+     "PlayMakerFSM": 5,
+     "MeshRenderer": 59,
+     "MeshFilter": 59,
+     "Rigidbody2D": 3,
+     "BoxCollider2D": 10,
+     "AudioSource": 31,
+     "tk2dSprite": 59,
+     "tk2dSpriteAnimator": 59,
+     "SetZ": 45,
+     "SpriteFlash": 3,
+     "PlayMakerFixedUpdate": 3,
+     "PlayMakerCollisionEnter2D": 3,
+     "PlayMakerCollisionStay2D": 3,
+     "EnemyDeathEffects": 3,
+     "HealthManager": 3,
+     "EnemyDreamnailReaction": 3,
+     "ExtraDamageable": 3,
+     "LineOfSightDetector": 3,
+     "InfectedEnemyEffects": 3,
+     "Recoil": 3,
+     "DamageHero": 3,
+     "PersistentBoolItem": 3,
+     "CircleCollider2D": 24,
+     "PlayMakerUnity2DProxy": 3,
+     "PlayMakerTriggerStay": 3,
+     "AlertRange": 3,
+     "ParticleSystem": 4,
+     "ParticleSystemRenderer": 4,
+     "ReduceParticleEffects": 4,
+     "SpriteRenderer": 121,
+     "Animator": 104,
+     "PlayFromRandomFrameMecanim": 100,
+     "InfectedBurstLarge": 21,
+     "VibrationPlayer": 28,
+     "DeactivateAfter2dtkAnimation": 56,
+     "GradeOverride": 1,
+     "NonBouncer": 7,
+     "BreakableInfectedVine": 7,
+     "Drip": 4
+    },
+    "nombres": [
+     [
+      "Splat Effect",
+      28
+     ],
+     [
+      "Spit Effect",
+      28
+     ],
+     [
+      "infected_small_blob_010000",
+      27
+     ],
+     [
+      "infected_small_blob_020000",
+      23
+     ],
+     [
+      "Effects",
+      21
+     ],
+     [
+      "infected_small_blob_030000",
+      17
+     ],
+     [
+      "infected_large_blob_sil",
+      12
+     ],
+     [
+      "infected_large_blob_030000",
+      11
+     ],
+     [
+      "infected_vine_03 sil",
+      6
+     ],
+     [
+      "infected_large_blob_010000",
+      5
+     ],
+     [
+      "infected_large_blob_020000",
+      5
+     ],
+     [
+      "Drip Anim",
+      4
+     ]
+    ],
+    "tokens": [
+     "FINISHED",
+     "FINISHED",
+     "TRUE",
+     "FALSE",
+     "HutongGames.PlayMaker.Actions.PlayerDataBoolTest",
+     "PD Bool Name",
+     "TRUEFALSE",
+     "ACTIVE"
+    ]
+   }
+  ]
+ },
+ "Crossroads_18": {
+  "indice": 56,
+  "escena": {
+   "saturation": 0.699999988079071,
+   "musica_infectada": true,
+   "color": {
+    "r": 0.4259299337863922,
+    "g": 0.5853806734085083,
+    "b": 0.7426470518112183,
+    "a": 1.0
+   },
+   "intensidad": 0.699999988079071,
+   "luz_heroe": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 0.658823549747467
+   }
+  },
+  "cambios": [
+   {
+    "objeto": "UnInfected Parent",
+    "componente": "PlayMakerFSM",
+    "fsm": "Activate Infected",
+    "modo": "desaparece",
+    "descendientes": 4,
+    "enemigos": [],
+    "sprites": 0,
+    "mallas": 0,
+    "particulas": 2,
+    "audio": 0,
+    "colisiones": 0,
+    "danio": 0,
+    "clases": {
+     "PlayMakerFSM": 2,
+     "ParticleSystem": 2,
+     "ParticleSystemRenderer": 2
+    },
+    "nombres": [
+     [
+      "UnInfected Parent",
+      1
+     ],
+     [
+      "FG_swarm_01",
+      1
+     ],
+     [
+      "BG_swarm_01",
+      1
+     ],
+     [
+      "particle",
+      1
+     ]
+    ],
+    "tokens": [
+     "FINISHED",
+     "FINISHED",
+     "TRUE",
+     "FALSE",
+     "HutongGames.PlayMaker.Actions.PlayerDataBoolTest",
+     "PD Bool Name",
+     "TRUEFALSE",
+     "ACTIVE"
+    ]
+   },
+   {
+    "objeto": "Infected_Parent",
+    "componente": "PlayMakerFSM",
+    "fsm": "Activate Infected",
+    "modo": "aparece",
+    "descendientes": 145,
+    "enemigos": [],
+    "sprites": 65,
+    "mallas": 48,
+    "particulas": 4,
+    "audio": 24,
+    "colisiones": 24,
+    "danio": 0,
+    "clases": {
+     "PlayMakerFSM": 1,
+     "CircleCollider2D": 20,
+     "AudioSource": 24,
+     "Animator": 56,
+     "SpriteRenderer": 65,
+     "PlayFromRandomFrameMecanim": 53,
+     "InfectedBurstLarge": 20,
+     "VibrationPlayer": 24,
+     "MeshRenderer": 48,
+     "MeshFilter": 48,
+     "tk2dSprite": 48,
+     "tk2dSpriteAnimator": 48,
+     "SetZ": 40,
+     "DeactivateAfter2dtkAnimation": 48,
+     "BoxCollider2D": 4,
+     "NonBouncer": 4,
+     "BreakableInfectedVine": 4,
+     "Drip": 3,
+     "ParticleSystem": 4,
+     "ParticleSystemRenderer": 4
+    },
+    "nombres": [
+     [
+      "Splat Effect",
+      24
+     ],
+     [
+      "Spit Effect",
+      24
+     ],
+     [
+      "Effects",
+      20
+     ],
+     [
+      "infected_large_blob_020000",
+      11
+     ],
+     [
+      "infected_small_blob_010000",
+      10
+     ],
+     [
+      "infected_small_blob_030000",
+      10
+     ],
+     [
+      "infected_small_blob_020000",
+      10
+     ],
+     [
+      "infected_large_blob_030000",
+      8
+     ],
+     [
+      "infected_large_blob_sil",
+      3
+     ],
+     [
+      "infected_orange_drip_020000",
+      3
+     ],
+     [
+      "Drip Anim",
+      3
+     ],
+     [
+      "Spawn Point",
+      3
+     ]
+    ],
+    "tokens": [
+     "FINISHED",
+     "FINISHED",
+     "TRUE",
+     "FALSE",
+     "HutongGames.PlayMaker.Actions.PlayerDataBoolTest",
+     "PD Bool Name",
+     "TRUEFALSE",
+     "ACTIVE"
+    ]
+   }
+  ]
+ },
+ "Crossroads_19": {
+  "indice": 57,
+  "escena": {
+   "saturation": 0.699999988079071,
+   "musica_infectada": true,
+   "color": {
+    "r": 0.4259299337863922,
+    "g": 0.5853806734085083,
+    "b": 0.7426470518112183,
+    "a": 1.0
+   },
+   "intensidad": 0.699999988079071,
+   "luz_heroe": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 0.658823549747467
+   }
+  },
+  "cambios": [
+   {
+    "objeto": "Uninfected Parent",
+    "componente": "PlayMakerFSM",
+    "fsm": "Activate Infected",
+    "modo": "desaparece",
+    "descendientes": 11,
+    "enemigos": [],
+    "sprites": 0,
+    "mallas": 0,
+    "particulas": 8,
+    "audio": 0,
+    "colisiones": 0,
+    "danio": 0,
+    "clases": {
+     "PlayMakerFSM": 3,
+     "ParticleSystem": 8,
+     "ParticleSystemRenderer": 8
+    },
+    "nombres": [
+     [
+      "BG_swarm_01",
+      2
+     ],
+     [
+      "Uninfected Parent",
+      1
+     ],
+     [
+      "glow_bug_swarm_FG 1",
+      1
+     ],
+     [
+      "glow_bug_swarm_FG",
+      1
+     ],
+     [
+      "glow_bug_swarm 1",
+      1
+     ],
+     [
+      "FG_swarm_03",
+      1
+     ],
+     [
+      "particle",
+      1
+     ],
+     [
+      "FG_swarm_02",
+      1
+     ],
+     [
+      "FG_swarm_01",
+      1
+     ],
+     [
+      "BG_swarm_02",
+      1
+     ]
+    ],
+    "tokens": [
+     "FINISHED",
+     "FINISHED",
+     "TRUE",
+     "FALSE",
+     "HutongGames.PlayMaker.Actions.PlayerDataBoolTest",
+     "PD Bool Name",
+     "TRUEFALSE",
+     "ACTIVE"
+    ]
+   },
+   {
+    "objeto": "Infected Parent",
+    "componente": "PlayMakerFSM",
+    "fsm": "Activate Infected",
+    "modo": "aparece",
+    "descendientes": 221,
+    "enemigos": [],
+    "sprites": 122,
+    "mallas": 58,
+    "particulas": 4,
+    "audio": 30,
+    "colisiones": 31,
+    "danio": 0,
+    "clases": {
+     "PlayMakerFSM": 2,
+     "AudioSource": 30,
+     "CircleCollider2D": 26,
+     "Animator": 102,
+     "SpriteRenderer": 122,
+     "PlayFromRandomFrameMecanim": 100,
+     "InfectedBurstLarge": 26,
+     "VibrationPlayer": 29,
+     "MeshRenderer": 58,
+     "MeshFilter": 58,
+     "tk2dSprite": 58,
+     "tk2dSpriteAnimator": 58,
+     "SetZ": 52,
+     "DeactivateAfter2dtkAnimation": 58,
+     "Drip": 2,
+     "ParticleSystem": 4,
+     "ParticleSystemRenderer": 4,
+     "ReduceParticleEffects": 4,
+     "BoxCollider2D": 5,
+     "NonBouncer": 3,
+     "BreakableInfectedVine": 3,
+     "GradeOverride": 1
+    },
+    "nombres": [
+     [
+      "Splat Effect",
+      29
+     ],
+     [
+      "Spit Effect",
+      29
+     ],
+     [
+      "Effects",
+      26
+     ],
+     [
+      "infected_small_blob_010000",
+      26
+     ],
+     [
+      "infected_small_blob_020000",
+      18
+     ],
+     [
+      "infected_large_blob_sil",
+      17
+     ],
+     [
+      "infected_large_blob_010000",
+      14
+     ],
+     [
+      "infected_small_blob_030000",
+      13
+     ],
+     [
+      "infected_large_blob_030000",
+      9
+     ],
+     [
+      "infected_vine_03 sil",
+      6
+     ],
+     [
+      "infected_floor_goop_03",
+      4
+     ],
+     [
+      "infected_large_blob_020000",
+      3
+     ]
+    ],
+    "tokens": [
+     "FINISHED",
+     "FINISHED",
+     "TRUE",
+     "FALSE",
+     "HutongGames.PlayMaker.Actions.PlayerDataBoolTest",
+     "PD Bool Name",
+     "TRUEFALSE",
+     "ACTIVE"
+    ]
+   }
+  ]
+ },
+ "Crossroads_21": {
+  "indice": 58,
+  "escena": {
+   "saturation": 0.699999988079071,
+   "musica_infectada": true,
+   "color": {
+    "r": 0.4259299337863922,
+    "g": 0.5853806734085083,
+    "b": 0.7426470518112183,
+    "a": 1.0
+   },
+   "intensidad": 0.699999988079071,
+   "luz_heroe": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 0.658823549747467
+   }
+  },
+  "cambios": [
+   {
+    "objeto": "non_infected_event",
+    "componente": "PlayMakerFSM",
+    "fsm": "Activate Infected",
+    "modo": "desaparece",
+    "descendientes": 22,
+    "enemigos": [
+     "Zombie Guard",
+     "Zombie Leaper",
+     "Zombie Runner"
+    ],
+    "sprites": 0,
+    "mallas": 4,
+    "particulas": 9,
+    "audio": 3,
+    "colisiones": 11,
+    "danio": 4,
+    "clases": {
+     "PlayMakerFSM": 9,
+     "ParticleSystem": 9,
+     "ParticleSystemRenderer": 9,
+     "MeshRenderer": 4,
+     "MeshFilter": 4,
+     "Rigidbody2D": 3,
+     "BoxCollider2D": 9,
+     "AudioSource": 3,
+     "tk2dSprite": 4,
+     "tk2dSpriteAnimator": 4,
+     "SpriteFlash": 3,
+     "SetZ": 3,
+     "DamageHero": 4,
+     "LineOfSightDetector": 3,
+     "InfectedEnemyEffects": 3,
+     "EnemyDeathEffects": 3,
+     "ExtraDamageable": 3,
+     "EnemyDreamnailReaction": 3,
+     "HealthManager": 3,
+     "PersonalObjectPool": 1,
+     "PersistentBoolItem": 3,
+     "PolygonCollider2D": 2,
+     "NonBouncer": 1,
+     "DeactivateAfter2dtkAnimation": 1,
+     "PlayMakerCollisionStay2D": 2,
+     "PlayMakerCollisionEnter2D": 2,
+     "SetParticleScale": 5,
+     "PlayMakerUnity2DProxy": 4,
+     "AlertRange": 4,
+     "PlayMakerFixedUpdate": 2,
+     "Recoil": 2,
+     "Walker": 2,
+     "PlayMakerTriggerStay": 2
+    },
+    "nombres": [
+     [
+      "Attack Range",
+      3
+     ],
+     [
+      "non_infected_event",
+      1
+     ],
+     [
+      "FG_swarm_01",
+      1
+     ],
+     [
+      "BG_swarm_01",
+      1
+     ],
+     [
+      "particle",
+      1
+     ],
+     [
+      "Zombie Guard",
+      1
+     ],
+     [
+      "Dream Gate Set Lock",
+      1
+     ],
+     [
+      "Stomp Dust",
+      1
+     ],
+     [
+      "Swipe",
+      1
+     ],
+     [
+      "Hero Solid",
+      1
+     ],
+     [
+      "Overhead Detect",
+      1
+     ],
+     [
+      "Burst Rocks Stomp",
+      1
+     ]
+    ],
+    "tokens": [
+     "FINISHED",
+     "FINISHED",
+     "TRUE",
+     "FALSE",
+     "HutongGames.PlayMaker.Actions.PlayerDataBoolTest",
+     "PD Bool Name",
+     "TRUEFALSE",
+     "ACTIVE"
+    ]
+   },
+   {
+    "objeto": "infected_event",
+    "componente": "PlayMakerFSM",
+    "fsm": "Activate Infected",
+    "modo": "aparece",
+    "descendientes": 306,
+    "enemigos": [
+     "Angry Buzzer",
+     "Angry Buzzer (1)",
+     "Bursting Zombie",
+     "Spitting Zombie"
+    ],
+    "sprites": 147,
+    "mallas": 99,
+    "particulas": 6,
+    "audio": 51,
+    "colisiones": 51,
+    "danio": 4,
+    "clases": {
+     "PlayMakerFSM": 11,
+     "MeshRenderer": 99,
+     "MeshFilter": 99,
+     "Rigidbody2D": 4,
+     "BoxCollider2D": 16,
+     "AudioSource": 51,
+     "tk2dSprite": 99,
+     "tk2dSpriteAnimator": 99,
+     "SetZ": 82,
+     "FSMActivator": 2,
+     "SpriteFlash": 4,
+     "PlayMakerFixedUpdate": 4,
+     "PlayMakerCollisionStay2D": 4,
+     "PlayMakerCollisionEnter2D": 4,
+     "EnemyDeathEffects": 4,
+     "Walker": 2,
+     "EnemyDreamnailReaction": 4,
+     "Recoil": 4,
+     "DamageHero": 4,
+     "ExtraDamageable": 4,
+     "HealthManager": 4,
+     "InfectedEnemyEffects": 4,
+     "PersistentBoolItem": 4,
+     "PersonalObjectPool": 1,
+     "LineOfSightDetector": 2,
+     "CircleCollider2D": 35,
+     "PlayMakerUnity2DProxy": 2,
+     "PlayMakerTriggerStay": 2,
+     "AlertRange": 2,
+     "Animator": 116,
+     "SpriteRenderer": 147,
+     "PlayFromRandomFrameMecanim": 114,
+     "InfectedBurstLarge": 39,
+     "VibrationPlayer": 47,
+     "DeactivateAfter2dtkAnimation": 94,
+     "GradeOverride": 1,
+     "NonBouncer": 9,
+     "BreakableInfectedVine": 8,
+     "ParticleSystem": 6,
+     "ParticleSystemRenderer": 6,
+     "Drip": 2,
+     "ReduceParticleEffects": 4
+    },
+    "nombres": [
+     [
+      "Splat Effect",
+      47
+     ],
+     [
+      "Spit Effect",
+      47
+     ],
+     [
+      "Effects",
+      39
+     ],
+     [
+      "infected_small_blob_020000",
+      26
+     ],
+     [
+      "infected_small_blob_010000",
+      21
+     ],
+     [
+      "infected_small_blob_030000",
+      19
+     ],
+     [
+      "infected_large_blob_010000",
+      15
+     ],
+     [
+      "infected_large_blob_030000",
+      13
+     ],
+     [
+      "infected_large_blob_020000",
+      11
+     ],
+     [
+      "infected_large_blob_sil",
+      9
+     ],
+     [
+      "infected_vine_01",
+      6
+     ],
+     [
+      "infected_floor_goop_03",
+      6
+     ]
+    ],
+    "tokens": [
+     "FINISHED",
+     "FINISHED",
+     "TRUE",
+     "FALSE",
+     "HutongGames.PlayMaker.Actions.PlayerDataBoolTest",
+     "PD Bool Name",
+     "TRUEFALSE",
+     "ACTIVE"
+    ]
+   }
+  ]
+ },
+ "Crossroads_22": {
+  "indice": 59,
+  "escena": {
+   "saturation": 0.699999988079071,
+   "musica_infectada": true,
+   "color": {
+    "r": 0.4287954270839691,
+    "g": 0.594207227230072,
+    "b": 0.7573529481887817,
+    "a": 1.0
+   },
+   "intensidad": 0.800000011920929,
+   "luz_heroe": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 0.658823549747467
+   }
+  },
+  "cambios": []
+ },
+ "Crossroads_25": {
+  "indice": 60,
+  "escena": {
+   "saturation": 0.699999988079071,
+   "musica_infectada": true,
+   "color": {
+    "r": 0.4259299337863922,
+    "g": 0.5853806734085083,
+    "b": 0.7426470518112183,
+    "a": 1.0
+   },
+   "intensidad": 0.550000011920929,
+   "luz_heroe": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 0.658823549747467
+   }
+  },
+  "cambios": [
+   {
+    "objeto": "Infected_Parent",
+    "componente": "PlayMakerFSM",
+    "fsm": "Activate Infected",
+    "modo": "aparece",
+    "descendientes": 31,
+    "enemigos": [
+     "Bursting Bouncer (1)"
+    ],
+    "sprites": 13,
+    "mallas": 5,
+    "particulas": 6,
+    "audio": 3,
+    "colisiones": 3,
+    "danio": 1,
+    "clases": {
+     "PlayMakerFSM": 4,
+     "ParticleSystem": 6,
+     "ParticleSystemRenderer": 6,
+     "GradeMarker": 1,
+     "MeshRenderer": 5,
+     "MeshFilter": 5,
+     "Rigidbody2D": 1,
+     "BoxCollider2D": 1,
+     "AudioSource": 3,
+     "tk2dSprite": 5,
+     "tk2dSpriteAnimator": 5,
+     "FSMActivator": 1,
+     "SpriteFlash": 1,
+     "PlayMakerFixedUpdate": 1,
+     "SetZ": 5,
+     "PlayMakerCollisionStay2D": 1,
+     "PlayMakerCollisionEnter2D": 1,
+     "PlayMakerCollisionStay": 1,
+     "HealthManager": 1,
+     "Recoil": 1,
+     "EnemyDreamnailReaction": 1,
+     "DamageHero": 1,
+     "ExtraDamageable": 1,
+     "EnemyDeathEffects": 1,
+     "InfectedEnemyEffects": 1,
+     "PersonalObjectPool": 1,
+     "PersistentBoolItem": 1,
+     "SpriteRenderer": 13,
+     "Animator": 12,
+     "PlayFromRandomFrameMecanim": 12,
+     "CircleCollider2D": 2,
+     "InfectedBurstLarge": 2,
+     "VibrationPlayer": 2,
+     "DeactivateAfter2dtkAnimation": 4,
+     "ReduceParticleEffects": 4
+    },
+    "nombres": [
+     [
+      "infected_large_blob_sil",
+      4
+     ],
+     [
+      "infected_small_blob_010000",
+      3
+     ],
+     [
+      "infected_crossroads_particles",
+      2
+     ],
+     [
+      "Particle System dots",
+      2
+     ],
+     [
+      "wispy smoke BG",
+      2
+     ],
+     [
+      "infected_small_blob_020000",
+      2
+     ],
+     [
+      "Effects",
+      2
+     ],
+     [
+      "Splat Effect",
+      2
+     ],
+     [
+      "Spit Effect",
+      2
+     ],
+     [
+      "Infected_Parent",
+      1
+     ],
+     [
+      "Infected Flag",
+      1
+     ],
+     [
+      "GradeMarker",
+      1
+     ]
+    ],
+    "tokens": [
+     "FINISHED",
+     "FINISHED",
+     "TRUE",
+     "FALSE",
+     "HutongGames.PlayMaker.Actions.PlayerDataBoolTest",
+     "PD Bool Name",
+     "TRUEFALSE",
+     "ACTIVE"
+    ]
+   },
+   {
+    "objeto": "Uninfected Parent",
+    "componente": "PlayMakerFSM",
+    "fsm": "Activate Infected",
+    "modo": "desaparece",
+    "descendientes": 4,
+    "enemigos": [
+     "Fly (2)"
+    ],
+    "sprites": 0,
+    "mallas": 1,
+    "particulas": 0,
+    "audio": 1,
+    "colisiones": 3,
+    "danio": 1,
+    "clases": {
+     "PlayMakerFSM": 2,
+     "MeshRenderer": 1,
+     "MeshFilter": 1,
+     "Rigidbody2D": 1,
+     "BoxCollider2D": 3,
+     "AudioSource": 1,
+     "tk2dSprite": 1,
+     "tk2dSpriteAnimator": 1,
+     "SetZ": 1,
+     "SpriteFlash": 1,
+     "FSMActivator": 1,
+     "PlayMakerFixedUpdate": 1,
+     "PlayMakerCollisionStay": 1,
+     "PlayMakerCollisionEnter2D": 1,
+     "DamageHero": 1,
+     "PlayMakerCollisionStay2D": 1,
+     "ExtraDamageable": 1,
+     "Recoil": 1,
+     "InfectedEnemyEffects": 1,
+     "HealthManager": 1,
+     "EnemyDreamnailReaction": 1,
+     "EnemyDeathEffects": 1
+    },
+    "nombres": [
+     [
+      "Uninfected Parent",
+      1
+     ],
+     [
+      "Fly",
+      1
+     ],
+     [
+      "Stopper",
+      1
+     ],
+     [
+      "EnemyDetector",
+      1
+     ]
+    ],
+    "tokens": [
+     "FINISHED",
+     "FINISHED",
+     "TRUE",
+     "FALSE",
+     "HutongGames.PlayMaker.Actions.PlayerDataBoolTest",
+     "PD Bool Name",
+     "TRUEFALSE",
+     "ACTIVE"
+    ]
+   }
+  ]
+ },
+ "Crossroads_27": {
+  "indice": 61,
+  "escena": {
+   "saturation": 0.699999988079071,
+   "musica_infectada": true,
+   "color": {
+    "r": 0.4259299337863922,
+    "g": 0.5853806734085083,
+    "b": 0.7426470518112183,
+    "a": 1.0
+   },
+   "intensidad": 0.699999988079071,
+   "luz_heroe": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 0.658823549747467
+   }
+  },
+  "cambios": [
+   {
+    "objeto": "Infected Parent",
+    "componente": "PlayMakerFSM",
+    "fsm": "Activate Infected",
+    "modo": "aparece",
+    "descendientes": 131,
+    "enemigos": [],
+    "sprites": 55,
+    "mallas": 44,
+    "particulas": 4,
+    "audio": 22,
+    "colisiones": 22,
+    "danio": 0,
+    "clases": {
+     "PlayMakerFSM": 2,
+     "CircleCollider2D": 18,
+     "AudioSource": 22,
+     "Animator": 40,
+     "SpriteRenderer": 55,
+     "PlayFromRandomFrameMecanim": 37,
+     "InfectedBurstLarge": 18,
+     "VibrationPlayer": 22,
+     "MeshRenderer": 44,
+     "MeshFilter": 44,
+     "tk2dSprite": 44,
+     "tk2dSpriteAnimator": 44,
+     "SetZ": 36,
+     "DeactivateAfter2dtkAnimation": 44,
+     "BoxCollider2D": 4,
+     "NonBouncer": 4,
+     "BreakableInfectedVine": 4,
+     "Drip": 3,
+     "ParticleSystem": 4,
+     "ParticleSystemRenderer": 4,
+     "GradeOverride": 1
+    },
+    "nombres": [
+     [
+      "Splat Effect",
+      22
+     ],
+     [
+      "Spit Effect",
+      22
+     ],
+     [
+      "Effects",
+      18
+     ],
+     [
+      "infected_large_blob_030000",
+      8
+     ],
+     [
+      "infected_small_blob_030000",
+      8
+     ],
+     [
+      "infected_small_blob_020000",
+      8
+     ],
+     [
+      "infected_large_blob_020000",
+      5
+     ],
+     [
+      "infected_large_blob_010000",
+      5
+     ],
+     [
+      "infected_vine_01",
+      4
+     ],
+     [
+      "infected_floor_goop_01",
+      3
+     ],
+     [
+      "infected_floor_goop_02",
+      3
+     ],
+     [
+      "infected_large_blob_sil",
+      3
+     ]
+    ],
+    "tokens": [
+     "FINISHED",
+     "FINISHED",
+     "TRUE",
+     "FALSE",
+     "HutongGames.PlayMaker.Actions.PlayerDataBoolTest",
+     "PD Bool Name",
+     "TRUEFALSE",
+     "ACTIVE"
+    ]
+   },
+   {
+    "objeto": "UnInfected Parent",
+    "componente": "PlayMakerFSM",
+    "fsm": "Activate Infected",
+    "modo": "desaparece",
+    "descendientes": 5,
+    "enemigos": [],
+    "sprites": 0,
+    "mallas": 0,
+    "particulas": 3,
+    "audio": 0,
+    "colisiones": 0,
+    "danio": 0,
+    "clases": {
+     "PlayMakerFSM": 2,
+     "ParticleSystem": 3,
+     "ParticleSystemRenderer": 3
+    },
+    "nombres": [
+     [
+      "UnInfected Parent",
+      1
+     ],
+     [
+      "FG_swarm_02",
+      1
+     ],
+     [
+      "FG_swarm_01",
+      1
+     ],
+     [
+      "BG_swarm_01",
+      1
+     ],
+     [
+      "particle",
+      1
+     ]
+    ],
+    "tokens": [
+     "FINISHED",
+     "FINISHED",
+     "TRUE",
+     "FALSE",
+     "HutongGames.PlayMaker.Actions.PlayerDataBoolTest",
+     "PD Bool Name",
+     "TRUEFALSE",
+     "ACTIVE"
+    ]
+   }
+  ]
+ },
+ "Crossroads_30": {
+  "indice": 62,
+  "escena": {
+   "saturation": 0.699999988079071,
+   "musica_infectada": false,
+   "color": {
+    "r": 0.4259299337863922,
+    "g": 0.5853806734085083,
+    "b": 0.7426470518112183,
+    "a": 1.0
+   },
+   "intensidad": 0.6669999957084656,
+   "luz_heroe": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 0.4659999907016754
+   }
+  },
+  "cambios": []
+ },
+ "Crossroads_31": {
+  "indice": 63,
+  "escena": {
+   "saturation": 0.699999988079071,
+   "musica_infectada": true,
+   "color": {
+    "r": 0.4259299337863922,
+    "g": 0.5853806734085083,
+    "b": 0.7426470518112183,
+    "a": 1.0
+   },
+   "intensidad": 0.699999988079071,
+   "luz_heroe": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 0.658823549747467
+   }
+  },
+  "cambios": [
+   {
+    "objeto": "Infected Parent",
+    "componente": "PlayMakerFSM",
+    "fsm": "Activate Infected",
+    "modo": "aparece",
+    "descendientes": 43,
+    "enemigos": [],
+    "sprites": 16,
+    "mallas": 10,
+    "particulas": 4,
+    "audio": 5,
+    "colisiones": 5,
+    "danio": 0,
+    "clases": {
+     "PlayMakerFSM": 2,
+     "CircleCollider2D": 5,
+     "AudioSource": 5,
+     "Animator": 12,
+     "SpriteRenderer": 16,
+     "PlayFromRandomFrameMecanim": 10,
+     "InfectedBurstLarge": 5,
+     "VibrationPlayer": 5,
+     "MeshRenderer": 10,
+     "MeshFilter": 10,
+     "tk2dSprite": 10,
+     "tk2dSpriteAnimator": 10,
+     "SetZ": 10,
+     "DeactivateAfter2dtkAnimation": 10,
+     "Drip": 2,
+     "ParticleSystem": 4,
+     "ParticleSystemRenderer": 4,
+     "GradeOverride": 1
+    },
+    "nombres": [
+     [
+      "Effects",
+      5
+     ],
+     [
+      "Splat Effect",
+      5
+     ],
+     [
+      "Spit Effect",
+      5
+     ],
+     [
+      "infected_large_blob_sil",
+      5
+     ],
+     [
+      "infected_large_blob_030000",
+      3
+     ],
+     [
+      "infected_large_blob_020000",
+      2
+     ],
+     [
+      "Drip Anim",
+      2
+     ],
+     [
+      "Spawn Point",
+      2
+     ],
+     [
+      "Idle Anim",
+      2
+     ],
+     [
+      "Infected Parent",
+      1
+     ],
+     [
+      "infected_floor_goop_01",
+      1
+     ],
+     [
+      "infected_floor_goop_02",
+      1
+     ]
+    ],
+    "tokens": [
+     "FINISHED",
+     "FINISHED",
+     "TRUE",
+     "FALSE",
+     "HutongGames.PlayMaker.Actions.PlayerDataBoolTest",
+     "PD Bool Name",
+     "TRUEFALSE",
+     "ACTIVE"
+    ]
+   },
+   {
+    "objeto": "UnInfected Parent",
+    "componente": "PlayMakerFSM",
+    "fsm": "Activate Infected",
+    "modo": "desaparece",
+    "descendientes": 4,
+    "enemigos": [],
+    "sprites": 0,
+    "mallas": 0,
+    "particulas": 2,
+    "audio": 0,
+    "colisiones": 0,
+    "danio": 0,
+    "clases": {
+     "PlayMakerFSM": 2,
+     "ParticleSystem": 2,
+     "ParticleSystemRenderer": 2
+    },
+    "nombres": [
+     [
+      "UnInfected Parent",
+      1
+     ],
+     [
+      "FG_swarm_01",
+      1
+     ],
+     [
+      "BG_swarm_01",
+      1
+     ],
+     [
+      "particle",
+      1
+     ]
+    ],
+    "tokens": [
+     "FINISHED",
+     "FINISHED",
+     "TRUE",
+     "FALSE",
+     "HutongGames.PlayMaker.Actions.PlayerDataBoolTest",
+     "PD Bool Name",
+     "TRUEFALSE",
+     "ACTIVE"
+    ]
+   }
+  ]
+ },
+ "Crossroads_33": {
+  "indice": 64,
+  "escena": {
+   "saturation": 0.699999988079071,
+   "musica_infectada": true,
+   "color": {
+    "r": 0.4259299337863922,
+    "g": 0.5853806734085083,
+    "b": 0.7426470518112183,
+    "a": 1.0
+   },
+   "intensidad": 0.699999988079071,
+   "luz_heroe": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 0.658823549747467
+   }
+  },
+  "cambios": [
+   {
+    "objeto": "UnInfected_Parent",
+    "componente": "PlayMakerFSM",
+    "fsm": "Activate Infected",
+    "modo": "desaparece",
+    "descendientes": 4,
+    "enemigos": [],
+    "sprites": 0,
+    "mallas": 0,
+    "particulas": 2,
+    "audio": 0,
+    "colisiones": 0,
+    "danio": 0,
+    "clases": {
+     "PlayMakerFSM": 2,
+     "ParticleSystem": 2,
+     "ParticleSystemRenderer": 2
+    },
+    "nombres": [
+     [
+      "UnInfected_Parent",
+      1
+     ],
+     [
+      "FG_swarm_01",
+      1
+     ],
+     [
+      "BG_swarm_01",
+      1
+     ],
+     [
+      "particle",
+      1
+     ]
+    ],
+    "tokens": [
+     "FINISHED",
+     "FINISHED",
+     "TRUE",
+     "FALSE",
+     "HutongGames.PlayMaker.Actions.PlayerDataBoolTest",
+     "PD Bool Name",
+     "TRUEFALSE",
+     "ACTIVE"
+    ]
+   },
+   {
+    "objeto": "Infected_Parent",
+    "componente": "PlayMakerFSM",
+    "fsm": "Activate Infected",
+    "modo": "aparece",
+    "descendientes": 160,
+    "enemigos": [],
+    "sprites": 90,
+    "mallas": 40,
+    "particulas": 4,
+    "audio": 20,
+    "colisiones": 18,
+    "danio": 0,
+    "clases": {
+     "PlayMakerFSM": 2,
+     "AudioSource": 20,
+     "Animator": 75,
+     "SpriteRenderer": 90,
+     "PlayFromRandomFrameMecanim": 72,
+     "InfectedBurstLarge": 16,
+     "VibrationPlayer": 20,
+     "MeshRenderer": 40,
+     "MeshFilter": 40,
+     "tk2dSprite": 40,
+     "tk2dSpriteAnimator": 40,
+     "SetZ": 32,
+     "DeactivateAfter2dtkAnimation": 40,
+     "CircleCollider2D": 14,
+     "Drip": 3,
+     "BoxCollider2D": 4,
+     "NonBouncer": 4,
+     "BreakableInfectedVine": 4,
+     "ParticleSystem": 4,
+     "ParticleSystemRenderer": 4,
+     "ReduceParticleEffects": 4,
+     "GradeOverride": 1
+    },
+    "nombres": [
+     [
+      "Splat Effect",
+      20
+     ],
+     [
+      "Spit Effect",
+      20
+     ],
+     [
+      "Effects",
+      16
+     ],
+     [
+      "infected_small_blob_010000",
+      16
+     ],
+     [
+      "infected_large_blob_sil",
+      14
+     ],
+     [
+      "infected_small_blob_020000",
+      14
+     ],
+     [
+      "infected_small_blob_030000",
+      12
+     ],
+     [
+      "infected_large_blob_030000",
+      8
+     ],
+     [
+      "infected_large_blob_020000",
+      6
+     ],
+     [
+      "infected_vine_03 sil",
+      4
+     ],
+     [
+      "infected_orange_drip_020000",
+      3
+     ],
+     [
+      "Drip Anim",
+      3
+     ]
+    ],
+    "tokens": [
+     "FINISHED",
+     "FINISHED",
+     "TRUE",
+     "FALSE",
+     "HutongGames.PlayMaker.Actions.PlayerDataBoolTest",
+     "PD Bool Name",
+     "TRUEFALSE",
+     "ACTIVE"
+    ]
+   },
+   {
+    "objeto": "_Props/sliding_wall",
+    "componente": "DeactivateIfPlayerdataTrue",
+    "fsm": "crossroadsInfected",
+    "modo": "desaparece?",
+    "descendientes": 2,
+    "enemigos": [],
+    "sprites": 2,
+    "mallas": 0,
+    "particulas": 0,
+    "audio": 0,
+    "colisiones": 1,
+    "danio": 0,
+    "clases": {
+     "BoxCollider2D": 1,
+     "SpriteRenderer": 2,
+     "DeactivateIfPlayerdataTrue": 2
+    },
+    "nombres": [
+     [
+      "sliding_wall",
+      1
+     ],
+     [
+      "black_solid",
+      1
+     ]
+    ],
+    "tokens": []
+   }
+  ]
+ },
+ "Crossroads_35": {
+  "indice": 65,
+  "escena": {
+   "saturation": 0.699999988079071,
+   "musica_infectada": true,
+   "color": {
+    "r": 0.4259299337863922,
+    "g": 0.5853806734085083,
+    "b": 0.7426470518112183,
+    "a": 1.0
+   },
+   "intensidad": 0.699999988079071,
+   "luz_heroe": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 0.658823549747467
+   }
+  },
+  "cambios": [
+   {
+    "objeto": "Infected_Parent",
+    "componente": "PlayMakerFSM",
+    "fsm": "Activate Infected",
+    "modo": "aparece",
+    "descendientes": 59,
+    "enemigos": [
+     "Hatcher (1)"
+    ],
+    "sprites": 32,
+    "mallas": 13,
+    "particulas": 3,
+    "audio": 7,
+    "colisiones": 9,
+    "danio": 1,
+    "clases": {
+     "PlayMakerFSM": 4,
+     "ParticleSystem": 3,
+     "ParticleSystemRenderer": 3,
+     "MeshRenderer": 13,
+     "MeshFilter": 13,
+     "Rigidbody2D": 1,
+     "BoxCollider2D": 3,
+     "AudioSource": 7,
+     "tk2dSprite": 13,
+     "tk2dSpriteAnimator": 13,
+     "FSMActivator": 1,
+     "SpriteFlash": 1,
+     "SetZ": 11,
+     "PlayMakerCollisionEnter2D": 1,
+     "DamageHero": 1,
+     "PlayMakerFixedUpdate": 1,
+     "PlayMakerCollisionStay2D": 1,
+     "LineOfSightDetector": 1,
+     "InfectedEnemyEffects": 1,
+     "HealthManager": 1,
+     "EnemyDeathEffects": 1,
+     "Recoil": 1,
+     "EnemyDreamnailReaction": 1,
+     "ExtraDamageable": 1,
+     "PersistentBoolItem": 1,
+     "CircleCollider2D": 6,
+     "PlayMakerUnity2DProxy": 1,
+     "PlayMakerTriggerStay": 1,
+     "SpriteRenderer": 32,
+     "VibrationPlayer": 6,
+     "NonBouncer": 1,
+     "BreakableInfectedVine": 1,
+     "DeactivateAfter2dtkAnimation": 12,
+     "Animator": 26,
+     "PlayFromRandomFrameMecanim": 25,
+     "InfectedBurstLarge": 5,
+     "Drip": 1
+    },
+    "nombres": [
+     [
+      "Splat Effect",
+      6
+     ],
+     [
+      "Spit Effect",
+      6
+     ],
+     [
+      "infected_small_blob_020000",
+      6
+     ],
+     [
+      "infected_small_blob_010000",
+      6
+     ],
+     [
+      "Effects",
+      5
+     ],
+     [
+      "infected_small_blob_030000",
+      4
+     ],
+     [
+      "infected_large_blob_sil",
+      4
+     ],
+     [
+      "wispy smoke BG",
+      2
+     ],
+     [
+      "infected_large_blob_010000",
+      2
+     ],
+     [
+      "infected_large_blob_020000",
+      2
+     ],
+     [
+      "infected_vine_03 sil",
+      2
+     ],
+     [
+      "Infected_Parent",
+      1
+     ]
+    ],
+    "tokens": [
+     "FINISHED",
+     "FINISHED",
+     "TRUE",
+     "FALSE",
+     "HutongGames.PlayMaker.Actions.PlayerDataBoolTest",
+     "PD Bool Name",
+     "TRUEFALSE",
+     "ACTIVE"
+    ]
+   }
+  ]
+ },
+ "Crossroads_36": {
+  "indice": 66,
+  "escena": {
+   "saturation": 0.699999988079071,
+   "musica_infectada": true,
+   "color": {
+    "r": 0.4259299337863922,
+    "g": 0.5853806734085083,
+    "b": 0.7426470518112183,
+    "a": 1.0
+   },
+   "intensidad": 0.699999988079071,
+   "luz_heroe": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 0.658823549747467
+   }
+  },
+  "cambios": []
+ },
+ "Crossroads_37": {
+  "indice": 67,
+  "escena": {
+   "saturation": 0.699999988079071,
+   "musica_infectada": true,
+   "color": {
+    "r": 0.4259299337863922,
+    "g": 0.5853806734085083,
+    "b": 0.7426470518112183,
+    "a": 1.0
+   },
+   "intensidad": 0.699999988079071,
+   "luz_heroe": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 0.658823549747467
+   }
+  },
+  "cambios": []
+ },
+ "Crossroads_38": {
+  "indice": 68,
+  "escena": {
+   "saturation": 0.699999988079071,
+   "musica_infectada": true,
+   "color": {
+    "r": 0.4259299337863922,
+    "g": 0.5853806734085083,
+    "b": 0.7426470518112183,
+    "a": 1.0
+   },
+   "intensidad": 0.699999988079071,
+   "luz_heroe": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 0.658823549747467
+   }
+  },
+  "cambios": [
+   {
+    "objeto": "UnInfected Parent",
+    "componente": "PlayMakerFSM",
+    "fsm": "Activate Infected",
+    "modo": "desaparece",
+    "descendientes": 2,
+    "enemigos": [],
+    "sprites": 0,
+    "mallas": 0,
+    "particulas": 1,
+    "audio": 0,
+    "colisiones": 0,
+    "danio": 0,
+    "clases": {
+     "PlayMakerFSM": 1,
+     "ParticleSystem": 1,
+     "ParticleSystemRenderer": 1
+    },
+    "nombres": [
+     [
+      "UnInfected Parent",
+      1
+     ],
+     [
+      "FG_swarm_02",
+      1
+     ]
+    ],
+    "tokens": [
+     "FINISHED",
+     "FINISHED",
+     "TRUE",
+     "FALSE",
+     "HutongGames.PlayMaker.Actions.PlayerDataBoolTest",
+     "PD Bool Name",
+     "TRUEFALSE",
+     "ACTIVE"
+    ]
+   },
+   {
+    "objeto": "Infected_Parent",
+    "componente": "PlayMakerFSM",
+    "fsm": "Activate Infected",
+    "modo": "aparece",
+    "descendientes": 5,
+    "enemigos": [],
+    "sprites": 0,
+    "mallas": 0,
+    "particulas": 2,
+    "audio": 0,
+    "colisiones": 0,
+    "danio": 0,
+    "clases": {
+     "PlayMakerFSM": 1,
+     "GradeMarker": 1,
+     "ParticleSystem": 2,
+     "ParticleSystemRenderer": 2
+    },
+    "nombres": [
+     [
+      "Infected_Parent",
+      1
+     ],
+     [
+      "GradeMarker",
+      1
+     ],
+     [
+      "infected_particles through door",
+      1
+     ],
+     [
+      "Particle System dots",
+      1
+     ],
+     [
+      "wispy smoke BG",
+      1
+     ]
+    ],
+    "tokens": [
+     "FINISHED",
+     "FINISHED",
+     "TRUE",
+     "FALSE",
+     "HutongGames.PlayMaker.Actions.PlayerDataBoolTest",
+     "PD Bool Name",
+     "TRUEFALSE",
+     "ACTIVE"
+    ]
+   }
+  ]
+ },
+ "Crossroads_39": {
+  "indice": 69,
+  "escena": {
+   "saturation": 0.699999988079071,
+   "musica_infectada": true,
+   "color": {
+    "r": 0.4259299337863922,
+    "g": 0.5853806734085083,
+    "b": 0.7426470518112183,
+    "a": 1.0
+   },
+   "intensidad": 0.699999988079071,
+   "luz_heroe": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 0.658823549747467
+   }
+  },
+  "cambios": [
+   {
+    "objeto": "infected_event",
+    "componente": "PlayMakerFSM",
+    "fsm": "Activate Infected",
+    "modo": "aparece",
+    "descendientes": 239,
+    "enemigos": [
+     "Bursting Zombie",
+     "Bursting Zombie (1)",
+     "Spitting Zombie"
+    ],
+    "sprites": 144,
+    "mallas": 50,
+    "particulas": 4,
+    "audio": 26,
+    "colisiones": 31,
+    "danio": 3,
+    "clases": {
+     "PlayMakerFSM": 11,
+     "GradeOverride": 1,
+     "MeshRenderer": 50,
+     "MeshFilter": 50,
+     "Rigidbody2D": 3,
+     "BoxCollider2D": 12,
+     "AudioSource": 26,
+     "tk2dSprite": 50,
+     "tk2dSpriteAnimator": 50,
+     "FSMActivator": 3,
+     "PlayMakerFixedUpdate": 3,
+     "SpriteFlash": 3,
+     "SetZ": 41,
+     "PlayMakerCollisionStay2D": 3,
+     "PlayMakerCollisionEnter2D": 3,
+     "EnemyDeathEffects": 3,
+     "Walker": 3,
+     "EnemyDreamnailReaction": 3,
+     "Recoil": 3,
+     "DamageHero": 3,
+     "ExtraDamageable": 3,
+     "HealthManager": 3,
+     "InfectedEnemyEffects": 3,
+     "PersistentBoolItem": 3,
+     "PersonalObjectPool": 1,
+     "SpriteRenderer": 144,
+     "BreakableInfectedVine": 4,
+     "NonBouncer": 4,
+     "VibrationPlayer": 23,
+     "DeactivateAfter2dtkAnimation": 46,
+     "Animator": 114,
+     "PlayFromRandomFrameMecanim": 108,
+     "CircleCollider2D": 19,
+     "InfectedBurstLarge": 19,
+     "Drip": 6,
+     "ParticleSystem": 4,
+     "ParticleSystemRenderer": 4,
+     "ReduceParticleEffects": 4
+    },
+    "nombres": [
+     [
+      "infected_small_blob_010000",
+      27
+     ],
+     [
+      "infected_large_blob_sil",
+      24
+     ],
+     [
+      "Splat Effect",
+      23
+     ],
+     [
+      "Spit Effect",
+      23
+     ],
+     [
+      "infected_small_blob_020000",
+      21
+     ],
+     [
+      "Effects",
+      19
+     ],
+     [
+      "infected_small_blob_030000",
+      17
+     ],
+     [
+      "infected_large_blob_030000",
+      10
+     ],
+     [
+      "Spawn Point",
+      7
+     ],
+     [
+      "infected_large_blob_020000",
+      7
+     ],
+     [
+      "infected_vine_03 sil",
+      7
+     ],
+     [
+      "Drip Anim",
+      6
+     ]
+    ],
+    "tokens": [
+     "FINISHED",
+     "FINISHED",
+     "TRUE",
+     "FALSE",
+     "HutongGames.PlayMaker.Actions.PlayerDataBoolTest",
+     "PD Bool Name",
+     "TRUEFALSE",
+     "ACTIVE"
+    ]
+   },
+   {
+    "objeto": "non_infected_event",
+    "componente": "PlayMakerFSM",
+    "fsm": "Activate Infected",
+    "modo": "desaparece",
+    "descendientes": 10,
+    "enemigos": [
+     "Zombie Runner",
+     "Zombie Runner 1"
+    ],
+    "sprites": 0,
+    "mallas": 2,
+    "particulas": 4,
+    "audio": 2,
+    "colisiones": 4,
+    "danio": 2,
+    "clases": {
+     "PlayMakerFSM": 5,
+     "MeshRenderer": 2,
+     "MeshFilter": 2,
+     "Rigidbody2D": 2,
+     "BoxCollider2D": 4,
+     "AudioSource": 2,
+     "tk2dSprite": 2,
+     "tk2dSpriteAnimator": 2,
+     "SpriteFlash": 2,
+     "SetZ": 2,
+     "PlayMakerFixedUpdate": 2,
+     "DamageHero": 2,
+     "ExtraDamageable": 2,
+     "HealthManager": 2,
+     "LineOfSightDetector": 2,
+     "InfectedEnemyEffects": 2,
+     "EnemyDreamnailReaction": 2,
+     "Recoil": 2,
+     "EnemyDeathEffects": 2,
+     "Walker": 2,
+     "PersistentBoolItem": 2,
+     "ParticleSystem": 4,
+     "ParticleSystemRenderer": 4,
+     "SetParticleScale": 2,
+     "PlayMakerUnity2DProxy": 2,
+     "PlayMakerTriggerStay": 2,
+     "AlertRange": 2
+    },
+    "nombres": [
+     [
+      "Charge Dust",
+      2
+     ],
+     [
+      "Attack Range",
+      2
+     ],
+     [
+      "non_infected_event",
+      1
+     ],
+     [
+      "Zombie Runner",
+      1
+     ],
+     [
+      "Zombie Runner 1",
+      1
+     ],
+     [
+      "FG_swarm_01",
+      1
+     ],
+     [
+      "BG_swarm_01",
+      1
+     ],
+     [
+      "particle",
+      1
+     ]
+    ],
+    "tokens": [
+     "FINISHED",
+     "FINISHED",
+     "TRUE",
+     "FALSE",
+     "HutongGames.PlayMaker.Actions.PlayerDataBoolTest",
+     "PD Bool Name",
+     "TRUEFALSE",
+     "ACTIVE"
+    ]
+   }
+  ]
+ },
+ "Crossroads_40": {
+  "indice": 70,
+  "escena": {
+   "saturation": 0.699999988079071,
+   "musica_infectada": true,
+   "color": {
+    "r": 0.4259299337863922,
+    "g": 0.5853806734085083,
+    "b": 0.7426470518112183,
+    "a": 1.0
+   },
+   "intensidad": 0.699999988079071,
+   "luz_heroe": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 0.658823549747467
+   }
+  },
+  "cambios": [
+   {
+    "objeto": "Uninfected Parent",
+    "componente": "PlayMakerFSM",
+    "fsm": "Activate Infected",
+    "modo": "desaparece",
+    "descendientes": 13,
+    "enemigos": [
+     "Zombie Leaper",
+     "Zombie Leaper 1",
+     "Zombie Runner 2"
+    ],
+    "sprites": 0,
+    "mallas": 3,
+    "particulas": 5,
+    "audio": 3,
+    "colisiones": 6,
+    "danio": 3,
+    "clases": {
+     "PlayMakerFSM": 5,
+     "MeshRenderer": 3,
+     "MeshFilter": 3,
+     "Rigidbody2D": 3,
+     "BoxCollider2D": 6,
+     "AudioSource": 3,
+     "tk2dSprite": 3,
+     "tk2dSpriteAnimator": 3,
+     "PlayMakerFixedUpdate": 3,
+     "SetZ": 3,
+     "SpriteFlash": 3,
+     "DamageHero": 3,
+     "ExtraDamageable": 3,
+     "HealthManager": 3,
+     "LineOfSightDetector": 3,
+     "InfectedEnemyEffects": 3,
+     "EnemyDreamnailReaction": 3,
+     "Recoil": 3,
+     "EnemyDeathEffects": 3,
+     "Walker": 3,
+     "PersistentBoolItem": 3,
+     "ParticleSystem": 5,
+     "ParticleSystemRenderer": 5,
+     "SetParticleScale": 3,
+     "PlayMakerUnity2DProxy": 3,
+     "PlayMakerTriggerStay": 3,
+     "AlertRange": 3,
+     "PlayMakerCollisionStay2D": 2,
+     "PlayMakerCollisionEnter2D": 2
+    },
+    "nombres": [
+     [
+      "Attack Range",
+      3
+     ],
+     [
+      "Land Dust",
+      2
+     ],
+     [
+      "Uninfected Parent",
+      1
+     ],
+     [
+      "Zombie Runner 2",
+      1
+     ],
+     [
+      "Charge Dust",
+      1
+     ],
+     [
+      "Zombie Leaper 1",
+      1
+     ],
+     [
+      "Zombie Leaper",
+      1
+     ],
+     [
+      "FG_swarm_01",
+      1
+     ],
+     [
+      "BG_swarm_01",
+      1
+     ],
+     [
+      "particle",
+      1
+     ]
+    ],
+    "tokens": [
+     "FINISHED",
+     "FINISHED",
+     "TRUE",
+     "FALSE",
+     "HutongGames.PlayMaker.Actions.PlayerDataBoolTest",
+     "PD Bool Name",
+     "TRUEFALSE",
+     "ACTIVE"
+    ]
+   },
+   {
+    "objeto": "Infected Parent",
+    "componente": "PlayMakerFSM",
+    "fsm": "Activate Infected",
+    "modo": "aparece",
+    "descendientes": 177,
+    "enemigos": [
+     "Bursting Zombie",
+     "Bursting Zombie (1)",
+     "Spitting Zombie",
+     "Spitting Zombie (1)"
+    ],
+    "sprites": 89,
+    "mallas": 42,
+    "particulas": 4,
+    "audio": 22,
+    "colisiones": 28,
+    "danio": 4,
+    "clases": {
+     "PlayMakerFSM": 14,
+     "GradeOverride": 1,
+     "MeshRenderer": 42,
+     "MeshFilter": 42,
+     "Rigidbody2D": 4,
+     "BoxCollider2D": 10,
+     "AudioSource": 22,
+     "tk2dSprite": 42,
+     "tk2dSpriteAnimator": 42,
+     "PlayMakerFixedUpdate": 4,
+     "SpriteFlash": 4,
+     "FSMActivator": 4,
+     "SetZ": 40,
+     "PlayMakerCollisionEnter2D": 4,
+     "PlayMakerCollisionStay2D": 4,
+     "HealthManager": 4,
+     "Recoil": 4,
+     "InfectedEnemyEffects": 4,
+     "EnemyDreamnailReaction": 4,
+     "DamageHero": 4,
+     "EnemyDeathEffects": 4,
+     "Walker": 4,
+     "ExtraDamageable": 4,
+     "PersonalObjectPool": 2,
+     "PersistentBoolItem": 4,
+     "ParticleSystem": 4,
+     "ParticleSystemRenderer": 4,
+     "ReduceParticleEffects": 4,
+     "SpriteRenderer": 89,
+     "Animator": 70,
+     "PlayFromRandomFrameMecanim": 64,
+     "CircleCollider2D": 18,
+     "InfectedBurstLarge": 18,
+     "VibrationPlayer": 18,
+     "DeactivateAfter2dtkAnimation": 36,
+     "Drip": 6
+    },
+    "nombres": [
+     [
+      "Effects",
+      18
+     ],
+     [
+      "Splat Effect",
+      18
+     ],
+     [
+      "Spit Effect",
+      18
+     ],
+     [
+      "infected_large_blob_sil",
+      16
+     ],
+     [
+      "infected_small_blob_010000",
+      15
+     ],
+     [
+      "infected_small_blob_020000",
+      10
+     ],
+     [
+      "Spawn Point",
+      8
+     ],
+     [
+      "infected_large_blob_020000",
+      8
+     ],
+     [
+      "infected_large_blob_030000",
+      7
+     ],
+     [
+      "Drip Anim",
+      6
+     ],
+     [
+      "Idle Anim",
+      6
+     ],
+     [
+      "infected_vine_03 sil",
+      5
+     ]
+    ],
+    "tokens": [
+     "FINISHED",
+     "FINISHED",
+     "TRUE",
+     "FALSE",
+     "HutongGames.PlayMaker.Actions.PlayerDataBoolTest",
+     "PD Bool Name",
+     "TRUEFALSE",
+     "ACTIVE"
+    ]
+   }
+  ]
+ },
+ "Crossroads_42": {
+  "indice": 71,
+  "escena": {
+   "saturation": 0.699999988079071,
+   "musica_infectada": true,
+   "color": {
+    "r": 0.4259299337863922,
+    "g": 0.5853806734085083,
+    "b": 0.7426470518112183,
+    "a": 1.0
+   },
+   "intensidad": 0.699999988079071,
+   "luz_heroe": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 0.658823549747467
+   }
+  },
+  "cambios": [
+   {
+    "objeto": "Uninfected Parent",
+    "componente": "PlayMakerFSM",
+    "fsm": "Activate Infected",
+    "modo": "desaparece",
+    "descendientes": 15,
+    "enemigos": [
+     "Buzzer",
+     "Buzzer 1",
+     "Buzzer 2"
+    ],
+    "sprites": 0,
+    "mallas": 3,
+    "particulas": 2,
+    "audio": 3,
+    "colisiones": 12,
+    "danio": 3,
+    "clases": {
+     "PlayMakerFSM": 7,
+     "ParticleSystem": 2,
+     "ParticleSystemRenderer": 2,
+     "MeshRenderer": 3,
+     "MeshFilter": 3,
+     "Rigidbody2D": 3,
+     "BoxCollider2D": 6,
+     "AudioSource": 3,
+     "tk2dSprite": 3,
+     "tk2dSpriteAnimator": 3,
+     "SpriteFlash": 3,
+     "SetZ": 3,
+     "DamageHero": 3,
+     "PlayMakerFixedUpdate": 3,
+     "ExtraDamageable": 3,
+     "LineOfSightDetector": 3,
+     "EnemyDreamnailReaction": 3,
+     "HealthManager": 3,
+     "EnemyKillEventListener": 3,
+     "EventRegister": 3,
+     "EnemyDeathEffects": 3,
+     "InfectedEnemyEffects": 3,
+     "Recoil": 3,
+     "CircleCollider2D": 6,
+     "PlayMakerUnity2DProxy": 6,
+     "PlayMakerTriggerStay": 6,
+     "AlertRange": 6
+    },
+    "nombres": [
+     [
+      "TileDetector",
+      3
+     ],
+     [
+      "Alert Range",
+      3
+     ],
+     [
+      "Alert Range New",
+      3
+     ],
+     [
+      "Uninfected Parent",
+      1
+     ],
+     [
+      "FG_swarm_03",
+      1
+     ],
+     [
+      "FG_swarm_02",
+      1
+     ],
+     [
+      "Buzzer 2",
+      1
+     ],
+     [
+      "Buzzer 1",
+      1
+     ],
+     [
+      "Buzzer",
+      1
+     ]
+    ],
+    "tokens": [
+     "FINISHED",
+     "FINISHED",
+     "TRUE",
+     "FALSE",
+     "HutongGames.PlayMaker.Actions.PlayerDataBoolTest",
+     "PD Bool Name",
+     "TRUEFALSE",
+     "ACTIVE"
+    ]
+   },
+   {
+    "objeto": "Infected Parent",
+    "componente": "PlayMakerFSM",
+    "fsm": "Activate Infected",
+    "modo": "aparece",
+    "descendientes": 278,
+    "enemigos": [
+     "Angry Buzzer",
+     "Angry Buzzer (1)",
+     "Angry Buzzer (2)"
+    ],
+    "sprites": 142,
+    "mallas": 85,
+    "particulas": 4,
+    "audio": 44,
+    "colisiones": 47,
+    "danio": 3,
+    "clases": {
+     "PlayMakerFSM": 5,
+     "CircleCollider2D": 33,
+     "AudioSource": 44,
+     "Animator": 114,
+     "SpriteRenderer": 142,
+     "PlayFromRandomFrameMecanim": 109,
+     "InfectedBurstLarge": 30,
+     "VibrationPlayer": 41,
+     "MeshRenderer": 85,
+     "MeshFilter": 85,
+     "tk2dSprite": 85,
+     "tk2dSpriteAnimator": 85,
+     "SetZ": 63,
+     "DeactivateAfter2dtkAnimation": 82,
+     "BoxCollider2D": 14,
+     "NonBouncer": 11,
+     "BreakableInfectedVine": 11,
+     "Drip": 5,
+     "Rigidbody2D": 3,
+     "SpriteFlash": 3,
+     "PlayMakerFixedUpdate": 3,
+     "PlayMakerCollisionEnter2D": 3,
+     "PlayMakerCollisionStay2D": 3,
+     "EnemyDeathEffects": 3,
+     "HealthManager": 3,
+     "EnemyDreamnailReaction": 3,
+     "ExtraDamageable": 3,
+     "LineOfSightDetector": 3,
+     "InfectedEnemyEffects": 3,
+     "Recoil": 3,
+     "DamageHero": 3,
+     "PersistentBoolItem": 3,
+     "PlayMakerUnity2DProxy": 3,
+     "PlayMakerTriggerStay": 3,
+     "AlertRange": 3,
+     "ParticleSystem": 4,
+     "ParticleSystemRenderer": 4,
+     "ReduceParticleEffects": 4,
+     "GradeOverride": 1
+    },
+    "nombres": [
+     [
+      "Splat Effect",
+      41
+     ],
+     [
+      "Spit Effect",
+      41
+     ],
+     [
+      "Effects",
+      30
+     ],
+     [
+      "infected_small_blob_020000",
+      27
+     ],
+     [
+      "infected_small_blob_030000",
+      23
+     ],
+     [
+      "infected_large_blob_sil",
+      16
+     ],
+     [
+      "infected_large_blob_030000",
+      14
+     ],
+     [
+      "infected_small_blob_010000",
+      13
+     ],
+     [
+      "infected_large_blob_010000",
+      11
+     ],
+     [
+      "infected_vine_01",
+      9
+     ],
+     [
+      "infected_large_blob_020000",
+      5
+     ],
+     [
+      "Drip Anim",
+      5
+     ]
+    ],
+    "tokens": [
+     "FINISHED",
+     "FINISHED",
+     "TRUE",
+     "FALSE",
+     "HutongGames.PlayMaker.Actions.PlayerDataBoolTest",
+     "PD Bool Name",
+     "TRUEFALSE",
+     "ACTIVE"
+    ]
+   }
+  ]
+ },
+ "Crossroads_43": {
+  "indice": 72,
+  "escena": {
+   "saturation": 0.699999988079071,
+   "musica_infectada": true,
+   "color": {
+    "r": 0.4259299337863922,
+    "g": 0.5853806734085083,
+    "b": 0.7426470518112183,
+    "a": 1.0
+   },
+   "intensidad": 0.699999988079071,
+   "luz_heroe": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 0.658823549747467
+   }
+  },
+  "cambios": [
+   {
+    "objeto": "infected_event",
+    "componente": "PlayMakerFSM",
+    "fsm": "Activate Infected",
+    "modo": "aparece",
+    "descendientes": 160,
+    "enemigos": [],
+    "sprites": 98,
+    "mallas": 34,
+    "particulas": 4,
+    "audio": 18,
+    "colisiones": 17,
+    "danio": 0,
+    "clases": {
+     "PlayMakerFSM": 2,
+     "GradeOverride": 1,
+     "AudioSource": 18,
+     "ParticleSystem": 4,
+     "ParticleSystemRenderer": 4,
+     "ReduceParticleEffects": 4,
+     "BoxCollider2D": 4,
+     "SpriteRenderer": 98,
+     "BreakableInfectedVine": 4,
+     "NonBouncer": 4,
+     "VibrationPlayer": 17,
+     "MeshRenderer": 34,
+     "MeshFilter": 34,
+     "tk2dSprite": 34,
+     "tk2dSpriteAnimator": 34,
+     "DeactivateAfter2dtkAnimation": 34,
+     "Animator": 78,
+     "PlayFromRandomFrameMecanim": 75,
+     "CircleCollider2D": 13,
+     "InfectedBurstLarge": 13,
+     "SetZ": 26,
+     "Drip": 3
+    },
+    "nombres": [
+     [
+      "infected_small_blob_010000",
+      25
+     ],
+     [
+      "Splat Effect",
+      17
+     ],
+     [
+      "Spit Effect",
+      17
+     ],
+     [
+      "infected_small_blob_020000",
+      16
+     ],
+     [
+      "Effects",
+      13
+     ],
+     [
+      "infected_small_blob_030000",
+      11
+     ],
+     [
+      "infected_large_blob_sil",
+      10
+     ],
+     [
+      "infected_large_blob_030000",
+      7
+     ],
+     [
+      "infected_large_blob_020000",
+      6
+     ],
+     [
+      "infected_vine_03 sil",
+      4
+     ],
+     [
+      "infected_floor_goop_02",
+      4
+     ],
+     [
+      "infected_floor_goop_01",
+      4
+     ]
+    ],
+    "tokens": [
+     "FINISHED",
+     "FINISHED",
+     "TRUE",
+     "FALSE",
+     "HutongGames.PlayMaker.Actions.PlayerDataBoolTest",
+     "PD Bool Name",
+     "TRUEFALSE",
+     "ACTIVE"
+    ]
+   },
+   {
+    "objeto": "non_infected_event",
+    "componente": "PlayMakerFSM",
+    "fsm": "Activate Infected",
+    "modo": "desaparece",
+    "descendientes": 4,
+    "enemigos": [],
+    "sprites": 0,
+    "mallas": 0,
+    "particulas": 2,
+    "audio": 0,
+    "colisiones": 0,
+    "danio": 0,
+    "clases": {
+     "PlayMakerFSM": 2,
+     "ParticleSystem": 2,
+     "ParticleSystemRenderer": 2
+    },
+    "nombres": [
+     [
+      "non_infected_event",
+      1
+     ],
+     [
+      "FG_swarm_01",
+      1
+     ],
+     [
+      "BG_swarm_01",
+      1
+     ],
+     [
+      "particle",
+      1
+     ]
+    ],
+    "tokens": [
+     "FINISHED",
+     "FINISHED",
+     "TRUE",
+     "FALSE",
+     "HutongGames.PlayMaker.Actions.PlayerDataBoolTest",
+     "PD Bool Name",
+     "TRUEFALSE",
+     "ACTIVE"
+    ]
+   },
+   {
+    "objeto": "Scuttler Spawn 1 (1)",
+    "componente": "PlayMakerFSM",
+    "fsm": "FSM",
+    "modo": "desaparece?",
+    "descendientes": 46,
+    "enemigos": [],
+    "sprites": 0,
+    "mallas": 15,
+    "particulas": 0,
+    "audio": 15,
+    "colisiones": 61,
+    "danio": 0,
+    "clases": {
+     "BoxCollider2D": 61,
+     "PlayMakerFSM": 3,
+     "MeshRenderer": 15,
+     "MeshFilter": 15,
+     "Rigidbody2D": 15,
+     "AudioSource": 15,
+     "tk2dSprite": 15,
+     "tk2dSpriteAnimator": 15,
+     "SetZ": 15,
+     "ScuttlerControl": 15,
+     "DestroyOutOfBounds": 15,
+     "EnemyDreamnailReaction": 15,
+     "CollisionEnterEvent": 15,
+     "ObjectBounce": 15,
+     "TriggerEnterEvent": 15
+    },
+    "nombres": [
+     [
+      "Orange Scuttler",
+      15
+     ],
+     [
+      "Hero Alert",
+      15
+     ],
+     [
+      "Bouncer",
+      15
+     ],
+     [
+      "Scuttler Spawn 1",
+      1
+     ]
+    ],
+    "tokens": [
+     "FSM",
+     "FINISHED",
+     "FINISHED",
+     "DEACTIVATE",
+     "HutongGames.PlayMaker.Actions.PlayerDataBoolTest",
+     "DEACTIVATE",
+     "FINISHED",
+     "DEACTIVATE"
+    ]
+   }
+  ]
+ },
+ "Crossroads_45": {
+  "indice": 73,
+  "escena": {
+   "saturation": 0.800000011920929,
+   "musica_infectada": true,
+   "color": {
+    "r": 0.8282797336578369,
+    "g": 0.5998053550720215,
+    "b": 0.9485294222831726,
+    "a": 1.0
+   },
+   "intensidad": 0.800000011920929,
+   "luz_heroe": {
+    "r": 1.0,
+    "g": 0.8941176533699036,
+    "b": 0.9647058844566345,
+    "a": 0.7019608020782471
+   }
+  },
+  "cambios": []
+ },
+ "Crossroads_46": {
+  "indice": 74,
+  "escena": {
+   "saturation": 0.699999988079071,
+   "musica_infectada": false,
+   "color": {
+    "r": 0.4259299337863922,
+    "g": 0.5853806734085083,
+    "b": 0.7426470518112183,
+    "a": 1.0
+   },
+   "intensidad": 0.699999988079071,
+   "luz_heroe": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 0.658823549747467
+   }
+  },
+  "cambios": [
+   {
+    "objeto": "Uninfected Parent",
+    "componente": "PlayMakerFSM",
+    "fsm": "Activate Infected",
+    "modo": "desaparece",
+    "descendientes": 3,
+    "enemigos": [],
+    "sprites": 0,
+    "mallas": 0,
+    "particulas": 1,
+    "audio": 0,
+    "colisiones": 0,
+    "danio": 0,
+    "clases": {
+     "PlayMakerFSM": 1,
+     "ParticleSystem": 1,
+     "ParticleSystemRenderer": 1,
+     "GradeMarker": 1
+    },
+    "nombres": [
+     [
+      "Uninfected Parent",
+      1
+     ],
+     [
+      "FG_swarm_02",
+      1
+     ],
+     [
+      "GradeMarker",
+      1
+     ]
+    ],
+    "tokens": [
+     "FINISHED",
+     "FINISHED",
+     "TRUE",
+     "FALSE",
+     "HutongGames.PlayMaker.Actions.PlayerDataBoolTest",
+     "PD Bool Name",
+     "TRUEFALSE",
+     "ACTIVE"
+    ]
+   },
+   {
+    "objeto": "Infected_Parent",
+    "componente": "PlayMakerFSM",
+    "fsm": "Activate Infected",
+    "modo": "aparece",
+    "descendientes": 6,
+    "enemigos": [],
+    "sprites": 0,
+    "mallas": 0,
+    "particulas": 2,
+    "audio": 0,
+    "colisiones": 0,
+    "danio": 0,
+    "clases": {
+     "PlayMakerFSM": 1,
+     "ParticleSystem": 2,
+     "ParticleSystemRenderer": 2,
+     "GradeMarker": 1
+    },
+    "nombres": [
+     [
+      "Infected_Parent",
+      1
+     ],
+     [
+      "infected_crossroads_particles",
+      1
+     ],
+     [
+      "Particle System dots",
+      1
+     ],
+     [
+      "wispy smoke BG",
+      1
+     ],
+     [
+      "Infected Flag",
+      1
+     ],
+     [
+      "GradeMarker",
+      1
+     ]
+    ],
+    "tokens": [
+     "FINISHED",
+     "FINISHED",
+     "TRUE",
+     "FALSE",
+     "HutongGames.PlayMaker.Actions.PlayerDataBoolTest",
+     "PD Bool Name",
+     "TRUEFALSE",
+     "ACTIVE"
+    ]
+   }
+  ]
+ },
+ "Crossroads_46b": {
+  "indice": 75,
+  "escena": {
+   "saturation": 0.699999988079071,
+   "musica_infectada": false,
+   "color": {
+    "r": 0.4259299337863922,
+    "g": 0.5853806734085083,
+    "b": 0.7426470518112183,
+    "a": 1.0
+   },
+   "intensidad": 0.699999988079071,
+   "luz_heroe": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 0.658823549747467
+   }
+  },
+  "cambios": []
+ },
+ "Crossroads_ShamanTemple": {
+  "indice": 76,
+  "escena": {
+   "saturation": 0.75,
+   "musica_infectada": false,
+   "color": {
+    "r": 0.732907772064209,
+    "g": 0.6585207581520081,
+    "b": 0.7720588445663452,
+    "a": 1.0
+   },
+   "intensidad": 0.75,
+   "luz_heroe": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 0.658823549747467
+   }
+  },
+  "cambios": []
+ },
+ "Crossroads_47": {
+  "indice": 77,
+  "escena": {
+   "saturation": 0.699999988079071,
+   "musica_infectada": false,
+   "color": {
+    "r": 0.4259299337863922,
+    "g": 0.5853806734085083,
+    "b": 0.7426470518112183,
+    "a": 1.0
+   },
+   "intensidad": 0.699999988079071,
+   "luz_heroe": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 0.658823549747467
+   }
+  },
+  "cambios": [
+   {
+    "objeto": "Infected_Parent",
+    "componente": "PlayMakerFSM",
+    "fsm": "Activate Infected",
+    "modo": "aparece",
+    "descendientes": 6,
+    "enemigos": [],
+    "sprites": 0,
+    "mallas": 0,
+    "particulas": 3,
+    "audio": 0,
+    "colisiones": 0,
+    "danio": 0,
+    "clases": {
+     "PlayMakerFSM": 1,
+     "ParticleSystem": 3,
+     "ParticleSystemRenderer": 3
+    },
+    "nombres": [
+     [
+      "Infected_Parent",
+      1
+     ],
+     [
+      "infected_crossroads_particles",
+      1
+     ],
+     [
+      "Particle System dots",
+      1
+     ],
+     [
+      "wispy smoke FG",
+      1
+     ],
+     [
+      "wispy smoke BG",
+      1
+     ],
+     [
+      "Infected Flag",
+      1
+     ]
+    ],
+    "tokens": [
+     "FINISHED",
+     "FINISHED",
+     "TRUE",
+     "FALSE",
+     "HutongGames.PlayMaker.Actions.PlayerDataBoolTest",
+     "PD Bool Name",
+     "TRUEFALSE",
+     "ACTIVE"
+    ]
+   },
+   {
+    "objeto": "UnInfected Parent",
+    "componente": "PlayMakerFSM",
+    "fsm": "Activate Infected",
+    "modo": "desaparece",
+    "descendientes": 4,
+    "enemigos": [],
+    "sprites": 0,
+    "mallas": 0,
+    "particulas": 2,
+    "audio": 0,
+    "colisiones": 0,
+    "danio": 0,
+    "clases": {
+     "PlayMakerFSM": 1,
+     "ParticleSystem": 2,
+     "ParticleSystemRenderer": 2
+    },
+    "nombres": [
+     [
+      "UnInfected Parent",
+      1
+     ],
+     [
+      "FG_swarm_02",
+      1
+     ],
+     [
+      "BG_swarm_01",
+      1
+     ],
+     [
+      "particle",
+      1
+     ]
+    ],
+    "tokens": [
+     "FINISHED",
+     "FINISHED",
+     "TRUE",
+     "FALSE",
+     "HutongGames.PlayMaker.Actions.PlayerDataBoolTest",
+     "PD Bool Name",
+     "TRUEFALSE",
+     "ACTIVE"
+    ]
+   }
+  ]
+ },
+ "Crossroads_48": {
+  "indice": 78,
+  "escena": {
+   "saturation": 0.699999988079071,
+   "musica_infectada": true,
+   "color": {
+    "r": 0.4259299337863922,
+    "g": 0.5853806734085083,
+    "b": 0.7426470518112183,
+    "a": 1.0
+   },
+   "intensidad": 0.699999988079071,
+   "luz_heroe": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 0.658823549747467
+   }
+  },
+  "cambios": []
+ },
+ "Crossroads_49": {
+  "indice": 79,
+  "escena": {
+   "saturation": 0.699999988079071,
+   "musica_infectada": false,
+   "color": {
+    "r": 0.4259299337863922,
+    "g": 0.5853806734085083,
+    "b": 0.7426470518112183,
+    "a": 1.0
+   },
+   "intensidad": 0.699999988079071,
+   "luz_heroe": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 0.658823549747467
+   }
+  },
+  "cambios": [
+   {
+    "objeto": "Infected_Event",
+    "componente": "PlayMakerFSM",
+    "fsm": "Activate Infected",
+    "modo": "aparece",
+    "descendientes": 6,
+    "enemigos": [],
+    "sprites": 0,
+    "mallas": 0,
+    "particulas": 4,
+    "audio": 0,
+    "colisiones": 0,
+    "danio": 0,
+    "clases": {
+     "PlayMakerFSM": 2,
+     "ParticleSystem": 4,
+     "ParticleSystemRenderer": 4,
+     "ReduceParticleEffects": 4
+    },
+    "nombres": [
+     [
+      "Infected_Event",
+      1
+     ],
+     [
+      "infected_crossroads_particles",
+      1
+     ],
+     [
+      "Particle System dots",
+      1
+     ],
+     [
+      "wispy smoke FG left",
+      1
+     ],
+     [
+      "wispy smoke FG",
+      1
+     ],
+     [
+      "wispy smoke BG",
+      1
+     ]
+    ],
+    "tokens": [
+     "FINISHED",
+     "FINISHED",
+     "TRUE",
+     "FALSE",
+     "HutongGames.PlayMaker.Actions.PlayerDataBoolTest",
+     "PD Bool Name",
+     "TRUEFALSE",
+     "ACTIVE"
+    ]
+   },
+   {
+    "objeto": "Infected_Parent",
+    "componente": "PlayMakerFSM",
+    "fsm": "Activate Infected",
+    "modo": "aparece",
+    "descendientes": 29,
+    "enemigos": [],
+    "sprites": 13,
+    "mallas": 8,
+    "particulas": 0,
+    "audio": 4,
+    "colisiones": 4,
+    "danio": 0,
+    "clases": {
+     "PlayMakerFSM": 1,
+     "Animator": 11,
+     "SpriteRenderer": 13,
+     "PlayFromRandomFrameMecanim": 10,
+     "GradeMarker": 1,
+     "CircleCollider2D": 3,
+     "AudioSource": 4,
+     "InfectedBurstLarge": 3,
+     "VibrationPlayer": 4,
+     "MeshRenderer": 8,
+     "MeshFilter": 8,
+     "tk2dSprite": 8,
+     "tk2dSpriteAnimator": 8,
+     "SetZ": 6,
+     "DeactivateAfter2dtkAnimation": 8,
+     "Drip": 1,
+     "BoxCollider2D": 1,
+     "NonBouncer": 1,
+     "BreakableInfectedVine": 1
+    },
+    "nombres": [
+     [
+      "Splat Effect",
+      4
+     ],
+     [
+      "Spit Effect",
+      4
+     ],
+     [
+      "infected_large_blob_sil",
+      3
+     ],
+     [
+      "Effects",
+      3
+     ],
+     [
+      "infected_large_blob_020000",
+      2
+     ],
+     [
+      "infected_small_blob_030000",
+      2
+     ],
+     [
+      "infected_small_blob_020000",
+      2
+     ],
+     [
+      "Infected_Parent",
+      1
+     ],
+     [
+      "Infected Flag",
+      1
+     ],
+     [
+      "GradeMarker",
+      1
+     ],
+     [
+      "infected_large_blob_030000",
+      1
+     ],
+     [
+      "infected_orange_drip_010000",
+      1
+     ]
+    ],
+    "tokens": [
+     "FINISHED",
+     "FINISHED",
+     "TRUE",
+     "FALSE",
+     "HutongGames.PlayMaker.Actions.PlayerDataBoolTest",
+     "PD Bool Name",
+     "TRUEFALSE",
+     "ACTIVE"
+    ]
+   }
+  ]
+ },
+ "Crossroads_49b": {
+  "indice": 80,
+  "escena": {
+   "saturation": 0.699999988079071,
+   "musica_infectada": false,
+   "color": {
+    "r": 0.654411792755127,
+    "g": 0.9284989237785339,
+    "b": 1.0,
+    "a": 1.0
+   },
+   "intensidad": 0.699999988079071,
+   "luz_heroe": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 0.658823549747467
+   }
+  },
+  "cambios": []
+ },
+ "Crossroads_50": {
+  "indice": 81,
+  "escena": {
+   "saturation": 0.699999988079071,
+   "musica_infectada": false,
+   "color": {
+    "r": 0.904411792755127,
+    "g": 0.9310121536254883,
+    "b": 0.9310121536254883,
+    "a": 1.0
+   },
+   "intensidad": 0.699999988079071,
+   "luz_heroe": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 0.658823549747467
+   }
+  },
+  "cambios": [
+   {
+    "objeto": "Infected Parent",
+    "componente": "PlayMakerFSM",
+    "fsm": "Activate Infected",
+    "modo": "aparece",
+    "descendientes": 5,
+    "enemigos": [],
+    "sprites": 0,
+    "mallas": 0,
+    "particulas": 2,
+    "audio": 0,
+    "colisiones": 0,
+    "danio": 0,
+    "clases": {
+     "PlayMakerFSM": 1,
+     "ParticleSystem": 2,
+     "ParticleSystemRenderer": 2,
+     "GradeMarker": 1
+    },
+    "nombres": [
+     [
+      "Infected Parent",
+      1
+     ],
+     [
+      "infected_particles through door",
+      1
+     ],
+     [
+      "Particle System dots",
+      1
+     ],
+     [
+      "wispy smoke BG",
+      1
+     ],
+     [
+      "GradeMarker",
+      1
+     ]
+    ],
+    "tokens": [
+     "FINISHED",
+     "FINISHED",
+     "TRUE",
+     "FALSE",
+     "HutongGames.PlayMaker.Actions.PlayerDataBoolTest",
+     "PD Bool Name",
+     "TRUEFALSE",
+     "ACTIVE"
+    ]
+   }
+  ]
+ },
+ "Crossroads_52": {
+  "indice": 82,
+  "escena": {
+   "saturation": 0.699999988079071,
+   "musica_infectada": false,
+   "color": {
+    "r": 0.4259299337863922,
+    "g": 0.5853806734085083,
+    "b": 0.7426470518112183,
+    "a": 1.0
+   },
+   "intensidad": 0.800000011920929,
+   "luz_heroe": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 0.658823549747467
+   }
+  },
+  "cambios": []
+ },
+ "Town": {
+  "indice": 7,
+  "escena": {
+   "saturation": 0.699999988079071,
+   "musica_infectada": false,
+   "color": {
+    "r": 0.4259299337863922,
+    "g": 0.5853806734085083,
+    "b": 0.7426470518112183,
+    "a": 1.0
+   },
+   "intensidad": 0.699999988079071,
+   "luz_heroe": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 0.658823549747467
+   }
+  },
+  "cambios": [
+   {
+    "objeto": "Infected Parent",
+    "componente": "PlayMakerFSM",
+    "fsm": "Activate Infected",
+    "modo": "aparece",
+    "descendientes": 11,
+    "enemigos": [],
+    "sprites": 7,
+    "mallas": 0,
+    "particulas": 2,
+    "audio": 0,
+    "colisiones": 0,
+    "danio": 0,
+    "clases": {
+     "PlayMakerFSM": 1,
+     "ParticleSystem": 2,
+     "ParticleSystemRenderer": 2,
+     "SpriteRenderer": 7,
+     "Animator": 6,
+     "PlayFromRandomFrameMecanim": 6
+    },
+    "nombres": [
+     [
+      "infected_small_blob_010000",
+      3
+     ],
+     [
+      "infected_small_blob_020000",
+      2
+     ],
+     [
+      "Infected Parent",
+      1
+     ],
+     [
+      "infected_crossroads_particles",
+      1
+     ],
+     [
+      "Particle System dots",
+      1
+     ],
+     [
+      "wispy smoke BG",
+      1
+     ],
+     [
+      "infected_vine_03 sil",
+      1
+     ],
+     [
+      "infected_small_blob_030000",
+      1
+     ]
+    ],
+    "tokens": [
+     "FINISHED",
+     "FINISHED",
+     "TRUE",
+     "FALSE",
+     "HutongGames.PlayMaker.Actions.PlayerDataBoolTest",
+     "PD Bool Name",
+     "TRUEFALSE",
+     "ACTIVE"
+    ]
+   }
+  ]
+ },
+ "Room_temple": {
+  "indice": 19,
+  "escena": {
+   "saturation": 0.699999988079071,
+   "musica_infectada": true,
+   "color": {
+    "r": 0.4259299337863922,
+    "g": 0.5853806734085083,
+    "b": 0.7426470518112183,
+    "a": 1.0
+   },
+   "intensidad": 0.699999988079071,
+   "luz_heroe": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 0.658823549747467
+   }
+  },
+  "cambios": [
+   {
+    "objeto": "UnInfected Parent",
+    "componente": "PlayMakerFSM",
+    "fsm": "Activate Infected",
+    "modo": "desaparece",
+    "descendientes": 7,
+    "enemigos": [],
+    "sprites": 6,
+    "mallas": 0,
+    "particulas": 0,
+    "audio": 0,
+    "colisiones": 0,
+    "danio": 0,
+    "clases": {
+     "PlayMakerFSM": 1,
+     "SpriteRenderer": 6
+    },
+    "nombres": [
+     [
+      "fog 4",
+      2
+     ],
+     [
+      "UnInfected Parent",
+      1
+     ],
+     [
+      "fog 3",
+      1
+     ],
+     [
+      "fog 2",
+      1
+     ],
+     [
+      "fog 1",
+      1
+     ],
+     [
+      "fog",
+      1
+     ]
+    ],
+    "tokens": [
+     "FINISHED",
+     "FINISHED",
+     "TRUE",
+     "FALSE",
+     "HutongGames.PlayMaker.Actions.PlayerDataBoolTest",
+     "PD Bool Name",
+     "TRUEFALSE",
+     "ACTIVE"
+    ]
+   },
+   {
+    "objeto": "Infected_Parent",
+    "componente": "PlayMakerFSM",
+    "fsm": "Activate Infected",
+    "modo": "aparece",
+    "descendientes": 127,
+    "enemigos": [],
+    "sprites": 78,
+    "mallas": 32,
+    "particulas": 3,
+    "audio": 16,
+    "colisiones": 13,
+    "danio": 0,
+    "clases": {
+     "PlayMakerFSM": 3,
+     "AudioSource": 16,
+     "Animator": 58,
+     "SpriteRenderer": 78,
+     "PlayFromRandomFrameMecanim": 58,
+     "InfectedBurstLarge": 9,
+     "VibrationPlayer": 16,
+     "MeshRenderer": 32,
+     "MeshFilter": 32,
+     "tk2dSprite": 32,
+     "tk2dSpriteAnimator": 32,
+     "SetZ": 18,
+     "DeactivateAfter2dtkAnimation": 32,
+     "CircleCollider2D": 5,
+     "BoxCollider2D": 8,
+     "PersistentBoolItem": 1,
+     "ParticleSystem": 3,
+     "ParticleSystemRenderer": 3,
+     "GradeOverride": 1,
+     "NonBouncer": 7,
+     "BreakableInfectedVine": 7
+    },
+    "nombres": [
+     [
+      "infected_small_blob_020000",
+      19
+     ],
+     [
+      "Splat Effect",
+      16
+     ],
+     [
+      "Spit Effect",
+      16
+     ],
+     [
+      "infected_small_blob_030000",
+      16
+     ],
+     [
+      "infected_small_blob_010000",
+      14
+     ],
+     [
+      "Effects",
+      9
+     ],
+     [
+      "infected_large_blob_030000",
+      7
+     ],
+     [
+      "infected_vine_01",
+      5
+     ],
+     [
+      "haze2",
+      4
+     ],
+     [
+      "infected_vine_03 sil",
+      3
+     ],
+     [
+      "infected_large_blob_020000",
+      2
+     ],
+     [
+      "wispy smoke BG",
+      2
+     ]
+    ],
+    "tokens": [
+     "FINISHED",
+     "FINISHED",
+     "TRUE",
+     "FALSE",
+     "HutongGames.PlayMaker.Actions.PlayerDataBoolTest",
+     "PD Bool Name",
+     "TRUEFALSE",
+     "ACTIVE"
+    ]
+   }
+  ]
+ },
+ "Fungus2_26": {
+  "indice": 189,
+  "escena": {
+   "saturation": 0.699999988079071,
+   "musica_infectada": false,
+   "color": {
+    "r": 0.8823529481887817,
+    "g": 0.8172056078910828,
+    "b": 0.5449826717376709,
+    "a": 1.0
+   },
+   "intensidad": 0.699999988079071,
+   "luz_heroe": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 0.658823549747467
+   }
+  },
+  "cambios": [
+   {
+    "objeto": "Leg Eater",
+    "componente": "PlayMakerFSM",
+    "fsm": "Conversation Control",
+    "modo": "?",
+    "descendientes": 8,
+    "enemigos": [],
+    "sprites": 0,
+    "mallas": 2,
+    "particulas": 2,
+    "audio": 1,
+    "colisiones": 5,
+    "danio": 0,
+    "clases": {
+     "MeshRenderer": 2,
+     "MeshFilter": 2,
+     "BoxCollider2D": 5,
+     "AudioSource": 1,
+     "tk2dSprite": 2,
+     "tk2dSpriteAnimator": 2,
+     "PlayMakerFSM": 9,
+     "PlayMakerFixedUpdate": 1,
+     "NonBouncer": 1,
+     "ParticleSystem": 2,
+     "ParticleSystemRenderer": 2
+    },
+    "nombres": [
+     [
+      "Leg Eater",
+      1
+     ],
+     [
+      "Dream Dialogue",
+      1
+     ],
+     [
+      "Impact Pt",
+      1
+     ],
+     [
+      "Active Pt",
+      1
+     ],
+     [
+      "Rest Range",
+      1
+     ],
+     [
+      "Right Range",
+      1
+     ],
+     [
+      "Left Range",
+      1
+     ],
+     [
+      "Prompt Marker",
+      1
+     ]
+    ],
+    "tokens": [
+     "CONVO START",
+     "FINISHED",
+     "LEGEATER_SOMETHING",
+     "FINISHED",
+     "CONVO END",
+     "RESET CONVO",
+     "FINISHED",
+     "BOX DOWN"
+    ]
+   }
+  ]
+ },
+ "Fungus3_39": {
+  "indice": 219,
+  "escena": {
+   "saturation": 0.8500000238418579,
+   "musica_infectada": false,
+   "color": {
+    "r": 0.8042279481887817,
+    "g": 0.9191176295280457,
+    "b": 0.8652631044387817,
+    "a": 1.0
+   },
+   "intensidad": 0.699999988079071,
+   "luz_heroe": {
+    "r": 0.77032870054245,
+    "g": 1.0073529481887817,
+    "b": 0.8409251570701599,
+    "a": 0.5339999794960022
+   }
+  },
+  "cambios": [
+   {
+    "objeto": "Mossman Inspect (1)",
+    "componente": "PlayMakerFSM",
+    "fsm": "FSM",
+    "modo": "desaparece?",
+    "descendientes": 2,
+    "enemigos": [],
+    "sprites": 0,
+    "mallas": 1,
+    "particulas": 0,
+    "audio": 0,
+    "colisiones": 1,
+    "danio": 0,
+    "clases": {
+     "BoxCollider2D": 1,
+     "PlayMakerFSM": 4,
+     "PlayMakerFixedUpdate": 1,
+     "MeshRenderer": 1,
+     "MeshFilter": 1,
+     "tk2dSprite": 1,
+     "tk2dSpriteAnimator": 1
+    },
+    "nombres": [
+     [
+      "Mossman Inspect",
+      1
+     ],
+     [
+      "Prompt Marker",
+      1
+     ]
+    ],
+    "tokens": [
+     "FSM",
+     "FINISHED",
+     "FINISHED",
+     "DEACTIVATE",
+     "HutongGames.PlayMaker.Actions.PlayerDataBoolTest",
+     "DEACTIVATE",
+     "FINISHED",
+     "DEACTIVATE"
+    ]
+   },
+   {
+    "objeto": "Moss Knight Fat (2)",
+    "componente": "PlayMakerFSM",
+    "fsm": "FSM",
+    "modo": "desaparece?",
+    "descendientes": 5,
+    "enemigos": [
+     "Moss Knight Fat (2)"
+    ],
+    "sprites": 0,
+    "mallas": 1,
+    "particulas": 1,
+    "audio": 1,
+    "colisiones": 4,
+    "danio": 1,
+    "clases": {
+     "MeshRenderer": 1,
+     "MeshFilter": 1,
+     "Rigidbody2D": 1,
+     "BoxCollider2D": 4,
+     "AudioSource": 1,
+     "tk2dSprite": 1,
+     "tk2dSpriteAnimator": 1,
+     "PlayMakerFSM": 5,
+     "SpriteFlash": 1,
+     "FSMActivator": 1,
+     "SetZ": 1,
+     "PlayMakerFixedUpdate": 1,
+     "PlayMakerCollisionEnter2D": 1,
+     "PlayMakerCollisionStay2D": 1,
+     "EnemyDeathEffects": 1,
+     "DamageHero": 1,
+     "ExtraDamageable": 1,
+     "EnemyDreamnailReaction": 1,
+     "Recoil": 1,
+     "HealthManager": 1,
+     "InfectedEnemyEffects": 1,
+     "PersistentBoolItem": 1,
+     "ParticleSystem": 1,
+     "ParticleSystemRenderer": 1,
+     "PlayMakerUnity2DProxy": 1
+    },
+    "nombres": [
+     [
+      "Moss Knight Fat",
+      1
+     ],
+     [
+      "Particle",
+      1
+     ],
+     [
+      "Bounce Range",
+      1
+     ],
+     [
+      "Alert Range",
+      1
+     ],
+     [
+      "Attack Range",
+      1
+     ]
+    ],
+    "tokens": [
+     "FSM",
+     "FINISHED",
+     "FINISHED",
+     "DESTROY",
+     "HutongGames.PlayMaker.Actions.PlayerDataBoolTest",
+     "DESTROY",
+     "FINISHED",
+     "DESTROY"
+    ]
+   },
+   {
+    "objeto": "Mossman Inspect",
+    "componente": "PlayMakerFSM",
+    "fsm": "FSM",
+    "modo": "desaparece?",
+    "descendientes": 2,
+    "enemigos": [],
+    "sprites": 0,
+    "mallas": 1,
+    "particulas": 0,
+    "audio": 0,
+    "colisiones": 1,
+    "danio": 0,
+    "clases": {
+     "BoxCollider2D": 1,
+     "PlayMakerFSM": 4,
+     "PlayMakerFixedUpdate": 1,
+     "MeshRenderer": 1,
+     "MeshFilter": 1,
+     "tk2dSprite": 1,
+     "tk2dSpriteAnimator": 1
+    },
+    "nombres": [
+     [
+      "Mossman Inspect",
+      1
+     ],
+     [
+      "Prompt Marker",
+      1
+     ]
+    ],
+    "tokens": [
+     "FSM",
+     "FINISHED",
+     "FINISHED",
+     "DEACTIVATE",
+     "HutongGames.PlayMaker.Actions.PlayerDataBoolTest",
+     "DEACTIVATE",
+     "FINISHED",
+     "DEACTIVATE"
+    ]
+   },
+   {
+    "objeto": "Audio Field",
+    "componente": "PlayMakerFSM",
+    "fsm": "FSM",
+    "modo": "desaparece?",
+    "descendientes": 1,
+    "enemigos": [],
+    "sprites": 0,
+    "mallas": 0,
+    "particulas": 0,
+    "audio": 1,
+    "colisiones": 0,
+    "danio": 0,
+    "clases": {
+     "AudioSource": 1,
+     "PlayMakerFSM": 2,
+     "AutoRecycleSelf": 1
+    },
+    "nombres": [
+     [
+      "Audio Field",
+      1
+     ]
+    ],
+    "tokens": [
+     "FSM",
+     "FINISHED",
+     "FINISHED",
+     "DEACTIVATE",
+     "HutongGames.PlayMaker.Actions.PlayerDataBoolTest",
+     "DEACTIVATE",
+     "FINISHED",
+     "DEACTIVATE"
+    ]
+   },
+   {
+    "objeto": "Moss Knight Fat",
+    "componente": "PlayMakerFSM",
+    "fsm": "FSM",
+    "modo": "desaparece?",
+    "descendientes": 5,
+    "enemigos": [
+     "Moss Knight Fat"
+    ],
+    "sprites": 0,
+    "mallas": 1,
+    "particulas": 1,
+    "audio": 1,
+    "colisiones": 4,
+    "danio": 1,
+    "clases": {
+     "MeshRenderer": 1,
+     "MeshFilter": 1,
+     "Rigidbody2D": 1,
+     "BoxCollider2D": 4,
+     "AudioSource": 1,
+     "tk2dSprite": 1,
+     "tk2dSpriteAnimator": 1,
+     "SpriteFlash": 1,
+     "PlayMakerFSM": 5,
+     "FSMActivator": 1,
+     "PlayMakerFixedUpdate": 1,
+     "SetZ": 1,
+     "PlayMakerCollisionEnter2D": 1,
+     "PlayMakerCollisionStay2D": 1,
+     "EnemyDeathEffects": 1,
+     "DamageHero": 1,
+     "ExtraDamageable": 1,
+     "EnemyDreamnailReaction": 1,
+     "Recoil": 1,
+     "HealthManager": 1,
+     "InfectedEnemyEffects": 1,
+     "PersistentBoolItem": 1,
+     "ParticleSystem": 1,
+     "ParticleSystemRenderer": 1,
+     "PlayMakerUnity2DProxy": 1
+    },
+    "nombres": [
+     [
+      "Moss Knight Fat",
+      1
+     ],
+     [
+      "Particle",
+      1
+     ],
+     [
+      "Bounce Range",
+      1
+     ],
+     [
+      "Alert Range",
+      1
+     ],
+     [
+      "Attack Range",
+      1
+     ]
+    ],
+    "tokens": [
+     "FSM",
+     "FINISHED",
+     "FINISHED",
+     "DESTROY",
+     "HutongGames.PlayMaker.Actions.PlayerDataBoolTest",
+     "DESTROY",
+     "FINISHED",
+     "DESTROY"
+    ]
+   },
+   {
+    "objeto": "corpse set",
+    "componente": "PlayMakerFSM",
+    "fsm": "FSM",
+    "modo": "desaparece?",
+    "descendientes": 18,
+    "enemigos": [],
+    "sprites": 4,
+    "mallas": 1,
+    "particulas": 8,
+    "audio": 0,
+    "colisiones": 5,
+    "danio": 0,
+    "clases": {
+     "PlayMakerFSM": 8,
+     "Animator": 4,
+     "SpriteRenderer": 4,
+     "PlayFromRandomFrameMecanim": 3,
+     "BoxCollider2D": 5,
+     "NonBouncer": 4,
+     "ParticleSystem": 8,
+     "ParticleSystemRenderer": 8,
+     "PlayMakerFixedUpdate": 1,
+     "MeshRenderer": 1,
+     "MeshFilter": 1,
+     "tk2dSprite": 1,
+     "tk2dSpriteAnimator": 1
+    },
+    "nombres": [
+     [
+      "Dream Dialogue",
+      4
+     ],
+     [
+      "Impact Pt",
+      4
+     ],
+     [
+      "Active Pt",
+      4
+     ],
+     [
+      "fat_moss_knight_dead0000",
+      3
+     ],
+     [
+      "corpse set",
+      1
+     ],
+     [
+      "corpse0000",
+      1
+     ],
+     [
+      "Prompt Marker",
+      1
+     ]
+    ],
+    "tokens": [
+     "FSM",
+     "FINISHED",
+     "FINISHED",
+     "DEACTIVATE",
+     "HutongGames.PlayMaker.Actions.PlayerDataBoolTest",
+     "DEACTIVATE",
+     "FINISHED",
+     "DEACTIVATE"
+    ]
+   },
+   {
+    "objeto": "Moss Knight Fat (1)",
+    "componente": "PlayMakerFSM",
+    "fsm": "FSM",
+    "modo": "desaparece?",
+    "descendientes": 5,
+    "enemigos": [
+     "Moss Knight Fat (1)"
+    ],
+    "sprites": 0,
+    "mallas": 1,
+    "particulas": 1,
+    "audio": 1,
+    "colisiones": 4,
+    "danio": 1,
+    "clases": {
+     "MeshRenderer": 1,
+     "MeshFilter": 1,
+     "Rigidbody2D": 1,
+     "BoxCollider2D": 4,
+     "AudioSource": 1,
+     "tk2dSprite": 1,
+     "tk2dSpriteAnimator": 1,
+     "SpriteFlash": 1,
+     "PlayMakerFixedUpdate": 1,
+     "SetZ": 1,
+     "PlayMakerFSM": 5,
+     "FSMActivator": 1,
+     "PlayMakerCollisionEnter2D": 1,
+     "PlayMakerCollisionStay2D": 1,
+     "EnemyDeathEffects": 1,
+     "DamageHero": 1,
+     "ExtraDamageable": 1,
+     "EnemyDreamnailReaction": 1,
+     "Recoil": 1,
+     "HealthManager": 1,
+     "InfectedEnemyEffects": 1,
+     "PersistentBoolItem": 1,
+     "ParticleSystem": 1,
+     "ParticleSystemRenderer": 1,
+     "PlayMakerUnity2DProxy": 1
+    },
+    "nombres": [
+     [
+      "Moss Knight Fat",
+      1
+     ],
+     [
+      "Particle",
+      1
+     ],
+     [
+      "Bounce Range",
+      1
+     ],
+     [
+      "Alert Range",
+      1
+     ],
+     [
+      "Attack Range",
+      1
+     ]
+    ],
+    "tokens": [
+     "FSM",
+     "FINISHED",
+     "FINISHED",
+     "DESTROY",
+     "HutongGames.PlayMaker.Actions.PlayerDataBoolTest",
+     "DESTROY",
+     "FINISHED",
+     "DESTROY"
+    ]
+   },
+   {
+    "objeto": "Moss Cultist",
+    "componente": "PlayMakerFSM",
+    "fsm": "FSM",
+    "modo": "desaparece?",
+    "descendientes": 5,
+    "enemigos": [],
+    "sprites": 0,
+    "mallas": 2,
+    "particulas": 2,
+    "audio": 1,
+    "colisiones": 2,
+    "danio": 0,
+    "clases": {
+     "MeshRenderer": 2,
+     "MeshFilter": 2,
+     "BoxCollider2D": 2,
+     "AudioSource": 1,
+     "tk2dSprite": 2,
+     "tk2dSpriteAnimator": 2,
+     "PlayMakerFSM": 6,
+     "PlayMakerFixedUpdate": 1,
+     "NonBouncer": 1,
+     "ParticleSystem": 2,
+     "ParticleSystemRenderer": 2
+    },
+    "nombres": [
+     [
+      "Moss Cultist",
+      1
+     ],
+     [
+      "Dream Dialogue",
+      1
+     ],
+     [
+      "Impact Pt",
+      1
+     ],
+     [
+      "Active Pt",
+      1
+     ],
+     [
+      "Prompt Marker",
+      1
+     ]
+    ],
+    "tokens": [
+     "FSM",
+     "FINISHED",
+     "FINISHED",
+     "DESTROY",
+     "HutongGames.PlayMaker.Actions.PlayerDataBoolTest",
+     "DESTROY",
+     "FINISHED",
+     "DESTROY"
+    ]
+   }
+  ]
+ },
+ "Mines_33": {
+  "indice": 272,
+  "escena": {
+   "saturation": 0.699999988079071,
+   "musica_infectada": false,
+   "color": {
+    "r": 0.5998053550720215,
+    "g": 0.6166403889656067,
+    "b": 0.9485294222831726,
+    "a": 1.0
+   },
+   "intensidad": 0.800000011920929,
+   "luz_heroe": {
+    "r": 1.0,
+    "g": 0.8941176533699036,
+    "b": 0.9647058844566345,
+    "a": 0.7019608020782471
+   }
+  },
+  "cambios": [
+   {
+    "objeto": "Infected_Event",
+    "componente": "PlayMakerFSM",
+    "fsm": "Activate Infected",
+    "modo": "aparece",
+    "descendientes": 15,
+    "enemigos": [],
+    "sprites": 4,
+    "mallas": 4,
+    "particulas": 3,
+    "audio": 2,
+    "colisiones": 2,
+    "danio": 0,
+    "clases": {
+     "PlayMakerFSM": 1,
+     "Animator": 3,
+     "SpriteRenderer": 4,
+     "PlayFromRandomFrameMecanim": 3,
+     "CircleCollider2D": 2,
+     "AudioSource": 2,
+     "InfectedBurstLarge": 2,
+     "VibrationPlayer": 2,
+     "MeshRenderer": 4,
+     "MeshFilter": 4,
+     "tk2dSprite": 4,
+     "tk2dSpriteAnimator": 4,
+     "SetZ": 4,
+     "DeactivateAfter2dtkAnimation": 4,
+     "ParticleSystem": 3,
+     "ParticleSystemRenderer": 3
+    },
+    "nombres": [
+     [
+      "infected_large_blob_010000",
+      2
+     ],
+     [
+      "Effects",
+      2
+     ],
+     [
+      "Splat Effect",
+      2
+     ],
+     [
+      "Spit Effect",
+      2
+     ],
+     [
+      "Infected_Event",
+      1
+     ],
+     [
+      "infected_large_blob_sil",
+      1
+     ],
+     [
+      "Infected Flag",
+      1
+     ],
+     [
+      "Particle System dots",
+      1
+     ],
+     [
+      "wispy smoke FG",
+      1
+     ],
+     [
+      "wispy smoke BG",
+      1
+     ],
+     [
+      "infected_floor_goop_01",
+      1
+     ]
+    ],
+    "tokens": [
+     "FINISHED",
+     "FINISHED",
+     "TRUE",
+     "FALSE",
+     "HutongGames.PlayMaker.Actions.PlayerDataBoolTest",
+     "PD Bool Name",
+     "TRUEFALSE",
+     "ACTIVE"
+    ]
+   }
+  ]
+ }
+}

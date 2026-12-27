@@ -1,0 +1,682 @@
+{
+ "Achievements": {
+  "entradas": 135,
+  "palabras_es": 578,
+  "palabras_en": 503,
+  "claves_ejemplo": [
+   "MAP_TITLE",
+   "COLLECTOR_TITLE",
+   "STEELSOUL_COMPLETION_TEXT",
+   "COLOSSEUM_1_TEXT",
+   "MR_MUSHROOM_TITLE",
+   "MR_MUSHROOM_TEXT",
+   "WATCHER_TEXT",
+   "AWAKENING_TITLE",
+   "GRUBFRIEND_TEXT",
+   "TRAITOR_LORD_TEXT",
+   "SOUL_MASTER_DEFEAT_TITLE",
+   "ENDING_A_TEXT"
+  ]
+ },
+ "Backer Messages": {
+  "entradas": 63,
+  "palabras_es": 1150,
+  "palabras_en": 1097,
+  "claves_ejemplo": [
+   "BELIEVE_TAB_14",
+   "BELIEVE_TAB_01",
+   "BELIEVE_TAB_32",
+   "BELIEVE_TAB_55",
+   "BELIEVE_TAB_29",
+   "BELIEVE_TAB_27",
+   "BELIEVE_TAB_46",
+   "BELIEVE_TAB_28",
+   "BELIEVE_TAB_33",
+   "BELIEVE_TAB_45",
+   "BELIEVE_TAB_62",
+   "BELIEVE_TAB_57"
+  ]
+ },
+ "Banker": {
+  "entradas": 18,
+  "palabras_es": 459,
+  "palabras_en": 451,
+  "claves_ejemplo": [
+   "BANKER_CANCEL",
+   "BANKER_FAREWELL",
+   "BANKER_DREAM_SPA",
+   "BANKER_DEPOSIT",
+   "BANKER_BALANCE_ZERO",
+   "BANKER_GREET",
+   "BANKER_REMEET",
+   "BANKER_ACCT_OPEN",
+   "BANKER_SPA_GREET",
+   "BANKER_ACCT_DECLINE_AGAIN",
+   "BANKER_MEET",
+   "BANKER_SPA_MEET"
+  ]
+ },
+ "Charm Slug": {
+  "entradas": 16,
+  "palabras_es": 672,
+  "palabras_en": 697,
+  "claves_ejemplo": [
+   "CHARMSLUG_TRUTH",
+   "CHARMSLUG_DREAM",
+   "CHARMSLUG_MEET_3A",
+   "CHARMSLUG_MEET_1",
+   "CHARMSLUG_MEET_3B",
+   "CHARMSLUG_OVERCHARM",
+   "CHARMSLUG_COMBO",
+   "CHARMSLUG_BLESSING_1",
+   "CHARMSLUG_NOSTOCK",
+   "CHARMSLUG_MEET_2",
+   "CHARMSLUG_NOTCH_AVAIL_1",
+   "CHARMSLUG_NOTCH_AVAIL_2"
+  ]
+ },
+ "Cornifer": {
+  "entradas": 38,
+  "palabras_es": 1489,
+  "palabras_en": 1523,
+  "claves_ejemplo": [
+   "FUNGAL_WASTES_GREET",
+   "GREENPATH_GREET",
+   "CROSSROADS_BOUGHT",
+   "MINES_GREET",
+   "CORNIFER_AGAIN_DP",
+   "CROSSROADS_GREET",
+   "FUNGAL_WASTES_BOUGHT",
+   "CLIFFS_GREET",
+   "FOG_CANYON_GREET",
+   "MINES_BOUGHT",
+   "WATERWAYS_BOUGHT",
+   "DREAM"
+  ]
+ },
+ "CP2": {
+  "entradas": 88,
+  "palabras_es": 2571,
+  "palabras_en": 2781,
+  "claves_ejemplo": [
+   "DIVINE_NOTENOUGH",
+   "GRIMMSYCOPHANT_INSPECT",
+   "ISELDA_GRIMM",
+   "PROMPT_FRAGILE_HEART",
+   "IGOR_FINAL",
+   "QUEEN_GRIMMCHILD",
+   "DIVINE_OFFER_2",
+   "BRUMM_REMINDER",
+   "GRIMM_BATTLE_3",
+   "GRIMMSYCOPHANT_DREAM",
+   "GRIMM_DEFEAT_3",
+   "BRETTA_DIARY_LEAVE"
+  ]
+ },
+ "CP3": {
+  "entradas": 408,
+  "palabras_es": 4427,
+  "palabras_en": 4266,
+  "claves_ejemplo": [
+   "GG_LOCKED_DESC_GHOST_NOEYES",
+   "MEGA_MOSS_MAIN",
+   "ATRIUM_ENTER_TEXT",
+   "NAME_MANTIS_LORD_V",
+   "NIGHTMARE_GRIMM_GG_3",
+   "GG_UNLOCK_INSPECT",
+   "NOTE_VOID_IDOL_1",
+   "INV_DESC_GODFINDER",
+   "GG_S_MEGABEAMMINER",
+   "ETERNAL_ORDEAL_SUPER",
+   "UI_MENUSTYLE_VOIDHEART",
+   "LOADING"
+  ]
+ },
+ "Credits List": {
+  "entradas": 94,
+  "palabras_es": 527,
+  "palabras_en": 504,
+  "claves_ejemplo": [
+   "PERMA_UNLOCK_UNLOCK",
+   "CREDITS_PORTING_LEAD",
+   "CREDITS_PORTING_LEAD_NAME",
+   "CREDITS_ENVIRONDRESSING",
+   "MR_MUSH_CONTINUED",
+   "PERMA_GAME_OVER",
+   "CREDITS_INDIE_FUND",
+   "CREDITS_THANKS_MUSIC",
+   "CREDITS_VOCALS_NAME",
+   "CREDITS_TESTERS_MAC_NAME",
+   "CREDITS_ADDITIONAL_CODING_NAME",
+   "CREDITS_LOCAL_LEAD"
+  ]
+ },
+ "Dream Witch": {
+  "entradas": 34,
+  "palabras_es": 1485,
+  "palabras_en": 1621,
+  "claves_ejemplo": [
+   "WITCH_REWARD_8A",
+   "WITCH_FINAL_1",
+   "WITCH_MEET_A",
+   "WITCH_REWARD_5",
+   "WITCH_REWARD_7",
+   "WITCH_REWARD_4",
+   "WITCH_GENERIC",
+   "WITCH_MEET_B",
+   "WITCH_REWARD_8B",
+   "WITCH_FINAL_3",
+   "WITCH_INTRO",
+   "WITCH_REWARD_3"
+  ]
+ },
+ "Dreamers": {
+  "entradas": 48,
+  "palabras_es": 358,
+  "palabras_en": 345,
+  "claves_ejemplo": [
+   "FAKE_GREET_3",
+   "FAKE_GREET_1",
+   "DREAMERS_INSPECT_LURIEN",
+   "HEGEMOL_CONVO_6",
+   "HEGEMOL_CONVO_2",
+   "HEGEMOL_CONVO_4",
+   "HEGEMOL_CONVO_5",
+   "DREAMERS_INSPECT_RG4",
+   "HEGEMOL_CONVO_3",
+   "MONOMON_CONVO_4",
+   "HEGEMOL_CONVO_1",
+   "MONOMON_CONVO_3"
+  ]
+ },
+ "Elderbug": {
+  "entradas": 36,
+  "palabras_es": 1912,
+  "palabras_en": 1903,
+  "claves_ejemplo": [
+   "ELDERBUG_CROSSROADS_INFECTED",
+   "ELDERBUG_MINES_LIFT",
+   "ELDERBUG_SHOPKEEP_RETURNED",
+   "ELDERBUG_DREAM",
+   "ELDERBUG_STAG_STATION_GREET",
+   "ELDERBUG_FLOWER_REQUEST",
+   "ELDERBUG_INTRO_WALKEDBY",
+   "ELDERBUG_JIJI_DOOR",
+   "ELDERBUG_DREAM_FLOWER",
+   "ELDERBUG_GENERIC_1",
+   "ELDERBUG_KINGS_PASS",
+   "ELDERBUG_GOSSIP_HINT"
+  ]
+ },
+ "Enemy Dreams": {
+  "entradas": 272,
+  "palabras_es": 1113,
+  "palabras_en": 921,
+  "claves_ejemplo": [
+   "MOSS_LAKE_1",
+   "HORNET_GG_3",
+   "ZOM_GUARD_1",
+   "GRIMM_3",
+   "MANTISLORD_1",
+   "MAGE_MISTAKE_1",
+   "MANTIS_PASSIVE_3",
+   "MOSS_FAT_1",
+   "WHITE_DEF_5",
+   "FALSE_KNIGHT_D_3",
+   "WHITE_DEF_4",
+   "FLUKEMOTHER_2"
+  ]
+ },
+ "General": {
+  "entradas": 13,
+  "palabras_es": 117,
+  "palabras_en": 121,
+  "claves_ejemplo": [
+   "GAME_TITLE",
+   "PRE_MENU_QUOTE",
+   "GAME_DISPLAY_TITLE",
+   "SAVE_WARNING",
+   "CONTROL_PROMPT",
+   "VERSION_NUMBER",
+   "PROLOGUE_EXCERPT_AUTHOR",
+   "PROLOGUE_EXCERPT_02",
+   "PROLOGUE_EXCERPT_03",
+   "PRE_MENU_QUOTE_AUTHOR",
+   "PROLOGUE_EXCERPT_01",
+   "SNEAK_PEEK"
+  ]
+ },
+ "Ghosts": {
+  "entradas": 83,
+  "palabras_es": 2203,
+  "palabras_en": 2322,
+  "claves_ejemplo": [
+   "HU_INSPECT",
+   "CHAGAX_TALK",
+   "HU_DEFEAT",
+   "MOLTEN_TALK",
+   "KCIN_REPEAT",
+   "HEX_REPEAT",
+   "XERO_REPEAT",
+   "GROHAC_TALK",
+   "GALIEN_REPEAT",
+   "KARINA_TALK",
+   "THISTLEWIND_TALK",
+   "WAYNER_TALK"
+  ]
+ },
+ "Hornet": {
+  "entradas": 18,
+  "palabras_es": 604,
+  "palabras_en": 616,
+  "claves_ejemplo": [
+   "HORNET_ABYSS_REPEAT",
+   "HORNET_PRE_FINAL_BATTLE_REPEAT",
+   "HORNET_FINAL_BOSS",
+   "HORNET_PRE_FINAL_BATTLE",
+   "HORNET_PRE_FINAL_BATTLE_DREAM",
+   "HORNET_GREENPATH",
+   "HORNET_SPIDER_TOWN_REPEAT",
+   "HORNET_OUTSKIRTS_1",
+   "HORNET_DOOR_UNOPENED",
+   "HORNET_SPIDER_TOWN_DREAM",
+   "HORNET_INSPECT_IK",
+   "HORNET_OUTSKIRTS_2"
+  ]
+ },
+ "Hunter": {
+  "entradas": 10,
+  "palabras_es": 347,
+  "palabras_en": 379,
+  "claves_ejemplo": [
+   "COMPLETE_REPEAT",
+   "HUNTER_MEET",
+   "HUNTER_ENTRIES_COMPLETED",
+   "HUNTER_CONVO_1",
+   "HUNTER_CONVO_3",
+   "GOT_MARK",
+   "HUNTER_CONVO_2",
+   "HUNTER_COMPLETE",
+   "GOT_REVISIT",
+   "HUNTER_DREAM"
+  ]
+ },
+ "Iselda": {
+  "entradas": 10,
+  "palabras_es": 434,
+  "palabras_en": 443,
+  "claves_ejemplo": [
+   "ISELDA_MEET",
+   "ISELDA_REPEAT",
+   "ISELDA_DREAM",
+   "ISELDA_NEW_MAP",
+   "ISELDA_GREET1",
+   "ISELDA_CORNIFER_HOME",
+   "ISELDA_NOSTOCK",
+   "ISELDA_GHOSTPIN",
+   "ISELDA_TRAMPIN",
+   "ISELDA_DREAMTREE"
+  ]
+ },
+ "Jiji": {
+  "entradas": 34,
+  "palabras_es": 807,
+  "palabras_en": 850,
+  "claves_ejemplo": [
+   "NO_EGGS_REPEAT",
+   "GREET",
+   "MEET1",
+   "RITUAL_BEGIN",
+   "WATERWAYS",
+   "SHADE_OFFER",
+   "RITUAL_REPEAT",
+   "SHAMAN_TEMPLE",
+   "CLIFFS",
+   "MEET2",
+   "DREAM",
+   "ABYSS"
+  ]
+ },
+ "Journal": {
+  "entradas": 514,
+  "palabras_es": 7857,
+  "palabras_en": 7323,
+  "claves_ejemplo": [
+   "DESC_BLOB_FLYER",
+   "DESC_FINAL_BOSS",
+   "NAME_JELLYFISH",
+   "NOTE_BURSTING_BOUNCER",
+   "NAME_ZOM_BEAM_MINER",
+   "DESC_HEALTH_SCUTTLER",
+   "NOTE_ZOTE_HOPPER",
+   "NAME_JELLY_CRAWLER",
+   "NOTE_CRYS_CRAWLER",
+   "NOTE_CRYS_LAZER_BUG",
+   "NOTE_CRYS_FLYER",
+   "NAME_MUSH_ROLLER"
+  ]
+ },
+ "Lore Tablets": {
+  "entradas": 152,
+  "palabras_es": 1524,
+  "palabras_en": 1429,
+  "claves_ejemplo": [
+   "FUNG_GUARD_01",
+   "DUSK_KNIGHT_DREAM",
+   "FUNG_GUARD_02",
+   "FUNG_SHROOM_DREAM",
+   "COL_CORPSE_ACID_02",
+   "BATHHOUSE_CORPSE",
+   "KING_WORKSHOP_MOULD",
+   "PILGRIM_TAB_01",
+   "FAT_GRUB_KING",
+   "DREAM_PLANT_GREENPATH",
+   "ARCHIVE_01",
+   "DREAM_DUMMY"
+  ]
+ },
+ "MainMenu": {
+  "entradas": 153,
+  "palabras_es": 470,
+  "palabras_en": 399,
+  "claves_ejemplo": [
+   "SCREEN_AUDIO",
+   "PAUSE_CONTINUE",
+   "GAME_CAMERA_SHAKE",
+   "LANG_PT",
+   "BUTTON_ATTACK",
+   "VIDEO_DISPLAY",
+   "OPTIONS_KEYBOARD",
+   "CTRL_REMAP",
+   "SCREEN_GAMEPAD_REMAP",
+   "PS4_SAVE_IMPORT_RESULT_FAILED",
+   "BUTTON_LOOK",
+   "BUTTON_PAUSE"
+  ]
+ },
+ "Map Zones": {
+  "entradas": 52,
+  "palabras_es": 133,
+  "palabras_en": 102,
+  "claves_ejemplo": [
+   "GODSEEKER_WASTE",
+   "GODS_GLORY",
+   "BLUE_LAKE",
+   "MONOMON_ARCHIVE",
+   "LURIENS_TOWER",
+   "LOVE_TOWER",
+   "KINGS_PASS",
+   "GLADE",
+   "BONE_FOREST",
+   "KINGS_STATION",
+   "CLIFFS",
+   "CRYSTAL_MOUND"
+  ]
+ },
+ "Minor NPC": {
+  "entradas": 231,
+  "palabras_es": 6778,
+  "palabras_en": 6952,
+  "claves_ejemplo": [
+   "BIGCAT_REPEAT",
+   "KING_ABYSS_FINAL_A",
+   "LITTLE_FOOL_NOTENOUGH",
+   "JINN_TALK_02",
+   "JINN_ACCEPT",
+   "WHITE_DEFENDER_OUTRO_2",
+   "LITTLE_FOOL_PAID",
+   "GIRAFFE_UPPER_REPEAT",
+   "SPIDER_GREET2",
+   "MR_MUSHROOM_SHROOMISH1",
+   "CLOTH_DEEPNEST_MEET",
+   "TISO_COLOSSEUM_REPEAT"
+  ]
+ },
+ "Nailmasters": {
+  "entradas": 34,
+  "palabras_es": 1585,
+  "palabras_en": 1643,
+  "claves_ejemplo": [
+   "SHEO_REPEAT_MODEL",
+   "SHEO_SLY",
+   "ORO_GREET",
+   "ORO_REFUSE",
+   "MATO_SLY",
+   "SHEO_GREET",
+   "SHEO_REPEAT",
+   "MATO_REFUSE",
+   "ORO_REPEAT",
+   "MATO_REPEAT",
+   "ORO_BOW",
+   "ORO_TAUGHT"
+  ]
+ },
+ "Nailsmith": {
+  "entradas": 28,
+  "palabras_es": 660,
+  "palabras_en": 700,
+  "claves_ejemplo": [
+   "NAILSMITH_MEET_1",
+   "NAILSMITH_DECLINE",
+   "ART_DREAM",
+   "MODELLING",
+   "NAILSMITH_OFFER",
+   "NAILSMITH_COMPLETE_3",
+   "NAILSMITH_GREET",
+   "NAILSMITH_COMPLETE_1",
+   "PAINTED_REPEAT",
+   "NAILSMITH_COMPLETE_4",
+   "NAILSMITH_COMPLETE_2",
+   "NAILSMITH_REGREET"
+  ]
+ },
+ "Prices": {
+  "entradas": 101,
+  "palabras_es": 101,
+  "palabras_en": 101,
+  "claves_ejemplo": [
+   "CITY_LIFT_1",
+   "NOTCH_SALUBRA_4",
+   "CHARM_NORECOIL",
+   "TOLL_BENCH_ROYALGARDENS",
+   "NOTCH_SALUBRA_1",
+   "NOTCH_SALUBRA_2",
+   "NOTCH_SALUBRA_3",
+   "TUK_RANCIDEGG_MIN",
+   "TUK_RANCIDEGG_MAX",
+   "COLOSSEUM_SILVER",
+   "CHARM_BLUEHEALTHSMALL",
+   "TOLL_BENCH_RUINS_1"
+  ]
+ },
+ "Prompts": {
+  "entradas": 150,
+  "palabras_es": 1196,
+  "palabras_en": 1105,
+  "claves_ejemplo": [
+   "WATERWAY_DOOR_KEY",
+   "GET_ACIDARMOUR_2",
+   "FOUNTAIN_PLAQUE_DESC",
+   "BATH_HOUSE_NOKEY",
+   "ABYSS_DOOR_NOBRAND",
+   "NOT_ENOUGH_GEO",
+   "JIJI_OFFER",
+   "PROMPT_ATTACK",
+   "SIT",
+   "LEGEATER_SOMETHING",
+   "CHALLENGE",
+   "GET_SCREAM_2"
+  ]
+ },
+ "Quirrel": {
+  "entradas": 49,
+  "palabras_es": 1609,
+  "palabras_en": 1587,
+  "claves_ejemplo": [
+   "DREAM_CITY",
+   "QUIRREL_GREENPATH_1",
+   "QUIRREL_QUEENSTATION_02",
+   "QUIRREL_GREENPATH_3",
+   "DREAM_EGGTEMPLE",
+   "QUIRREL_TEACHER_2",
+   "DREAM_QUEENSTATION",
+   "QUIRREL_TEMPLE_2",
+   "QUIRREL_TEMPLE_3",
+   "QUIRREL_TEMPLE_1",
+   "QUIRREL_MANTIS_01",
+   "QUIRREL_TEMPLE_5"
+  ]
+ },
+ "Relic Dealer": {
+  "entradas": 38,
+  "palabras_es": 1589,
+  "palabras_en": 1612,
+  "claves_ejemplo": [
+   "RELICDEALER_EGG_3",
+   "RELICDEALER_DOOR",
+   "RELICDEALER_EGG_1",
+   "RELICDEALER_NO_RELICS",
+   "RELICDEALER_SEAL_5",
+   "RELICDEALER_JOURNAL_1",
+   "RELICDEALER_SEAL_7",
+   "RELICDEALER_IDOL_2",
+   "RELICDEALER_FOUNTAIN_REPEAT",
+   "RELICDEALER_IDOL_5",
+   "RELICDEALER_IDOL_4",
+   "RELICDEALER_JOURNAL_3"
+  ]
+ },
+ "Shaman": {
+  "entradas": 19,
+  "palabras_es": 752,
+  "palabras_en": 776,
+  "claves_ejemplo": [
+   "SHAMAN_QUAKE",
+   "SHAMAN_OPEN_GATE",
+   "SHAMAN_OPENED_GATE",
+   "SHAMAN_SUMMONED_1",
+   "SHAMAN_MEET",
+   "SHAMAN_DREAM",
+   "SHAMAN_RETURN",
+   "SHAMAN_KILLED_BLOCKER_2",
+   "SHAMAN_KILLED_BLOCKER_1",
+   "SHAMAN_FUNG_DREAM",
+   "SHAMAN_QUAKE2",
+   "SHAMAN_SCREAM2"
+  ]
+ },
+ "Sly": {
+  "entradas": 21,
+  "palabras_es": 815,
+  "palabras_en": 874,
+  "claves_ejemplo": [
+   "SLY_GENERIC",
+   "SLY_GENERIC_NM",
+   "SLY_NAIL_HONED",
+   "SLY_MAPPER",
+   "SLY_DREAM_STORE",
+   "SLY_BASEMENT_1",
+   "SLY_NOSTOCK_2",
+   "SLY_RESCUE_REPEAT",
+   "SLY_RESCUE_1",
+   "SLY_NAILART",
+   "SLY_DREAM_BASEMENT",
+   "SLY_SHOP_INTRO"
+  ]
+ },
+ "Stag": {
+  "entradas": 24,
+  "palabras_es": 1059,
+  "palabras_en": 1050,
+  "claves_ejemplo": [
+   "STAG_CROSSROADS",
+   "STAG_ROYALGARDENS",
+   "STAG_DEEPNEST",
+   "STAG_DREAM",
+   "STAG_FLOWER_WARNING",
+   "STAG_TISO",
+   "STAG_NEST",
+   "STAG_TOWN",
+   "STAG_TRAM",
+   "STAG_HOPE_1",
+   "STAG_REMEMBER_3",
+   "STAG_REMEMBER_2"
+  ]
+ },
+ "StagMenu": {
+  "entradas": 14,
+  "palabras_es": 31,
+  "palabras_en": 25,
+  "claves_ejemplo": [
+   "CITY_OF_TEARS_1",
+   "DIRTMOUTH",
+   "DEEPNEST",
+   "KINGS_STATION",
+   "RESTING_GROUNDS",
+   "HIDDEN_STATION",
+   "STAG_NEST",
+   "ROYAL_GARDENS",
+   "GREENPATH",
+   "STATIONS",
+   "BONE_FOREST",
+   "CROSSROADS"
+  ]
+ },
+ "Titles": {
+  "entradas": 624,
+  "palabras_es": 571,
+  "palabras_en": 502,
+  "claves_ejemplo": [
+   "WHITE_PALACE_SUB",
+   "ROYAL_GARDENS_MAIN",
+   "FINAL_BOSS_SUB",
+   "GODSEEKER_WASTE_SUB",
+   "ELDERBUG_MAIN",
+   "VENGEFLY_MAIN",
+   "SLY_SUPER",
+   "NM_SHEO_SUB",
+   "BELIEVER_SHRINE_MAIN",
+   "GH_GRASSHOPPER_C_SUB",
+   "GH_100NAIL_NC_MAIN",
+   "GH_BOSS_C_SUB"
+  ]
+ },
+ "UI": {
+  "entradas": 387,
+  "palabras_es": 5026,
+  "palabras_en": 4802,
+  "claves_ejemplo": [
+   "SHOP",
+   "PIN_NAME_TRAM",
+   "CHARM_NAME_40",
+   "MAP_NAME_OUTSKIRTS",
+   "INV_DESC_SOULORBS_NONE",
+   "KEY_SHOP",
+   "INV_DESC_LOVEKEY",
+   "CTRL_ZOOM_OUT",
+   "CHARM_DESC_24_G",
+   "PIN_DESC_STAG",
+   "CHARM_NAME_24_G",
+   "NOTIFICATION_FLOWER_BREAK"
+  ]
+ },
+ "Zote": {
+  "entradas": 79,
+  "palabras_es": 2572,
+  "palabras_en": 2651,
+  "claves_ejemplo": [
+   "PRECEPT_29",
+   "PRECEPT_39",
+   "PRECEPT_19",
+   "PRECEPT_9",
+   "PRECEPT_57",
+   "PRECEPT_7",
+   "PRECEPT_4",
+   "PRECEPT_5",
+   "PRECEPT_2",
+   "PRECEPT_3",
+   "PRECEPT_43",
+   "PRECEPT_53"
+  ]
+ }
+}

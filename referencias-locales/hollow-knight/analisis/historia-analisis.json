@@ -1,0 +1,587 @@
+{
+ "palabras_totales_narrativas": 48312,
+ "canales": {
+  "Diálogo": {
+   "entradas": 754,
+   "palabras": 27125,
+   "porcentaje": 56.1,
+   "mediana_palabras": 31.0
+  },
+  "Diálogo (contenido añadido)": {
+   "entradas": 450,
+   "palabras": 6652,
+   "porcentaje": 13.8,
+   "mediana_palabras": 6.0
+  },
+  "Diario del cazador (notas)": {
+   "entradas": 169,
+   "palabras": 4667,
+   "porcentaje": 9.7,
+   "mediana_palabras": 27
+  },
+  "Aguijón onírico (pensamientos)": {
+   "entradas": 513,
+   "palabras": 3501,
+   "porcentaje": 7.2,
+   "mediana_palabras": 4
+  },
+  "Objetos y amuletos": {
+   "entradas": 211,
+   "palabras": 2601,
+   "porcentaje": 5.4,
+   "mediana_palabras": 9
+  },
+  "Diario del cazador (descripción)": {
+   "entradas": 170,
+   "palabras": 2361,
+   "porcentaje": 4.9,
+   "mediana_palabras": 13.5
+  },
+  "Tablillas y textos escritos": {
+   "entradas": 41,
+   "palabras": 1053,
+   "porcentaje": 2.2,
+   "mediana_palabras": 21
+  },
+  "Diario del cazador (nombres)": {
+   "entradas": 174,
+   "palabras": 295,
+   "porcentaje": 0.6,
+   "mediana_palabras": 2.0
+  },
+  "Inspección": {
+   "entradas": 7,
+   "palabras": 57,
+   "porcentaje": 0.1,
+   "mediana_palabras": 7
+  }
+ },
+ "personajes_por_palabras": [
+  [
+   "CP3",
+   4074
+  ],
+  [
+   "CP2",
+   2578
+  ],
+  [
+   "Zote",
+   2492
+  ],
+  [
+   "Elderbug",
+   1868
+  ],
+  [
+   "Relic Dealer",
+   1589
+  ],
+  [
+   "Cornifer",
+   1510
+  ],
+  [
+   "Dream Witch",
+   1460
+  ],
+  [
+   "Quirrel",
+   1357
+  ],
+  [
+   "Stag",
+   1023
+  ],
+  [
+   "Sly",
+   835
+  ],
+  [
+   "Jiji",
+   811
+  ],
+  [
+   "Shaman",
+   757
+  ],
+  [
+   "Charm Slug",
+   680
+  ],
+  [
+   "Nailsmith",
+   677
+  ],
+  [
+   "XUN",
+   664
+  ],
+  [
+   "SHEO",
+   645
+  ],
+  [
+   "CLOTH",
+   610
+  ],
+  [
+   "QUEEN",
+   597
+  ],
+  [
+   "BRETTA",
+   594
+  ],
+  [
+   "Hornet",
+   585
+  ],
+  [
+   "MATO",
+   455
+  ],
+  [
+   "LITTLE FOOL",
+   451
+  ],
+  [
+   "Banker",
+   427
+  ],
+  [
+   "ORO",
+   407
+  ],
+  [
+   "MR MUSHROOM",
+   404
+  ]
+ ],
+ "personajes_por_entradas": [
+  [
+   "CP3",
+   375
+  ],
+  [
+   "CP2",
+   75
+  ],
+  [
+   "Zote",
+   72
+  ],
+  [
+   "Cornifer",
+   37
+  ],
+  [
+   "Relic Dealer",
+   36
+  ],
+  [
+   "Quirrel",
+   36
+  ],
+  [
+   "Elderbug",
+   34
+  ],
+  [
+   "Jiji",
+   33
+  ],
+  [
+   "Dream Witch",
+   30
+  ],
+  [
+   "Nailsmith",
+   24
+  ],
+  [
+   "Stag",
+   23
+  ],
+  [
+   "Sly",
+   18
+  ],
+  [
+   "LITTLE FOOL",
+   16
+  ],
+  [
+   "CLOTH",
+   16
+  ],
+  [
+   "XUN",
+   16
+  ],
+  [
+   "Shaman",
+   16
+  ],
+  [
+   "Banker",
+   16
+  ],
+  [
+   "LEGEATER",
+   15
+  ],
+  [
+   "Charm Slug",
+   15
+  ],
+  [
+   "Hornet",
+   15
+  ],
+  [
+   "JINN",
+   14
+  ],
+  [
+   "MR MUSHROOM",
+   13
+  ],
+  [
+   "BRETTA",
+   11
+  ],
+  [
+   "SHEO",
+   11
+  ],
+  [
+   "KING",
+   10
+  ]
+ ],
+ "temas_total": {
+  "rey / reino / monarca": 241,
+  "sueño / dormir": 204,
+  "hogar / regreso / soledad": 169,
+  "vacío / abismo / sombra": 145,
+  "luz / resplandor": 137,
+  "mente": 107,
+  "memoria / olvido": 102,
+  "sello / atadura / contención": 101,
+  "muerte": 89,
+  "eterno / cambio": 73,
+  "plaga / infección / locura": 63,
+  "sacrificio / coste / deber": 47
+ },
+ "temas_por_canal": {
+  "luz / resplandor": {
+   "Diálogo": 44,
+   "Aguijón onírico (pensamientos)": 49,
+   "Diálogo (contenido añadido)": 15,
+   "Tablillas y textos escritos": 4,
+   "Inspección": 0,
+   "Diario del cazador (descripción)": 5,
+   "Diario del cazador (nombres)": 1,
+   "Diario del cazador (notas)": 15,
+   "Objetos y amuletos": 4
+  },
+  "vacío / abismo / sombra": {
+   "Diálogo": 56,
+   "Aguijón onírico (pensamientos)": 16,
+   "Diálogo (contenido añadido)": 28,
+   "Tablillas y textos escritos": 7,
+   "Inspección": 1,
+   "Diario del cazador (descripción)": 9,
+   "Diario del cazador (nombres)": 6,
+   "Diario del cazador (notas)": 12,
+   "Objetos y amuletos": 10
+  },
+  "sueño / dormir": {
+   "Diálogo": 77,
+   "Aguijón onírico (pensamientos)": 39,
+   "Diálogo (contenido añadido)": 33,
+   "Tablillas y textos escritos": 14,
+   "Inspección": 0,
+   "Diario del cazador (descripción)": 7,
+   "Diario del cazador (nombres)": 0,
+   "Diario del cazador (notas)": 10,
+   "Objetos y amuletos": 24
+  },
+  "rey / reino / monarca": {
+   "Diálogo": 116,
+   "Aguijón onírico (pensamientos)": 35,
+   "Diálogo (contenido añadido)": 37,
+   "Tablillas y textos escritos": 9,
+   "Inspección": 2,
+   "Diario del cazador (descripción)": 8,
+   "Diario del cazador (nombres)": 3,
+   "Diario del cazador (notas)": 15,
+   "Objetos y amuletos": 16
+  },
+  "plaga / infección / locura": {
+   "Diálogo": 22,
+   "Aguijón onírico (pensamientos)": 3,
+   "Diálogo (contenido añadido)": 4,
+   "Tablillas y textos escritos": 3,
+   "Inspección": 1,
+   "Diario del cazador (descripción)": 15,
+   "Diario del cazador (nombres)": 1,
+   "Diario del cazador (notas)": 14,
+   "Objetos y amuletos": 0
+  },
+  "sello / atadura / contención": {
+   "Diálogo": 29,
+   "Aguijón onírico (pensamientos)": 17,
+   "Diálogo (contenido añadido)": 16,
+   "Tablillas y textos escritos": 10,
+   "Inspección": 0,
+   "Diario del cazador (descripción)": 5,
+   "Diario del cazador (nombres)": 2,
+   "Diario del cazador (notas)": 3,
+   "Objetos y amuletos": 19
+  },
+  "memoria / olvido": {
+   "Diálogo": 62,
+   "Aguijón onírico (pensamientos)": 13,
+   "Diálogo (contenido añadido)": 10,
+   "Tablillas y textos escritos": 2,
+   "Inspección": 0,
+   "Diario del cazador (descripción)": 5,
+   "Diario del cazador (nombres)": 0,
+   "Diario del cazador (notas)": 7,
+   "Objetos y amuletos": 3
+  },
+  "sacrificio / coste / deber": {
+   "Diálogo": 18,
+   "Aguijón onírico (pensamientos)": 10,
+   "Diálogo (contenido añadido)": 7,
+   "Tablillas y textos escritos": 2,
+   "Inspección": 1,
+   "Diario del cazador (descripción)": 1,
+   "Diario del cazador (nombres)": 0,
+   "Diario del cazador (notas)": 5,
+   "Objetos y amuletos": 3
+  },
+  "eterno / cambio": {
+   "Diálogo": 39,
+   "Aguijón onírico (pensamientos)": 7,
+   "Diálogo (contenido añadido)": 14,
+   "Tablillas y textos escritos": 8,
+   "Inspección": 0,
+   "Diario del cazador (descripción)": 0,
+   "Diario del cazador (nombres)": 0,
+   "Diario del cazador (notas)": 5,
+   "Objetos y amuletos": 0
+  },
+  "mente": {
+   "Diálogo": 45,
+   "Aguijón onírico (pensamientos)": 18,
+   "Diálogo (contenido añadido)": 15,
+   "Tablillas y textos escritos": 13,
+   "Inspección": 0,
+   "Diario del cazador (descripción)": 5,
+   "Diario del cazador (nombres)": 0,
+   "Diario del cazador (notas)": 11,
+   "Objetos y amuletos": 0
+  },
+  "muerte": {
+   "Diálogo": 39,
+   "Aguijón onírico (pensamientos)": 10,
+   "Diálogo (contenido añadido)": 7,
+   "Tablillas y textos escritos": 3,
+   "Inspección": 2,
+   "Diario del cazador (descripción)": 3,
+   "Diario del cazador (nombres)": 2,
+   "Diario del cazador (notas)": 20,
+   "Objetos y amuletos": 3
+  },
+  "hogar / regreso / soledad": {
+   "Diálogo": 98,
+   "Aguijón onírico (pensamientos)": 22,
+   "Diálogo (contenido añadido)": 30,
+   "Tablillas y textos escritos": 8,
+   "Inspección": 0,
+   "Diario del cazador (descripción)": 1,
+   "Diario del cazador (nombres)": 0,
+   "Diario del cazador (notas)": 8,
+   "Objetos y amuletos": 2
+  }
+ },
+ "dialogos_mas_largos": [
+  {
+   "palabras": 148,
+   "hoja": "Minor NPC",
+   "clave": "LITTLE_FOOL_MEET"
+  },
+  {
+   "palabras": 139,
+   "hoja": "Nailmasters",
+   "clave": "SHEO_MEET"
+  },
+  {
+   "palabras": 137,
+   "hoja": "CP2",
+   "clave": "BRUMM_DEEPNEST_NF_1"
+  },
+  {
+   "palabras": 136,
+   "hoja": "Minor NPC",
+   "clave": "XUN_MEET"
+  },
+  {
+   "palabras": 136,
+   "hoja": "Dream Witch",
+   "clave": "WITCH_INTRO"
+  },
+  {
+   "palabras": 128,
+   "hoja": "CP2",
+   "clave": "NYMM_MEET"
+  },
+  {
+   "palabras": 122,
+   "hoja": "Shaman",
+   "clave": "SHAMAN_TRAPPED_1"
+  },
+  {
+   "palabras": 118,
+   "hoja": "Minor NPC",
+   "clave": "XUN_ACCEPT"
+  },
+  {
+   "palabras": 116,
+   "hoja": "CP2",
+   "clave": "BRUMM_DEEPNEST_4"
+  },
+  {
+   "palabras": 115,
+   "hoja": "Minor NPC",
+   "clave": "SPIDER_MEET"
+  }
+ ],
+ "pensamientos_mediana": 4,
+ "fragmentos_hasta_30_palabras": 78.2,
+ "sueno_por_personaje": [
+  [
+   "DREAMERS",
+   25
+  ],
+  [
+   "CP3",
+   15
+  ],
+  [
+   "CP2",
+   13
+  ],
+  [
+   "Quirrel",
+   11
+  ],
+  [
+   "Zote",
+   7
+  ],
+  [
+   "CLOTH",
+   6
+  ],
+  [
+   "BRETTA",
+   4
+  ],
+  [
+   "TISO",
+   4
+  ],
+  [
+   "Dream Witch",
+   4
+  ],
+  [
+   "DUNG",
+   3
+  ],
+  [
+   "Sly",
+   3
+  ],
+  [
+   "Shaman",
+   3
+  ],
+  [
+   "Nailsmith",
+   3
+  ],
+  [
+   "Hornet",
+   3
+  ],
+  [
+   "MINER",
+   2
+  ],
+  [
+   "MR MUSHROOM",
+   2
+  ],
+  [
+   "MOSS",
+   2
+  ],
+  [
+   "Elderbug",
+   2
+  ],
+  [
+   "Relic Dealer",
+   2
+  ],
+  [
+   "Banker",
+   2
+  ],
+  [
+   "Iselda",
+   2
+  ],
+  [
+   "SPA",
+   1
+  ],
+  [
+   "TUK",
+   1
+  ],
+  [
+   "JINN",
+   1
+  ],
+  [
+   "BIGCAT",
+   1
+  ],
+  [
+   "XUN",
+   1
+  ],
+  [
+   "LEGEATER",
+   1
+  ],
+  [
+   "SPIDER",
+   1
+  ],
+  [
+   "EMILITIA",
+   1
+  ],
+  [
+   "QUEEN",
+   1
+  ]
+ ]
+}

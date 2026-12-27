@@ -1,0 +1,32 @@
+[
+  {
+    "file": "Hollow Knight.exe",
+    "bytes": 672256,
+    "sha256": "7961bba7243ce322163ad6b0ddfd6ef701413020b92ad0d98502526a396171b0"
+  },
+  {
+    "file": "Hollow Knight_Data/globalgamemanagers",
+    "bytes": 1620756,
+    "sha256": "c9720f4b34131058c97766a9a92a1c4ffce3b407647de192c6d4df46253eafa9"
+  },
+  {
+    "file": "Hollow Knight_Data/resources.assets",
+    "bytes": 30054040,
+    "sha256": "8b000d8212f61e0cbabda316e59df4c1c2a7b3945bbb697322cdd60631c8b55b"
+  },
+  {
+    "file": "Hollow Knight_Data/level128",
+    "bytes": 2923996,
+    "sha256": "c63e258bb6660351ed1f6c091869d89e2f11002683e0f4285502f286d085f835"
+  },
+  {
+    "file": "Hollow Knight_Data/Managed/Assembly-CSharp.dll",
+    "bytes": 3642368,
+    "sha256": "4e5b6a6e2b66a3bcb814fe263178b30554d897ad96dee59eac9800902dcd8afe"
+  },
+  {
+    "file": "Hollow Knight_Data/Managed/TeamCherry.TK2D.dll",
+    "bytes": 165888,
+    "sha256": "b443474e6cf6eb03debe5346884a51893621cc39a9b2666c160034fbd5783da7"
+  }
+]

@@ -1,0 +1,223 @@
+## Absolute Radiance | Control | hp 3000 | fuerte False | entra ['Arena 1 Idle'] -> sale ['Rage Comb'] | total 2.183
+    Rage1 Tele None evento |  | 
+    Rage1 Antic 0.33 clip | Antic[4c 12.0fps 4spr] | 
+    Rage1 Start 1.0 Wait | Cast[5c 12.0fps 5spr] | sacudida=MedRumble sonidos=radiance_misc_scream
+    Rage Comb 0.85 Wait |  | crea=Radiant Nail Comb
+    Rage1 Loop 0.0 instantaneo |  | 
+## Absolute Radiance | Control | hp 3000 | fuerte False | entra [] -> sale [] | total 0.0
+    Rage Eyes None evento |  | 
+## Absolute Radiance | Control | hp 3000 | fuerte False | entra ['Tendrils1'] -> sale ['Stun1 Out'] | total 1.5
+    Stun1 Roar 1.5 Wait |  | sacudida=BigRumble sonidos=radiance_tentacles_sucking_white activa=$Roar Wave Stun
+## Absolute Radiance | Control | hp 3000 | fuerte False | entra ['Ascend Cast'] -> sale ['A2 Tele Choice 2'] | total 0.0
+    Scream 0.0 instantaneo |  | sonidos=radiance_misc_scream activa=$CamLock Final
+## Radiance | Control | hp 3000 | fuerte False | entra ['Arena 1 Idle'] -> sale ['Rage Comb'] | total 2.333
+    Rage1 Tele None evento |  | 
+    Rage1 Antic 0.33 clip | Antic[4c 12.0fps 4spr] | 
+    Rage1 Start 1.0 Wait | Cast[5c 12.0fps 5spr] | sacudida=MedRumble sonidos=radiance_misc_scream
+    Rage Comb 1.0 Wait |  | crea=Radiant Nail Comb
+    Rage1 Loop 0.0 instantaneo |  | 
+## Radiance | Control | hp 3000 | fuerte False | entra [] -> sale [] | total 0.0
+    Rage Eyes None evento |  | 
+## Radiance | Control | hp 3000 | fuerte False | entra ['Tendrils1'] -> sale ['Stun1 Out'] | total 1.5
+    Stun1 Roar 1.5 Wait |  | sacudida=BigRumble sonidos=radiance_tentacles_sucking_white activa=$Roar Wave Stun
+## HK Prime | Control | hp 1600 | fuerte True | entra ['Intro 6'] -> sale ['Intro Idle'] | total 3.267
+    Intro Roar 3.0 Wait | Roar[5c 12.0fps 5spr] | crea=Roar Wave Emitter sonidos=misc_rumble_impact bloqueo_heroe=fija Roar Object en la FSM Roar Lock del héroe,envía ROAR ENTER (el héroe queda bloqueado hasta ROAR EXIT) eventos=ROAR ENTER
+    Intro Roar End 0.27 clip | Recover[4c 15.0fps 4spr] | eventos=END,ROAR EXIT activa=$Colliders inv=False
+## White Defender | Dung Defender | hp 1600 | fuerte True | entra ['DO Intro?', 'Erupt Land'] -> sale ['Will Evade?', 'Roar End'] | total 3.75
+    Roar? 3.75 Wait | Roar[4c 12.0fps 4spr] | crea=Roar Wave Emitter sonidos=brkn_wand_land,Dung_Def_roar_02,dung_defender_chest_beat_loop,dung_defender_call bloqueo_heroe=fija Roar Object en la FSM Roar Lock del héroe,envía ROAR ENTER (el héroe queda bloqueado hasta ROAR EXIT) eventos=ROAR ENTER activa=$Area Title
+## White Defender | Dung Defender | hp 1600 | fuerte False | entra ['Erupt Land'] -> sale ['Underground'] | total 0.25
+    Rage In 0.25 Wait |  | sacudida=AverageShake activa=$Splash Out velocidad=[0.0, -20.0]
+## White Defender | Dung Defender | hp 1600 | fuerte True | entra ['Rage?'] -> sale ['Set Rage'] | total 3.75
+    Rage Roar 3.75 Wait | Roar[4c 12.0fps 4spr] | crea=Roar Wave Emitter sonidos=Dung_Def_roar_02,dung_defender_call,dung_defender_chest_beat_loop bloqueo_heroe=fija Roar Object en la FSM Roar Lock del héroe,envía ROAR ENTER (el héroe queda bloqueado hasta ROAR EXIT) eventos=ROAR ENTER
+## White Defender | Dung Defender | hp 1600 | fuerte True | entra ['Intro Land'] -> sale ['Music'] | total 3.0
+    Intro Roar 3.0 Wait | Roar[4c 12.0fps 4spr] | crea=Roar Wave Emitter sonidos=Dung_Def_roar_02,dung_defender_chest_beat_loop,dung_defender_call,boss_explode_clean bloqueo_heroe=fija Roar Object en la FSM Roar Lock del héroe,envía ROAR ENTER (el héroe queda bloqueado hasta ROAR EXIT) eventos=ROAR ENTER activa=$z_Roar Effects,$Area Title
+## Grey Prince | Control | hp 1200 | fuerte True | entra ['Enter 3'] -> sale ['Music'] | total 0.0
+    Roar None evento | Roar[7c 12.0fps 7spr] | crea=Roar Wave Emitter sonidos=Zote_battle_roar,hero_fury_charm_burst bloqueo_heroe=fija Roar Object en la FSM Roar Lock del héroe,envía ROAR ENTER (el héroe queda bloqueado hasta ROAR EXIT) eventos=ROAR ENTER,ZOTE ROAR START
+## Grey Prince | Control | hp 1200 | fuerte False | entra ['Music'] -> sale ['Activate'] | total 0.333
+    Roar End 0.33 clip | Roar End[4c 12.0fps 4spr] | eventos=END,ROAR EXIT,ZOTE ROAR END
+## Grey Prince | Control | hp 1200 | fuerte True | entra ['Move Choice', 'Move Choice 3'] -> sale ['Idle Start'] | total 1.5
+    B Roar Antic 0.25 clip | Antic[3c 12.0fps 3spr] | sonidos=Zote_summon_roar
+    B Roar 1.0 Wait | Roar[7c 12.0fps 7spr] | crea=Roar Wave Emitter sacudida=AverageShake sonidos=hero_fury_charm_burst eventos=END
+    BR Recover 0.25 clip | Antic R[3c 12.0fps 3spr] | 
+## Lost Kin | IK Control | hp 1200 | fuerte False | entra ['Intro Land'] -> sale ['Music'] | total 0.333
+    Roar Start 0.33 clip | Roar Start[4c 12.0fps 4spr] | 
+## Lost Kin | IK Control | hp 1200 | fuerte True | entra ['Music'] -> sale ['First Counter'] | total 2.567
+    Roar 2.4 Wait | Roar Loop[2c 12.0fps 2spr] | crea=Roar Wave Emitter sonidos=hollow_knight_scream_v1 bloqueo_heroe=fija Roar Object en la FSM Roar Lock del héroe,envía ROAR ENTER (el héroe queda bloqueado hasta ROAR EXIT) eventos=ROAR ENTER activa=$Area Title
+    Roar End 0.17 clip | Roar End[2c 12.0fps 2spr] | eventos=END,ROAR EXIT inv=False
+## Hollow Knight Boss | Control | hp 1000 | fuerte True | entra ['Choice P2'] -> sale ['SelfStab L Antic', 'Idle Stance', 'Stun Fall'] | total 2.083
+    P2 Roar 0.0 instantaneo |  | eventos=STUN CONTROL STOP
+    Roar Antic 0.58 clip | Roar Antic[7c 12.0fps 7spr] | activa=$Collider RoarAntic
+    Roar 1.25 Wait | Roar[5c 12.0fps 5spr] | crea=Roar Wave Emitter sonidos=hollow_knight_scream_v1 bloqueo_heroe=fija Roar Object en la FSM Roar Lock del héroe,envía ROAR ENTER (el héroe queda bloqueado hasta ROAR EXIT) eventos=ROAR ENTER particulas=$Pt Mist Burst activa=$Collider Roar
+    Roar End 0.25 clip | RoarToIdle[5c 20.0fps 5spr] | eventos=END,ROAR EXIT
+    After Roar 0.0 instantaneo |  | 
+## Hollow Knight Boss | Control | hp 1000 | fuerte True | entra ['Choice P3'] -> sale ['HK Decline Music'] | total 1.833
+    P3 Roar 0.0 instantaneo |  | eventos=STUN CONTROL STOP
+    Roar Antic 2 0.58 clip | Roar Antic[7c 12.0fps 7spr] | activa=$Collider RoarAntic
+    Roar P3 1.25 Wait | Roar[5c 12.0fps 5spr] | crea=Roar Wave Emitter sonidos=hollow_knight_scream_v1 bloqueo_heroe=fija Roar Object en la FSM Roar Lock del héroe,envía ROAR ENTER (el héroe queda bloqueado hasta ROAR EXIT) eventos=ROAR ENTER particulas=$Pt Mist Burst activa=$Collider Roar
+## Hollow Knight Boss | Control | hp 1000 | fuerte False | entra ['Choice P4'] -> sale ['Roar Antic'] | total 0.0
+    P4 Roar Position 0.0 instantaneo |  | 
+    P4 Roar 0.0 instantaneo |  | 
+## Mato | nailmaster | hp 1000 | fuerte True | entra ['Wake'] -> sale ['First Idle'] | total 2.967
+    Roar Antic 0.08 clip | Roar Antic[1c 12.0fps 1spr] | 
+    Roar 2.8 Wait | Roar[5c 15.0fps 5spr] | crea=Roar Wave Emitter sonidos=Nailmaster_roar_01 bloqueo_heroe=fija Roar Object en la FSM Roar Lock del héroe,envía ROAR ENTER (el héroe queda bloqueado hasta ROAR EXIT) eventos=ROAR ENTER particulas=$Pt JumpCharge L,$Pt JumpCharge R activa=$Area Title
+    Roar End 0.08 clip | Roar Antic[1c 12.0fps 1spr] | eventos=END,ROAR EXIT
+## Mato | nailmaster | hp 1000 | fuerte False | entra ['Getup'] -> sale ['Reactivate'] | total 0.083
+    Recovery Roar None evento | Roar[5c 15.0fps 5spr] | 
+    Recover Roar End 0.08 clip | Roar Antic[1c 12.0fps 1spr] | 
+## Mato | nailmaster | hp 1000 | fuerte True | entra ['Look'] -> sale ['Activate'] | total 2.75
+    Entry To Roar 0.17 clip | EntryToRoar[2c 12.0fps 2spr] | eventos=END
+    Entry Roar 2.5 Wait | Roar[5c 15.0fps 5spr] | crea=Roar Wave Emitter sonidos=Nailmaster_roar_01,Nailmaster_roar_02 bloqueo_heroe=fija Roar Object en la FSM Roar Lock del héroe,envía ROAR ENTER (el héroe queda bloqueado hasta ROAR EXIT) eventos=ROAR ENTER activa=$Area Title
+    Roar End 2 0.08 clip | Roar Antic[1c 12.0fps 1spr] | eventos=END,ROAR EXIT
+## Sheo Boss | nailmaster_sheo | hp 950 | fuerte True | entra ['Look'] -> sale ['Battle Start'] | total 2.967
+    Roar Antic 0.08 clip | Roar Antic[1c 12.0fps 1spr] | 
+    Roar 2.8 Wait | Roar[4c 15.0fps 4spr] | crea=Roar Wave Emitter sonidos=Nailmaster_roar_01 bloqueo_heroe=fija Roar Object en la FSM Roar Lock del héroe,envía ROAR ENTER (el héroe queda bloqueado hasta ROAR EXIT) eventos=ROAR ENTER particulas=$Pt Roar activa=$Area Title
+    Roar End 0.08 clip | Roar Antic[1c 12.0fps 1spr] | eventos=END,ROAR EXIT
+## Dream Mage Lord | Mage Lord | hp 900 | fuerte True | entra ['Music'] -> sale ['Set Idle Timer'] | total 2.4
+    Roar 2.4 Wait | Roar[5c 12.0fps 5spr] | crea=Roar Wave Emitter sacudida=BigShake bloqueo_heroe=fija Roar Object en la FSM Roar Lock del héroe,envía ROAR ENTER (el héroe queda bloqueado hasta ROAR EXIT) eventos=ROAR ENTER activa=$Area Title inv=False
+    Roar End 0.0 Wait | SummonToIdle[9c 12.0fps 9spr] | eventos=END,ROAR EXIT
+## Hive Knight | Control | hp 800 | fuerte False | entra ['Attack Choice', 'Phase 3'] -> sale ['Dash Antic'] | total 2.4
+    Bee Roar Antic 0.5 Wait | Roar Antic[2c 15.0fps 2spr] | sonidos=hive_boss_mouth_explosion_antic eventos=STUN CONTROL STOP
+    Roar 1.0 Wait | Roar[4c 15.0fps 4spr] | sacudida=BigShake,SmallRumble sonidos=HK_roar_peaking_a_bit,hive_boss_mouth_explosion activa=$Swarm Audio,$Mouth Swarm
+    Roar Recover 0.2 clip | Roar Recover[3c 15.0fps 3spr] | eventos=STUN CONTROL START
+    Roar Cooldown 0.7 Wait | Idle[5c 12.0fps 5spr] | 
+## Hive Knight | Control | hp 800 | fuerte True | entra ['Intro Land'] -> sale ['Music'] | total 2.25
+    Intro 2.0 Wait | Intro[2c 30.0fps 2spr] | crea=Roar Wave Emitter sonidos=HK_roar_peaking_a_bit
+    Intro End 0.25 clip | Recover[3c 12.0fps 3spr] | eventos=END
+## Mantis Traitor Lord | Mantis | hp 800 | fuerte True | entra ['Intro Land'] -> sale ['Active'] | total 1.7
+    Roar 1.5 Wait | Roar[4c 12.0fps 4spr] | crea=Roar Wave Emitter sonidos=mawlek_scream bloqueo_heroe=fija Roar Object en la FSM Roar Lock del héroe,envía ROAR ENTER (el héroe queda bloqueado hasta ROAR EXIT) eventos=ROAR ENTER activa=$Area Title Real
+    Roar End 0.2 clip | Antic[3c 15.0fps 3spr] | eventos=END,ROAR EXIT
+## Mantis Traitor Lord | Mantis | hp 800 | fuerte False | entra ['Active'] -> sale ['Idle'] | total 0.2
+    Roar Recover 0.2 clip | Antic[3c 15.0fps 3spr] | 
+## Sly Boss | Control | hp 800 | fuerte True | entra ['Catch'] -> sale ['Battle Start'] | total 2.25
+    Roar 2.0 Wait |  | crea=Roar Wave Emitter sonidos=misc_rumble_impact,Sly_New_Roar bloqueo_heroe=fija Roar Object en la FSM Roar Lock del héroe,envía ROAR ENTER (el héroe queda bloqueado hasta ROAR EXIT) eventos=ROAR ENTER activa=$Area Title
+    Roar End 0.25 clip | Roar Recover[3c 12.0fps 3spr] | eventos=END,ROAR EXIT
+## Sly Boss | Control | hp 800 | fuerte True | entra ['Air Catch'] -> sale ['Flipping'] | total 2.75
+    Air Roar 2.75 Wait | Air Roar 2[3c 15.0fps 3spr] | crea=Roar Wave Emitter sonidos=misc_rumble_impact,Sly_New_Roar bloqueo_heroe=fija Roar Object en la FSM Roar Lock del héroe,envía ROAR ENTER (el héroe queda bloqueado hasta ROAR EXIT) eventos=ROAR ENTER
+    Begin Rage 0.0 instantaneo | Dash[3c 15.0fps 3spr] | eventos=END,ROAR EXIT particulas=$Pt Rage inv=False
+    Acended HP None evento |  | 
+## Sly Boss | Control | hp 800 | fuerte False | entra ['Flipping'] -> sale ['Bounce L', 'Bounce R', 'Bounce D', 'Bounce U', 'Rage Slash Antic', 'Bounce U'] | total 1.0
+    Rage Dash 1.0 Wait |  | particulas=$Pt Rage
+## Grimm Boss | Control | hp 750 | fuerte True | entra ['Bow', 'GG Cancel Bow'] -> sale ['Tele Out 2'] | total 1.667
+    Roar Antic 0.08 clip | Roar Antic[1c 12.0fps 1spr] | 
+    Roar 1.5 Wait | Roar[3c 12.0fps 3spr] | crea=Roar Wave Emitter sonidos=grimm_scream bloqueo_heroe=envía ROAR ENTER (el héroe queda bloqueado hasta ROAR EXIT) eventos=ROAR ENTER
+    Roar End 0.08 clip | Roar Antic[1c 12.0fps 1spr] | eventos=END,ROAR EXIT
+## Hornet Nosk | Hornet Nosk | hp 750 | fuerte False | entra ['Shift Down?'] -> sale ['Spit 1'] | total 0.3
+    Acid Roar Antic 0.3 Wait | Roar[9c 15.0fps 3spr] | sacudida=AverageShake sonidos=mimic_spider_scream
+## Hornet Nosk | Hornet Nosk | hp 750 | fuerte False | entra ['Spit 6'] -> sale ['Swoop Antic'] | total 0.6
+    Acid Roar End 0.6 Wait | Fly[5c 14.0fps 5spr] | activa=$Head Box dano=Head Box (daño 1)
+## Hornet Nosk | Hornet Nosk | hp 750 | fuerte False | entra ['Choose Attack', 'Choose Attack 2'] -> sale ['Summon'] | total 0.2
+    Summon Roar 0.2 Wait | Roar[9c 15.0fps 3spr] | sacudida=AverageShake sonidos=mimic_spider_short_scream activa=$Burst Lines
+## Jar Collector | Control | hp 750 | fuerte False | entra ['Music'] -> sale ['Jump Antic'] | total 0.75
+    Roar End 0.25 clip | Land[3c 12.0fps 3spr] | eventos=END,ROAR EXIT
+    Roar Recover 0.5 Wait | Idle[5c 12.0fps 5spr] | 
+## Jar Collector | Control | hp 750 | fuerte True | entra ['Start Land'] -> sale ['Music'] | total 4.5
+    Roar Antic 0.25 clip | Antic[3c 12.0fps 3spr] | 
+    Roar 4.25 Wait | Roar[3c 12.0fps 3spr] | crea=Roar Wave Emitter sonidos=boss_explode_clean,Collector_Roar bloqueo_heroe=fija Roar Object en la FSM Roar Lock del héroe,envía ROAR ENTER (el héroe queda bloqueado hasta ROAR EXIT) eventos=ROAR ENTER activa=$Area Title
+## Dung Defender | Dung Defender | hp 700 | fuerte True | entra ['DO Intro?', 'Erupt Land'] -> sale ['Will Evade?', 'Roar End'] | total 3.75
+    Roar? 3.75 Wait | Roar[4c 12.0fps 4spr] | crea=Roar Wave Emitter sonidos=Dung_Def_roar_02,dung_defender_chest_beat_loop,dung_defender_call bloqueo_heroe=fija Roar Object en la FSM Roar Lock del héroe,envía ROAR ENTER (el héroe queda bloqueado hasta ROAR EXIT) eventos=ROAR ENTER activa=$Area Title
+## Dung Defender | Dung Defender | hp 700 | fuerte False | entra ['Erupt Land'] -> sale ['Underground'] | total 0.25
+    Rage In 0.25 Wait |  | sacudida=AverageShake activa=$Splash Out velocidad=[0.0, -20.0]
+## Dung Defender | Dung Defender | hp 700 | fuerte True | entra ['Rage?'] -> sale ['Set Rage'] | total 3.75
+    Rage Roar 3.75 Wait | Roar[4c 12.0fps 4spr] | crea=Roar Wave Emitter sonidos=Dung_Def_roar_02,dung_defender_call,dung_defender_chest_beat_loop bloqueo_heroe=fija Roar Object en la FSM Roar Lock del héroe,envía ROAR ENTER (el héroe queda bloqueado hasta ROAR EXIT) eventos=ROAR ENTER
+## Mimic Spider | Mimic Spider | hp 680 | fuerte True | entra ['Hollow Idle'] -> sale ['Trans 2'] | total 3.0
+    Trans 1 3.0 Wait | Transform 1[4c 12.0fps 4spr] | crea=Roar Wave Emitter sonidos=mimic_spider_scream,mimic_spider_transormation_stage_1 bloqueo_heroe=fija Roar Object en la FSM Roar Lock del héroe,envía ROAR ENTER (el héroe queda bloqueado hasta ROAR EXIT) eventos=ROAR ENTER
+## Mimic Spider | Mimic Spider | hp 680 | fuerte True | entra ['Trans 5'] -> sale ['Idle'] | total 1.75
+    Roar End 0.0 instantaneo |  | eventos=END inv=False
+    Roar Init 0.25 clip | Roar Init[3c 12.0fps 3spr] | activa=$Area Title
+    Roar Loop 1.0 Wait | Roar Loop[4c 12.0fps 4spr] | crea=Roar Wave Emitter sonidos=mimic_spider_scream bloqueo_heroe=fija Roar Object en la FSM Roar Lock del héroe,envía ROAR ENTER (el héroe queda bloqueado hasta ROAR EXIT) eventos=ROAR ENTER
+    Roar Finish 0.5 clip | Roar Finish[6c 12.0fps 4spr] | eventos=END,ROAR EXIT
+## Infected Knight | IK Control | hp 525 | fuerte False | entra ['Check', 'Intro Land'] -> sale ['Music'] | total 0.333
+    Roar Start 0.33 clip | Roar Start[4c 12.0fps 4spr] | 
+## Infected Knight | IK Control | hp 525 | fuerte True | entra ['Music'] -> sale ['First Counter'] | total 2.567
+    Roar 2.4 Wait | Roar Loop[2c 12.0fps 2spr] | crea=Roar Wave Emitter sonidos=hollow_knight_scream_v1 bloqueo_heroe=fija Roar Object en la FSM Roar Lock del héroe,envía ROAR ENTER (el héroe queda bloqueado hasta ROAR EXIT) eventos=ROAR ENTER activa=$Area Title
+    Roar End 0.17 clip | Roar End[2c 12.0fps 2spr] | eventos=END,ROAR EXIT inv=False
+## Oro | nailmaster | hp 500 | fuerte True | entra ['Wake'] -> sale ['First Idle'] | total 2.967
+    Roar Antic 0.08 clip | Roar Antic[1c 12.0fps 1spr] | 
+    Roar 2.8 Wait | Roar[5c 15.0fps 5spr] | crea=Roar Wave Emitter sonidos=Nailmaster_roar_01 bloqueo_heroe=fija Roar Object en la FSM Roar Lock del héroe,envía ROAR ENTER (el héroe queda bloqueado hasta ROAR EXIT) eventos=ROAR ENTER particulas=$Pt JumpCharge L,$Pt JumpCharge R activa=$Area Title
+    Roar End 0.08 clip | Roar Antic[1c 12.0fps 1spr] | eventos=END,ROAR EXIT
+## Oro | nailmaster | hp 500 | fuerte False | entra ['Getup'] -> sale ['Reactivate'] | total 0.083
+    Recovery Roar None evento | Roar[5c 15.0fps 5spr] | 
+    Recover Roar End 0.08 clip | Roar Antic[1c 12.0fps 1spr] | 
+## Oro | nailmaster | hp 500 | fuerte True | entra ['Look'] -> sale ['Activate'] | total 2.75
+    Entry To Roar 0.17 clip | EntryToRoar[2c 12.0fps 2spr] | eventos=END
+    Entry Roar 2.5 Wait | Roar[5c 15.0fps 5spr] | crea=Roar Wave Emitter sonidos=Nailmaster_roar_01,Nailmaster_roar_02 bloqueo_heroe=fija Roar Object en la FSM Roar Lock del héroe,envía ROAR ENTER (el héroe queda bloqueado hasta ROAR EXIT) eventos=ROAR ENTER activa=$Area Title
+    Roar End 2 0.08 clip | Roar Antic[1c 12.0fps 1spr] | eventos=END,ROAR EXIT
+## False Knight Dream | FalseyControl | hp 360 | fuerte False | entra ['Idle Pause'] -> sale ['Jump 2'] | total 0.3
+    Rage Jump Antic 0.3 clip | Jump Antic[3c 10.0fps 3spr] | 
+## False Knight Dream | FalseyControl | hp 360 | fuerte False | entra ['To Phase 2', 'To Phase 3'] -> sale ['Idle'] | total 0.75
+    Rage End 0.75 Wait | Blank[1c 30.0fps 1spr];Idle[5c 12.0fps 5spr] | 
+## False Knight Dream | FalseyControl | hp 360 | fuerte False | entra ['R Attack Antic'] -> sale ['Floor Crack?'] | total 0.249
+    Rage Begin 0.0 instantaneo | Rage[5c 12.0fps 5spr];Blank[1c 30.0fps 1spr] | particulas=$Rage Rocks,$Rubble Fall activa=$Hitter dano=Hitter (daño 2)
+    Rage 0.25 Wait | None[Nonec Nonefps Nonespr];Rage[5c 12.0fps 5spr] | 
+    Rage Slam 0.0 instantaneo |  | crea=Slam Effect R,Dust Hit Plume R sacudida=AverageShake sonidos=false_knight_strike_ground
+## Fluke Mother | Fluke Mother | hp 350 | fuerte True | entra ['GG?'] -> sale ['Dead', 'Select Point'] | total 6.0
+    Delay Roar 1.0 Wait |  | 
+    Roar Start 1.5 Wait | Roar[4c 30.0fps 4spr];Vine Rage[3c 12.0fps 3spr] | crea=Roar Wave Emitter sonidos=fluke_mother_roar activa=$Area Title
+    Roar End 0.5 Wait | Rage Idle[4c 12.0fps 4spr] | sonidos=Fluke_Mother_aggressive_loop eventos=END
+    Rage 3.0 WaitRandom |  | 
+## Mawlek Body | Mawlek Control | hp 300 | fuerte True | entra ['Title'] -> sale ['Music'] | total 2.417
+    Wake Roar 2.0 Wait | Dummy Roar[4c 15.0fps 4spr] | crea=Roar Wave Emitter sonidos=mawlek_scream bloqueo_heroe=fija Roar Object en la FSM Roar Lock del héroe,envía ROAR ENTER (el héroe queda bloqueado hasta ROAR EXIT) eventos=ROAR ENTER
+    Roar End 0.42 clip | Roar Cooldown[5c 12.0fps 3spr] | eventos=END,ROAR EXIT
+## Mega Zombie Beam Miner | Beam Miner | hp 280 | fuerte False | entra ['Battle Init', 'Choice'] -> sale ['Lasers', 'Shoot Lasers?'] | total 0.0
+    Roar Start 0.0 instantaneo | Roar Start[3c 12.0fps 3spr] | 
+## Mega Zombie Beam Miner | Beam Miner | hp 280 | fuerte True | entra ['Lasers', 'Shoot Lasers?'] -> sale ['First Idle'] | total 1.25
+    Roar 1.0 Wait | Roar Loop[2c 12.0fps 2spr] | crea=Roar Wave Emitter sacudida=BigShake sonidos=radiance_laser_burst,radiance_misc_scream particulas=$Crystal Rain
+    Roar End 0.25 clip | Roar End[3c 12.0fps 3spr] | eventos=END
+## Mage Lord | Mage Lord | hp 275 | fuerte True | entra ['Music'] -> sale ['Set Idle Timer'] | total 3.4
+    Roar 2.4 Wait | Roar[5c 12.0fps 5spr] | crea=Roar Wave Emitter sacudida=BigShake bloqueo_heroe=fija Roar Object en la FSM Roar Lock del héroe,envía ROAR ENTER (el héroe queda bloqueado hasta ROAR EXIT) eventos=ROAR ENTER activa=$Area Title inv=False
+    Roar End 1.0 Wait | SummonToIdle[9c 12.0fps 9spr] | eventos=END,ROAR EXIT
+## Mega Fat Bee | Fatty Fly Attack | hp 260 | fuerte False | entra ['Wait'] -> sale ['R Antic'] | total 1.0
+    Rage Wait 1.0 WaitRandom |  | 
+## Mega Fat Bee | fat fly bounce | hp 260 | fuerte False | entra ['Face Left', 'Face Right'] -> sale ['Hit Down', 'Hit Left', 'Hit Right', 'Hit Up'] | total 0.0
+    Fly Rage None evento |  | 
+## Mega Fat Bee | Set Rage | hp 260 | fuerte True | entra ['Set'] -> sale [] | total 1.667
+    Roar Antic 0.42 clip | Shoot Antic[5c 12.0fps 5spr] | 
+    Roar 1.25 Wait | Shoot[2c 12.0fps 2spr] | crea=Roar Wave Emitter sonidos=dung_defender_call
+    Roar End None evento | Fly[5c 12.0fps 5spr] | eventos=END
+## Black Knight | Black Knight | hp 220 | fuerte False | entra ['Music?'] -> sale ['Set Time'] | total 0.75
+    Roar End 0.75 Wait | RoarToIdle[9c 12.0fps 9spr] | eventos=ROAR EXIT,END inv=False
+## Black Knight | Black Knight | hp 220 | fuerte True | entra ['Title?'] -> sale ['Music?'] | total 1.25
+    Roar Start 0.25 clip | Roar Start[4c 16.0fps 4spr] | sonidos=hollow_knight_scream_distant,misc_rumble_impact
+    Roar 1.0 Wait | Roar[2c 16.0fps 2spr] | crea=Roar Wave Emitter,Death Wave Infected sacudida=BigShake bloqueo_heroe=fija Roar Object en la FSM Roar Lock del héroe particulas=$Roar Steam 1,$Roar Steam 2
+## Ghost Warrior Markoth | Attacking | hp 200 | fuerte False | entra ['Wait'] -> sale ['Nail'] | total 0.0
+    Wait rage None evento |  | 
+## Ghost Warrior Markoth | Shield Attack | hp 200 | fuerte False | entra ['Idle'] -> sale ['Reset'] | total 1.5
+    Rage Pause 0.5 Wait |  | 
+    Rage Anim 0.5 Wait | Attack[6c 12.0fps 6spr] | 
+    Send Summon 0.5 Wait |  | particulas=$Attack Pt
+## Ghost Warrior Xero | Attacking | hp 200 | fuerte False | entra ['Wait'] -> sale ['Check Hero Pos'] | total 0.0
+    Wait Rage None evento |  | 
+## Ghost Warrior Xero | Attacking | hp 200 | fuerte False | entra ['Antic'] -> sale ['Choose Rage', 'Check Hero Pos'] | total 0.1
+    Antic Rage 0.1 Wait | Attack[6c 12.0fps 6spr] | 
+## Zote Boss | Control | hp 200 | fuerte True | entra ['Roar?'] -> sale ['Idle'] | total 4.0
+    Roar Antic 0.25 clip | Antic[3c 12.0fps 3spr] | 
+    Roar 2.5 Wait | Roar[5c 12.0fps 5spr] | crea=Roar Wave Emitter sonidos=Zote_battle_roar activa=$Area Title
+    Roar End 0.25 clip | Recover[3c 12.0fps 3spr] | eventos=END
+    Roar Recover 1.0 Wait | Idle[5c 12.0fps 5spr] | inv=False
+## Fat Fluke | Control | hp 150 | fuerte False | entra ['Crawling', 'Flip', 'Turn?'] -> sale ['Charge'] | total 0.333
+    Roar 0.33 clip | Roar[5c 15.0fps 4spr] | sonidos=ff_startle_short_02
+## Mega Moss Charger | Mossy Control | hp 100 | fuerte True | entra ['Music'] -> sale ['Submerge 1'] | total 2.0
+    Roar 2.0 Wait | Roar[4c 12.0fps 4spr] | crea=Roar Wave Emitter sonidos=moss_charger_charging,mawlek_scream,moss_charger_emerge bloqueo_heroe=fija Roar Object en la FSM Roar Lock del héroe,envía ROAR ENTER (el héroe queda bloqueado hasta ROAR EXIT) eventos=ROAR ENTER particulas=$Grass Roar
+    Roar End 0.0 instantaneo |  | eventos=END,ROAR EXIT
+## False Knight | FalseyControl | hp 65 | fuerte False | entra ['Idle Pause'] -> sale ['Jump 2'] | total 0.3
+    Rage Jump Antic 0.3 clip | Jump Antic[3c 10.0fps 3spr] | 
+## False Knight | FalseyControl | hp 65 | fuerte False | entra ['To Phase 2', 'To Phase 3'] -> sale ['Idle'] | total 0.75
+    Rage End 0.75 Wait | Blank[1c 30.0fps 1spr];Idle[5c 12.0fps 5spr] | 
+## False Knight | FalseyControl | hp 65 | fuerte False | entra ['R Attack Antic'] -> sale ['Floor Crack?'] | total 0.249
+    Rage Begin 0.0 instantaneo | Rage[5c 12.0fps 5spr];Blank[1c 30.0fps 1spr] | particulas=$Rage Rocks,$Rubble Fall activa=$Hitter dano=Hitter (daño 1)
+    Rage 0.25 Wait | None[Nonec Nonefps Nonespr];Rage[5c 12.0fps 5spr] | 
+    Rage Slam 0.0 instantaneo |  | crea=Slam Effect R,Dust Hit Plume R sacudida=AverageShake sonidos=false_knight_strike_ground
+## Giant Buzzer | Big Buzzer | hp 55 | fuerte True | entra ['Intro Fly'] -> sale ['Idle'] | total 1.25
+    Intro Roar Antic 0.33 Wait | Roar[15c 12.0fps 15spr] | 
+    Intro Roar 0.92 clip |  | crea=Roar Wave Emitter sacudida=BigShake sonidos=big_buzzer_scream bloqueo_heroe=fija Roar Object en la FSM Roar Lock del héroe,envía ROAR ENTER (el héroe queda bloqueado hasta ROAR EXIT) eventos=ROAR ENTER
+    Roar End 0.0 instantaneo |  | eventos=ROAR EXIT,END
+## Giant Buzzer | Big Buzzer | hp 55 | fuerte True | entra ['Check Dir'] -> sale ['Summon'] | total 0.5
+    Roar Left 0.5 Wait |  | crea=Roar Wave Emitter sacudida=BigShake
+## Giant Buzzer | Big Buzzer | hp 55 | fuerte True | entra ['Check Dir'] -> sale ['Summon'] | total 0.5
+    Roar Right 0.5 Wait |  | crea=Roar Wave Emitter sacudida=BigShake
+## Grub Mimic | Grub Mimic | hp 45 | fuerte False | entra ['Burst 2'] -> sale ['Start Run', 'Start Run'] | total 1.0
+    Scream 1.0 Wait | Idle[4c 12.0fps 4spr] | sonidos=grub_mimic_initial_roar inv=False
+## Hollow Shade | Shade Control | hp 10 | fuerte False | entra ['Q Other?'] -> sale ['Position'] | total 0.0
+    Will Scream 0.0 instantaneo |  | 
+## Hollow Shade | Shade Control | hp 10 | fuerte False | entra ['Quake?'] -> sale ['Attack Choice', 'Scream Antic'] | total 0.0
+    Scream? 0.0 instantaneo |  | 

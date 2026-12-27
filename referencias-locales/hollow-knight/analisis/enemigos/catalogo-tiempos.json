@@ -1,0 +1,1930 @@
+{
+ "n_ataques_medidos": 327,
+ "n_tipos_con_medida": 111,
+ "por_categoria": {
+  "area": {
+   "jefe": {
+    "n": 22,
+    "tipos": 11,
+    "aviso": {
+     "n": 21,
+     "mediana": 0.4,
+     "p25": 0.3,
+     "p75": 0.5,
+     "min": 0.08,
+     "max": 1.2
+    },
+    "activo": {
+     "n": 13,
+     "mediana": 0.25,
+     "p25": 0.2,
+     "p75": 1.5,
+     "min": 0.05,
+     "max": 3.08
+    },
+    "recup": {
+     "n": 13,
+     "mediana": 0.33,
+     "p25": 0.17,
+     "p75": 0.38,
+     "min": 0.0,
+     "max": 0.8
+    },
+    "ejemplos": [
+     "Elder Hu",
+     "Failed Champion",
+     "False Knight",
+     "Grey Prince Zote",
+     "Hollow Knight",
+     "Hornet"
+    ]
+   },
+   "todos": {
+    "n": 27,
+    "tipos": 16,
+    "aviso": {
+     "n": 26,
+     "mediana": 0.43,
+     "p25": 0.3,
+     "p75": 0.5,
+     "min": 0.08,
+     "max": 1.2
+    },
+    "activo": {
+     "n": 17,
+     "mediana": 0.3,
+     "p25": 0.2,
+     "p75": 1.8,
+     "min": 0.0,
+     "max": 3.08
+    },
+    "recup": {
+     "n": 13,
+     "mediana": 0.33,
+     "p25": 0.17,
+     "p75": 0.38,
+     "min": 0.0,
+     "max": 0.8
+    },
+    "ejemplos": [
+     "Elder Hu",
+     "Eternal Ordeal",
+     "Failed Champion",
+     "False Knight",
+     "Grey Prince Zote",
+     "Grimmkin Master"
+    ]
+   },
+   "pesado": {
+    "n": 5,
+    "tipos": 5,
+    "aviso": {
+     "n": 5,
+     "mediana": 0.5,
+     "p25": 0.5,
+     "p75": 0.5,
+     "min": 0.25,
+     "max": 0.5
+    },
+    "activo": {
+     "n": 4,
+     "mediana": 1.8,
+     "p25": 1.8,
+     "p75": 1.8,
+     "min": 0.0,
+     "max": 1.8
+    },
+    "recup": null,
+    "ejemplos": [
+     "Eternal Ordeal",
+     "Grimmkin Master",
+     "Grimmkin Nightmare",
+     "Grimmkin Novice"
+    ]
+   }
+  },
+  "embestida": {
+   "jefe": {
+    "n": 29,
+    "tipos": 25,
+    "aviso": {
+     "n": 28,
+     "mediana": 0.42,
+     "p25": 0.25,
+     "p75": 0.56,
+     "min": 0.08,
+     "max": 0.85
+    },
+    "activo": {
+     "n": 15,
+     "mediana": 0.3,
+     "p25": 0.25,
+     "p75": 0.43,
+     "min": 0.15,
+     "max": 1.3
+    },
+    "recup": {
+     "n": 14,
+     "mediana": 0.33,
+     "p25": 0.25,
+     "p75": 0.42,
+     "min": 0.15,
+     "max": 0.75
+    },
+    "ejemplos": [
+     "Broken Vessel / Lost Kin",
+     "Brothers Oro & Mato",
+     "God Tamer (bestia)",
+     "Great Nailsage Sly",
+     "Gruz Mother",
+     "Hive Knight"
+    ]
+   },
+   "todos": {
+    "n": 52,
+    "tipos": 44,
+    "aviso": {
+     "n": 50,
+     "mediana": 0.42,
+     "p25": 0.33,
+     "p75": 0.5,
+     "min": 0.0,
+     "max": 0.85
+    },
+    "activo": {
+     "n": 35,
+     "mediana": 0.3,
+     "p25": 0.17,
+     "p75": 0.89,
+     "min": 0.0,
+     "max": 1.83
+    },
+    "recup": {
+     "n": 32,
+     "mediana": 0.33,
+     "p25": 0.25,
+     "p75": 0.69,
+     "min": 0.08,
+     "max": 0.83
+    },
+    "ejemplos": [
+     "Broken Vessel / Lost Kin",
+     "Brothers Oro & Mato",
+     "Colosseum_Worm",
+     "Cowardly Husk",
+     "Entombed Husk",
+     "Gluttonous Husk"
+    ]
+   },
+   "pesado": {
+    "n": 10,
+    "tipos": 8,
+    "aviso": {
+     "n": 10,
+     "mediana": 0.5,
+     "p25": 0.42,
+     "p75": 0.5,
+     "min": 0.0,
+     "max": 0.53
+    },
+    "activo": {
+     "n": 9,
+     "mediana": 0.17,
+     "p25": 0.0,
+     "p75": 0.95,
+     "min": 0.0,
+     "max": 1.0
+    },
+    "recup": {
+     "n": 9,
+     "mediana": 0.75,
+     "p25": 0.6,
+     "p75": 0.75,
+     "min": 0.4,
+     "max": 0.83
+    },
+    "ejemplos": [
+     "Colosseum_Worm",
+     "Grimmkin Master",
+     "Grimmkin Nightmare",
+     "Grimmkin Novice",
+     "Heavy Sentry",
+     "Husk Warrior"
+    ]
+   },
+   "normal": {
+    "n": 13,
+    "tipos": 11,
+    "aviso": {
+     "n": 12,
+     "mediana": 0.35,
+     "p25": 0.33,
+     "p75": 0.42,
+     "min": 0.25,
+     "max": 0.42
+    },
+    "activo": {
+     "n": 11,
+     "mediana": 0.58,
+     "p25": 0.08,
+     "p75": 1.1,
+     "min": 0.0,
+     "max": 1.83
+    },
+    "recup": {
+     "n": 9,
+     "mediana": 0.13,
+     "p25": 0.08,
+     "p75": 0.25,
+     "min": 0.08,
+     "max": 0.79
+    },
+    "ejemplos": [
+     "Cowardly Husk",
+     "Entombed Husk",
+     "Gluttonous Husk",
+     "Husk Bully",
+     "Husk Dandy",
+     "Husk Hornhead"
+    ]
+   }
+  },
+  "explosion": {
+   "jefe": {
+    "n": 7,
+    "tipos": 6,
+    "aviso": {
+     "n": 7,
+     "mediana": 0.33,
+     "p25": 0.27,
+     "p75": 0.45,
+     "min": 0.21,
+     "max": 0.45
+    },
+    "activo": {
+     "n": 6,
+     "mediana": 0.35,
+     "p25": 0.0,
+     "p75": 0.9,
+     "min": 0.0,
+     "max": 1.0
+    },
+    "recup": {
+     "n": 5,
+     "mediana": 0.87,
+     "p25": 0.64,
+     "p75": 1.1,
+     "min": 0.64,
+     "max": 1.35
+    },
+    "ejemplos": [
+     "Absolute Radiance",
+     "Hollow Knight",
+     "Nightmare King Grimm",
+     "Pure Vessel",
+     "The Radiance",
+     "Troupe Master Grimm"
+    ]
+   },
+   "todos": {
+    "n": 8,
+    "tipos": 7,
+    "aviso": {
+     "n": 8,
+     "mediana": 0.33,
+     "p25": 0.33,
+     "p75": 0.45,
+     "min": 0.21,
+     "max": 1.25
+    },
+    "activo": {
+     "n": 7,
+     "mediana": 0.35,
+     "p25": 0.0,
+     "p75": 0.9,
+     "min": 0.0,
+     "max": 1.0
+    },
+    "recup": {
+     "n": 5,
+     "mediana": 0.87,
+     "p25": 0.64,
+     "p75": 1.1,
+     "min": 0.64,
+     "max": 1.35
+    },
+    "ejemplos": [
+     "Absolute Radiance",
+     "Hive Soldier",
+     "Hollow Knight",
+     "Nightmare King Grimm",
+     "Pure Vessel",
+     "The Radiance"
+    ]
+   },
+   "pesado": {
+    "n": 1,
+    "tipos": 1,
+    "aviso": {
+     "n": 1,
+     "mediana": 1.25,
+     "p25": 1.25,
+     "p75": 1.25,
+     "min": 1.25,
+     "max": 1.25
+    },
+    "activo": {
+     "n": 1,
+     "mediana": 0.0,
+     "p25": 0.0,
+     "p75": 0.0,
+     "min": 0.0,
+     "max": 0.0
+    },
+    "recup": null,
+    "ejemplos": [
+     "Hive Soldier"
+    ]
+   }
+  },
+  "invocacion": {
+   "jefe": {
+    "n": 5,
+    "tipos": 5,
+    "aviso": {
+     "n": 5,
+     "mediana": 0.25,
+     "p25": 0.2,
+     "p75": 0.3,
+     "min": 0.2,
+     "max": 0.7
+    },
+    "activo": null,
+    "recup": null,
+    "ejemplos": [
+     "Absolute Radiance",
+     "Soul Master",
+     "Soul Tyrant",
+     "The Collector",
+     "The Radiance"
+    ]
+   },
+   "todos": {
+    "n": 6,
+    "tipos": 6,
+    "aviso": {
+     "n": 5,
+     "mediana": 0.25,
+     "p25": 0.2,
+     "p75": 0.3,
+     "min": 0.2,
+     "max": 0.7
+    },
+    "activo": {
+     "n": 1,
+     "mediana": 0.39,
+     "p25": 0.39,
+     "p75": 0.39,
+     "min": 0.39,
+     "max": 0.39
+    },
+    "recup": {
+     "n": 1,
+     "mediana": 0.85,
+     "p25": 0.85,
+     "p75": 0.85,
+     "min": 0.85,
+     "max": 0.85
+    },
+    "ejemplos": [
+     "Absolute Radiance",
+     "Soul Master",
+     "Soul Twister",
+     "Soul Tyrant",
+     "The Collector",
+     "The Radiance"
+    ]
+   },
+   "normal": {
+    "n": 1,
+    "tipos": 1,
+    "aviso": null,
+    "activo": {
+     "n": 1,
+     "mediana": 0.39,
+     "p25": 0.39,
+     "p75": 0.39,
+     "min": 0.39,
+     "max": 0.39
+    },
+    "recup": {
+     "n": 1,
+     "mediana": 0.85,
+     "p25": 0.85,
+     "p75": 0.85,
+     "min": 0.85,
+     "max": 0.85
+    },
+    "ejemplos": [
+     "Soul Twister"
+    ]
+   }
+  },
+  "melee": {
+   "jefe": {
+    "n": 39,
+    "tipos": 23,
+    "aviso": {
+     "n": 37,
+     "mediana": 0.5,
+     "p25": 0.3,
+     "p75": 0.67,
+     "min": 0.0,
+     "max": 1.2
+    },
+    "activo": {
+     "n": 34,
+     "mediana": 0.42,
+     "p25": 0.1,
+     "p75": 0.77,
+     "min": 0.0,
+     "max": 4.5
+    },
+    "recup": {
+     "n": 26,
+     "mediana": 0.38,
+     "p25": 0.2,
+     "p75": 0.5,
+     "min": 0.0,
+     "max": 4.0
+    },
+    "ejemplos": [
+     "Absolute Radiance",
+     "Broken Vessel / Lost Kin",
+     "Brooding Mawlek",
+     "Brothers Oro & Mato",
+     "God Tamer",
+     "Gorb"
+    ]
+   },
+   "todos": {
+    "n": 66,
+    "tipos": 45,
+    "aviso": {
+     "n": 63,
+     "mediana": 0.54,
+     "p25": 0.3,
+     "p75": 0.67,
+     "min": 0.0,
+     "max": 1.2
+    },
+    "activo": {
+     "n": 58,
+     "mediana": 0.25,
+     "p25": 0.08,
+     "p75": 0.77,
+     "min": 0.0,
+     "max": 4.5
+    },
+    "recup": {
+     "n": 49,
+     "mediana": 0.45,
+     "p25": 0.27,
+     "p75": 0.67,
+     "min": 0.0,
+     "max": 4.0
+    },
+    "ejemplos": [
+     "Absolute Radiance",
+     "Broken Vessel / Lost Kin",
+     "Brooding Mawlek",
+     "Brothers Oro & Mato",
+     "Colosseum_Worm",
+     "Eternal Ordeal"
+    ]
+   },
+   "pesado": {
+    "n": 19,
+    "tipos": 14,
+    "aviso": {
+     "n": 19,
+     "mediana": 0.54,
+     "p25": 0.25,
+     "p75": 0.67,
+     "min": 0.08,
+     "max": 1.08
+    },
+    "activo": {
+     "n": 18,
+     "mediana": 0.1,
+     "p25": 0.05,
+     "p75": 0.46,
+     "min": 0.04,
+     "max": 4.5
+    },
+    "recup": {
+     "n": 16,
+     "mediana": 0.67,
+     "p25": 0.58,
+     "p75": 0.71,
+     "min": 0.17,
+     "max": 0.83
+    },
+    "ejemplos": [
+     "Colosseum_Worm",
+     "Eternal Ordeal",
+     "Great Husk Sentry",
+     "Heavy Fool",
+     "Heavy Sentry",
+     "Husk Guard"
+    ]
+   },
+   "normal": {
+    "n": 8,
+    "tipos": 8,
+    "aviso": {
+     "n": 7,
+     "mediana": 0.58,
+     "p25": 0.42,
+     "p75": 0.75,
+     "min": 0.3,
+     "max": 0.77
+    },
+    "activo": {
+     "n": 6,
+     "mediana": 0.2,
+     "p25": 0.08,
+     "p75": 0.8,
+     "min": 0.08,
+     "max": 0.8
+    },
+    "recup": {
+     "n": 7,
+     "mediana": 0.5,
+     "p25": 0.42,
+     "p75": 0.5,
+     "min": 0.17,
+     "max": 0.83
+    },
+    "ejemplos": [
+     "Fungified Husk",
+     "Husk Miner",
+     "Husk Sentry",
+     "Mantis Youth",
+     "Obble",
+     "Shardmite"
+    ]
+   }
+  },
+  "otro": {
+   "jefe": {
+    "n": 1,
+    "tipos": 1,
+    "aviso": {
+     "n": 1,
+     "mediana": 0.25,
+     "p25": 0.25,
+     "p75": 0.25,
+     "min": 0.25,
+     "max": 0.25
+    },
+    "activo": {
+     "n": 1,
+     "mediana": 0.0,
+     "p25": 0.0,
+     "p75": 0.0,
+     "min": 0.0,
+     "max": 0.0
+    },
+    "recup": null,
+    "ejemplos": [
+     "Dung Defender"
+    ]
+   },
+   "todos": {
+    "n": 1,
+    "tipos": 1,
+    "aviso": {
+     "n": 1,
+     "mediana": 0.25,
+     "p25": 0.25,
+     "p75": 0.25,
+     "min": 0.25,
+     "max": 0.25
+    },
+    "activo": {
+     "n": 1,
+     "mediana": 0.0,
+     "p25": 0.0,
+     "p75": 0.0,
+     "min": 0.0,
+     "max": 0.0
+    },
+    "recup": null,
+    "ejemplos": [
+     "Dung Defender"
+    ]
+   }
+  },
+  "proyectil": {
+   "jefe": {
+    "n": 70,
+    "tipos": 29,
+    "aviso": {
+     "n": 47,
+     "mediana": 0.42,
+     "p25": 0.33,
+     "p75": 0.6,
+     "min": 0.0,
+     "max": 2.0
+    },
+    "activo": {
+     "n": 32,
+     "mediana": 0.59,
+     "p25": 0.5,
+     "p75": 0.83,
+     "min": 0.0,
+     "max": 2.25
+    },
+    "recup": {
+     "n": 39,
+     "mediana": 0.3,
+     "p25": 0.3,
+     "p75": 0.33,
+     "min": 0.0,
+     "max": 2.0
+    },
+    "ejemplos": [
+     "Absolute Radiance",
+     "Dung Defender",
+     "Flukemarm",
+     "God Tamer (bestia)",
+     "Great Nailsage Sly",
+     "Grey Prince Zote"
+    ]
+   },
+   "todos": {
+    "n": 89,
+    "tipos": 48,
+    "aviso": {
+     "n": 65,
+     "mediana": 0.42,
+     "p25": 0.33,
+     "p75": 0.5,
+     "min": 0.0,
+     "max": 2.0
+    },
+    "activo": {
+     "n": 47,
+     "mediana": 0.5,
+     "p25": 0.08,
+     "p75": 0.83,
+     "min": 0.0,
+     "max": 2.25
+    },
+    "recup": {
+     "n": 45,
+     "mediana": 0.3,
+     "p25": 0.3,
+     "p75": 0.5,
+     "min": 0.0,
+     "max": 2.0
+    },
+    "ejemplos": [
+     "Absolute Radiance",
+     "Aspid Hunter",
+     "Aspid Mother",
+     "Crystal Hunter",
+     "Dung Defender",
+     "Elder Baldur"
+    ]
+   },
+   "pesado": {
+    "n": 8,
+    "tipos": 8,
+    "aviso": {
+     "n": 7,
+     "mediana": 0.5,
+     "p25": 0.2,
+     "p75": 0.5,
+     "min": 0.17,
+     "max": 0.58
+    },
+    "activo": {
+     "n": 7,
+     "mediana": 0.0,
+     "p25": 0.0,
+     "p75": 0.25,
+     "min": 0.0,
+     "max": 0.33
+    },
+    "recup": {
+     "n": 3,
+     "mediana": 0.5,
+     "p25": 0.27,
+     "p75": 1.0,
+     "min": 0.27,
+     "max": 1.0
+    },
+    "ejemplos": [
+     "Elder Baldur",
+     "Eternal Ordeal",
+     "Grimmkin Master",
+     "Grimmkin Nightmare",
+     "Grimmkin Novice",
+     "Lesser Mawlek"
+    ]
+   },
+   "normal": {
+    "n": 11,
+    "tipos": 11,
+    "aviso": {
+     "n": 11,
+     "mediana": 0.42,
+     "p25": 0.33,
+     "p75": 0.5,
+     "min": 0.25,
+     "max": 0.75
+    },
+    "activo": {
+     "n": 8,
+     "mediana": 0.18,
+     "p25": 0.08,
+     "p75": 0.58,
+     "min": 0.0,
+     "max": 1.0
+    },
+    "recup": {
+     "n": 3,
+     "mediana": 1.08,
+     "p25": 0.62,
+     "p75": 2.0,
+     "min": 0.62,
+     "max": 2.0
+    },
+    "ejemplos": [
+     "Aspid Hunter",
+     "Aspid Mother",
+     "Crystal Hunter",
+     "Fungoon",
+     "Gulka",
+     "Lance Sentry"
+    ]
+   }
+  },
+  "salto": {
+   "jefe": {
+    "n": 60,
+    "tipos": 21,
+    "aviso": {
+     "n": 58,
+     "mediana": 0.3,
+     "p25": 0.2,
+     "p75": 0.33,
+     "min": 0.0,
+     "max": 1.0
+    },
+    "activo": {
+     "n": 23,
+     "mediana": 0.0,
+     "p25": 0.0,
+     "p75": 0.15,
+     "min": 0.0,
+     "max": 4.5
+    },
+    "recup": {
+     "n": 12,
+     "mediana": 0.3,
+     "p25": 0.25,
+     "p75": 0.93,
+     "min": 0.0,
+     "max": 2.0
+    },
+    "ejemplos": [
+     "Broken Vessel / Lost Kin",
+     "Brothers Oro & Mato",
+     "Crystal Guardian",
+     "Failed Champion",
+     "False Knight",
+     "God Tamer"
+    ]
+   },
+   "todos": {
+    "n": 78,
+    "tipos": 35,
+    "aviso": {
+     "n": 72,
+     "mediana": 0.3,
+     "p25": 0.08,
+     "p75": 0.33,
+     "min": 0.0,
+     "max": 1.0
+    },
+    "activo": {
+     "n": 38,
+     "mediana": 0.0,
+     "p25": 0.0,
+     "p75": 0.05,
+     "min": 0.0,
+     "max": 4.5
+    },
+    "recup": {
+     "n": 14,
+     "mediana": 0.33,
+     "p25": 0.25,
+     "p75": 0.71,
+     "min": 0.0,
+     "max": 2.0
+    },
+    "ejemplos": [
+     "Broken Vessel / Lost Kin",
+     "Brothers Oro & Mato",
+     "Colosseum_Worm",
+     "Crystal Guardian",
+     "Death Loodle",
+     "Dirtcarver"
+    ]
+   },
+   "pesado": {
+    "n": 11,
+    "tipos": 9,
+    "aviso": {
+     "n": 9,
+     "mediana": 0.25,
+     "p25": 0.25,
+     "p75": 0.33,
+     "min": 0.0,
+     "max": 0.42
+    },
+    "activo": {
+     "n": 8,
+     "mediana": 0.0,
+     "p25": 0.0,
+     "p75": 0.0,
+     "min": 0.0,
+     "max": 0.25
+    },
+    "recup": {
+     "n": 2,
+     "mediana": 0.65,
+     "p25": 0.6,
+     "p75": 0.71,
+     "min": 0.6,
+     "max": 0.71
+    },
+    "ejemplos": [
+     "Colosseum_Worm",
+     "Eternal Ordeal",
+     "Great Hopper",
+     "Heavy Sentry",
+     "Husk Guard",
+     "Husk Hive"
+    ]
+   },
+   "normal": {
+    "n": 7,
+    "tipos": 5,
+    "aviso": {
+     "n": 5,
+     "mediana": 0.08,
+     "p25": 0.0,
+     "p75": 0.5,
+     "min": 0.0,
+     "max": 0.5
+    },
+    "activo": {
+     "n": 7,
+     "mediana": 0.0,
+     "p25": 0.0,
+     "p75": 0.0,
+     "min": 0.0,
+     "max": 0.0
+    },
+    "recup": null,
+    "ejemplos": [
+     "Death Loodle",
+     "Dirtcarver",
+     "Eternal Ordeal",
+     "Loodle",
+     "Shrumal Ogre"
+    ]
+   }
+  }
+ },
+ "por_rol": {
+  "carne de cañón": {
+   "n": 13,
+   "aviso": {
+    "n": 11,
+    "mediana": 0.38,
+    "p25": 0.33,
+    "p75": 0.42,
+    "min": 0.3,
+    "max": 0.75
+   },
+   "activo": {
+    "n": 9,
+    "mediana": 0.08,
+    "p25": 0.08,
+    "p75": 0.8,
+    "min": 0.0,
+    "max": 1.83
+   },
+   "recup": {
+    "n": 8,
+    "mediana": 0.46,
+    "p25": 0.42,
+    "p75": 0.69,
+    "min": 0.17,
+    "max": 0.79
+   }
+  },
+  "hostigador": {
+   "n": 13,
+   "aviso": {
+    "n": 11,
+    "mediana": 0.42,
+    "p25": 0.25,
+    "p75": 0.5,
+    "min": 0.0,
+    "max": 0.58
+   },
+   "activo": {
+    "n": 12,
+    "mediana": 0.07,
+    "p25": 0.0,
+    "p75": 0.58,
+    "min": 0.0,
+    "max": 1.0
+   },
+   "recup": {
+    "n": 7,
+    "mediana": 0.1,
+    "p25": 0.08,
+    "p75": 0.25,
+    "min": 0.08,
+    "max": 0.83
+   }
+  },
+  "a distancia": {
+   "n": 14,
+   "aviso": {
+    "n": 13,
+    "mediana": 0.39,
+    "p25": 0.33,
+    "p75": 0.5,
+    "min": 0.08,
+    "max": 0.77
+   },
+   "activo": {
+    "n": 12,
+    "mediana": 0.22,
+    "p25": 0.08,
+    "p75": 0.58,
+    "min": 0.0,
+    "max": 1.1
+   },
+   "recup": {
+    "n": 5,
+    "mediana": 0.85,
+    "p25": 0.62,
+    "p75": 1.08,
+    "min": 0.5,
+    "max": 2.0
+   }
+  },
+  "tanque": {
+   "n": 30,
+   "aviso": {
+    "n": 29,
+    "mediana": 0.42,
+    "p25": 0.25,
+    "p75": 0.5,
+    "min": 0.0,
+    "max": 1.25
+   },
+   "activo": {
+    "n": 27,
+    "mediana": 0.05,
+    "p25": 0.0,
+    "p75": 0.25,
+    "min": 0.0,
+    "max": 2.25
+   },
+   "recup": {
+    "n": 19,
+    "mediana": 0.67,
+    "p25": 0.58,
+    "p75": 0.75,
+    "min": 0.25,
+    "max": 1.0
+   }
+  },
+  "élite": {
+   "n": 24,
+   "aviso": {
+    "n": 22,
+    "mediana": 0.5,
+    "p25": 0.33,
+    "p75": 0.54,
+    "min": 0.0,
+    "max": 1.08
+   },
+   "activo": {
+    "n": 20,
+    "mediana": 0.15,
+    "p25": 0.0,
+    "p75": 0.72,
+    "min": 0.0,
+    "max": 4.5
+   },
+   "recup": {
+    "n": 11,
+    "mediana": 0.62,
+    "p25": 0.42,
+    "p75": 0.71,
+    "min": 0.17,
+    "max": 0.83
+   }
+  },
+  "minijefe": {
+   "n": 10,
+   "aviso": {
+    "n": 8,
+    "mediana": 0.42,
+    "p25": 0.17,
+    "p75": 0.52,
+    "min": 0.08,
+    "max": 0.67
+   },
+   "activo": {
+    "n": 5,
+    "mediana": 0.5,
+    "p25": 0.32,
+    "p75": 0.5,
+    "min": 0.25,
+    "max": 1.08
+   },
+   "recup": {
+    "n": 6,
+    "mediana": 0.45,
+    "p25": 0.25,
+    "p75": 0.5,
+    "min": 0.25,
+    "max": 0.6
+   }
+  },
+  "jefe": {
+   "n": 223,
+   "aviso": {
+    "n": 196,
+    "mediana": 0.33,
+    "p25": 0.25,
+    "p75": 0.5,
+    "min": 0.0,
+    "max": 2.0
+   },
+   "activo": {
+    "n": 119,
+    "mediana": 0.3,
+    "p25": 0.05,
+    "p75": 0.77,
+    "min": 0.0,
+    "max": 4.5
+   },
+   "recup": {
+    "n": 103,
+    "mediana": 0.33,
+    "p25": 0.25,
+    "p75": 0.5,
+    "min": 0.0,
+    "max": 4.0
+   }
+  }
+ },
+ "senales": {
+  "normal": {
+   "n": 40,
+   "anim:Jump Antic": 5,
+   "anim:Attack Anticipate": 15,
+   "sonido:Grave_Zombie_attack_01": 2,
+   "sonido:Grave_Zombie_attack_02": 2,
+   "se_detiene": 58,
+   "anim:Shoot Antic": 2,
+   "sonido:ruin_flying_sentry_prepare": 8,
+   "anim:Fire Start": 2,
+   "anim:Attack Antic": 8,
+   "sonido:Royal_Zombie_attack_02": 2,
+   "anim:Attack Prepare": 2,
+   "sonido:Royal_Zombie_attack_01": 2,
+   "encara_heroe": 18,
+   "sonido:spitting_zombie_prepare_1": 2,
+   "anim:Attack": 20,
+   "sonido:spitting_zombie_prepare_2": 2,
+   "sonido:Ruins_Flying_Sentry_attack_01": 5,
+   "anim:Throw Attack": 2,
+   "sonido:Ruins_Flying_Sentry_attack_02": 5,
+   "anim:Charge Antic": 2,
+   "anim:Attack 01": 2,
+   "anim:Attack 03": 2,
+   "anim:Slash Antic": 5,
+   "sonido:centipede_prepare": 5,
+   "anim:Leap Antic": 5,
+   "anim:Wall Antic": 2,
+   "anim:Fire": 2,
+   "sonido:Mushroom_Roller_startle_01": 2,
+   "sonido:mushroom_roller_roll_up": 2,
+   "sonido:Mushroom_Roller_startle_02": 2,
+   "anim:Attack Start": 2,
+   "sonido:royal_pointy_prepare": 2,
+   "sonido:Royal_Zombie_cry_01": 2,
+   "sonido:Royal_Zombie_cry_02": 2,
+   "anim:Hopper Antic": 2,
+   "sonido:Fungoon_antic_05": 2,
+   "sonido:Fungoon_antic_02": 2,
+   "anim:Spit Antic": 2,
+   "sonido:mantis_flyer_child_awake": 2,
+   "sonido:Mosskin_attack_02": 5,
+   "sonido:Mosskin_attack_01": 5,
+   "sonido:mossman_shaker_explode_prepare": 2,
+   "anim:Fire Long": 2,
+   "sonido:zombie_chase_2": 10,
+   "sonido:zombie_chase_1": 10,
+   "sonido:zombie_fungus_a_prepare": 2,
+   "anim:Cast Antic": 2,
+   "anim:Shoot": 2,
+   "ninguna": 2
+  },
+  "pesado": {
+   "n": 54,
+   "sonido:hornet_jump": 6,
+   "anim:Fat Antic": 2,
+   "sonido:Ruins_Great_Shield_Sentry_attack_01": 4,
+   "anim:Attack1 Antic": 2,
+   "sonido:Ruins_Great_Shield_Sentry_attack_02": 4,
+   "anim:AttackU Antic": 2,
+   "encara_heroe": 17,
+   "sonido:ruin_shield_sentry_prepare": 2,
+   "anim:Attack Slash Antic": 2,
+   "se_detiene": 46,
+   "anim:Tall Antic": 4,
+   "sonido:bone_pile_movement_1": 2,
+   "anim:Jump": 2,
+   "anim:Antic": 6,
+   "anim:Dash Antic": 6,
+   "sonido:flamebearer_dash_prepare": 6,
+   "anim:Throw Antic": 6,
+   "sonido:flamebearer_fire_spiral_prepare": 6,
+   "sonido:Grimmkin_big_long_gasp": 6,
+   "sonido:?": 6,
+   "anim:Death": 6,
+   "anim:Turret Antic": 2,
+   "anim:Attack": 6,
+   "sonido:Col_worm_leap_01": 2,
+   "sonido:Col_worm_leap_02": 2,
+   "anim:Jump Antic": 11,
+   "sonido:Col_worm_charge_09": 2,
+   "sonido:Col_worm_charge_01": 2,
+   "anim:Charge Antic": 4,
+   "anim:Slash Antic": 4,
+   "anim:Spit": 2,
+   "sonido:mushroom_brawler_awaken": 2,
+   "anim:Attack Antic": 7,
+   "anim:Up Attack Antic": 6,
+   "anim:DSlash Antic": 2,
+   "sonido:zombie_guard_club_prepare_2": 4,
+   "sonido:zombie_guard_club_prepare": 4,
+   "anim:Anticipate": 2,
+   "anim:Stomp Antic": 2,
+   "sonido:bee_soldier_roar_and_curl": 2,
+   "anim:Attack3 A1": 4,
+   "sonido:col_shield_04": 4,
+   "sonido:col_shield_06": 4,
+   "anim:Attack1 A": 4,
+   "anim:Shoot Antic": 4,
+   "sonido:mawlek_call": 2,
+   "sonido:mawlek_big_spit": 2,
+   "anim:Hopper Antic": 2,
+   "activa:Ground Check Obj": 6,
+   "anim:": 2,
+   "sonido:moss_knight_rustle": 4,
+   "anim:None": 4,
+   "sonido:Moss_Knight_attack_04": 2,
+   "sonido:moss_knight_spit": 2,
+   "sonido:Moss_Knight_attack_02": 2,
+   "anim:Slash 2 Effect": 2,
+   "anim:Slash 2": 2,
+   "sonido:Ruins_Sentry_Fat_attack_02": 4,
+   "sonido:Ruins_Sentry_Fat_attack_01": 4,
+   "sonido:ruin_fat_sentry_prepare": 2,
+   "activa:Head Box F": 4,
+   "ninguna": 0
+  },
+  "jefe": {
+   "n": 233,
+   "anim:Antic": 9,
+   "activa:Knight Split": 0,
+   "anim:Knight Split Antic": 0,
+   "se_detiene": 39,
+   "sonido:radiance_teleport": 1,
+   "anim:Tele Out": 1,
+   "anim:Beam Antic": 8,
+   "anim:": 1,
+   "sonido:hero_tentacle_sword": 0,
+   "encara_heroe": 33,
+   "anim:DartShoot Antic": 0,
+   "sonido:mage_lord_projectile_charge": 2,
+   "anim:Slash1 Antic": 1,
+   "activa:Collider SlashAntic": 2,
+   "activa:Collider Idle": 1,
+   "anim:DStab Antic": 1,
+   "sonido:brkn_wand_down_stab_prepare": 2,
+   "sonido:hornet_parry_prepare": 1,
+   "anim:Counter Block": 1,
+   "activa:Collider DashAntic": 1,
+   "sonido:brkn_wand_horizontal_dash_prepare": 2,
+   "anim:Dash Antic": 5,
+   "anim:SmallShot Antic": 1,
+   "sonido:gg_pure_vessel_tendril_antic": 0,
+   "anim:Throw Antic 3": 1,
+   "anim:Throw Antic 1": 1,
+   "anim:Throw Antic 2": 1,
+   "sonido:dung_defender_roll_and_throw": 1,
+   "sonido:WD_groundslam": 0,
+   "sonido:WD_groundslam_02": 0,
+   "anim:Ground Slam Antic": 0,
+   "anim:Air Dive Antic": 0,
+   "sonido:WD_airslam": 0,
+   "sonido:WD_airslam_03": 0,
+   "sonido:hollow_knight_self_stab_prepare": 3,
+   "sonido:Grimm_attack_03": 1,
+   "anim:Slash Antic": 3,
+   "anim:Cast Antic": 1,
+   "sonido:Grimm_cast_01": 1,
+   "sonido:hornet_small_jump": 2,
+   "anim:Air Dash Antic": 1,
+   "sonido:Grimm_attack_04": 1,
+   "sonido:brkn_wand_land": 1,
+   "activa:Slam Effect": 1,
+   "anim:G Dash Antic": 1,
+   "anim:Capespike Cast": 1,
+   "anim:Balloon Antic": 1,
+   "anim:Uppercut Antic": 1,
+   "sonido:Grimm_attack_01": 1,
+   "anim:Charge": 0,
+   "sonido:?": 3,
+   "activa:Charge Hit": 0,
+   "anim:Charge Antic": 1,
+   "sonido:false_knight_swing": 2,
+   "anim:Stomp Antic": 2,
+   "anim:Jump Antic": 13,
+   "anim:Downstab Antic Quick": 0,
+   "anim:Dash Antic 1": 1,
+   "anim:Dash Antic 3": 1,
+   "anim:Dash Antic 2": 1,
+   "anim:Overhead Antic": 1,
+   "anim:Evade Antic": 1,
+   "activa:Collider SelfStab Antic": 1,
+   "anim:SelfStab Antic": 1,
+   "anim:ChestShot Antic": 1,
+   "anim:Puppet Antic": 0,
+   "anim:Combo Antic1": 1,
+   "anim:Combo Antic3": 1,
+   "anim:Combo Antic2": 1,
+   "sonido:misc_rumble_loop": 1,
+   "anim:JA Antic": 1,
+   "sonido:Nailmaster_grunt_02": 0,
+   "anim:StompAntic": 0,
+   "sonido:paintmaster_downward_swipe": 0,
+   "anim:Stab Antic": 1,
+   "sonido:Nailmaster_long_roar_02": 0,
+   "sonido:Soul_Master_Cast_02": 2,
+   "anim:Summon": 2,
+   "sonido:Soul_Master_Cast_01": 2,
+   "sonido:HK_antic_short": 0,
+   "anim:G Stab Antic 2": 0,
+   "sonido:hive_boss_sword_ground_slam": 0,
+   "anim:G Stab Antic 1": 0,
+   "activa:Stinger Flash": 0,
+   "anim:Attack Antic": 3,
+   "sonido:mawlek_call": 3,
+   "anim:DSlash Antic": 0,
+   "activa:Death Scene": 0,
+   "anim:Smash Antic": 0,
+   "sonido:mawlek_turret_gushing_loop": 0,
+   "anim:Sickle Throw Antic": 0,
+   "sonido:mawlek_scream": 0,
+   "anim:Shockwave Antic": 0,
+   "anim:Attack2 Antic": 1,
+   "sonido:Sly_attack_long_01": 0,
+   "sonido:blocker_open": 0,
+   "sonido:Sly_rage_01": 0,
+   "sonido:Sly_rage_02": 0,
+   "sonido:Grimm_cast_02": 1,
+   "sonido:grimm_spikes_pt_1_grounded": 0,
+   "sonido:mimic_spider_short_scream": 1,
+   "anim:Swoop Antic": 1,
+   "anim:Roar": 0,
+   "sonido:mimic_spider_scream": 1,
+   "anim:Fly Up": 0,
+   "sonido:ruin_shield_sentry_sword_2": 0,
+   "sonido:Collector_into_ceiling_02": 0,
+   "sonido:Collector_into_ceiling_01": 0,
+   "sonido:stalactite_break": 0,
+   "anim:Throw Antic": 5,
+   "anim:Death": 0,
+   "sonido:mimic_spider_transormation_stage_4": 0,
+   "sonido:mimic_spider_land": 0,
+   "sonido:mimic_spider_transormation_stage_5": 0,
+   "sonido:God_Tamer_Roar_01": 0,
+   "sonido:ruin_shield_sentry_prepare": 0,
+   "anim:Lancer Antic": 0,
+   "anim:Downstab Antic": 0,
+   "sonido:blocker_close": 1,
+   "activa:Roll Effect": 0,
+   "anim:Lobster Roll Up": 0,
+   "activa:Hit Ball": 0,
+   "anim:Lobster Spit Antic": 0,
+   "sonido:mawlek_big_spit": 0,
+   "activa:Hit Spit Antic": 0,
+   "anim:Blank": 1,
+   "anim:Arm Swipe Antic": 2,
+   "sonido:uumuu_helper_enter": 0,
+   "sonido:Quirrel_battle_shout_02": 0,
+   "sonido:Quirrel_battle_shout_01": 0,
+   "anim:Shoot Antic": 1,
+   "sonido:centipede_prepare": 1,
+   "sonido:Hornet_Fight_Yell_06": 1,
+   "sonido:Hornet_Fight_Yell_04": 1,
+   "anim:A Dash Antic": 0,
+   "activa:Sparks": 0,
+   "anim:Roll": 1,
+   "sonido:zombie_shield_raise": 0,
+   "sonido:zombie_shield_move": 0,
+   "sonido:Elder_Hu_Ring_Appear": 0,
+   "sonido:mage_knight_projectile_shoot": 0,
+   "anim:Roll Start": 0,
+   "sonido:ruin_fat_sentry_sword": 2,
+   "anim:Wallhop Antic": 0,
+   "sonido:Lurker_startle_06": 0,
+   "sonido:Lurker_startle_07": 0,
+   "sonido:hornet_jump": 0,
+   "sonido:mage_knight_magic_prepare": 1,
+   "anim:Cast": 1,
+   "ninguna": 8
+  },
+  "todos": {
+   "n": 327,
+   "anim:Antic": 8,
+   "activa:Knight Split": 0,
+   "anim:Knight Split Antic": 0,
+   "se_detiene": 42,
+   "sonido:radiance_teleport": 1,
+   "anim:Tele Out": 1,
+   "anim:Beam Antic": 6,
+   "anim:": 1,
+   "sonido:hero_tentacle_sword": 0,
+   "encara_heroe": 29,
+   "anim:DartShoot Antic": 0,
+   "sonido:mage_lord_projectile_charge": 2,
+   "anim:Slash1 Antic": 1,
+   "activa:Collider SlashAntic": 1,
+   "activa:Collider Idle": 1,
+   "anim:DStab Antic": 1,
+   "sonido:brkn_wand_down_stab_prepare": 1,
+   "sonido:hornet_parry_prepare": 1,
+   "anim:Counter Block": 1,
+   "activa:Collider DashAntic": 1,
+   "sonido:brkn_wand_horizontal_dash_prepare": 1,
+   "anim:Dash Antic": 4,
+   "anim:SmallShot Antic": 1,
+   "sonido:gg_pure_vessel_tendril_antic": 0,
+   "anim:Throw Antic 3": 1,
+   "anim:Throw Antic 1": 1,
+   "anim:Throw Antic 2": 1,
+   "sonido:dung_defender_roll_and_throw": 1,
+   "sonido:WD_groundslam": 0,
+   "sonido:WD_groundslam_02": 0,
+   "anim:Ground Slam Antic": 0,
+   "anim:Air Dive Antic": 0,
+   "sonido:WD_airslam": 0,
+   "sonido:WD_airslam_03": 0,
+   "sonido:hollow_knight_self_stab_prepare": 2,
+   "sonido:Grimm_attack_03": 1,
+   "anim:Slash Antic": 3,
+   "anim:Cast Antic": 1,
+   "sonido:Grimm_cast_01": 1,
+   "sonido:hornet_small_jump": 1,
+   "anim:Air Dash Antic": 1,
+   "sonido:Grimm_attack_04": 1,
+   "sonido:brkn_wand_land": 1,
+   "activa:Slam Effect": 1,
+   "anim:G Dash Antic": 1,
+   "anim:Capespike Cast": 1,
+   "anim:Balloon Antic": 1,
+   "anim:Uppercut Antic": 1,
+   "sonido:Grimm_attack_01": 1,
+   "anim:Charge": 0,
+   "sonido:?": 3,
+   "activa:Charge Hit": 0,
+   "anim:Charge Antic": 2,
+   "sonido:false_knight_swing": 2,
+   "anim:Stomp Antic": 2,
+   "anim:Jump Antic": 12,
+   "anim:Downstab Antic Quick": 0,
+   "anim:Dash Antic 1": 1,
+   "anim:Dash Antic 3": 1,
+   "anim:Dash Antic 2": 1,
+   "anim:Overhead Antic": 1,
+   "anim:Evade Antic": 1,
+   "activa:Collider SelfStab Antic": 1,
+   "anim:SelfStab Antic": 1,
+   "anim:ChestShot Antic": 1,
+   "anim:Puppet Antic": 0,
+   "anim:Combo Antic1": 1,
+   "anim:Combo Antic3": 1,
+   "anim:Combo Antic2": 1,
+   "sonido:misc_rumble_loop": 1,
+   "anim:JA Antic": 1,
+   "sonido:Nailmaster_grunt_02": 0,
+   "anim:StompAntic": 0,
+   "sonido:paintmaster_downward_swipe": 0,
+   "anim:Stab Antic": 1,
+   "sonido:Nailmaster_long_roar_02": 0,
+   "sonido:Soul_Master_Cast_02": 1,
+   "anim:Summon": 1,
+   "sonido:Soul_Master_Cast_01": 1,
+   "sonido:HK_antic_short": 0,
+   "anim:G Stab Antic 2": 0,
+   "sonido:hive_boss_sword_ground_slam": 0,
+   "anim:G Stab Antic 1": 0,
+   "activa:Stinger Flash": 0,
+   "anim:Attack Antic": 5,
+   "sonido:mawlek_call": 2,
+   "anim:DSlash Antic": 1,
+   "activa:Death Scene": 0,
+   "anim:Smash Antic": 0,
+   "sonido:mawlek_turret_gushing_loop": 0,
+   "anim:Sickle Throw Antic": 0,
+   "sonido:mawlek_scream": 0,
+   "anim:Shockwave Antic": 0,
+   "anim:Attack2 Antic": 1,
+   "sonido:Sly_attack_long_01": 0,
+   "sonido:blocker_open": 0,
+   "sonido:Sly_rage_01": 0,
+   "sonido:Sly_rage_02": 0,
+   "sonido:Grimm_cast_02": 1,
+   "sonido:grimm_spikes_pt_1_grounded": 0,
+   "sonido:mimic_spider_short_scream": 1,
+   "anim:Swoop Antic": 1,
+   "anim:Roar": 0,
+   "sonido:mimic_spider_scream": 1,
+   "anim:Fly Up": 0,
+   "sonido:ruin_shield_sentry_sword_2": 0,
+   "sonido:Collector_into_ceiling_02": 0,
+   "sonido:Collector_into_ceiling_01": 0,
+   "sonido:stalactite_break": 0,
+   "anim:Throw Antic": 4,
+   "anim:Death": 1,
+   "sonido:mimic_spider_transormation_stage_4": 0,
+   "sonido:mimic_spider_land": 0,
+   "sonido:mimic_spider_transormation_stage_5": 0,
+   "sonido:God_Tamer_Roar_01": 0,
+   "sonido:ruin_shield_sentry_prepare": 1,
+   "anim:Lancer Antic": 0,
+   "anim:Downstab Antic": 0,
+   "sonido:blocker_close": 1,
+   "activa:Roll Effect": 0,
+   "anim:Lobster Roll Up": 0,
+   "activa:Hit Ball": 0,
+   "anim:Lobster Spit Antic": 0,
+   "sonido:mawlek_big_spit": 1,
+   "activa:Hit Spit Antic": 0,
+   "anim:Blank": 1,
+   "anim:Arm Swipe Antic": 1,
+   "sonido:uumuu_helper_enter": 0,
+   "sonido:Quirrel_battle_shout_02": 0,
+   "sonido:Quirrel_battle_shout_01": 0,
+   "anim:Shoot Antic": 2,
+   "sonido:centipede_prepare": 1,
+   "sonido:Hornet_Fight_Yell_06": 1,
+   "sonido:Hornet_Fight_Yell_04": 1,
+   "anim:A Dash Antic": 0,
+   "activa:Sparks": 0,
+   "anim:Roll": 1,
+   "sonido:zombie_shield_raise": 0,
+   "sonido:zombie_shield_move": 0,
+   "sonido:Elder_Hu_Ring_Appear": 0,
+   "sonido:mage_knight_projectile_shoot": 0,
+   "anim:Roll Start": 0,
+   "sonido:ruin_fat_sentry_sword": 1,
+   "anim:Wallhop Antic": 0,
+   "sonido:Lurker_startle_06": 0,
+   "sonido:Lurker_startle_07": 0,
+   "sonido:hornet_jump": 1,
+   "anim:Fat Antic": 0,
+   "sonido:mage_knight_magic_prepare": 1,
+   "anim:Cast": 1,
+   "sonido:Ruins_Great_Shield_Sentry_attack_01": 1,
+   "anim:Attack1 Antic": 0,
+   "sonido:Ruins_Great_Shield_Sentry_attack_02": 1,
+   "anim:AttackU Antic": 0,
+   "anim:Attack Slash Antic": 0,
+   "anim:Tall Antic": 1,
+   "sonido:bone_pile_movement_1": 0,
+   "anim:Jump": 0,
+   "sonido:flamebearer_dash_prepare": 1,
+   "sonido:flamebearer_fire_spiral_prepare": 1,
+   "sonido:Grimmkin_big_long_gasp": 1,
+   "anim:Turret Antic": 0,
+   "anim:Attack": 3,
+   "sonido:Col_worm_leap_01": 0,
+   "sonido:Col_worm_leap_02": 0,
+   "sonido:Col_worm_charge_09": 0,
+   "sonido:Col_worm_charge_01": 0,
+   "anim:Spit": 0,
+   "sonido:mushroom_brawler_awaken": 0,
+   "anim:Up Attack Antic": 1,
+   "sonido:zombie_guard_club_prepare_2": 1,
+   "sonido:zombie_guard_club_prepare": 1,
+   "anim:Anticipate": 0,
+   "sonido:bee_soldier_roar_and_curl": 0,
+   "anim:Attack3 A1": 1,
+   "sonido:col_shield_04": 1,
+   "sonido:col_shield_06": 1,
+   "anim:Attack1 A": 1,
+   "anim:Hopper Antic": 1,
+   "activa:Ground Check Obj": 1,
+   "sonido:moss_knight_rustle": 1,
+   "anim:None": 1,
+   "sonido:Moss_Knight_attack_04": 0,
+   "sonido:moss_knight_spit": 0,
+   "sonido:Moss_Knight_attack_02": 0,
+   "anim:Slash 2 Effect": 0,
+   "anim:Slash 2": 0,
+   "anim:Attack Anticipate": 2,
+   "sonido:Grave_Zombie_attack_01": 0,
+   "sonido:Grave_Zombie_attack_02": 0,
+   "sonido:ruin_flying_sentry_prepare": 1,
+   "anim:Fire Start": 0,
+   "sonido:Ruins_Sentry_Fat_attack_02": 1,
+   "sonido:Ruins_Sentry_Fat_attack_01": 1,
+   "sonido:ruin_fat_sentry_prepare": 0,
+   "sonido:Royal_Zombie_attack_02": 0,
+   "anim:Attack Prepare": 0,
+   "sonido:Royal_Zombie_attack_01": 0,
+   "sonido:spitting_zombie_prepare_1": 0,
+   "sonido:spitting_zombie_prepare_2": 0,
+   "sonido:Ruins_Flying_Sentry_attack_01": 1,
+   "anim:Throw Attack": 0,
+   "sonido:Ruins_Flying_Sentry_attack_02": 1,
+   "anim:Attack 01": 0,
+   "anim:Attack 03": 0,
+   "anim:Leap Antic": 1,
+   "anim:Wall Antic": 0,
+   "activa:Head Box F": 1,
+   "anim:Fire": 0,
+   "sonido:Mushroom_Roller_startle_01": 0,
+   "sonido:mushroom_roller_roll_up": 0,
+   "sonido:Mushroom_Roller_startle_02": 0,
+   "anim:Attack Start": 0,
+   "sonido:royal_pointy_prepare": 0,
+   "sonido:Royal_Zombie_cry_01": 0,
+   "sonido:Royal_Zombie_cry_02": 0,
+   "sonido:Fungoon_antic_05": 0,
+   "sonido:Fungoon_antic_02": 0,
+   "anim:Spit Antic": 0,
+   "sonido:mantis_flyer_child_awake": 0,
+   "sonido:Mosskin_attack_02": 1,
+   "sonido:Mosskin_attack_01": 1,
+   "sonido:mossman_shaker_explode_prepare": 0,
+   "anim:Fire Long": 0,
+   "sonido:zombie_chase_2": 1,
+   "sonido:zombie_chase_1": 1,
+   "sonido:zombie_fungus_a_prepare": 0,
+   "anim:Shoot": 0,
+   "ninguna": 6
+  }
+ },
+ "avisos_cortos": {
+  "normal": {
+   "<0.2": 3,
+   "0.2-0.5": 23,
+   ">=0.5": 9
+  },
+  "pesado": {
+   "<0.2": 5,
+   "0.2-0.5": 19,
+   ">=0.5": 27
+  },
+  "jefe": {
+   "<0.2": 34,
+   "0.2-0.5": 108,
+   ">=0.5": 62
+  },
+  "todos": {
+   "<0.2": 42,
+   "0.2-0.5": 150,
+   ">=0.5": 98
+  }
+ },
+ "rugidos": {
+  "jefe": {
+   "secuencias": 73,
+   "tipos": 33,
+   "total_s": {
+    "n": 73,
+    "mediana": 1.5,
+    "p25": 0.3,
+    "p75": 2.57,
+    "min": 0.0,
+    "max": 6.0
+   },
+   "fuertes": 37,
+   "bloquea_heroe": 29,
+   "sacudida": 19,
+   "invencible": 0,
+   "dana": 3
+  },
+  "pesado": {
+   "secuencias": 1,
+   "tipos": 1,
+   "total_s": {
+    "n": 1,
+    "mediana": 0.33,
+    "p25": 0.33,
+    "p75": 0.33,
+    "min": 0.33,
+    "max": 0.33
+   },
+   "fuertes": 0,
+   "bloquea_heroe": 0,
+   "sacudida": 0,
+   "invencible": 0,
+   "dana": 0
+  },
+  "normal": {
+   "secuencias": 3,
+   "tipos": 2,
+   "total_s": {
+    "n": 3,
+    "mediana": 0.0,
+    "p25": 0.0,
+    "p75": 1.0,
+    "min": 0.0,
+    "max": 1.0
+   },
+   "fuertes": 0,
+   "bloquea_heroe": 0,
+   "sacudida": 0,
+   "invencible": 0,
+   "dana": 0
+  }
+ },
+ "reacciones": {
+  "normal": {
+   "n": 84,
+   "retroceso": 79,
+   "aturdimiento": 0,
+   "interrumpible": 8,
+   "sobresalto": 31,
+   "rugido": 2,
+   "enfado": 1,
+   "burla": 0,
+   "muerte": {
+    "cadáver/efecto de muerte": 82,
+    "explota": 5,
+    "muerte especial": 6,
+    "desaparece sin cadáver": 4
+   },
+   "detecta": {
+    "línea de visión": 20,
+    "zona de alerta": 54
+   },
+   "sin_deteccion_medida": 30,
+   "ve_detras": {
+    "—": 30,
+    "sí (zona alrededor, C)": 54
+   },
+   "elige": {
+    "un solo ataque": 42,
+    "al azar": 12,
+    "por distancia": 16,
+    "azar con límite de repeticiones": 2,
+    "por posición del jugador": 7
+   },
+   "movimiento": {
+    "saltador": 3,
+    "caminante": 30,
+    "enterrado": 3,
+    "volador": 35,
+    "fijo": 8,
+    "trepador": 5
+   },
+   "rasgos_mov": {
+    "patrulla": 29,
+    "gira": 15,
+    "persigue": 33,
+    "volador": 31,
+    "emboscada/dormido": 25,
+    "teletransporte": 2,
+    "trepa paredes": 5,
+    "se entierra/emerge": 3
+   },
+   "defensa": {
+    "escudo": 1,
+    "caparazon": 3,
+    "inv_fases": 8,
+    "inv_rugido": 0,
+    "contraataque": 1,
+    "esquiva": 8
+   },
+   "melee_tipo": {
+    "golpe simple": 14,
+    "barrido": 6
+   },
+   "proyectil_tipo": {
+    "dirigido": 15,
+    "recto": 8,
+    "en arco/abanico": 7,
+    "ráfaga": 1
+   },
+   "dano": {
+    "1": 79,
+    "2": 3,
+    "0": 2
+   },
+   "vida": {
+    "n": 84,
+    "mediana": 20.0,
+    "p25": 15,
+    "p75": 30,
+    "min": 5,
+    "max": 45
+   }
+  },
+  "pesado": {
+   "n": 39,
+   "retroceso": 31,
+   "aturdimiento": 3,
+   "interrumpible": 4,
+   "sobresalto": 17,
+   "rugido": 1,
+   "enfado": 0,
+   "burla": 2,
+   "muerte": {
+    "cadáver/efecto de muerte": 35,
+    "suelta algo al morir": 6,
+    "muerte especial": 11,
+    "explota": 3
+   },
+   "detecta": {
+    "línea de visión": 7,
+    "zona de alerta": 24
+   },
+   "sin_deteccion_medida": 15,
+   "ve_detras": {
+    "—": 15,
+    "sí (zona alrededor, C)": 20,
+    "sí (rango propio detrás)": 4
+   },
+   "elige": {
+    "al azar": 10,
+    "por distancia": 13,
+    "un solo ataque": 16,
+    "azar con límite de repeticiones": 10,
+    "por posición del jugador": 9
+   },
+   "movimiento": {
+    "caminante": 24,
+    "volador": 10,
+    "fijo": 2,
+    "saltador": 2,
+    "enterrado": 1
+   },
+   "rasgos_mov": {
+    "emboscada/dormido": 17,
+    "patrulla": 12,
+    "persigue": 16,
+    "gira": 12,
+    "volador": 10,
+    "teletransporte": 4,
+    "se entierra/emerge": 1
+   },
+   "defensa": {
+    "escudo": 5,
+    "caparazon": 1,
+    "inv_fases": 8,
+    "inv_rugido": 1,
+    "contraataque": 3,
+    "esquiva": 10
+   },
+   "melee_tipo": {
+    "barrido": 16,
+    "combo": 5,
+    "golpe simple": 7,
+    "hacia abajo": 1
+   },
+   "proyectil_tipo": {
+    "dirigido": 12,
+    "en arco/abanico": 7,
+    "recto": 5,
+    "ráfaga": 3
+   },
+   "dano": {
+    "1": 28,
+    "2": 8,
+    "0": 3
+   },
+   "vida": {
+    "n": 39,
+    "mediana": 80,
+    "p25": 60,
+    "p75": 100,
+    "min": 15,
+    "max": 190
+   }
+  },
+  "jefe": {
+   "n": 54,
+   "retroceso": 32,
+   "aturdimiento": 22,
+   "interrumpible": 22,
+   "sobresalto": 16,
+   "rugido": 33,
+   "enfado": 29,
+   "burla": 5,
+   "muerte": {
+    "cadáver/efecto de muerte": 46,
+    "explota": 6,
+    "suelta algo al morir": 2,
+    "muerte especial": 12,
+    "desaparece sin cadáver": 7
+   },
+   "detecta": {
+    "zona de alerta": 27
+   },
+   "sin_deteccion_medida": 27,
+   "ve_detras": {
+    "—": 27,
+    "sí (zona alrededor, C)": 23,
+    "sí (rango propio detrás)": 4
+   },
+   "elige": {
+    "azar con límite de repeticiones": 39,
+    "por distancia": 32,
+    "por posición del jugador": 21,
+    "al azar": 8,
+    "un solo ataque": 5
+   },
+   "movimiento": {
+    "fijo": 2,
+    "caminante": 30,
+    "volador": 22
+   },
+   "rasgos_mov": {
+    "persigue": 28,
+    "emboscada/dormido": 35,
+    "teletransporte": 20,
+    "gira": 27,
+    "se entierra/emerge": 5,
+    "volador": 20,
+    "patrulla": 4
+   },
+   "defensa": {
+    "escudo": 4,
+    "caparazon": 0,
+    "inv_fases": 21,
+    "inv_rugido": 1,
+    "contraataque": 17,
+    "esquiva": 31
+   },
+   "melee_tipo": {
+    "barrido": 22,
+    "combo": 13,
+    "estocada": 13,
+    "hacia abajo": 13,
+    "golpe simple": 9
+   },
+   "proyectil_tipo": {
+    "dirigido": 32,
+    "ráfaga": 17,
+    "en arco/abanico": 13,
+    "recto": 16
+   },
+   "dano": {
+    "0": 1,
+    "2": 7,
+    "1": 46
+   },
+   "vida": {
+    "n": 54,
+    "mediana": 350.0,
+    "p25": 200,
+    "p75": 800,
+    "min": 55,
+    "max": 9999
+   }
+  }
+ }
+}

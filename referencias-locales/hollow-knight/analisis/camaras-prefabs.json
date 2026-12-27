@@ -1,0 +1,347 @@
+[
+  {
+    "file": "resources.assets",
+    "path_id": 11762,
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 4993
+      },
+      "m_Enabled": 1,
+      "m_ClearFlags": 1,
+      "m_BackGroundColor": {
+        "r": 0.0,
+        "g": 0.0,
+        "b": 0.0,
+        "a": 1.0
+      },
+      "m_projectionMatrixMode": 1,
+      "m_GateFitMode": 2,
+      "m_Iso": 200,
+      "m_ShutterSpeed": 0.004999999888241291,
+      "m_Aperture": 16.0,
+      "m_FocusDistance": 10.0,
+      "m_FocalLength": 50.0,
+      "m_BladeCount": 5,
+      "m_Curvature": {
+        "x": 2.0,
+        "y": 11.0
+      },
+      "m_BarrelClipping": 0.25,
+      "m_Anamorphism": 0.0,
+      "m_SensorSize": {
+        "x": 36.0,
+        "y": 24.0
+      },
+      "m_LensShift": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "m_NormalizedViewPortRect": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 1.0,
+        "height": 1.0
+      },
+      "near clip plane": 10.0,
+      "far clip plane": 1000.0,
+      "field of view": 24.0,
+      "orthographic": false,
+      "orthographic size": 480.0,
+      "m_Depth": 50.0,
+      "m_CullingMask": {
+        "m_Bits": 3221225237
+      },
+      "m_RenderingPath": -1,
+      "m_TargetTexture": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_TargetDisplay": 0,
+      "m_TargetEye": 3,
+      "m_HDR": false,
+      "m_AllowMSAA": true,
+      "m_AllowDynamicResolution": false,
+      "m_ForceIntoRT": false,
+      "m_OcclusionCulling": true,
+      "m_StereoConvergence": 10.0,
+      "m_StereoSeparation": 0.02199999988079071
+    }
+  },
+  {
+    "file": "resources.assets",
+    "path_id": 11763,
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 4107
+      },
+      "m_Enabled": 1,
+      "m_ClearFlags": 3,
+      "m_BackGroundColor": {
+        "r": 0.1921568661928177,
+        "g": 0.3019607961177826,
+        "b": 0.4745098054409027,
+        "a": 0.019607843831181526
+      },
+      "m_projectionMatrixMode": 1,
+      "m_GateFitMode": 2,
+      "m_Iso": 200,
+      "m_ShutterSpeed": 0.004999999888241291,
+      "m_Aperture": 16.0,
+      "m_FocusDistance": 10.0,
+      "m_FocalLength": 50.0,
+      "m_BladeCount": 5,
+      "m_Curvature": {
+        "x": 2.0,
+        "y": 11.0
+      },
+      "m_BarrelClipping": 0.25,
+      "m_Anamorphism": 0.0,
+      "m_SensorSize": {
+        "x": 36.0,
+        "y": 24.0
+      },
+      "m_LensShift": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "m_NormalizedViewPortRect": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 1.0,
+        "height": 1.0
+      },
+      "near clip plane": 0.30000001192092896,
+      "far clip plane": 1000.0,
+      "field of view": 60.0,
+      "orthographic": true,
+      "orthographic size": 8.710663795471191,
+      "m_Depth": 100.0,
+      "m_CullingMask": {
+        "m_Bits": 1207959584
+      },
+      "m_RenderingPath": -1,
+      "m_TargetTexture": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_TargetDisplay": 0,
+      "m_TargetEye": 3,
+      "m_HDR": false,
+      "m_AllowMSAA": true,
+      "m_AllowDynamicResolution": false,
+      "m_ForceIntoRT": false,
+      "m_OcclusionCulling": true,
+      "m_StereoConvergence": 10.0,
+      "m_StereoSeparation": 0.02199999988079071
+    }
+  },
+  {
+    "file": "resources.assets",
+    "path_id": 11764,
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 4835
+      },
+      "m_Enabled": 1,
+      "m_ClearFlags": 2,
+      "m_BackGroundColor": {
+        "r": 0.0,
+        "g": 0.0,
+        "b": 0.0,
+        "a": 1.0
+      },
+      "m_projectionMatrixMode": 1,
+      "m_GateFitMode": 2,
+      "m_Iso": 200,
+      "m_ShutterSpeed": 0.004999999888241291,
+      "m_Aperture": 16.0,
+      "m_FocusDistance": 10.0,
+      "m_FocalLength": 50.0,
+      "m_BladeCount": 5,
+      "m_Curvature": {
+        "x": 2.0,
+        "y": 11.0
+      },
+      "m_BarrelClipping": 0.25,
+      "m_Anamorphism": 0.0,
+      "m_SensorSize": {
+        "x": 36.0,
+        "y": 24.0
+      },
+      "m_LensShift": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "m_NormalizedViewPortRect": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 1.0,
+        "height": 1.0
+      },
+      "near clip plane": 0.30000001192092896,
+      "far clip plane": 1000.0,
+      "field of view": 60.0,
+      "orthographic": false,
+      "orthographic size": 5.0,
+      "m_Depth": -10.0,
+      "m_CullingMask": {
+        "m_Bits": 0
+      },
+      "m_RenderingPath": -1,
+      "m_TargetTexture": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_TargetDisplay": 0,
+      "m_TargetEye": 3,
+      "m_HDR": false,
+      "m_AllowMSAA": true,
+      "m_AllowDynamicResolution": false,
+      "m_ForceIntoRT": false,
+      "m_OcclusionCulling": true,
+      "m_StereoConvergence": 10.0,
+      "m_StereoSeparation": 0.02199999988079071
+    }
+  },
+  {
+    "file": "resources.assets",
+    "path_id": 11765,
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 8550
+      },
+      "m_Enabled": 1,
+      "m_ClearFlags": 2,
+      "m_BackGroundColor": {
+        "r": 0.0,
+        "g": 0.0,
+        "b": 0.0,
+        "a": 1.0
+      },
+      "m_projectionMatrixMode": 1,
+      "m_GateFitMode": 2,
+      "m_Iso": 200,
+      "m_ShutterSpeed": 0.004999999888241291,
+      "m_Aperture": 16.0,
+      "m_FocusDistance": 10.0,
+      "m_FocalLength": 50.0,
+      "m_BladeCount": 5,
+      "m_Curvature": {
+        "x": 2.0,
+        "y": 11.0
+      },
+      "m_BarrelClipping": 0.25,
+      "m_Anamorphism": 0.0,
+      "m_SensorSize": {
+        "x": 36.0,
+        "y": 24.0
+      },
+      "m_LensShift": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "m_NormalizedViewPortRect": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 1.0,
+        "height": 1.0
+      },
+      "near clip plane": 0.30000001192092896,
+      "far clip plane": 1000.0,
+      "field of view": 60.0,
+      "orthographic": true,
+      "orthographic size": 5.0,
+      "m_Depth": 0.0,
+      "m_CullingMask": {
+        "m_Bits": 0
+      },
+      "m_RenderingPath": -1,
+      "m_TargetTexture": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_TargetDisplay": 0,
+      "m_TargetEye": 3,
+      "m_HDR": false,
+      "m_AllowMSAA": false,
+      "m_AllowDynamicResolution": false,
+      "m_ForceIntoRT": false,
+      "m_OcclusionCulling": false,
+      "m_StereoConvergence": 10.0,
+      "m_StereoSeparation": 0.02199999988079071
+    }
+  },
+  {
+    "file": "resources.assets",
+    "path_id": 11766,
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 8512
+      },
+      "m_Enabled": 1,
+      "m_ClearFlags": 2,
+      "m_BackGroundColor": {
+        "r": 0.0,
+        "g": 0.0,
+        "b": 0.0,
+        "a": 0.0
+      },
+      "m_projectionMatrixMode": 1,
+      "m_GateFitMode": 2,
+      "m_Iso": 200,
+      "m_ShutterSpeed": 0.004999999888241291,
+      "m_Aperture": 16.0,
+      "m_FocusDistance": 10.0,
+      "m_FocalLength": 50.0,
+      "m_BladeCount": 5,
+      "m_Curvature": {
+        "x": 2.0,
+        "y": 11.0
+      },
+      "m_BarrelClipping": 0.25,
+      "m_Anamorphism": 0.0,
+      "m_SensorSize": {
+        "x": 36.0,
+        "y": 24.0
+      },
+      "m_LensShift": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "m_NormalizedViewPortRect": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 1.0,
+        "height": 1.0
+      },
+      "near clip plane": 10.0,
+      "far clip plane": 1000.0,
+      "field of view": 24.0,
+      "orthographic": false,
+      "orthographic size": 5.0,
+      "m_Depth": 40.0,
+      "m_CullingMask": {
+        "m_Bits": 2
+      },
+      "m_RenderingPath": -1,
+      "m_TargetTexture": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_TargetDisplay": 0,
+      "m_TargetEye": 3,
+      "m_HDR": false,
+      "m_AllowMSAA": false,
+      "m_AllowDynamicResolution": false,
+      "m_ForceIntoRT": false,
+      "m_OcclusionCulling": false,
+      "m_StereoConvergence": 10.0,
+      "m_StereoSeparation": 0.02199999988079071
+    }
+  }
+]

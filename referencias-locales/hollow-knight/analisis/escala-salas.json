@@ -1,0 +1,3875 @@
+{
+ "Tutorial_01": {
+  "indice": 6,
+  "escena": "Tutorial_01",
+  "ancho": 201,
+  "alto": 80,
+  "partitionSizeX": 32,
+  "segundos": 0.3
+ },
+ "Town": {
+  "indice": 7,
+  "escena": "Town",
+  "ancho": 263,
+  "alto": 70,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Pre_Menu_Intro": {
+  "indice": 0,
+  "escena": "Pre_Menu_Intro",
+  "segundos": 0.2
+ },
+ "Menu_Title": {
+  "indice": 1,
+  "escena": "Menu_Title",
+  "segundos": 0.2
+ },
+ "Quit_To_Menu": {
+  "indice": 2,
+  "escena": "Quit_To_Menu",
+  "segundos": 0.0
+ },
+ "BetaEnd": {
+  "indice": 3,
+  "escena": "BetaEnd",
+  "segundos": 0.1
+ },
+ "Knight_Pickup": {
+  "indice": 4,
+  "escena": "Knight_Pickup",
+  "segundos": 0.0
+ },
+ "Opening_Sequence": {
+  "indice": 5,
+  "escena": "Opening_Sequence",
+  "segundos": 0.1
+ },
+ "Cinematic_Stag_travel": {
+  "indice": 8,
+  "escena": "Cinematic_Stag_travel",
+  "segundos": 0.0
+ },
+ "Room_Town_Stag_Station": {
+  "indice": 9,
+  "escena": "Room_Town_Stag_Station",
+  "ancho": 70,
+  "alto": 35,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Room_Charm_Shop": {
+  "indice": 10,
+  "escena": "Room_Charm_Shop",
+  "ancho": 35,
+  "alto": 25,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Room_Mender_House": {
+  "indice": 11,
+  "escena": "Room_Mender_House",
+  "ancho": 35,
+  "alto": 25,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Room_mapper": {
+  "indice": 12,
+  "escena": "Room_mapper",
+  "ancho": 35,
+  "alto": 25,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Room_nailmaster": {
+  "indice": 13,
+  "escena": "Room_nailmaster",
+  "ancho": 90,
+  "alto": 30,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Room_nailmaster_02": {
+  "indice": 14,
+  "escena": "Room_nailmaster_02",
+  "ancho": 55,
+  "alto": 30,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Room_nailmaster_03": {
+  "indice": 15,
+  "escena": "Room_nailmaster_03",
+  "ancho": 55,
+  "alto": 30,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Room_nailsmith": {
+  "indice": 16,
+  "escena": "Room_nailsmith",
+  "ancho": 31,
+  "alto": 17,
+  "partitionSizeX": 32,
+  "segundos": 0.0
+ },
+ "Room_shop": {
+  "indice": 17,
+  "escena": "Room_shop",
+  "ancho": 33,
+  "alto": 30,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Room_Sly_Storeroom": {
+  "indice": 18,
+  "escena": "Room_Sly_Storeroom",
+  "ancho": 110,
+  "alto": 30,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Room_temple": {
+  "indice": 19,
+  "escena": "Room_temple",
+  "ancho": 70,
+  "alto": 35,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Room_ruinhouse": {
+  "indice": 20,
+  "escena": "Room_ruinhouse",
+  "ancho": 30,
+  "alto": 25,
+  "partitionSizeX": 32,
+  "segundos": 0.0
+ },
+ "Room_Mask_Maker": {
+  "indice": 21,
+  "escena": "Room_Mask_Maker",
+  "ancho": 60,
+  "alto": 23,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Room_Mansion": {
+  "indice": 22,
+  "escena": "Room_Mansion",
+  "ancho": 50,
+  "alto": 25,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Room_Tram": {
+  "indice": 23,
+  "escena": "Room_Tram",
+  "ancho": 45,
+  "alto": 30,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Room_Tram_RG": {
+  "indice": 24,
+  "escena": "Room_Tram_RG",
+  "ancho": 45,
+  "alto": 30,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Room_Bretta": {
+  "indice": 25,
+  "escena": "Room_Bretta",
+  "ancho": 35,
+  "alto": 25,
+  "partitionSizeX": 32,
+  "segundos": 0.0
+ },
+ "Room_Bretta_Basement": {
+  "indice": 26,
+  "escena": "Room_Bretta_Basement",
+  "ancho": 35,
+  "alto": 25,
+  "partitionSizeX": 32,
+  "segundos": 0.0
+ },
+ "Room_Fungus_Shaman": {
+  "indice": 27,
+  "escena": "Room_Fungus_Shaman",
+  "ancho": 150,
+  "alto": 40,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Room_Ouiji": {
+  "indice": 28,
+  "escena": "Room_Ouiji",
+  "ancho": 50,
+  "alto": 40,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Room_Jinn": {
+  "indice": 29,
+  "escena": "Room_Jinn",
+  "ancho": 50,
+  "alto": 40,
+  "partitionSizeX": 32,
+  "segundos": 0.0
+ },
+ "Room_Colosseum_01": {
+  "indice": 30,
+  "escena": "Room_Colosseum_01",
+  "ancho": 61,
+  "alto": 36,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Room_Colosseum_02": {
+  "indice": 31,
+  "escena": "Room_Colosseum_02",
+  "ancho": 170,
+  "alto": 70,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Room_Colosseum_Bronze": {
+  "indice": 32,
+  "escena": "Room_Colosseum_Bronze",
+  "ancho": 148,
+  "alto": 36,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Room_Colosseum_Silver": {
+  "indice": 33,
+  "escena": "Room_Colosseum_Silver",
+  "ancho": 148,
+  "alto": 36,
+  "partitionSizeX": 32,
+  "segundos": 0.2
+ },
+ "Room_Colosseum_Gold": {
+  "indice": 34,
+  "escena": "Room_Colosseum_Gold",
+  "ancho": 148,
+  "alto": 36,
+  "partitionSizeX": 32,
+  "segundos": 0.2
+ },
+ "Room_Colosseum_Spectate": {
+  "indice": 35,
+  "escena": "Room_Colosseum_Spectate",
+  "ancho": 180,
+  "alto": 36,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Room_Slug_Shrine": {
+  "indice": 36,
+  "escena": "Room_Slug_Shrine",
+  "ancho": 45,
+  "alto": 25,
+  "partitionSizeX": 32,
+  "segundos": 0.0
+ },
+ "Crossroads_01": {
+  "indice": 37,
+  "escena": "Crossroads_01",
+  "ancho": 100,
+  "alto": 42,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Crossroads_02": {
+  "indice": 38,
+  "escena": "Crossroads_02",
+  "ancho": 90,
+  "alto": 35,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Crossroads_03": {
+  "indice": 39,
+  "escena": "Crossroads_03",
+  "ancho": 30,
+  "alto": 72,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Crossroads_04": {
+  "indice": 40,
+  "escena": "Crossroads_04",
+  "ancho": 160,
+  "alto": 30,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Crossroads_05": {
+  "indice": 41,
+  "escena": "Crossroads_05",
+  "ancho": 75,
+  "alto": 25,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Crossroads_06": {
+  "indice": 42,
+  "escena": "Crossroads_06",
+  "ancho": 60,
+  "alto": 60,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Crossroads_07": {
+  "indice": 43,
+  "escena": "Crossroads_07",
+  "ancho": 43,
+  "alto": 115,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Crossroads_08": {
+  "indice": 44,
+  "escena": "Crossroads_08",
+  "ancho": 52,
+  "alto": 43,
+  "partitionSizeX": 32,
+  "segundos": 0.2
+ },
+ "Crossroads_09": {
+  "indice": 45,
+  "escena": "Crossroads_09",
+  "ancho": 86,
+  "alto": 25,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Crossroads_10": {
+  "indice": 46,
+  "escena": "Crossroads_10",
+  "ancho": 75,
+  "alto": 68,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Crossroads_10_preload": {
+  "indice": 47,
+  "escena": "Crossroads_10_preload",
+  "segundos": 0.0
+ },
+ "Crossroads_10_boss": {
+  "indice": 48,
+  "escena": "Crossroads_10_boss",
+  "segundos": 0.0
+ },
+ "Crossroads_10_boss_defeated": {
+  "indice": 49,
+  "escena": "Crossroads_10_boss_defeated",
+  "segundos": 0.0
+ },
+ "Crossroads_11_alt": {
+  "indice": 50,
+  "escena": "Crossroads_11_alt",
+  "ancho": 120,
+  "alto": 36,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Crossroads_12": {
+  "indice": 51,
+  "escena": "Crossroads_12",
+  "ancho": 70,
+  "alto": 24,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Crossroads_13": {
+  "indice": 52,
+  "escena": "Crossroads_13",
+  "ancho": 80,
+  "alto": 47,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Crossroads_14": {
+  "indice": 53,
+  "escena": "Crossroads_14",
+  "ancho": 33,
+  "alto": 48,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Crossroads_15": {
+  "indice": 54,
+  "escena": "Crossroads_15",
+  "ancho": 60,
+  "alto": 18,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Crossroads_16": {
+  "indice": 55,
+  "escena": "Crossroads_16",
+  "ancho": 76,
+  "alto": 27,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Crossroads_18": {
+  "indice": 56,
+  "escena": "Crossroads_18",
+  "ancho": 41,
+  "alto": 50,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Crossroads_19": {
+  "indice": 57,
+  "escena": "Crossroads_19",
+  "ancho": 50,
+  "alto": 45,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Crossroads_21": {
+  "indice": 58,
+  "escena": "Crossroads_21",
+  "ancho": 100,
+  "alto": 29,
+  "partitionSizeX": 32,
+  "segundos": 0.2
+ },
+ "Crossroads_22": {
+  "indice": 59,
+  "escena": "Crossroads_22",
+  "ancho": 105,
+  "alto": 35,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Crossroads_25": {
+  "indice": 60,
+  "escena": "Crossroads_25",
+  "ancho": 70,
+  "alto": 27,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Crossroads_27": {
+  "indice": 61,
+  "escena": "Crossroads_27",
+  "ancho": 30,
+  "alto": 72,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Crossroads_30": {
+  "indice": 62,
+  "escena": "Crossroads_30",
+  "ancho": 50,
+  "alto": 23,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Crossroads_31": {
+  "indice": 63,
+  "escena": "Crossroads_31",
+  "ancho": 69,
+  "alto": 23,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Crossroads_33": {
+  "indice": 64,
+  "escena": "Crossroads_33",
+  "ancho": 45,
+  "alto": 50,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Crossroads_35": {
+  "indice": 65,
+  "escena": "Crossroads_35",
+  "ancho": 70,
+  "alto": 75,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Crossroads_36": {
+  "indice": 66,
+  "escena": "Crossroads_36",
+  "ancho": 60,
+  "alto": 58,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Crossroads_37": {
+  "indice": 67,
+  "escena": "Crossroads_37",
+  "ancho": 110,
+  "alto": 30,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Crossroads_38": {
+  "indice": 68,
+  "escena": "Crossroads_38",
+  "ancho": 70,
+  "alto": 25,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Crossroads_39": {
+  "indice": 69,
+  "escena": "Crossroads_39",
+  "ancho": 88,
+  "alto": 25,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Crossroads_40": {
+  "indice": 70,
+  "escena": "Crossroads_40",
+  "ancho": 88,
+  "alto": 25,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Crossroads_42": {
+  "indice": 71,
+  "escena": "Crossroads_42",
+  "ancho": 110,
+  "alto": 25,
+  "partitionSizeX": 32,
+  "segundos": 0.2
+ },
+ "Crossroads_43": {
+  "indice": 72,
+  "escena": "Crossroads_43",
+  "ancho": 88,
+  "alto": 25,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Crossroads_45": {
+  "indice": 73,
+  "escena": "Crossroads_45",
+  "ancho": 70,
+  "alto": 50,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Crossroads_46": {
+  "indice": 74,
+  "escena": "Crossroads_46",
+  "ancho": 55,
+  "alto": 25,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Crossroads_46b": {
+  "indice": 75,
+  "escena": "Crossroads_46b",
+  "ancho": 55,
+  "alto": 25,
+  "partitionSizeX": 32,
+  "segundos": 0.0
+ },
+ "Crossroads_ShamanTemple": {
+  "indice": 76,
+  "escena": "Crossroads_ShamanTemple",
+  "ancho": 142,
+  "alto": 75,
+  "partitionSizeX": 32,
+  "segundos": 0.2
+ },
+ "Crossroads_47": {
+  "indice": 77,
+  "escena": "Crossroads_47",
+  "ancho": 47,
+  "alto": 19,
+  "partitionSizeX": 32,
+  "segundos": 0.0
+ },
+ "Crossroads_48": {
+  "indice": 78,
+  "escena": "Crossroads_48",
+  "ancho": 57,
+  "alto": 19,
+  "partitionSizeX": 32,
+  "segundos": 0.0
+ },
+ "Crossroads_49": {
+  "indice": 79,
+  "escena": "Crossroads_49",
+  "ancho": 30,
+  "alto": 176,
+  "partitionSizeX": 32,
+  "segundos": 0.0
+ },
+ "Crossroads_49b": {
+  "indice": 80,
+  "escena": "Crossroads_49b",
+  "ancho": 30,
+  "alto": 86,
+  "partitionSizeX": 32,
+  "segundos": 0.0
+ },
+ "Crossroads_50": {
+  "indice": 81,
+  "escena": "Crossroads_50",
+  "ancho": 260,
+  "alto": 60,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Crossroads_52": {
+  "indice": 82,
+  "escena": "Crossroads_52",
+  "ancho": 55,
+  "alto": 70,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Ruins_House_01": {
+  "indice": 83,
+  "escena": "Ruins_House_01",
+  "ancho": 50,
+  "alto": 25,
+  "partitionSizeX": 32,
+  "segundos": 0.0
+ },
+ "Ruins_House_02": {
+  "indice": 84,
+  "escena": "Ruins_House_02",
+  "ancho": 70,
+  "alto": 25,
+  "partitionSizeX": 32,
+  "segundos": 0.0
+ },
+ "Ruins_House_03": {
+  "indice": 85,
+  "escena": "Ruins_House_03",
+  "ancho": 61,
+  "alto": 70,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Ruins_Elevator": {
+  "indice": 86,
+  "escena": "Ruins_Elevator",
+  "ancho": 95,
+  "alto": 160,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Ruins_Bathhouse": {
+  "indice": 87,
+  "escena": "Ruins_Bathhouse",
+  "ancho": 80,
+  "alto": 50,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Ruins1_01": {
+  "indice": 88,
+  "escena": "Ruins1_01",
+  "ancho": 129,
+  "alto": 35,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Ruins1_02": {
+  "indice": 89,
+  "escena": "Ruins1_02",
+  "ancho": 60,
+  "alto": 76,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Ruins1_03": {
+  "indice": 90,
+  "escena": "Ruins1_03",
+  "ancho": 150,
+  "alto": 70,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Ruins1_04": {
+  "indice": 91,
+  "escena": "Ruins1_04",
+  "ancho": 150,
+  "alto": 60,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Ruins1_05": {
+  "indice": 92,
+  "escena": "Ruins1_05",
+  "ancho": 65,
+  "alto": 167,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Ruins1_05b": {
+  "indice": 93,
+  "escena": "Ruins1_05b",
+  "ancho": 65,
+  "alto": 35,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Ruins1_05c": {
+  "indice": 94,
+  "escena": "Ruins1_05c",
+  "ancho": 65,
+  "alto": 167,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Ruins1_06": {
+  "indice": 95,
+  "escena": "Ruins1_06",
+  "ancho": 100,
+  "alto": 40,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Ruins1_09": {
+  "indice": 96,
+  "escena": "Ruins1_09",
+  "ancho": 80,
+  "alto": 30,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Ruins1_17": {
+  "indice": 97,
+  "escena": "Ruins1_17",
+  "ancho": 90,
+  "alto": 70,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Ruins1_18": {
+  "indice": 98,
+  "escena": "Ruins1_18",
+  "ancho": 90,
+  "alto": 40,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Ruins1_23": {
+  "indice": 99,
+  "escena": "Ruins1_23",
+  "ancho": 50,
+  "alto": 87,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Ruins1_30": {
+  "indice": 100,
+  "escena": "Ruins1_30",
+  "ancho": 80,
+  "alto": 65,
+  "partitionSizeX": 32,
+  "segundos": 0.2
+ },
+ "Ruins1_24": {
+  "indice": 101,
+  "escena": "Ruins1_24",
+  "ancho": 70,
+  "alto": 60,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Ruins1_24_boss": {
+  "indice": 102,
+  "escena": "Ruins1_24_boss",
+  "segundos": 0.1
+ },
+ "Ruins1_24_boss_defeated": {
+  "indice": 103,
+  "escena": "Ruins1_24_boss_defeated",
+  "segundos": 0.1
+ },
+ "Ruins1_25": {
+  "indice": 104,
+  "escena": "Ruins1_25",
+  "ancho": 40,
+  "alto": 120,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Ruins1_27": {
+  "indice": 105,
+  "escena": "Ruins1_27",
+  "ancho": 80,
+  "alto": 47,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Ruins1_28": {
+  "indice": 106,
+  "escena": "Ruins1_28",
+  "ancho": 120,
+  "alto": 40,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Ruins1_29": {
+  "indice": 107,
+  "escena": "Ruins1_29",
+  "ancho": 47,
+  "alto": 19,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Ruins1_31": {
+  "indice": 108,
+  "escena": "Ruins1_31",
+  "ancho": 65,
+  "alto": 75,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Ruins1_31b": {
+  "indice": 109,
+  "escena": "Ruins1_31b",
+  "ancho": 65,
+  "alto": 75,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Ruins1_32": {
+  "indice": 110,
+  "escena": "Ruins1_32",
+  "ancho": 52,
+  "alto": 120,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Ruins2_01": {
+  "indice": 111,
+  "escena": "Ruins2_01",
+  "ancho": 80,
+  "alto": 90,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Ruins2_01_b": {
+  "indice": 112,
+  "escena": "Ruins2_01_b",
+  "ancho": 80,
+  "alto": 48,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Ruins2_03": {
+  "indice": 113,
+  "escena": "Ruins2_03",
+  "ancho": 80,
+  "alto": 124,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Ruins2_03b": {
+  "indice": 114,
+  "escena": "Ruins2_03b",
+  "ancho": 80,
+  "alto": 124,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Ruins2_03_boss": {
+  "indice": 115,
+  "escena": "Ruins2_03_boss",
+  "segundos": 0.0
+ },
+ "Ruins2_04": {
+  "indice": 116,
+  "escena": "Ruins2_04",
+  "ancho": 150,
+  "alto": 70,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Ruins2_05": {
+  "indice": 117,
+  "escena": "Ruins2_05",
+  "ancho": 55,
+  "alto": 84,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Ruins2_06": {
+  "indice": 118,
+  "escena": "Ruins2_06",
+  "ancho": 55,
+  "alto": 52,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Ruins2_07": {
+  "indice": 119,
+  "escena": "Ruins2_07",
+  "ancho": 130,
+  "alto": 20,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Ruins2_08": {
+  "indice": 120,
+  "escena": "Ruins2_08",
+  "ancho": 47,
+  "alto": 34,
+  "partitionSizeX": 32,
+  "segundos": 0.2
+ },
+ "Ruins2_09": {
+  "indice": 121,
+  "escena": "Ruins2_09",
+  "ancho": 80,
+  "alto": 25,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Ruins2_10": {
+  "indice": 122,
+  "escena": "Ruins2_10",
+  "ancho": 30,
+  "alto": 176,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Ruins2_10b": {
+  "indice": 123,
+  "escena": "Ruins2_10b",
+  "ancho": 30,
+  "alto": 185,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Ruins2_11": {
+  "indice": 124,
+  "escena": "Ruins2_11",
+  "ancho": 80,
+  "alto": 145,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Ruins2_11_b": {
+  "indice": 125,
+  "escena": "Ruins2_11_b",
+  "ancho": 80,
+  "alto": 145,
+  "partitionSizeX": 32,
+  "segundos": 0.2
+ },
+ "Ruins2_11_boss": {
+  "indice": 126,
+  "escena": "Ruins2_11_boss",
+  "segundos": 0.0
+ },
+ "Ruins2_Watcher_Room": {
+  "indice": 127,
+  "escena": "Ruins2_Watcher_Room",
+  "ancho": 80,
+  "alto": 160,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus1_01": {
+  "indice": 128,
+  "escena": "Fungus1_01",
+  "ancho": 170,
+  "alto": 30,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus1_01b": {
+  "indice": 129,
+  "escena": "Fungus1_01b",
+  "ancho": 45,
+  "alto": 45,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus1_02": {
+  "indice": 130,
+  "escena": "Fungus1_02",
+  "ancho": 46,
+  "alto": 71,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus1_03": {
+  "indice": 131,
+  "escena": "Fungus1_03",
+  "ancho": 80,
+  "alto": 35,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus1_04": {
+  "indice": 132,
+  "escena": "Fungus1_04",
+  "ancho": 95,
+  "alto": 50,
+  "partitionSizeX": 32,
+  "segundos": 0.2
+ },
+ "Fungus1_04_boss": {
+  "indice": 133,
+  "escena": "Fungus1_04_boss",
+  "segundos": 0.0
+ },
+ "Fungus1_05": {
+  "indice": 134,
+  "escena": "Fungus1_05",
+  "ancho": 31,
+  "alto": 85,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus1_06": {
+  "indice": 135,
+  "escena": "Fungus1_06",
+  "ancho": 170,
+  "alto": 30,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus1_07": {
+  "indice": 136,
+  "escena": "Fungus1_07",
+  "ancho": 70,
+  "alto": 58,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus1_08": {
+  "indice": 137,
+  "escena": "Fungus1_08",
+  "ancho": 80,
+  "alto": 55,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus1_09": {
+  "indice": 138,
+  "escena": "Fungus1_09",
+  "ancho": 250,
+  "alto": 34,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus1_10": {
+  "indice": 139,
+  "escena": "Fungus1_10",
+  "ancho": 180,
+  "alto": 25,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus1_11": {
+  "indice": 140,
+  "escena": "Fungus1_11",
+  "ancho": 55,
+  "alto": 69,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus1_12": {
+  "indice": 141,
+  "escena": "Fungus1_12",
+  "ancho": 32,
+  "alto": 67,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus1_13": {
+  "indice": 142,
+  "escena": "Fungus1_13",
+  "ancho": 220,
+  "alto": 47,
+  "partitionSizeX": 32,
+  "segundos": 0.2
+ },
+ "Fungus1_14": {
+  "indice": 143,
+  "escena": "Fungus1_14",
+  "ancho": 100,
+  "alto": 25,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus1_15": {
+  "indice": 144,
+  "escena": "Fungus1_15",
+  "ancho": 57,
+  "alto": 50,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus1_16_alt": {
+  "indice": 145,
+  "escena": "Fungus1_16_alt",
+  "ancho": 47,
+  "alto": 19,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus1_17": {
+  "indice": 146,
+  "escena": "Fungus1_17",
+  "ancho": 80,
+  "alto": 35,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus1_19": {
+  "indice": 147,
+  "escena": "Fungus1_19",
+  "ancho": 90,
+  "alto": 24,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus1_20_v02": {
+  "indice": 148,
+  "escena": "Fungus1_20_v02",
+  "ancho": 180,
+  "alto": 25,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus1_21": {
+  "indice": 149,
+  "escena": "Fungus1_21",
+  "ancho": 90,
+  "alto": 50,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus1_22": {
+  "indice": 150,
+  "escena": "Fungus1_22",
+  "ancho": 36,
+  "alto": 120,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus1_23": {
+  "indice": 151,
+  "escena": "Fungus1_23",
+  "ancho": 150,
+  "alto": 30,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus1_24": {
+  "indice": 152,
+  "escena": "Fungus1_24",
+  "ancho": 95,
+  "alto": 40,
+  "partitionSizeX": 32,
+  "segundos": 0.2
+ },
+ "Fungus1_25": {
+  "indice": 153,
+  "escena": "Fungus1_25",
+  "ancho": 90,
+  "alto": 25,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus1_26": {
+  "indice": 154,
+  "escena": "Fungus1_26",
+  "ancho": 110,
+  "alto": 65,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus1_28": {
+  "indice": 155,
+  "escena": "Fungus1_28",
+  "ancho": 150,
+  "alto": 70,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus1_29": {
+  "indice": 156,
+  "escena": "Fungus1_29",
+  "ancho": 85,
+  "alto": 34,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus1_30": {
+  "indice": 157,
+  "escena": "Fungus1_30",
+  "ancho": 100,
+  "alto": 32,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus1_31": {
+  "indice": 158,
+  "escena": "Fungus1_31",
+  "ancho": 36,
+  "alto": 133,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus1_32": {
+  "indice": 159,
+  "escena": "Fungus1_32",
+  "ancho": 82,
+  "alto": 40,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus1_34": {
+  "indice": 160,
+  "escena": "Fungus1_34",
+  "ancho": 120,
+  "alto": 35,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus1_35": {
+  "indice": 161,
+  "escena": "Fungus1_35",
+  "ancho": 120,
+  "alto": 37,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus1_36": {
+  "indice": 162,
+  "escena": "Fungus1_36",
+  "ancho": 30,
+  "alto": 25,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus1_37": {
+  "indice": 163,
+  "escena": "Fungus1_37",
+  "ancho": 45,
+  "alto": 25,
+  "partitionSizeX": 32,
+  "segundos": 0.0
+ },
+ "Fungus1_Slug": {
+  "indice": 164,
+  "escena": "Fungus1_Slug",
+  "ancho": 70,
+  "alto": 110,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus2_01": {
+  "indice": 165,
+  "escena": "Fungus2_01",
+  "ancho": 60,
+  "alto": 50,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus2_02": {
+  "indice": 166,
+  "escena": "Fungus2_02",
+  "ancho": 47,
+  "alto": 19,
+  "partitionSizeX": 32,
+  "segundos": 0.0
+ },
+ "Fungus2_03": {
+  "indice": 167,
+  "escena": "Fungus2_03",
+  "ancho": 130,
+  "alto": 80,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus2_04": {
+  "indice": 168,
+  "escena": "Fungus2_04",
+  "ancho": 36,
+  "alto": 76,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus2_05": {
+  "indice": 169,
+  "escena": "Fungus2_05",
+  "ancho": 75,
+  "alto": 30,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus2_06": {
+  "indice": 170,
+  "escena": "Fungus2_06",
+  "ancho": 36,
+  "alto": 160,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus2_07": {
+  "indice": 171,
+  "escena": "Fungus2_07",
+  "ancho": 70,
+  "alto": 40,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus2_08": {
+  "indice": 172,
+  "escena": "Fungus2_08",
+  "ancho": 30,
+  "alto": 70,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus2_09": {
+  "indice": 173,
+  "escena": "Fungus2_09",
+  "ancho": 70,
+  "alto": 25,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus2_10": {
+  "indice": 174,
+  "escena": "Fungus2_10",
+  "ancho": 70,
+  "alto": 75,
+  "partitionSizeX": 32,
+  "segundos": 0.2
+ },
+ "Fungus2_11": {
+  "indice": 175,
+  "escena": "Fungus2_11",
+  "ancho": 31,
+  "alto": 70,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus2_12": {
+  "indice": 176,
+  "escena": "Fungus2_12",
+  "ancho": 170,
+  "alto": 31,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus2_13": {
+  "indice": 177,
+  "escena": "Fungus2_13",
+  "ancho": 41,
+  "alto": 116,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus2_14": {
+  "indice": 178,
+  "escena": "Fungus2_14",
+  "ancho": 175,
+  "alto": 41,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus2_15": {
+  "indice": 179,
+  "escena": "Fungus2_15",
+  "ancho": 61,
+  "alto": 120,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus2_15_boss": {
+  "indice": 180,
+  "escena": "Fungus2_15_boss",
+  "segundos": 0.0
+ },
+ "Fungus2_15_boss_defeated": {
+  "indice": 181,
+  "escena": "Fungus2_15_boss_defeated",
+  "segundos": 0.0
+ },
+ "Fungus2_17": {
+  "indice": 182,
+  "escena": "Fungus2_17",
+  "ancho": 45,
+  "alto": 45,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus2_18": {
+  "indice": 183,
+  "escena": "Fungus2_18",
+  "ancho": 150,
+  "alto": 60,
+  "partitionSizeX": 32,
+  "segundos": 0.2
+ },
+ "Fungus2_19": {
+  "indice": 184,
+  "escena": "Fungus2_19",
+  "ancho": 60,
+  "alto": 25,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus2_20": {
+  "indice": 185,
+  "escena": "Fungus2_20",
+  "ancho": 63,
+  "alto": 51,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus2_21": {
+  "indice": 186,
+  "escena": "Fungus2_21",
+  "ancho": 150,
+  "alto": 55,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus2_23": {
+  "indice": 187,
+  "escena": "Fungus2_23",
+  "ancho": 90,
+  "alto": 70,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus2_25": {
+  "indice": 188,
+  "escena": "Fungus2_25",
+  "ancho": 170,
+  "alto": 35,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus2_26": {
+  "indice": 189,
+  "escena": "Fungus2_26",
+  "ancho": 60,
+  "alto": 24,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus2_28": {
+  "indice": 190,
+  "escena": "Fungus2_28",
+  "ancho": 100,
+  "alto": 29,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus2_29": {
+  "indice": 191,
+  "escena": "Fungus2_29",
+  "ancho": 94,
+  "alto": 68,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus2_30": {
+  "indice": 192,
+  "escena": "Fungus2_30",
+  "ancho": 80,
+  "alto": 140,
+  "partitionSizeX": 32,
+  "segundos": 0.2
+ },
+ "Fungus2_31": {
+  "indice": 193,
+  "escena": "Fungus2_31",
+  "ancho": 90,
+  "alto": 40,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus2_32": {
+  "indice": 194,
+  "escena": "Fungus2_32",
+  "ancho": 71,
+  "alto": 18,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus2_33": {
+  "indice": 195,
+  "escena": "Fungus2_33",
+  "ancho": 60,
+  "alto": 80,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus2_34": {
+  "indice": 196,
+  "escena": "Fungus2_34",
+  "ancho": 47,
+  "alto": 25,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus3_01": {
+  "indice": 197,
+  "escena": "Fungus3_01",
+  "ancho": 33,
+  "alto": 80,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus3_02": {
+  "indice": 198,
+  "escena": "Fungus3_02",
+  "ancho": 31,
+  "alto": 105,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus3_03": {
+  "indice": 199,
+  "escena": "Fungus3_03",
+  "ancho": 100,
+  "alto": 25,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus3_04": {
+  "indice": 200,
+  "escena": "Fungus3_04",
+  "ancho": 40,
+  "alto": 93,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus3_05": {
+  "indice": 201,
+  "escena": "Fungus3_05",
+  "ancho": 73,
+  "alto": 70,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus3_08": {
+  "indice": 202,
+  "escena": "Fungus3_08",
+  "ancho": 150,
+  "alto": 25,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus3_10": {
+  "indice": 203,
+  "escena": "Fungus3_10",
+  "ancho": 112,
+  "alto": 44,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus3_11": {
+  "indice": 204,
+  "escena": "Fungus3_11",
+  "ancho": 52,
+  "alto": 75,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus3_13": {
+  "indice": 205,
+  "escena": "Fungus3_13",
+  "ancho": 30,
+  "alto": 70,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus3_21": {
+  "indice": 206,
+  "escena": "Fungus3_21",
+  "ancho": 75,
+  "alto": 25,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus3_22": {
+  "indice": 207,
+  "escena": "Fungus3_22",
+  "ancho": 31,
+  "alto": 143,
+  "partitionSizeX": 32,
+  "segundos": 0.2
+ },
+ "Fungus3_23": {
+  "indice": 208,
+  "escena": "Fungus3_23",
+  "ancho": 100,
+  "alto": 50,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus3_23_boss": {
+  "indice": 209,
+  "escena": "Fungus3_23_boss",
+  "segundos": 0.0
+ },
+ "Fungus3_24": {
+  "indice": 210,
+  "escena": "Fungus3_24",
+  "ancho": 100,
+  "alto": 30,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus3_25": {
+  "indice": 211,
+  "escena": "Fungus3_25",
+  "ancho": 100,
+  "alto": 50,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus3_25b": {
+  "indice": 212,
+  "escena": "Fungus3_25b",
+  "ancho": 100,
+  "alto": 31,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus3_26": {
+  "indice": 213,
+  "escena": "Fungus3_26",
+  "ancho": 31,
+  "alto": 105,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus3_27": {
+  "indice": 214,
+  "escena": "Fungus3_27",
+  "ancho": 75,
+  "alto": 25,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus3_28": {
+  "indice": 215,
+  "escena": "Fungus3_28",
+  "ancho": 75,
+  "alto": 42,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus3_30": {
+  "indice": 216,
+  "escena": "Fungus3_30",
+  "ancho": 40,
+  "alto": 26,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus3_34": {
+  "indice": 217,
+  "escena": "Fungus3_34",
+  "ancho": 160,
+  "alto": 27,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus3_35": {
+  "indice": 218,
+  "escena": "Fungus3_35",
+  "ancho": 65,
+  "alto": 25,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus3_39": {
+  "indice": 219,
+  "escena": "Fungus3_39",
+  "ancho": 110,
+  "alto": 55,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus3_40": {
+  "indice": 220,
+  "escena": "Fungus3_40",
+  "ancho": 187,
+  "alto": 35,
+  "partitionSizeX": 32,
+  "segundos": 0.2
+ },
+ "Fungus3_40_boss": {
+  "indice": 221,
+  "escena": "Fungus3_40_boss",
+  "segundos": 0.0
+ },
+ "Fungus3_44": {
+  "indice": 222,
+  "escena": "Fungus3_44",
+  "ancho": 95,
+  "alto": 60,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus3_47": {
+  "indice": 223,
+  "escena": "Fungus3_47",
+  "ancho": 80,
+  "alto": 50,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus3_48": {
+  "indice": 224,
+  "escena": "Fungus3_48",
+  "ancho": 95,
+  "alto": 118,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus3_49": {
+  "indice": 225,
+  "escena": "Fungus3_49",
+  "ancho": 87,
+  "alto": 40,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus3_50": {
+  "indice": 226,
+  "escena": "Fungus3_50",
+  "ancho": 40,
+  "alto": 133,
+  "partitionSizeX": 32,
+  "segundos": 0.0
+ },
+ "Fungus3_archive": {
+  "indice": 227,
+  "escena": "Fungus3_archive",
+  "ancho": 100,
+  "alto": 40,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus3_archive_02": {
+  "indice": 228,
+  "escena": "Fungus3_archive_02",
+  "ancho": 105,
+  "alto": 195,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Fungus3_archive_02_boss": {
+  "indice": 229,
+  "escena": "Fungus3_archive_02_boss",
+  "segundos": 0.0
+ },
+ "Cliffs_01": {
+  "indice": 230,
+  "escena": "Cliffs_01",
+  "ancho": 140,
+  "alto": 170,
+  "partitionSizeX": 32,
+  "segundos": 0.2
+ },
+ "Cliffs_02": {
+  "indice": 231,
+  "escena": "Cliffs_02",
+  "ancho": 240,
+  "alto": 85,
+  "partitionSizeX": 32,
+  "segundos": 0.2
+ },
+ "Cliffs_02_boss": {
+  "indice": 232,
+  "escena": "Cliffs_02_boss",
+  "segundos": 0.0
+ },
+ "Cliffs_03": {
+  "indice": 233,
+  "escena": "Cliffs_03",
+  "ancho": 180,
+  "alto": 72,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Cliffs_04": {
+  "indice": 234,
+  "escena": "Cliffs_04",
+  "ancho": 85,
+  "alto": 60,
+  "partitionSizeX": 32,
+  "segundos": 0.2
+ },
+ "Cliffs_05": {
+  "indice": 235,
+  "escena": "Cliffs_05",
+  "ancho": 82,
+  "alto": 60,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Cliffs_06": {
+  "indice": 236,
+  "escena": "Cliffs_06",
+  "ancho": 100,
+  "alto": 25,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "RestingGrounds_02": {
+  "indice": 237,
+  "escena": "RestingGrounds_02",
+  "ancho": 129,
+  "alto": 25,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "RestingGrounds_02_boss": {
+  "indice": 238,
+  "escena": "RestingGrounds_02_boss",
+  "segundos": 0.0
+ },
+ "RestingGrounds_04": {
+  "indice": 239,
+  "escena": "RestingGrounds_04",
+  "ancho": 110,
+  "alto": 35,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "RestingGrounds_05": {
+  "indice": 240,
+  "escena": "RestingGrounds_05",
+  "ancho": 45,
+  "alto": 95,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "RestingGrounds_06": {
+  "indice": 241,
+  "escena": "RestingGrounds_06",
+  "ancho": 110,
+  "alto": 30,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "RestingGrounds_07": {
+  "indice": 242,
+  "escena": "RestingGrounds_07",
+  "ancho": 47,
+  "alto": 27,
+  "partitionSizeX": 32,
+  "segundos": 0.0
+ },
+ "RestingGrounds_08": {
+  "indice": 243,
+  "escena": "RestingGrounds_08",
+  "ancho": 220,
+  "alto": 80,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "RestingGrounds_09": {
+  "indice": 244,
+  "escena": "RestingGrounds_09",
+  "ancho": 47,
+  "alto": 19,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "RestingGrounds_10": {
+  "indice": 245,
+  "escena": "RestingGrounds_10",
+  "ancho": 230,
+  "alto": 30,
+  "partitionSizeX": 32,
+  "segundos": 0.2
+ },
+ "RestingGrounds_12": {
+  "indice": 246,
+  "escena": "RestingGrounds_12",
+  "ancho": 95,
+  "alto": 35,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "RestingGrounds_17": {
+  "indice": 247,
+  "escena": "RestingGrounds_17",
+  "ancho": 70,
+  "alto": 25,
+  "partitionSizeX": 32,
+  "segundos": 0.0
+ },
+ "Mines_01": {
+  "indice": 248,
+  "escena": "Mines_01",
+  "ancho": 32,
+  "alto": 60,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Mines_02": {
+  "indice": 249,
+  "escena": "Mines_02",
+  "ancho": 160,
+  "alto": 36,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Mines_03": {
+  "indice": 250,
+  "escena": "Mines_03",
+  "ancho": 45,
+  "alto": 80,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Mines_04": {
+  "indice": 251,
+  "escena": "Mines_04",
+  "ancho": 36,
+  "alto": 85,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Mines_05": {
+  "indice": 252,
+  "escena": "Mines_05",
+  "ancho": 35,
+  "alto": 74,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Mines_06": {
+  "indice": 253,
+  "escena": "Mines_06",
+  "ancho": 150,
+  "alto": 27,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Mines_07": {
+  "indice": 254,
+  "escena": "Mines_07",
+  "ancho": 120,
+  "alto": 19,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Mines_10": {
+  "indice": 255,
+  "escena": "Mines_10",
+  "ancho": 187,
+  "alto": 25,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Mines_11": {
+  "indice": 256,
+  "escena": "Mines_11",
+  "ancho": 43,
+  "alto": 65,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Mines_13": {
+  "indice": 257,
+  "escena": "Mines_13",
+  "ancho": 100,
+  "alto": 45,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Mines_16": {
+  "indice": 258,
+  "escena": "Mines_16",
+  "ancho": 66,
+  "alto": 35,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Mines_17": {
+  "indice": 259,
+  "escena": "Mines_17",
+  "ancho": 75,
+  "alto": 30,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Mines_18": {
+  "indice": 260,
+  "escena": "Mines_18",
+  "ancho": 65,
+  "alto": 30,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Mines_18_boss": {
+  "indice": 261,
+  "escena": "Mines_18_boss",
+  "segundos": 0.0
+ },
+ "Mines_19": {
+  "indice": 262,
+  "escena": "Mines_19",
+  "ancho": 60,
+  "alto": 35,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Mines_20": {
+  "indice": 263,
+  "escena": "Mines_20",
+  "ancho": 75,
+  "alto": 201,
+  "partitionSizeX": 32,
+  "segundos": 0.2
+ },
+ "Mines_23": {
+  "indice": 264,
+  "escena": "Mines_23",
+  "ancho": 180,
+  "alto": 40,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Mines_24": {
+  "indice": 265,
+  "escena": "Mines_24",
+  "ancho": 60,
+  "alto": 20,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Mines_25": {
+  "indice": 266,
+  "escena": "Mines_25",
+  "ancho": 70,
+  "alto": 130,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Mines_28": {
+  "indice": 267,
+  "escena": "Mines_28",
+  "ancho": 100,
+  "alto": 70,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Mines_29": {
+  "indice": 268,
+  "escena": "Mines_29",
+  "ancho": 45,
+  "alto": 65,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Mines_30": {
+  "indice": 269,
+  "escena": "Mines_30",
+  "ancho": 180,
+  "alto": 25,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Mines_31": {
+  "indice": 270,
+  "escena": "Mines_31",
+  "ancho": 257,
+  "alto": 65,
+  "partitionSizeX": 32,
+  "segundos": 0.2
+ },
+ "Mines_32": {
+  "indice": 271,
+  "escena": "Mines_32",
+  "ancho": 65,
+  "alto": 30,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Mines_33": {
+  "indice": 272,
+  "escena": "Mines_33",
+  "ancho": 100,
+  "alto": 25,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Mines_34": {
+  "indice": 273,
+  "escena": "Mines_34",
+  "ancho": 193,
+  "alto": 80,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Mines_35": {
+  "indice": 274,
+  "escena": "Mines_35",
+  "ancho": 114,
+  "alto": 80,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Mines_36": {
+  "indice": 275,
+  "escena": "Mines_36",
+  "ancho": 43,
+  "alto": 40,
+  "partitionSizeX": 32,
+  "segundos": 0.0
+ },
+ "Mines_37": {
+  "indice": 276,
+  "escena": "Mines_37",
+  "ancho": 75,
+  "alto": 65,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Deepnest_01": {
+  "indice": 277,
+  "escena": "Deepnest_01",
+  "ancho": 60,
+  "alto": 38,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Deepnest_01b": {
+  "indice": 278,
+  "escena": "Deepnest_01b",
+  "ancho": 60,
+  "alto": 84,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Deepnest_02": {
+  "indice": 279,
+  "escena": "Deepnest_02",
+  "ancho": 31,
+  "alto": 76,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Deepnest_03": {
+  "indice": 280,
+  "escena": "Deepnest_03",
+  "ancho": 60,
+  "alto": 113,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Deepnest_09": {
+  "indice": 281,
+  "escena": "Deepnest_09",
+  "ancho": 47,
+  "alto": 19,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Deepnest_10": {
+  "indice": 282,
+  "escena": "Deepnest_10",
+  "ancho": 75,
+  "alto": 150,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Deepnest_14": {
+  "indice": 283,
+  "escena": "Deepnest_14",
+  "ancho": 80,
+  "alto": 60,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Deepnest_16": {
+  "indice": 284,
+  "escena": "Deepnest_16",
+  "ancho": 97,
+  "alto": 60,
+  "partitionSizeX": 32,
+  "segundos": 0.2
+ },
+ "Deepnest_17": {
+  "indice": 285,
+  "escena": "Deepnest_17",
+  "ancho": 31,
+  "alto": 62,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Deepnest_26": {
+  "indice": 286,
+  "escena": "Deepnest_26",
+  "ancho": 250,
+  "alto": 50,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Deepnest_26b": {
+  "indice": 287,
+  "escena": "Deepnest_26b",
+  "ancho": 128,
+  "alto": 50,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Deepnest_30": {
+  "indice": 288,
+  "escena": "Deepnest_30",
+  "ancho": 120,
+  "alto": 160,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Deepnest_31": {
+  "indice": 289,
+  "escena": "Deepnest_31",
+  "ancho": 125,
+  "alto": 60,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Deepnest_32": {
+  "indice": 290,
+  "escena": "Deepnest_32",
+  "ancho": 180,
+  "alto": 26,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Deepnest_33": {
+  "indice": 291,
+  "escena": "Deepnest_33",
+  "ancho": 85,
+  "alto": 45,
+  "partitionSizeX": 32,
+  "segundos": 0.2
+ },
+ "Deepnest_34": {
+  "indice": 292,
+  "escena": "Deepnest_34",
+  "ancho": 150,
+  "alto": 50,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Deepnest_35": {
+  "indice": 293,
+  "escena": "Deepnest_35",
+  "ancho": 52,
+  "alto": 110,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Deepnest_36": {
+  "indice": 294,
+  "escena": "Deepnest_36",
+  "ancho": 80,
+  "alto": 28,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Deepnest_37": {
+  "indice": 295,
+  "escena": "Deepnest_37",
+  "ancho": 82,
+  "alto": 32,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Deepnest_38": {
+  "indice": 296,
+  "escena": "Deepnest_38",
+  "ancho": 205,
+  "alto": 42,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Deepnest_39": {
+  "indice": 297,
+  "escena": "Deepnest_39",
+  "ancho": 210,
+  "alto": 70,
+  "partitionSizeX": 32,
+  "segundos": 0.2
+ },
+ "Deepnest_40": {
+  "indice": 298,
+  "escena": "Deepnest_40",
+  "ancho": 150,
+  "alto": 60,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Deepnest_41": {
+  "indice": 299,
+  "escena": "Deepnest_41",
+  "ancho": 120,
+  "alto": 115,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Deepnest_42": {
+  "indice": 300,
+  "escena": "Deepnest_42",
+  "ancho": 40,
+  "alto": 146,
+  "partitionSizeX": 32,
+  "segundos": 0.2
+ },
+ "Deepnest_43": {
+  "indice": 301,
+  "escena": "Deepnest_43",
+  "ancho": 40,
+  "alto": 133,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Deepnest_44": {
+  "indice": 302,
+  "escena": "Deepnest_44",
+  "ancho": 150,
+  "alto": 60,
+  "partitionSizeX": 32,
+  "segundos": 0.2
+ },
+ "Deepnest_45_v02": {
+  "indice": 303,
+  "escena": "Deepnest_45_v02",
+  "ancho": 150,
+  "alto": 60,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Deepnest_Spider_Town": {
+  "indice": 304,
+  "escena": "Deepnest_Spider_Town",
+  "ancho": 120,
+  "alto": 170,
+  "partitionSizeX": 32,
+  "segundos": 0.2
+ },
+ "Room_spider_small": {
+  "indice": 305,
+  "escena": "Room_spider_small",
+  "ancho": 50,
+  "alto": 40,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Deepnest_East_01": {
+  "indice": 306,
+  "escena": "Deepnest_East_01",
+  "ancho": 49,
+  "alto": 85,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Deepnest_East_02": {
+  "indice": 307,
+  "escena": "Deepnest_East_02",
+  "ancho": 110,
+  "alto": 32,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Deepnest_East_03": {
+  "indice": 308,
+  "escena": "Deepnest_East_03",
+  "ancho": 80,
+  "alto": 150,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Deepnest_East_04": {
+  "indice": 309,
+  "escena": "Deepnest_East_04",
+  "ancho": 45,
+  "alto": 200,
+  "partitionSizeX": 32,
+  "segundos": 0.2
+ },
+ "Deepnest_East_06": {
+  "indice": 310,
+  "escena": "Deepnest_East_06",
+  "ancho": 351,
+  "alto": 43,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Deepnest_East_07": {
+  "indice": 311,
+  "escena": "Deepnest_East_07",
+  "ancho": 90,
+  "alto": 190,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Deepnest_East_08": {
+  "indice": 312,
+  "escena": "Deepnest_East_08",
+  "ancho": 120,
+  "alto": 40,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Deepnest_East_09": {
+  "indice": 313,
+  "escena": "Deepnest_East_09",
+  "ancho": 200,
+  "alto": 50,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Deepnest_East_10": {
+  "indice": 314,
+  "escena": "Deepnest_East_10",
+  "ancho": 46,
+  "alto": 28,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Deepnest_East_11": {
+  "indice": 315,
+  "escena": "Deepnest_East_11",
+  "ancho": 110,
+  "alto": 130,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Deepnest_East_12": {
+  "indice": 316,
+  "escena": "Deepnest_East_12",
+  "ancho": 120,
+  "alto": 35,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Deepnest_East_13": {
+  "indice": 317,
+  "escena": "Deepnest_East_13",
+  "ancho": 60,
+  "alto": 30,
+  "partitionSizeX": 32,
+  "segundos": 0.0
+ },
+ "Deepnest_East_14": {
+  "indice": 318,
+  "escena": "Deepnest_East_14",
+  "ancho": 160,
+  "alto": 70,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Deepnest_East_14b": {
+  "indice": 319,
+  "escena": "Deepnest_East_14b",
+  "ancho": 90,
+  "alto": 70,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Deepnest_East_15": {
+  "indice": 320,
+  "escena": "Deepnest_East_15",
+  "ancho": 42,
+  "alto": 28,
+  "partitionSizeX": 32,
+  "segundos": 0.0
+ },
+ "Deepnest_East_16": {
+  "indice": 321,
+  "escena": "Deepnest_East_16",
+  "ancho": 65,
+  "alto": 28,
+  "partitionSizeX": 32,
+  "segundos": 0.2
+ },
+ "Deepnest_East_17": {
+  "indice": 322,
+  "escena": "Deepnest_East_17",
+  "ancho": 43,
+  "alto": 315,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Deepnest_East_18": {
+  "indice": 323,
+  "escena": "Deepnest_East_18",
+  "ancho": 110,
+  "alto": 41,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Deepnest_East_Hornet": {
+  "indice": 324,
+  "escena": "Deepnest_East_Hornet",
+  "ancho": 68,
+  "alto": 100,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Deepnest_East_Hornet_boss": {
+  "indice": 325,
+  "escena": "Deepnest_East_Hornet_boss",
+  "segundos": 0.0
+ },
+ "Room_Wyrm": {
+  "indice": 326,
+  "escena": "Room_Wyrm",
+  "ancho": 108,
+  "alto": 40,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Abyss_01": {
+  "indice": 327,
+  "escena": "Abyss_01",
+  "ancho": 45,
+  "alto": 176,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Abyss_02": {
+  "indice": 328,
+  "escena": "Abyss_02",
+  "ancho": 170,
+  "alto": 42,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Abyss_03": {
+  "indice": 329,
+  "escena": "Abyss_03",
+  "ancho": 130,
+  "alto": 25,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Abyss_03_b": {
+  "indice": 330,
+  "escena": "Abyss_03_b",
+  "ancho": 75,
+  "alto": 25,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Abyss_03_c": {
+  "indice": 331,
+  "escena": "Abyss_03_c",
+  "ancho": 150,
+  "alto": 25,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Abyss_04": {
+  "indice": 332,
+  "escena": "Abyss_04",
+  "ancho": 100,
+  "alto": 90,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Abyss_05": {
+  "indice": 333,
+  "escena": "Abyss_05",
+  "ancho": 200,
+  "alto": 90,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Abyss_06_Core": {
+  "indice": 334,
+  "escena": "Abyss_06_Core",
+  "ancho": 100,
+  "alto": 270,
+  "partitionSizeX": 32,
+  "segundos": 0.2
+ },
+ "Abyss_08": {
+  "indice": 335,
+  "escena": "Abyss_08",
+  "ancho": 110,
+  "alto": 100,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Abyss_09": {
+  "indice": 336,
+  "escena": "Abyss_09",
+  "ancho": 260,
+  "alto": 120,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Abyss_10": {
+  "indice": 337,
+  "escena": "Abyss_10",
+  "ancho": 121,
+  "alto": 55,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Abyss_12": {
+  "indice": 338,
+  "escena": "Abyss_12",
+  "ancho": 180,
+  "alto": 30,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Abyss_15": {
+  "indice": 339,
+  "escena": "Abyss_15",
+  "ancho": 165,
+  "alto": 110,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Abyss_16": {
+  "indice": 340,
+  "escena": "Abyss_16",
+  "ancho": 100,
+  "alto": 30,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Abyss_17": {
+  "indice": 341,
+  "escena": "Abyss_17",
+  "ancho": 170,
+  "alto": 60,
+  "partitionSizeX": 32,
+  "segundos": 0.2
+ },
+ "Abyss_18": {
+  "indice": 342,
+  "escena": "Abyss_18",
+  "ancho": 200,
+  "alto": 30,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Abyss_19": {
+  "indice": 343,
+  "escena": "Abyss_19",
+  "ancho": 160,
+  "alto": 94,
+  "partitionSizeX": 32,
+  "segundos": 0.2
+ },
+ "Abyss_20": {
+  "indice": 344,
+  "escena": "Abyss_20",
+  "ancho": 180,
+  "alto": 70,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Abyss_21": {
+  "indice": 345,
+  "escena": "Abyss_21",
+  "ancho": 170,
+  "alto": 265,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Abyss_22": {
+  "indice": 346,
+  "escena": "Abyss_22",
+  "ancho": 85,
+  "alto": 34,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Abyss_Lighthouse_room": {
+  "indice": 347,
+  "escena": "Abyss_Lighthouse_room",
+  "ancho": 50,
+  "alto": 35,
+  "partitionSizeX": 32,
+  "segundos": 0.0
+ },
+ "Room_Queen": {
+  "indice": 348,
+  "escena": "Room_Queen",
+  "ancho": 94,
+  "alto": 55,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Waterways_01": {
+  "indice": 349,
+  "escena": "Waterways_01",
+  "ancho": 152,
+  "alto": 47,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Waterways_02": {
+  "indice": 350,
+  "escena": "Waterways_02",
+  "ancho": 240,
+  "alto": 45,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Waterways_03": {
+  "indice": 351,
+  "escena": "Waterways_03",
+  "ancho": 110,
+  "alto": 25,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Waterways_04": {
+  "indice": 352,
+  "escena": "Waterways_04",
+  "ancho": 154,
+  "alto": 43,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Waterways_04b": {
+  "indice": 353,
+  "escena": "Waterways_04b",
+  "ancho": 130,
+  "alto": 50,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Waterways_05": {
+  "indice": 354,
+  "escena": "Waterways_05",
+  "ancho": 120,
+  "alto": 48,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Waterways_05_boss": {
+  "indice": 355,
+  "escena": "Waterways_05_boss",
+  "segundos": 0.0
+ },
+ "Waterways_06": {
+  "indice": 356,
+  "escena": "Waterways_06",
+  "ancho": 140,
+  "alto": 50,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Waterways_07": {
+  "indice": 357,
+  "escena": "Waterways_07",
+  "segundos": 0.1
+ },
+ "Waterways_08": {
+  "indice": 358,
+  "escena": "Waterways_08",
+  "ancho": 140,
+  "alto": 60,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Waterways_09": {
+  "indice": 359,
+  "escena": "Waterways_09",
+  "ancho": 50,
+  "alto": 46,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Waterways_12": {
+  "indice": 360,
+  "escena": "Waterways_12",
+  "ancho": 80,
+  "alto": 35,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Waterways_12_boss": {
+  "indice": 361,
+  "escena": "Waterways_12_boss",
+  "segundos": 0.0
+ },
+ "Waterways_13": {
+  "indice": 362,
+  "escena": "Waterways_13",
+  "ancho": 125,
+  "alto": 105,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Waterways_14": {
+  "indice": 363,
+  "escena": "Waterways_14",
+  "ancho": 260,
+  "alto": 50,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Waterways_15": {
+  "indice": 364,
+  "escena": "Waterways_15",
+  "ancho": 60,
+  "alto": 25,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "White_Palace_01": {
+  "indice": 365,
+  "escena": "White_Palace_01",
+  "ancho": 200,
+  "alto": 140,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "White_Palace_02": {
+  "indice": 366,
+  "escena": "White_Palace_02",
+  "ancho": 160,
+  "alto": 90,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "White_Palace_03_hub": {
+  "indice": 367,
+  "escena": "White_Palace_03_hub",
+  "ancho": 100,
+  "alto": 140,
+  "partitionSizeX": 32,
+  "segundos": 0.2
+ },
+ "White_Palace_04": {
+  "indice": 368,
+  "escena": "White_Palace_04",
+  "ancho": 200,
+  "alto": 78,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "White_Palace_05": {
+  "indice": 369,
+  "escena": "White_Palace_05",
+  "ancho": 156,
+  "alto": 160,
+  "partitionSizeX": 32,
+  "segundos": 0.2
+ },
+ "White_Palace_06": {
+  "indice": 370,
+  "escena": "White_Palace_06",
+  "ancho": 50,
+  "alto": 75,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "White_Palace_07": {
+  "indice": 371,
+  "escena": "White_Palace_07",
+  "ancho": 160,
+  "alto": 140,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "White_Palace_08": {
+  "indice": 372,
+  "escena": "White_Palace_08",
+  "ancho": 160,
+  "alto": 45,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "White_Palace_09": {
+  "indice": 373,
+  "escena": "White_Palace_09",
+  "ancho": 150,
+  "alto": 150,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "White_Palace_11": {
+  "indice": 374,
+  "escena": "White_Palace_11",
+  "ancho": 180,
+  "alto": 90,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "White_Palace_12": {
+  "indice": 375,
+  "escena": "White_Palace_12",
+  "ancho": 74,
+  "alto": 220,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "White_Palace_13": {
+  "indice": 376,
+  "escena": "White_Palace_13",
+  "ancho": 175,
+  "alto": 250,
+  "partitionSizeX": 32,
+  "segundos": 0.3
+ },
+ "White_Palace_14": {
+  "indice": 377,
+  "escena": "White_Palace_14",
+  "ancho": 200,
+  "alto": 150,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "White_Palace_15": {
+  "indice": 378,
+  "escena": "White_Palace_15",
+  "ancho": 70,
+  "alto": 130,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "White_Palace_16": {
+  "indice": 379,
+  "escena": "White_Palace_16",
+  "ancho": 200,
+  "alto": 160,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "White_Palace_17": {
+  "indice": 380,
+  "escena": "White_Palace_17",
+  "ancho": 120,
+  "alto": 115,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "White_Palace_18": {
+  "indice": 381,
+  "escena": "White_Palace_18",
+  "ancho": 300,
+  "alto": 108,
+  "partitionSizeX": 32,
+  "segundos": 0.2
+ },
+ "White_Palace_19": {
+  "indice": 382,
+  "escena": "White_Palace_19",
+  "ancho": 180,
+  "alto": 168,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "White_Palace_20": {
+  "indice": 383,
+  "escena": "White_Palace_20",
+  "ancho": 300,
+  "alto": 182,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Hive_01": {
+  "indice": 384,
+  "escena": "Hive_01",
+  "ancho": 120,
+  "alto": 62,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Hive_02": {
+  "indice": 385,
+  "escena": "Hive_02",
+  "ancho": 206,
+  "alto": 87,
+  "partitionSizeX": 32,
+  "segundos": 0.2
+ },
+ "Hive_03": {
+  "indice": 386,
+  "escena": "Hive_03",
+  "ancho": 140,
+  "alto": 150,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Hive_03_c": {
+  "indice": 387,
+  "escena": "Hive_03_c",
+  "ancho": 140,
+  "alto": 110,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Hive_04": {
+  "indice": 388,
+  "escena": "Hive_04",
+  "ancho": 220,
+  "alto": 152,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Hive_05": {
+  "indice": 389,
+  "escena": "Hive_05",
+  "ancho": 120,
+  "alto": 60,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Grimm_Divine": {
+  "indice": 390,
+  "escena": "Grimm_Divine",
+  "ancho": 35,
+  "alto": 25,
+  "partitionSizeX": 32,
+  "segundos": 0.0
+ },
+ "Grimm_Main_Tent": {
+  "indice": 391,
+  "escena": "Grimm_Main_Tent",
+  "ancho": 190,
+  "alto": 60,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Grimm_Main_Tent_boss": {
+  "indice": 392,
+  "escena": "Grimm_Main_Tent_boss",
+  "segundos": 0.1
+ },
+ "Grimm_Nightmare": {
+  "indice": 393,
+  "escena": "Grimm_Nightmare",
+  "ancho": 250,
+  "alto": 35,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Dream_Nailcollection": {
+  "indice": 394,
+  "escena": "Dream_Nailcollection",
+  "ancho": 300,
+  "alto": 80,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Dream_01_False_Knight": {
+  "indice": 395,
+  "escena": "Dream_01_False_Knight",
+  "ancho": 160,
+  "alto": 68,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Dream_02_Mage_Lord": {
+  "indice": 396,
+  "escena": "Dream_02_Mage_Lord",
+  "ancho": 110,
+  "alto": 60,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Dream_03_Infected_Knight": {
+  "indice": 397,
+  "escena": "Dream_03_Infected_Knight",
+  "ancho": 80,
+  "alto": 110,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Dream_04_White_Defender": {
+  "indice": 398,
+  "escena": "Dream_04_White_Defender",
+  "ancho": 120,
+  "alto": 48,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Dream_Mighty_Zote": {
+  "indice": 399,
+  "escena": "Dream_Mighty_Zote",
+  "ancho": 55,
+  "alto": 150,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Dream_Guardian_Hegemol": {
+  "indice": 400,
+  "escena": "Dream_Guardian_Hegemol",
+  "ancho": 90,
+  "alto": 60,
+  "partitionSizeX": 32,
+  "segundos": 0.0
+ },
+ "Dream_Guardian_Lurien": {
+  "indice": 401,
+  "escena": "Dream_Guardian_Lurien",
+  "ancho": 90,
+  "alto": 60,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Dream_Guardian_Monomon": {
+  "indice": 402,
+  "escena": "Dream_Guardian_Monomon",
+  "ancho": 90,
+  "alto": 60,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Cutscene_Boss_Door": {
+  "indice": 403,
+  "escena": "Cutscene_Boss_Door",
+  "ancho": 32,
+  "alto": 32,
+  "partitionSizeX": 32,
+  "segundos": 0.0
+ },
+ "Dream_Backer_Shrine": {
+  "indice": 404,
+  "escena": "Dream_Backer_Shrine",
+  "ancho": 118,
+  "alto": 70,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Dream_Room_Believer_Shrine": {
+  "indice": 405,
+  "escena": "Dream_Room_Believer_Shrine",
+  "ancho": 118,
+  "alto": 80,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Dream_Abyss": {
+  "indice": 406,
+  "escena": "Dream_Abyss",
+  "ancho": 100,
+  "alto": 270,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Dream_Final_Boss": {
+  "indice": 407,
+  "escena": "Dream_Final_Boss",
+  "ancho": 90,
+  "alto": 200,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Room_Final_Boss_Atrium": {
+  "indice": 408,
+  "escena": "Room_Final_Boss_Atrium",
+  "ancho": 250,
+  "alto": 40,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Room_Final_Boss_Core": {
+  "indice": 409,
+  "escena": "Room_Final_Boss_Core",
+  "ancho": 85,
+  "alto": 40,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "Cinematic_Ending_A": {
+  "indice": 410,
+  "escena": "Cinematic_Ending_A",
+  "segundos": 0.0
+ },
+ "Cinematic_Ending_B": {
+  "indice": 411,
+  "escena": "Cinematic_Ending_B",
+  "segundos": 0.0
+ },
+ "Cinematic_Ending_C": {
+  "indice": 412,
+  "escena": "Cinematic_Ending_C",
+  "segundos": 0.0
+ },
+ "Cinematic_Ending_D": {
+  "indice": 413,
+  "escena": "Cinematic_Ending_D",
+  "segundos": 0.0
+ },
+ "Cinematic_Ending_E": {
+  "indice": 414,
+  "escena": "Cinematic_Ending_E",
+  "segundos": 0.0
+ },
+ "End_Credits": {
+  "indice": 415,
+  "escena": "End_Credits",
+  "segundos": 0.0
+ },
+ "Cinematic_MrMushroom": {
+  "indice": 416,
+  "escena": "Cinematic_MrMushroom",
+  "segundos": 0.0
+ },
+ "Menu_Credits": {
+  "indice": 417,
+  "escena": "Menu_Credits",
+  "segundos": 0.0
+ },
+ "End_Game_Completion": {
+  "indice": 418,
+  "escena": "End_Game_Completion",
+  "segundos": 0.0
+ },
+ "PermaDeath": {
+  "indice": 419,
+  "escena": "PermaDeath",
+  "segundos": 0.0
+ },
+ "_test_cocoon_2": {
+  "indice": 420,
+  "escena": "_test_cocoon_2",
+  "ancho": 32,
+  "alto": 32,
+  "partitionSizeX": 32,
+  "segundos": 0.0
+ },
+ "PermaDeath_Unlock": {
+  "indice": 421,
+  "escena": "PermaDeath_Unlock",
+  "segundos": 0.0
+ },
+ "_test_cocoon_1": {
+  "indice": 422,
+  "escena": "_test_cocoon_1",
+  "ancho": 32,
+  "alto": 32,
+  "partitionSizeX": 32,
+  "segundos": 0.0
+ },
+ "GG_Waterways": {
+  "indice": 423,
+  "escena": "GG_Waterways",
+  "ancho": 200,
+  "alto": 97,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "GG_Atrium": {
+  "indice": 424,
+  "escena": "GG_Atrium",
+  "segundos": 0.1
+ },
+ "GG_Broken_Vessel": {
+  "indice": 425,
+  "escena": "GG_Broken_Vessel",
+  "ancho": 160,
+  "alto": 94,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "GG_Brooding_Mawlek": {
+  "indice": 426,
+  "escena": "GG_Brooding_Mawlek",
+  "ancho": 86,
+  "alto": 26,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "GG_Collector": {
+  "indice": 427,
+  "escena": "GG_Collector",
+  "ancho": 80,
+  "alto": 145,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "GG_Crystal_Guardian": {
+  "indice": 428,
+  "escena": "GG_Crystal_Guardian",
+  "ancho": 65,
+  "alto": 30,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "GG_Crystal_Guardian_2": {
+  "indice": 429,
+  "escena": "GG_Crystal_Guardian_2",
+  "ancho": 65,
+  "alto": 30,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "GG_Dung_Defender": {
+  "indice": 430,
+  "escena": "GG_Dung_Defender",
+  "ancho": 120,
+  "alto": 48,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "GG_Failed_Champion": {
+  "indice": 431,
+  "escena": "GG_Failed_Champion",
+  "ancho": 160,
+  "alto": 68,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "GG_False_Knight": {
+  "indice": 432,
+  "escena": "GG_False_Knight",
+  "ancho": 75,
+  "alto": 68,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "GG_Flukemarm": {
+  "indice": 433,
+  "escena": "GG_Flukemarm",
+  "ancho": 80,
+  "alto": 35,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "GG_Ghost_Galien": {
+  "indice": 434,
+  "escena": "GG_Ghost_Galien",
+  "ancho": 150,
+  "alto": 60,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "GG_Ghost_Gorb": {
+  "indice": 435,
+  "escena": "GG_Ghost_Gorb",
+  "ancho": 240,
+  "alto": 85,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "GG_Ghost_Hu": {
+  "indice": 436,
+  "escena": "GG_Ghost_Hu",
+  "ancho": 71,
+  "alto": 18,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "GG_Ghost_Markoth": {
+  "indice": 437,
+  "escena": "GG_Ghost_Markoth",
+  "ancho": 46,
+  "alto": 28,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "GG_Ghost_Marmu": {
+  "indice": 438,
+  "escena": "GG_Ghost_Marmu",
+  "ancho": 187,
+  "alto": 35,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "GG_Ghost_No_Eyes": {
+  "indice": 439,
+  "escena": "GG_Ghost_No_Eyes",
+  "ancho": 120,
+  "alto": 37,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "GG_Ghost_Xero": {
+  "indice": 440,
+  "escena": "GG_Ghost_Xero",
+  "ancho": 129,
+  "alto": 25,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "GG_God_Tamer": {
+  "indice": 441,
+  "escena": "GG_God_Tamer",
+  "ancho": 148,
+  "alto": 36,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "GG_Grey_Prince_Zote": {
+  "indice": 442,
+  "escena": "GG_Grey_Prince_Zote",
+  "ancho": 55,
+  "alto": 150,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "GG_Grimm": {
+  "indice": 443,
+  "escena": "GG_Grimm",
+  "ancho": 190,
+  "alto": 60,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "GG_Grimm_Nightmare": {
+  "indice": 444,
+  "escena": "GG_Grimm_Nightmare",
+  "ancho": 250,
+  "alto": 35,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "GG_Gruz_Mother": {
+  "indice": 445,
+  "escena": "GG_Gruz_Mother",
+  "ancho": 160,
+  "alto": 30,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "GG_Hive_Knight": {
+  "indice": 446,
+  "escena": "GG_Hive_Knight",
+  "ancho": 120,
+  "alto": 60,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "GG_Hollow_Knight": {
+  "indice": 447,
+  "escena": "GG_Hollow_Knight",
+  "ancho": 85,
+  "alto": 40,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "GG_Hornet_1": {
+  "indice": 448,
+  "escena": "GG_Hornet_1",
+  "ancho": 95,
+  "alto": 50,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "GG_Hornet_2": {
+  "indice": 449,
+  "escena": "GG_Hornet_2",
+  "ancho": 68,
+  "alto": 100,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "GG_Lost_Kin": {
+  "indice": 450,
+  "escena": "GG_Lost_Kin",
+  "ancho": 80,
+  "alto": 110,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "GG_Lurker": {
+  "indice": 451,
+  "escena": "GG_Lurker",
+  "ancho": 250,
+  "alto": 140,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "GG_Mantis_Lords": {
+  "indice": 452,
+  "escena": "GG_Mantis_Lords",
+  "ancho": 61,
+  "alto": 120,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "GG_Mega_Moss_Charger": {
+  "indice": 453,
+  "escena": "GG_Mega_Moss_Charger",
+  "ancho": 85,
+  "alto": 34,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "GG_Nailmasters": {
+  "indice": 454,
+  "escena": "GG_Nailmasters",
+  "ancho": 90,
+  "alto": 80,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "GG_Nosk": {
+  "indice": 455,
+  "escena": "GG_Nosk",
+  "ancho": 180,
+  "alto": 26,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "GG_Oblobbles": {
+  "indice": 456,
+  "escena": "GG_Oblobbles",
+  "ancho": 148,
+  "alto": 36,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "GG_Painter": {
+  "indice": 457,
+  "escena": "GG_Painter",
+  "ancho": 90,
+  "alto": 80,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "GG_Pipeway": {
+  "indice": 458,
+  "escena": "GG_Pipeway",
+  "ancho": 150,
+  "alto": 51,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "GG_Radiance": {
+  "indice": 459,
+  "escena": "GG_Radiance",
+  "ancho": 90,
+  "alto": 200,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "GG_Sly": {
+  "indice": 460,
+  "escena": "GG_Sly",
+  "ancho": 90,
+  "alto": 80,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "GG_Soul_Master": {
+  "indice": 461,
+  "escena": "GG_Soul_Master",
+  "ancho": 70,
+  "alto": 60,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "GG_Soul_Tyrant": {
+  "indice": 462,
+  "escena": "GG_Soul_Tyrant",
+  "ancho": 110,
+  "alto": 60,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "GG_Spa": {
+  "indice": 463,
+  "escena": "GG_Spa",
+  "ancho": 160,
+  "alto": 30,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "GG_Traitor_Lord": {
+  "indice": 464,
+  "escena": "GG_Traitor_Lord",
+  "ancho": 100,
+  "alto": 50,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "GG_Unlock": {
+  "indice": 465,
+  "escena": "GG_Unlock",
+  "segundos": 0.0
+ },
+ "GG_Uumuu": {
+  "indice": 466,
+  "escena": "GG_Uumuu",
+  "ancho": 105,
+  "alto": 195,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "GG_Vengefly": {
+  "indice": 467,
+  "escena": "GG_Vengefly",
+  "ancho": 180,
+  "alto": 25,
+  "partitionSizeX": 32,
+  "segundos": 0.0
+ },
+ "GG_Watcher_Knights": {
+  "indice": 468,
+  "escena": "GG_Watcher_Knights",
+  "ancho": 80,
+  "alto": 124,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "GG_White_Defender": {
+  "indice": 469,
+  "escena": "GG_White_Defender",
+  "ancho": 120,
+  "alto": 48,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "GG_Workshop": {
+  "indice": 470,
+  "escena": "GG_Workshop",
+  "segundos": 0.3
+ },
+ "Room_GG_Shortcut": {
+  "indice": 471,
+  "escena": "Room_GG_Shortcut",
+  "ancho": 120,
+  "alto": 108,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "GG_End_Sequence": {
+  "indice": 472,
+  "escena": "GG_End_Sequence",
+  "ancho": 32,
+  "alto": 32,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "GG_Atrium_Roof": {
+  "indice": 473,
+  "escena": "GG_Atrium_Roof",
+  "ancho": 160,
+  "alto": 110,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "GG_Blue_Room": {
+  "indice": 474,
+  "escena": "GG_Blue_Room",
+  "ancho": 160,
+  "alto": 30,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "GG_Engine": {
+  "indice": 475,
+  "escena": "GG_Engine",
+  "ancho": 160,
+  "alto": 30,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "GG_Engine_Prime": {
+  "indice": 476,
+  "escena": "GG_Engine_Prime",
+  "ancho": 160,
+  "alto": 30,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "GG_Engine_Root": {
+  "indice": 477,
+  "escena": "GG_Engine_Root",
+  "ancho": 160,
+  "alto": 30,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "GG_Mage_Knight": {
+  "indice": 478,
+  "escena": "GG_Mage_Knight",
+  "ancho": 90,
+  "alto": 80,
+  "partitionSizeX": 32,
+  "segundos": 0.0
+ },
+ "GG_Vengefly_V": {
+  "indice": 479,
+  "escena": "GG_Vengefly_V",
+  "ancho": 180,
+  "alto": 25,
+  "partitionSizeX": 32,
+  "segundos": 0.0
+ },
+ "GG_Entrance_Cutscene": {
+  "indice": 480,
+  "escena": "GG_Entrance_Cutscene",
+  "segundos": 0.0
+ },
+ "GG_Mighty_Zote": {
+  "indice": 481,
+  "escena": "GG_Mighty_Zote",
+  "ancho": 148,
+  "alto": 36,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "GG_Land_of_Storms": {
+  "indice": 482,
+  "escena": "GG_Land_of_Storms",
+  "segundos": 0.1
+ },
+ "GG_Boss_Door_Entrance": {
+  "indice": 483,
+  "escena": "GG_Boss_Door_Entrance",
+  "segundos": 0.0
+ },
+ "GG_Gruz_Mother_V": {
+  "indice": 484,
+  "escena": "GG_Gruz_Mother_V",
+  "ancho": 160,
+  "alto": 30,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "GG_Brooding_Mawlek_V": {
+  "indice": 485,
+  "escena": "GG_Brooding_Mawlek_V",
+  "ancho": 86,
+  "alto": 26,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "GG_Mantis_Lords_V": {
+  "indice": 486,
+  "escena": "GG_Mantis_Lords_V",
+  "ancho": 61,
+  "alto": 120,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "GG_Nosk_Hornet": {
+  "indice": 487,
+  "escena": "GG_Nosk_Hornet",
+  "ancho": 180,
+  "alto": 25,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "GG_Uumuu_V": {
+  "indice": 488,
+  "escena": "GG_Uumuu_V",
+  "ancho": 105,
+  "alto": 195,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "GG_Ghost_Gorb_V": {
+  "indice": 489,
+  "escena": "GG_Ghost_Gorb_V",
+  "ancho": 240,
+  "alto": 85,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "GG_Ghost_Markoth_V": {
+  "indice": 490,
+  "escena": "GG_Ghost_Markoth_V",
+  "ancho": 46,
+  "alto": 28,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "GG_Ghost_Marmu_V": {
+  "indice": 491,
+  "escena": "GG_Ghost_Marmu_V",
+  "ancho": 187,
+  "alto": 35,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "GG_Ghost_No_Eyes_V": {
+  "indice": 492,
+  "escena": "GG_Ghost_No_Eyes_V",
+  "ancho": 120,
+  "alto": 37,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "GG_Ghost_Xero_V": {
+  "indice": 493,
+  "escena": "GG_Ghost_Xero_V",
+  "ancho": 129,
+  "alto": 25,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "GG_Mage_Knight_V": {
+  "indice": 494,
+  "escena": "GG_Mage_Knight_V",
+  "ancho": 90,
+  "alto": 80,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "GG_Collector_V": {
+  "indice": 495,
+  "escena": "GG_Collector_V",
+  "ancho": 80,
+  "alto": 145,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "GG_Nosk_V": {
+  "indice": 496,
+  "escena": "GG_Nosk_V",
+  "ancho": 180,
+  "alto": 26,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "GG_Wyrm": {
+  "indice": 497,
+  "escena": "GG_Wyrm",
+  "ancho": 160,
+  "alto": 30,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "GG_Unn": {
+  "indice": 498,
+  "escena": "GG_Unn",
+  "ancho": 160,
+  "alto": 30,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "GG_Door_5_Finale": {
+  "indice": 499,
+  "escena": "GG_Door_5_Finale",
+  "ancho": 150,
+  "alto": 32,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ },
+ "GG_Unlock_Wastes": {
+  "indice": 500,
+  "escena": "GG_Unlock_Wastes",
+  "ancho": 80,
+  "alto": 30,
+  "partitionSizeX": 32,
+  "segundos": 0.1
+ }
+}

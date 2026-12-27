@@ -1,0 +1,987 @@
+{
+  "counts": {
+    "Mesh": 21,
+    "GameObject": 3854,
+    "Transform": 3842,
+    "MeshRenderer": 90,
+    "MeshFilter": 90,
+    "Rigidbody2D": 73,
+    "CircleCollider2D": 15,
+    "PolygonCollider2D": 66,
+    "BoxCollider2D": 230,
+    "EdgeCollider2D": 38,
+    "AudioSource": 90,
+    "Animator": 83,
+    "RenderSettings": 1,
+    "LightmapSettings": 1,
+    "NavMeshSettings": 1,
+    "ParticleSystem": 186,
+    "ParticleSystemRenderer": 186,
+    "SpriteRenderer": 2920,
+    "CanvasRenderer": 12,
+    "RectTransform": 12,
+    "MonoBehaviour": 1011
+  },
+  "selected_names": [
+    {
+      "id": 83,
+      "name": "fog 36 (2)",
+      "layer": 0
+    },
+    {
+      "id": 132,
+      "name": "fog 1",
+      "layer": 0
+    },
+    {
+      "id": 195,
+      "name": "CameraLockArea 1 (1)",
+      "layer": 13
+    },
+    {
+      "id": 217,
+      "name": "white_grass39",
+      "layer": 21
+    },
+    {
+      "id": 231,
+      "name": "white_grass33",
+      "layer": 21
+    },
+    {
+      "id": 242,
+      "name": "fog 46 (1)",
+      "layer": 0
+    },
+    {
+      "id": 252,
+      "name": "CameraLockArea 11",
+      "layer": 13
+    },
+    {
+      "id": 304,
+      "name": "white_grass19",
+      "layer": 21
+    },
+    {
+      "id": 420,
+      "name": "fog 5",
+      "layer": 0
+    },
+    {
+      "id": 456,
+      "name": "Water Drip 7",
+      "layer": 18
+    },
+    {
+      "id": 526,
+      "name": "cd_room_beam_glow",
+      "layer": 0
+    },
+    {
+      "id": 530,
+      "name": "CameraLockArea 3",
+      "layer": 13
+    },
+    {
+      "id": 539,
+      "name": "fog 18",
+      "layer": 0
+    },
+    {
+      "id": 616,
+      "name": "cd_room_beam_glow (1)",
+      "layer": 0
+    },
+    {
+      "id": 663,
+      "name": "white_grass30",
+      "layer": 21
+    },
+    {
+      "id": 669,
+      "name": "fog 36 (3)",
+      "layer": 0
+    },
+    {
+      "id": 683,
+      "name": "Water Drip 1",
+      "layer": 18
+    },
+    {
+      "id": 737,
+      "name": "white_grass26",
+      "layer": 21
+    },
+    {
+      "id": 775,
+      "name": "CameraLockArea 13",
+      "layer": 13
+    },
+    {
+      "id": 792,
+      "name": "white_grass44",
+      "layer": 21
+    },
+    {
+      "id": 836,
+      "name": "white_grass10",
+      "layer": 21
+    },
+    {
+      "id": 847,
+      "name": "white_grass32",
+      "layer": 21
+    },
+    {
+      "id": 851,
+      "name": "Water Drip 14",
+      "layer": 18
+    },
+    {
+      "id": 852,
+      "name": "fog 20",
+      "layer": 0
+    },
+    {
+      "id": 897,
+      "name": "HeroLight",
+      "layer": 0
+    },
+    {
+      "id": 932,
+      "name": "fog 13",
+      "layer": 0
+    },
+    {
+      "id": 933,
+      "name": "white_grass47",
+      "layer": 21
+    },
+    {
+      "id": 972,
+      "name": "fog 23",
+      "layer": 0
+    },
+    {
+      "id": 1013,
+      "name": "fog 44",
+      "layer": 0
+    },
+    {
+      "id": 1019,
+      "name": "white_grass12",
+      "layer": 21
+    },
+    {
+      "id": 1034,
+      "name": "white_grass36",
+      "layer": 21
+    },
+    {
+      "id": 1112,
+      "name": "white_grass22",
+      "layer": 21
+    },
+    {
+      "id": 1140,
+      "name": "white_grass27",
+      "layer": 21
+    },
+    {
+      "id": 1149,
+      "name": "fog 25",
+      "layer": 0
+    },
+    {
+      "id": 1252,
+      "name": "Water Drip 18",
+      "layer": 18
+    },
+    {
+      "id": 1270,
+      "name": "white_grass40",
+      "layer": 21
+    },
+    {
+      "id": 1324,
+      "name": "white_grass9",
+      "layer": 21
+    },
+    {
+      "id": 1401,
+      "name": "fog 17",
+      "layer": 0
+    },
+    {
+      "id": 1417,
+      "name": "fog 46",
+      "layer": 0
+    },
+    {
+      "id": 1476,
+      "name": "white_grass42",
+      "layer": 21
+    },
+    {
+      "id": 1484,
+      "name": "fog 17 (1)",
+      "layer": 0
+    },
+    {
+      "id": 1493,
+      "name": "white_grass38",
+      "layer": 21
+    },
+    {
+      "id": 1528,
+      "name": "fog 16",
+      "layer": 0
+    },
+    {
+      "id": 1555,
+      "name": "Water Drip 10",
+      "layer": 18
+    },
+    {
+      "id": 1568,
+      "name": "HeroLight",
+      "layer": 0
+    },
+    {
+      "id": 1587,
+      "name": "white_grass5",
+      "layer": 21
+    },
+    {
+      "id": 1592,
+      "name": "white_grass2",
+      "layer": 21
+    },
+    {
+      "id": 1602,
+      "name": "CameraLockArea 8",
+      "layer": 13
+    },
+    {
+      "id": 1718,
+      "name": "white_grass46 (1)",
+      "layer": 21
+    },
+    {
+      "id": 1739,
+      "name": "white_grass49",
+      "layer": 21
+    },
+    {
+      "id": 1859,
+      "name": "fog 24",
+      "layer": 0
+    },
+    {
+      "id": 1888,
+      "name": "white_grass8",
+      "layer": 21
+    },
+    {
+      "id": 1893,
+      "name": "fog 2",
+      "layer": 0
+    },
+    {
+      "id": 1898,
+      "name": "fog 15 (1)",
+      "layer": 0
+    },
+    {
+      "id": 1988,
+      "name": "white_grass35",
+      "layer": 21
+    },
+    {
+      "id": 1993,
+      "name": "fog 36 (1)",
+      "layer": 0
+    },
+    {
+      "id": 2002,
+      "name": "CameraLockArea 7",
+      "layer": 13
+    },
+    {
+      "id": 2056,
+      "name": "fog 43",
+      "layer": 0
+    },
+    {
+      "id": 2100,
+      "name": "Hero Range",
+      "layer": 13
+    },
+    {
+      "id": 2134,
+      "name": "white_grass28",
+      "layer": 21
+    },
+    {
+      "id": 2205,
+      "name": "CameraLockArea 4",
+      "layer": 13
+    },
+    {
+      "id": 2213,
+      "name": "CameraLockArea Collapser",
+      "layer": 13
+    },
+    {
+      "id": 2254,
+      "name": "white_grass24",
+      "layer": 21
+    },
+    {
+      "id": 2257,
+      "name": "white_grass43",
+      "layer": 21
+    },
+    {
+      "id": 2281,
+      "name": "BlurPlane (1)",
+      "layer": 0
+    },
+    {
+      "id": 2312,
+      "name": "fog 6",
+      "layer": 0
+    },
+    {
+      "id": 2346,
+      "name": "white_grass48",
+      "layer": 21
+    },
+    {
+      "id": 2349,
+      "name": "CameraLockArea 1",
+      "layer": 13
+    },
+    {
+      "id": 2372,
+      "name": "white_grass3",
+      "layer": 21
+    },
+    {
+      "id": 2399,
+      "name": "Hero Range",
+      "layer": 13
+    },
+    {
+      "id": 2409,
+      "name": "CameraLockArea 14",
+      "layer": 13
+    },
+    {
+      "id": 2424,
+      "name": "white_grass15",
+      "layer": 21
+    },
+    {
+      "id": 2435,
+      "name": "Fog_elements",
+      "layer": 0
+    },
+    {
+      "id": 2466,
+      "name": "white_grass46",
+      "layer": 21
+    },
+    {
+      "id": 2502,
+      "name": "white_grass6",
+      "layer": 21
+    },
+    {
+      "id": 2512,
+      "name": "fog 15",
+      "layer": 0
+    },
+    {
+      "id": 2533,
+      "name": "Water Drip 15",
+      "layer": 18
+    },
+    {
+      "id": 2605,
+      "name": "CameraLockArea 10",
+      "layer": 13
+    },
+    {
+      "id": 2648,
+      "name": "white_grass4",
+      "layer": 21
+    },
+    {
+      "id": 2654,
+      "name": "CameraLockArea 9",
+      "layer": 13
+    },
+    {
+      "id": 2665,
+      "name": "white_grass37",
+      "layer": 21
+    },
+    {
+      "id": 2672,
+      "name": "Water Drip 9",
+      "layer": 18
+    },
+    {
+      "id": 2724,
+      "name": "CameraLockArea 2",
+      "layer": 13
+    },
+    {
+      "id": 2852,
+      "name": "white_grass23",
+      "layer": 21
+    },
+    {
+      "id": 2895,
+      "name": "CameraLockArea 5",
+      "layer": 13
+    },
+    {
+      "id": 2913,
+      "name": "white_grass1",
+      "layer": 21
+    },
+    {
+      "id": 2914,
+      "name": "CameraLockArea",
+      "layer": 13
+    },
+    {
+      "id": 2920,
+      "name": "fog 46 (2)",
+      "layer": 0
+    },
+    {
+      "id": 2988,
+      "name": "CameraLockArea 6",
+      "layer": 13
+    },
+    {
+      "id": 3052,
+      "name": "white_grass17",
+      "layer": 21
+    },
+    {
+      "id": 3077,
+      "name": "white_grass7",
+      "layer": 21
+    },
+    {
+      "id": 3090,
+      "name": "fog 37 (1)",
+      "layer": 0
+    },
+    {
+      "id": 3203,
+      "name": "_Camera Lock Zones",
+      "layer": 0
+    },
+    {
+      "id": 3220,
+      "name": "Water Drip 5",
+      "layer": 18
+    },
+    {
+      "id": 3317,
+      "name": "Water Drip",
+      "layer": 18
+    },
+    {
+      "id": 3363,
+      "name": "white_grass34",
+      "layer": 21
+    },
+    {
+      "id": 3374,
+      "name": "white_grass25",
+      "layer": 21
+    },
+    {
+      "id": 3418,
+      "name": "fog 11",
+      "layer": 0
+    },
+    {
+      "id": 3459,
+      "name": "white_grass11",
+      "layer": 21
+    },
+    {
+      "id": 3487,
+      "name": "fog 37",
+      "layer": 0
+    },
+    {
+      "id": 3515,
+      "name": "HeroLight",
+      "layer": 0
+    },
+    {
+      "id": 3562,
+      "name": "white_grass20",
+      "layer": 21
+    },
+    {
+      "id": 3619,
+      "name": "grass_01_death_00000",
+      "layer": 0
+    },
+    {
+      "id": 3620,
+      "name": "White Grass A",
+      "layer": 21
+    },
+    {
+      "id": 3622,
+      "name": "White Grass A",
+      "layer": 21
+    },
+    {
+      "id": 3625,
+      "name": "White Grass A",
+      "layer": 21
+    },
+    {
+      "id": 3626,
+      "name": "White Grass A",
+      "layer": 21
+    },
+    {
+      "id": 3628,
+      "name": "White Grass A",
+      "layer": 21
+    },
+    {
+      "id": 3629,
+      "name": "grass_01_death_00000",
+      "layer": 0
+    },
+    {
+      "id": 3630,
+      "name": "White Grass A",
+      "layer": 21
+    },
+    {
+      "id": 3631,
+      "name": "grass_01_death_00000",
+      "layer": 0
+    },
+    {
+      "id": 3632,
+      "name": "White Grass A",
+      "layer": 21
+    },
+    {
+      "id": 3639,
+      "name": "White Grass A",
+      "layer": 21
+    },
+    {
+      "id": 3642,
+      "name": "White Grass A",
+      "layer": 21
+    },
+    {
+      "id": 3643,
+      "name": "White Grass A",
+      "layer": 21
+    },
+    {
+      "id": 3644,
+      "name": "White Grass A",
+      "layer": 21
+    },
+    {
+      "id": 3645,
+      "name": "White Grass A",
+      "layer": 21
+    },
+    {
+      "id": 3646,
+      "name": "White Grass A",
+      "layer": 21
+    },
+    {
+      "id": 3648,
+      "name": "grass_01_death_00000",
+      "layer": 0
+    },
+    {
+      "id": 3649,
+      "name": "grass_04_death_00001",
+      "layer": 0
+    },
+    {
+      "id": 3650,
+      "name": "White Grass A",
+      "layer": 21
+    },
+    {
+      "id": 3651,
+      "name": "White Grass A",
+      "layer": 21
+    },
+    {
+      "id": 3652,
+      "name": "grass_01_death_00000",
+      "layer": 0
+    },
+    {
+      "id": 3653,
+      "name": "White Grass A",
+      "layer": 21
+    },
+    {
+      "id": 3654,
+      "name": "White Grass A",
+      "layer": 21
+    },
+    {
+      "id": 3657,
+      "name": "grass_04_death_00001",
+      "layer": 0
+    },
+    {
+      "id": 3658,
+      "name": "White Grass A",
+      "layer": 21
+    },
+    {
+      "id": 3659,
+      "name": "White Grass A",
+      "layer": 21
+    },
+    {
+      "id": 3660,
+      "name": "White Grass A",
+      "layer": 21
+    },
+    {
+      "id": 3661,
+      "name": "grass_04_death_00001",
+      "layer": 0
+    },
+    {
+      "id": 3662,
+      "name": "grass_04_death_00001",
+      "layer": 0
+    },
+    {
+      "id": 3664,
+      "name": "White Grass A",
+      "layer": 21
+    },
+    {
+      "id": 3667,
+      "name": "grass_04_death_00001",
+      "layer": 0
+    },
+    {
+      "id": 3669,
+      "name": "White Grass A",
+      "layer": 21
+    },
+    {
+      "id": 3671,
+      "name": "White Grass A",
+      "layer": 21
+    },
+    {
+      "id": 3676,
+      "name": "grass_04_death_00001",
+      "layer": 0
+    },
+    {
+      "id": 3677,
+      "name": "White Grass A",
+      "layer": 21
+    },
+    {
+      "id": 3678,
+      "name": "grass_01_death_00000",
+      "layer": 0
+    },
+    {
+      "id": 3679,
+      "name": "White Grass A",
+      "layer": 21
+    },
+    {
+      "id": 3680,
+      "name": "White Grass A",
+      "layer": 21
+    },
+    {
+      "id": 3681,
+      "name": "grass_01_death_00000",
+      "layer": 0
+    },
+    {
+      "id": 3682,
+      "name": "White Grass A",
+      "layer": 21
+    },
+    {
+      "id": 3683,
+      "name": "grass_04_death_00001",
+      "layer": 0
+    },
+    {
+      "id": 3684,
+      "name": "grass_01_death_00000",
+      "layer": 0
+    },
+    {
+      "id": 3686,
+      "name": "White Grass A",
+      "layer": 21
+    },
+    {
+      "id": 3688,
+      "name": "White Grass A",
+      "layer": 21
+    },
+    {
+      "id": 3689,
+      "name": "White Grass A",
+      "layer": 21
+    },
+    {
+      "id": 3691,
+      "name": "grass_04_death_00001",
+      "layer": 0
+    },
+    {
+      "id": 3692,
+      "name": "White Grass A",
+      "layer": 21
+    },
+    {
+      "id": 3696,
+      "name": "White Grass A",
+      "layer": 21
+    },
+    {
+      "id": 3699,
+      "name": "grass_01_death_00000",
+      "layer": 0
+    },
+    {
+      "id": 3700,
+      "name": "White Grass A",
+      "layer": 21
+    },
+    {
+      "id": 3701,
+      "name": "White Grass A",
+      "layer": 21
+    },
+    {
+      "id": 3702,
+      "name": "White Grass A",
+      "layer": 21
+    },
+    {
+      "id": 3703,
+      "name": "White Grass A",
+      "layer": 21
+    },
+    {
+      "id": 3705,
+      "name": "White Grass A",
+      "layer": 21
+    },
+    {
+      "id": 3706,
+      "name": "White Grass A",
+      "layer": 21
+    },
+    {
+      "id": 3707,
+      "name": "grass_04_death_00001",
+      "layer": 0
+    },
+    {
+      "id": 3709,
+      "name": "grass_04_death_00001",
+      "layer": 0
+    },
+    {
+      "id": 3710,
+      "name": "White Grass A",
+      "layer": 21
+    },
+    {
+      "id": 3714,
+      "name": "White Grass A",
+      "layer": 21
+    },
+    {
+      "id": 3718,
+      "name": "White Grass A",
+      "layer": 21
+    },
+    {
+      "id": 3721,
+      "name": "grass_02_death_00000",
+      "layer": 0
+    },
+    {
+      "id": 3723,
+      "name": "grass_03_death_00000",
+      "layer": 0
+    },
+    {
+      "id": 3725,
+      "name": "grass_05_death_00001",
+      "layer": 0
+    },
+    {
+      "id": 3727,
+      "name": "grass_03_death_00000",
+      "layer": 0
+    },
+    {
+      "id": 3729,
+      "name": "grass_02_death_00000",
+      "layer": 0
+    },
+    {
+      "id": 3730,
+      "name": "grass_03_death_00000",
+      "layer": 0
+    },
+    {
+      "id": 3733,
+      "name": "grass_02_death_00000",
+      "layer": 0
+    },
+    {
+      "id": 3736,
+      "name": "grass_05_death_00001",
+      "layer": 0
+    },
+    {
+      "id": 3737,
+      "name": "grass_03_death_00000",
+      "layer": 0
+    },
+    {
+      "id": 3738,
+      "name": "grass_05_death_00001",
+      "layer": 0
+    },
+    {
+      "id": 3739,
+      "name": "grass_02_death_00000",
+      "layer": 0
+    },
+    {
+      "id": 3745,
+      "name": "grass_02_death_00000",
+      "layer": 0
+    },
+    {
+      "id": 3748,
+      "name": "grass_05_death_00001",
+      "layer": 0
+    },
+    {
+      "id": 3749,
+      "name": "grass_03_death_00000",
+      "layer": 0
+    },
+    {
+      "id": 3751,
+      "name": "grass_02_death_00000",
+      "layer": 0
+    },
+    {
+      "id": 3753,
+      "name": "grass_03_death_00000",
+      "layer": 0
+    },
+    {
+      "id": 3755,
+      "name": "Hero Detector",
+      "layer": 13
+    },
+    {
+      "id": 3756,
+      "name": "grass_03_death_00000",
+      "layer": 0
+    },
+    {
+      "id": 3757,
+      "name": "grass_03_death_00000",
+      "layer": 0
+    },
+    {
+      "id": 3759,
+      "name": "grass_02_death_00000",
+      "layer": 0
+    },
+    {
+      "id": 3765,
+      "name": "grass_03_death_00000",
+      "layer": 0
+    },
+    {
+      "id": 3766,
+      "name": "grass_05_death_00001",
+      "layer": 0
+    },
+    {
+      "id": 3768,
+      "name": "grass_05_death_00001",
+      "layer": 0
+    },
+    {
+      "id": 3801,
+      "name": "Hero_Solid",
+      "layer": 8
+    },
+    {
+      "id": 3802,
+      "name": "Hero_Solid",
+      "layer": 8
+    },
+    {
+      "id": 3865,
+      "name": "Hero_Solid",
+      "layer": 8
+    },
+    {
+      "id": 3866,
+      "name": "Hero_Solid",
+      "layer": 8
+    },
+    {
+      "id": 3867,
+      "name": "Hero_Solid",
+      "layer": 8
+    },
+    {
+      "id": 3868,
+      "name": "Hero_Solid",
+      "layer": 8
+    },
+    {
+      "id": 3869,
+      "name": "Hero_Solid",
+      "layer": 8
+    }
+  ]
+}

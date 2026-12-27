@@ -1,0 +1,309 @@
+{
+ "caminante": {
+  "tipos": 26,
+  "aviso": {
+   "n": 13,
+   "mediana": 0.417,
+   "min": 0.3,
+   "max": 0.75
+  },
+  "activo": {
+   "n": 11,
+   "mediana": 0.084,
+   "min": 0.0,
+   "max": 1.833
+  },
+  "recuperacion": {
+   "n": 10,
+   "mediana": 0.5,
+   "min": 0.167,
+   "max": 0.792
+  }
+ },
+ "embestida": {
+  "tipos": 17,
+  "aviso": {
+   "n": 8,
+   "mediana": 0.417,
+   "min": 0.167,
+   "max": 1.25
+  },
+  "activo": {
+   "n": 9,
+   "mediana": 0.3,
+   "min": 0.0,
+   "max": 2.25
+  },
+  "recuperacion": {
+   "n": 7,
+   "mediana": 0.1,
+   "min": 0.083,
+   "max": 1.0
+  }
+ },
+ "saltador": {
+  "tipos": 5,
+  "aviso": {
+   "n": 4,
+   "mediana": 0.0,
+   "min": 0.0,
+   "max": 0.25
+  },
+  "activo": {
+   "n": 3,
+   "mediana": 0.0,
+   "min": 0.0,
+   "max": 0.0
+  },
+  "recuperacion": {
+   "n": 1,
+   "mediana": 0.133,
+   "min": 0.133,
+   "max": 0.133
+  }
+ },
+ "volador_perseguidor": {
+  "tipos": 21,
+  "aviso": {
+   "n": 1,
+   "mediana": 0.583,
+   "min": 0.583,
+   "max": 0.583
+  },
+  "activo": {
+   "n": 1,
+   "mediana": 0.15,
+   "min": 0.15,
+   "max": 0.15
+  },
+  "recuperacion": {
+   "n": 1,
+   "mediana": 0.833,
+   "min": 0.833,
+   "max": 0.833
+  }
+ },
+ "volador_dispara": {
+  "tipos": 13,
+  "aviso": {
+   "n": 18,
+   "mediana": 0.5,
+   "min": 0.333,
+   "max": 0.767
+  },
+  "activo": {
+   "n": 17,
+   "mediana": 0.25,
+   "min": 0.0,
+   "max": 1.8
+  },
+  "recuperacion": {
+   "n": 8,
+   "mediana": 0.75,
+   "min": 0.5,
+   "max": 2.0
+  }
+ },
+ "torreta": {
+  "tipos": 5,
+  "aviso": {
+   "n": 2,
+   "mediana": 0.334,
+   "min": 0.25,
+   "max": 0.417
+  },
+  "activo": {
+   "n": 2,
+   "mediana": 0.125,
+   "min": 0.083,
+   "max": 0.167
+  },
+  "recuperacion": null
+ },
+ "escudo": {
+  "tipos": 4,
+  "aviso": {
+   "n": 6,
+   "mediana": 0.417,
+   "min": 0.0,
+   "max": 0.5
+  },
+  "activo": {
+   "n": 5,
+   "mediana": 0.166,
+   "min": 0.042,
+   "max": 0.949
+  },
+  "recuperacion": {
+   "n": 5,
+   "mediana": 0.6,
+   "min": 0.4,
+   "max": 0.833
+  }
+ },
+ "enterrado": {
+  "tipos": 4,
+  "aviso": {
+   "n": 2,
+   "mediana": 0.5,
+   "min": 0.5,
+   "max": 0.5
+  },
+  "activo": {
+   "n": 3,
+   "mediana": 0.0,
+   "min": 0.0,
+   "max": 0.0
+  },
+  "recuperacion": null
+ },
+ "invocador": {
+  "tipos": 4,
+  "aviso": {
+   "n": 5,
+   "mediana": 0.25,
+   "min": 0.2,
+   "max": 0.335
+  },
+  "activo": {
+   "n": 5,
+   "mediana": 0.0,
+   "min": 0.0,
+   "max": 0.198
+  },
+  "recuperacion": {
+   "n": 1,
+   "mediana": 0.267,
+   "min": 0.267,
+   "max": 0.267
+  }
+ },
+ "kamikaze": {
+  "tipos": 6,
+  "aviso": null,
+  "activo": null,
+  "recuperacion": null
+ },
+ "pesado": {
+  "tipos": 10,
+  "aviso": {
+   "n": 20,
+   "mediana": 0.516,
+   "min": 0.083,
+   "max": 1.083
+  },
+  "activo": {
+   "n": 16,
+   "mediana": 0.1,
+   "min": 0.042,
+   "max": 1.0
+  },
+  "recuperacion": {
+   "n": 17,
+   "mediana": 0.667,
+   "min": 0.167,
+   "max": 0.833
+  }
+ },
+ "minijefe": {
+  "tipos": 4,
+  "aviso": {
+   "n": 8,
+   "mediana": 0.422,
+   "min": 0.083,
+   "max": 0.667
+  },
+  "activo": {
+   "n": 5,
+   "mediana": 0.5,
+   "min": 0.25,
+   "max": 1.083
+  },
+  "recuperacion": {
+   "n": 6,
+   "mediana": 0.45,
+   "min": 0.25,
+   "max": 0.6
+  }
+ },
+ "jefe": {
+  "tipos": 50,
+  "aviso": {
+   "n": 196,
+   "mediana": 0.333,
+   "min": 0.0,
+   "max": 2.0
+  },
+  "activo": {
+   "n": 119,
+   "mediana": 0.3,
+   "min": 0.0,
+   "max": 4.5
+  },
+  "recuperacion": {
+   "n": 103,
+   "mediana": 0.33,
+   "min": 0.0,
+   "max": 4.0
+  }
+ },
+ "fauna": {
+  "tipos": 8,
+  "aviso": {
+   "n": 1,
+   "mediana": 0.333,
+   "min": 0.333,
+   "max": 0.333
+  },
+  "activo": {
+   "n": 1,
+   "mediana": 0.1,
+   "min": 0.1,
+   "max": 0.1
+  },
+  "recuperacion": null
+ },
+ "fauna/no hostil": {
+  "tipos": 2,
+  "aviso": null,
+  "activo": null,
+  "recuperacion": null
+ },
+ "otro": {
+  "tipos": 4,
+  "aviso": {
+   "n": 1,
+   "mediana": 0.767,
+   "min": 0.767,
+   "max": 0.767
+  },
+  "activo": {
+   "n": 1,
+   "mediana": 0.25,
+   "min": 0.25,
+   "max": 0.25
+  },
+  "recuperacion": {
+   "n": 1,
+   "mediana": 0.5,
+   "min": 0.5,
+   "max": 0.5
+  }
+ },
+ "varios": {
+  "tipos": 11,
+  "aviso": {
+   "n": 7,
+   "mediana": 0.25,
+   "min": 0.083,
+   "max": 0.5
+  },
+  "activo": {
+   "n": 8,
+   "mediana": 0.0,
+   "min": 0.0,
+   "max": 4.5
+  },
+  "recuperacion": null
+ }
+}

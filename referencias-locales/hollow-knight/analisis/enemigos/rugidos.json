@@ -1,0 +1,5873 @@
+[
+ {
+  "tipo": "Absolute Radiance",
+  "nombre_comun": "Absolute Radiance",
+  "hp": 3000,
+  "arquetipo": "jefe",
+  "fsm": "Control",
+  "cadena": [
+   "Rage1 Tele",
+   "Rage1 Antic",
+   "Rage1 Start",
+   "Rage Comb",
+   "Rage1 Loop"
+  ],
+  "fuerte": false,
+  "entrada": [
+   "Arena 1 Idle"
+  ],
+  "salida": [
+   "Rage Comb"
+  ],
+  "total_s": 2.183,
+  "pasos": [
+   {
+    "estado": "Rage1 Tele",
+    "clips": [],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": null,
+    "como": "evento",
+    "min": null,
+    "max": null
+   },
+   {
+    "estado": "Rage1 Antic",
+    "clips": [
+     {
+      "clip": "Antic",
+      "cuadros": 4,
+      "fps": 12.0,
+      "sprites": 4,
+      "dur": 0.3333,
+      "bucle": false
+     }
+    ],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 0.3333,
+    "como": "clip",
+    "min": 0.3333,
+    "max": 0.3333
+   },
+   {
+    "estado": "Rage1 Start",
+    "clips": [
+     {
+      "clip": "Cast",
+      "cuadros": 5,
+      "fps": 12.0,
+      "sprites": 5,
+      "dur": 0.4167,
+      "bucle": true
+     }
+    ],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [
+     "MedRumble"
+    ],
+    "sonidos": [
+     "radiance_misc_scream"
+    ],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 1.0,
+    "como": "Wait",
+    "min": 1.0,
+    "max": 1.0
+   },
+   {
+    "estado": "Rage Comb",
+    "clips": [],
+    "crea": [
+     "Radiant Nail Comb"
+    ],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 0.85,
+    "como": "Wait",
+    "min": 0.85,
+    "max": 0.85
+   },
+   {
+    "estado": "Rage1 Loop",
+    "clips": [],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 0.0,
+    "como": "instantaneo",
+    "min": 0.0,
+    "max": 0.0
+   }
+  ]
+ },
+ {
+  "tipo": "Absolute Radiance",
+  "nombre_comun": "Absolute Radiance",
+  "hp": 3000,
+  "arquetipo": "jefe",
+  "fsm": "Control",
+  "cadena": [
+   "Rage Eyes"
+  ],
+  "fuerte": false,
+  "entrada": [],
+  "salida": [],
+  "total_s": 0.0,
+  "pasos": [
+   {
+    "estado": "Rage Eyes",
+    "clips": [],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": null,
+    "como": "evento",
+    "min": null,
+    "max": null
+   }
+  ]
+ },
+ {
+  "tipo": "Absolute Radiance",
+  "nombre_comun": "Absolute Radiance",
+  "hp": 3000,
+  "arquetipo": "jefe",
+  "fsm": "Control",
+  "cadena": [
+   "Stun1 Roar"
+  ],
+  "fuerte": false,
+  "entrada": [
+   "Tendrils1"
+  ],
+  "salida": [
+   "Stun1 Out"
+  ],
+  "total_s": 1.5,
+  "pasos": [
+   {
+    "estado": "Stun1 Roar",
+    "clips": [],
+    "crea": [],
+    "activa": [
+     "$Roar Wave Stun"
+    ],
+    "particulas": [],
+    "sacudida": [
+     "BigRumble"
+    ],
+    "sonidos": [
+     "radiance_tentacles_sucking_white"
+    ],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 1.5,
+    "como": "Wait",
+    "min": 1.5,
+    "max": 1.5
+   }
+  ]
+ },
+ {
+  "tipo": "Absolute Radiance",
+  "nombre_comun": "Absolute Radiance",
+  "hp": 3000,
+  "arquetipo": "jefe",
+  "fsm": "Control",
+  "cadena": [
+   "Scream"
+  ],
+  "fuerte": false,
+  "entrada": [
+   "Ascend Cast"
+  ],
+  "salida": [
+   "A2 Tele Choice 2"
+  ],
+  "total_s": 0.0,
+  "pasos": [
+   {
+    "estado": "Scream",
+    "clips": [],
+    "crea": [],
+    "activa": [
+     "$CamLock Final"
+    ],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [
+     "radiance_misc_scream"
+    ],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 0.0,
+    "como": "instantaneo",
+    "min": 0.0,
+    "max": 0.0
+   }
+  ]
+ },
+ {
+  "tipo": "Radiance",
+  "nombre_comun": "The Radiance",
+  "hp": 3000,
+  "arquetipo": "jefe",
+  "fsm": "Control",
+  "cadena": [
+   "Rage1 Tele",
+   "Rage1 Antic",
+   "Rage1 Start",
+   "Rage Comb",
+   "Rage1 Loop"
+  ],
+  "fuerte": false,
+  "entrada": [
+   "Arena 1 Idle"
+  ],
+  "salida": [
+   "Rage Comb"
+  ],
+  "total_s": 2.333,
+  "pasos": [
+   {
+    "estado": "Rage1 Tele",
+    "clips": [],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": null,
+    "como": "evento",
+    "min": null,
+    "max": null
+   },
+   {
+    "estado": "Rage1 Antic",
+    "clips": [
+     {
+      "clip": "Antic",
+      "cuadros": 4,
+      "fps": 12.0,
+      "sprites": 4,
+      "dur": 0.3333,
+      "bucle": false
+     }
+    ],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 0.3333,
+    "como": "clip",
+    "min": 0.3333,
+    "max": 0.3333
+   },
+   {
+    "estado": "Rage1 Start",
+    "clips": [
+     {
+      "clip": "Cast",
+      "cuadros": 5,
+      "fps": 12.0,
+      "sprites": 5,
+      "dur": 0.4167,
+      "bucle": true
+     }
+    ],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [
+     "MedRumble"
+    ],
+    "sonidos": [
+     "radiance_misc_scream"
+    ],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 1.0,
+    "como": "Wait",
+    "min": 1.0,
+    "max": 1.0
+   },
+   {
+    "estado": "Rage Comb",
+    "clips": [],
+    "crea": [
+     "Radiant Nail Comb"
+    ],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 1.0,
+    "como": "Wait",
+    "min": 1.0,
+    "max": 1.0
+   },
+   {
+    "estado": "Rage1 Loop",
+    "clips": [],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 0.0,
+    "como": "instantaneo",
+    "min": 0.0,
+    "max": 0.0
+   }
+  ]
+ },
+ {
+  "tipo": "Radiance",
+  "nombre_comun": "The Radiance",
+  "hp": 3000,
+  "arquetipo": "jefe",
+  "fsm": "Control",
+  "cadena": [
+   "Rage Eyes"
+  ],
+  "fuerte": false,
+  "entrada": [],
+  "salida": [],
+  "total_s": 0.0,
+  "pasos": [
+   {
+    "estado": "Rage Eyes",
+    "clips": [],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": null,
+    "como": "evento",
+    "min": null,
+    "max": null
+   }
+  ]
+ },
+ {
+  "tipo": "Radiance",
+  "nombre_comun": "The Radiance",
+  "hp": 3000,
+  "arquetipo": "jefe",
+  "fsm": "Control",
+  "cadena": [
+   "Stun1 Roar"
+  ],
+  "fuerte": false,
+  "entrada": [
+   "Tendrils1"
+  ],
+  "salida": [
+   "Stun1 Out"
+  ],
+  "total_s": 1.5,
+  "pasos": [
+   {
+    "estado": "Stun1 Roar",
+    "clips": [],
+    "crea": [],
+    "activa": [
+     "$Roar Wave Stun"
+    ],
+    "particulas": [],
+    "sacudida": [
+     "BigRumble"
+    ],
+    "sonidos": [
+     "radiance_tentacles_sucking_white"
+    ],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 1.5,
+    "como": "Wait",
+    "min": 1.5,
+    "max": 1.5
+   }
+  ]
+ },
+ {
+  "tipo": "HK Prime",
+  "nombre_comun": "Pure Vessel",
+  "hp": 1600,
+  "arquetipo": "jefe",
+  "fsm": "Control",
+  "cadena": [
+   "Intro Roar",
+   "Intro Roar End"
+  ],
+  "fuerte": true,
+  "entrada": [
+   "Intro 6"
+  ],
+  "salida": [
+   "Intro Idle"
+  ],
+  "total_s": 3.267,
+  "pasos": [
+   {
+    "estado": "Intro Roar",
+    "clips": [
+     {
+      "clip": "Roar",
+      "cuadros": 5,
+      "fps": 12.0,
+      "sprites": 5,
+      "dur": 0.4167,
+      "bucle": true
+     }
+    ],
+    "crea": [
+     "Roar Wave Emitter"
+    ],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [
+     "misc_rumble_impact"
+    ],
+    "bloqueo_heroe": [
+     "fija Roar Object en la FSM Roar Lock del héroe",
+     "envía ROAR ENTER (el héroe queda bloqueado hasta ROAR EXIT)"
+    ],
+    "eventos": [
+     "ROAR ENTER"
+    ],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 3.0,
+    "como": "Wait",
+    "min": 3.0,
+    "max": 3.0
+   },
+   {
+    "estado": "Intro Roar End",
+    "clips": [
+     {
+      "clip": "Recover",
+      "cuadros": 4,
+      "fps": 15.0,
+      "sprites": 4,
+      "dur": 0.2667,
+      "bucle": false
+     }
+    ],
+    "crea": [],
+    "activa": [
+     "$Colliders"
+    ],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [
+     "END",
+     "ROAR EXIT"
+    ],
+    "velocidad": [],
+    "invencible": false,
+    "dano": [],
+    "dur": 0.2667,
+    "como": "clip",
+    "min": 0.2667,
+    "max": 0.2667
+   }
+  ]
+ },
+ {
+  "tipo": "White Defender",
+  "nombre_comun": "White Defender",
+  "hp": 1600,
+  "arquetipo": "jefe",
+  "fsm": "Dung Defender",
+  "cadena": [
+   "Roar?"
+  ],
+  "fuerte": true,
+  "entrada": [
+   "DO Intro?",
+   "Erupt Land"
+  ],
+  "salida": [
+   "Will Evade?",
+   "Roar End"
+  ],
+  "total_s": 3.75,
+  "pasos": [
+   {
+    "estado": "Roar?",
+    "clips": [
+     {
+      "clip": "Roar",
+      "cuadros": 4,
+      "fps": 12.0,
+      "sprites": 4,
+      "dur": 0.3333,
+      "bucle": true
+     }
+    ],
+    "crea": [
+     "Roar Wave Emitter"
+    ],
+    "activa": [
+     "$Area Title"
+    ],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [
+     "brkn_wand_land",
+     "Dung_Def_roar_02",
+     "dung_defender_chest_beat_loop",
+     "dung_defender_call"
+    ],
+    "bloqueo_heroe": [
+     "fija Roar Object en la FSM Roar Lock del héroe",
+     "envía ROAR ENTER (el héroe queda bloqueado hasta ROAR EXIT)"
+    ],
+    "eventos": [
+     "ROAR ENTER"
+    ],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 3.75,
+    "como": "Wait",
+    "min": 3.75,
+    "max": 3.75
+   }
+  ]
+ },
+ {
+  "tipo": "White Defender",
+  "nombre_comun": "White Defender",
+  "hp": 1600,
+  "arquetipo": "jefe",
+  "fsm": "Dung Defender",
+  "cadena": [
+   "Rage In"
+  ],
+  "fuerte": false,
+  "entrada": [
+   "Erupt Land"
+  ],
+  "salida": [
+   "Underground"
+  ],
+  "total_s": 0.25,
+  "pasos": [
+   {
+    "estado": "Rage In",
+    "clips": [],
+    "crea": [],
+    "activa": [
+     "$Splash Out"
+    ],
+    "particulas": [],
+    "sacudida": [
+     "AverageShake"
+    ],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [
+     [
+      0.0,
+      -20.0
+     ]
+    ],
+    "invencible": null,
+    "dano": [],
+    "dur": 0.25,
+    "como": "Wait",
+    "min": 0.25,
+    "max": 0.25
+   }
+  ]
+ },
+ {
+  "tipo": "White Defender",
+  "nombre_comun": "White Defender",
+  "hp": 1600,
+  "arquetipo": "jefe",
+  "fsm": "Dung Defender",
+  "cadena": [
+   "Rage Roar"
+  ],
+  "fuerte": true,
+  "entrada": [
+   "Rage?"
+  ],
+  "salida": [
+   "Set Rage"
+  ],
+  "total_s": 3.75,
+  "pasos": [
+   {
+    "estado": "Rage Roar",
+    "clips": [
+     {
+      "clip": "Roar",
+      "cuadros": 4,
+      "fps": 12.0,
+      "sprites": 4,
+      "dur": 0.3333,
+      "bucle": true
+     }
+    ],
+    "crea": [
+     "Roar Wave Emitter"
+    ],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [
+     "Dung_Def_roar_02",
+     "dung_defender_call",
+     "dung_defender_chest_beat_loop"
+    ],
+    "bloqueo_heroe": [
+     "fija Roar Object en la FSM Roar Lock del héroe",
+     "envía ROAR ENTER (el héroe queda bloqueado hasta ROAR EXIT)"
+    ],
+    "eventos": [
+     "ROAR ENTER"
+    ],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 3.75,
+    "como": "Wait",
+    "min": 3.75,
+    "max": 3.75
+   }
+  ]
+ },
+ {
+  "tipo": "White Defender",
+  "nombre_comun": "White Defender",
+  "hp": 1600,
+  "arquetipo": "jefe",
+  "fsm": "Dung Defender",
+  "cadena": [
+   "Intro Roar"
+  ],
+  "fuerte": true,
+  "entrada": [
+   "Intro Land"
+  ],
+  "salida": [
+   "Music"
+  ],
+  "total_s": 3.0,
+  "pasos": [
+   {
+    "estado": "Intro Roar",
+    "clips": [
+     {
+      "clip": "Roar",
+      "cuadros": 4,
+      "fps": 12.0,
+      "sprites": 4,
+      "dur": 0.3333,
+      "bucle": true
+     }
+    ],
+    "crea": [
+     "Roar Wave Emitter"
+    ],
+    "activa": [
+     "$z_Roar Effects",
+     "$Area Title"
+    ],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [
+     "Dung_Def_roar_02",
+     "dung_defender_chest_beat_loop",
+     "dung_defender_call",
+     "boss_explode_clean"
+    ],
+    "bloqueo_heroe": [
+     "fija Roar Object en la FSM Roar Lock del héroe",
+     "envía ROAR ENTER (el héroe queda bloqueado hasta ROAR EXIT)"
+    ],
+    "eventos": [
+     "ROAR ENTER"
+    ],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 3.0,
+    "como": "Wait",
+    "min": 3.0,
+    "max": 3.0
+   }
+  ]
+ },
+ {
+  "tipo": "Grey Prince",
+  "nombre_comun": "Grey Prince Zote",
+  "hp": 1200,
+  "arquetipo": "jefe",
+  "fsm": "Control",
+  "cadena": [
+   "Roar"
+  ],
+  "fuerte": true,
+  "entrada": [
+   "Enter 3"
+  ],
+  "salida": [
+   "Music"
+  ],
+  "total_s": 0.0,
+  "pasos": [
+   {
+    "estado": "Roar",
+    "clips": [
+     {
+      "clip": "Roar",
+      "cuadros": 7,
+      "fps": 12.0,
+      "sprites": 7,
+      "dur": 0.5833,
+      "bucle": true
+     }
+    ],
+    "crea": [
+     "Roar Wave Emitter"
+    ],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [
+     "Zote_battle_roar",
+     "hero_fury_charm_burst"
+    ],
+    "bloqueo_heroe": [
+     "fija Roar Object en la FSM Roar Lock del héroe",
+     "envía ROAR ENTER (el héroe queda bloqueado hasta ROAR EXIT)"
+    ],
+    "eventos": [
+     "ROAR ENTER",
+     "ZOTE ROAR START"
+    ],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": null,
+    "como": "evento",
+    "min": null,
+    "max": null
+   }
+  ]
+ },
+ {
+  "tipo": "Grey Prince",
+  "nombre_comun": "Grey Prince Zote",
+  "hp": 1200,
+  "arquetipo": "jefe",
+  "fsm": "Control",
+  "cadena": [
+   "Roar End"
+  ],
+  "fuerte": false,
+  "entrada": [
+   "Music"
+  ],
+  "salida": [
+   "Activate"
+  ],
+  "total_s": 0.333,
+  "pasos": [
+   {
+    "estado": "Roar End",
+    "clips": [
+     {
+      "clip": "Roar End",
+      "cuadros": 4,
+      "fps": 12.0,
+      "sprites": 4,
+      "dur": 0.3333,
+      "bucle": false
+     }
+    ],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [
+     "END",
+     "ROAR EXIT",
+     "ZOTE ROAR END"
+    ],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 0.3333,
+    "como": "clip",
+    "min": 0.3333,
+    "max": 0.3333
+   }
+  ]
+ },
+ {
+  "tipo": "Grey Prince",
+  "nombre_comun": "Grey Prince Zote",
+  "hp": 1200,
+  "arquetipo": "jefe",
+  "fsm": "Control",
+  "cadena": [
+   "B Roar Antic",
+   "B Roar",
+   "BR Recover"
+  ],
+  "fuerte": true,
+  "entrada": [
+   "Move Choice",
+   "Move Choice 3"
+  ],
+  "salida": [
+   "Idle Start"
+  ],
+  "total_s": 1.5,
+  "pasos": [
+   {
+    "estado": "B Roar Antic",
+    "clips": [
+     {
+      "clip": "Antic",
+      "cuadros": 3,
+      "fps": 12.0,
+      "sprites": 3,
+      "dur": 0.25,
+      "bucle": false
+     }
+    ],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [
+     "Zote_summon_roar"
+    ],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 0.25,
+    "como": "clip",
+    "min": 0.25,
+    "max": 0.25
+   },
+   {
+    "estado": "B Roar",
+    "clips": [
+     {
+      "clip": "Roar",
+      "cuadros": 7,
+      "fps": 12.0,
+      "sprites": 7,
+      "dur": 0.5833,
+      "bucle": true
+     }
+    ],
+    "crea": [
+     "Roar Wave Emitter"
+    ],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [
+     "AverageShake"
+    ],
+    "sonidos": [
+     "hero_fury_charm_burst"
+    ],
+    "bloqueo_heroe": [],
+    "eventos": [
+     "END"
+    ],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 1.0,
+    "como": "Wait",
+    "min": 1.0,
+    "max": 1.0
+   },
+   {
+    "estado": "BR Recover",
+    "clips": [
+     {
+      "clip": "Antic R",
+      "cuadros": 3,
+      "fps": 12.0,
+      "sprites": 3,
+      "dur": 0.25,
+      "bucle": false
+     }
+    ],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 0.25,
+    "como": "clip",
+    "min": 0.25,
+    "max": 0.25
+   }
+  ]
+ },
+ {
+  "tipo": "Lost Kin",
+  "nombre_comun": "Lost Kin",
+  "hp": 1200,
+  "arquetipo": "jefe",
+  "fsm": "IK Control",
+  "cadena": [
+   "Roar Start"
+  ],
+  "fuerte": false,
+  "entrada": [
+   "Intro Land"
+  ],
+  "salida": [
+   "Music"
+  ],
+  "total_s": 0.333,
+  "pasos": [
+   {
+    "estado": "Roar Start",
+    "clips": [
+     {
+      "clip": "Roar Start",
+      "cuadros": 4,
+      "fps": 12.0,
+      "sprites": 4,
+      "dur": 0.3333,
+      "bucle": false
+     }
+    ],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 0.3333,
+    "como": "clip",
+    "min": 0.3333,
+    "max": 0.3333
+   }
+  ]
+ },
+ {
+  "tipo": "Lost Kin",
+  "nombre_comun": "Lost Kin",
+  "hp": 1200,
+  "arquetipo": "jefe",
+  "fsm": "IK Control",
+  "cadena": [
+   "Roar",
+   "Roar End"
+  ],
+  "fuerte": true,
+  "entrada": [
+   "Music"
+  ],
+  "salida": [
+   "First Counter"
+  ],
+  "total_s": 2.567,
+  "pasos": [
+   {
+    "estado": "Roar",
+    "clips": [
+     {
+      "clip": "Roar Loop",
+      "cuadros": 2,
+      "fps": 12.0,
+      "sprites": 2,
+      "dur": 0.1667,
+      "bucle": true
+     }
+    ],
+    "crea": [
+     "Roar Wave Emitter"
+    ],
+    "activa": [
+     "$Area Title"
+    ],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [
+     "hollow_knight_scream_v1"
+    ],
+    "bloqueo_heroe": [
+     "fija Roar Object en la FSM Roar Lock del héroe",
+     "envía ROAR ENTER (el héroe queda bloqueado hasta ROAR EXIT)"
+    ],
+    "eventos": [
+     "ROAR ENTER"
+    ],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 2.4,
+    "como": "Wait",
+    "min": 2.4,
+    "max": 2.4
+   },
+   {
+    "estado": "Roar End",
+    "clips": [
+     {
+      "clip": "Roar End",
+      "cuadros": 2,
+      "fps": 12.0,
+      "sprites": 2,
+      "dur": 0.1667,
+      "bucle": false
+     }
+    ],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [
+     "END",
+     "ROAR EXIT"
+    ],
+    "velocidad": [],
+    "invencible": false,
+    "dano": [],
+    "dur": 0.1667,
+    "como": "clip",
+    "min": 0.1667,
+    "max": 0.1667
+   }
+  ]
+ },
+ {
+  "tipo": "Hollow Knight Boss",
+  "nombre_comun": "Hollow Knight",
+  "hp": 1000,
+  "arquetipo": "jefe",
+  "fsm": "Control",
+  "cadena": [
+   "P2 Roar",
+   "Roar Antic",
+   "Roar",
+   "Roar End",
+   "After Roar"
+  ],
+  "fuerte": true,
+  "entrada": [
+   "Choice P2"
+  ],
+  "salida": [
+   "SelfStab L Antic",
+   "Idle Stance",
+   "Stun Fall"
+  ],
+  "total_s": 2.083,
+  "pasos": [
+   {
+    "estado": "P2 Roar",
+    "clips": [],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [
+     "STUN CONTROL STOP"
+    ],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 0.0,
+    "como": "instantaneo",
+    "min": 0.0,
+    "max": 0.0
+   },
+   {
+    "estado": "Roar Antic",
+    "clips": [
+     {
+      "clip": "Roar Antic",
+      "cuadros": 7,
+      "fps": 12.0,
+      "sprites": 7,
+      "dur": 0.5833,
+      "bucle": false
+     }
+    ],
+    "crea": [],
+    "activa": [
+     "$Collider RoarAntic"
+    ],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 0.5833,
+    "como": "clip",
+    "min": 0.5833,
+    "max": 0.5833
+   },
+   {
+    "estado": "Roar",
+    "clips": [
+     {
+      "clip": "Roar",
+      "cuadros": 5,
+      "fps": 12.0,
+      "sprites": 5,
+      "dur": 0.4167,
+      "bucle": true
+     }
+    ],
+    "crea": [
+     "Roar Wave Emitter"
+    ],
+    "activa": [
+     "$Collider Roar"
+    ],
+    "particulas": [
+     "$Pt Mist Burst"
+    ],
+    "sacudida": [],
+    "sonidos": [
+     "hollow_knight_scream_v1"
+    ],
+    "bloqueo_heroe": [
+     "fija Roar Object en la FSM Roar Lock del héroe",
+     "envía ROAR ENTER (el héroe queda bloqueado hasta ROAR EXIT)"
+    ],
+    "eventos": [
+     "ROAR ENTER"
+    ],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 1.25,
+    "como": "Wait",
+    "min": 1.25,
+    "max": 1.25
+   },
+   {
+    "estado": "Roar End",
+    "clips": [
+     {
+      "clip": "RoarToIdle",
+      "cuadros": 5,
+      "fps": 20.0,
+      "sprites": 5,
+      "dur": 0.25,
+      "bucle": false
+     }
+    ],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [
+     "END",
+     "ROAR EXIT"
+    ],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 0.25,
+    "como": "clip",
+    "min": 0.25,
+    "max": 0.25
+   },
+   {
+    "estado": "After Roar",
+    "clips": [],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 0.0,
+    "como": "instantaneo",
+    "min": 0.0,
+    "max": 0.0
+   }
+  ]
+ },
+ {
+  "tipo": "Hollow Knight Boss",
+  "nombre_comun": "Hollow Knight",
+  "hp": 1000,
+  "arquetipo": "jefe",
+  "fsm": "Control",
+  "cadena": [
+   "P3 Roar",
+   "Roar Antic 2",
+   "Roar P3"
+  ],
+  "fuerte": true,
+  "entrada": [
+   "Choice P3"
+  ],
+  "salida": [
+   "HK Decline Music"
+  ],
+  "total_s": 1.833,
+  "pasos": [
+   {
+    "estado": "P3 Roar",
+    "clips": [],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [
+     "STUN CONTROL STOP"
+    ],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 0.0,
+    "como": "instantaneo",
+    "min": 0.0,
+    "max": 0.0
+   },
+   {
+    "estado": "Roar Antic 2",
+    "clips": [
+     {
+      "clip": "Roar Antic",
+      "cuadros": 7,
+      "fps": 12.0,
+      "sprites": 7,
+      "dur": 0.5833,
+      "bucle": false
+     }
+    ],
+    "crea": [],
+    "activa": [
+     "$Collider RoarAntic"
+    ],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 0.5833,
+    "como": "clip",
+    "min": 0.5833,
+    "max": 0.5833
+   },
+   {
+    "estado": "Roar P3",
+    "clips": [
+     {
+      "clip": "Roar",
+      "cuadros": 5,
+      "fps": 12.0,
+      "sprites": 5,
+      "dur": 0.4167,
+      "bucle": true
+     }
+    ],
+    "crea": [
+     "Roar Wave Emitter"
+    ],
+    "activa": [
+     "$Collider Roar"
+    ],
+    "particulas": [
+     "$Pt Mist Burst"
+    ],
+    "sacudida": [],
+    "sonidos": [
+     "hollow_knight_scream_v1"
+    ],
+    "bloqueo_heroe": [
+     "fija Roar Object en la FSM Roar Lock del héroe",
+     "envía ROAR ENTER (el héroe queda bloqueado hasta ROAR EXIT)"
+    ],
+    "eventos": [
+     "ROAR ENTER"
+    ],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 1.25,
+    "como": "Wait",
+    "min": 1.25,
+    "max": 1.25
+   }
+  ]
+ },
+ {
+  "tipo": "Hollow Knight Boss",
+  "nombre_comun": "Hollow Knight",
+  "hp": 1000,
+  "arquetipo": "jefe",
+  "fsm": "Control",
+  "cadena": [
+   "P4 Roar Position",
+   "P4 Roar"
+  ],
+  "fuerte": false,
+  "entrada": [
+   "Choice P4"
+  ],
+  "salida": [
+   "Roar Antic"
+  ],
+  "total_s": 0.0,
+  "pasos": [
+   {
+    "estado": "P4 Roar Position",
+    "clips": [],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 0.0,
+    "como": "instantaneo",
+    "min": 0.0,
+    "max": 0.0
+   },
+   {
+    "estado": "P4 Roar",
+    "clips": [],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 0.0,
+    "como": "instantaneo",
+    "min": 0.0,
+    "max": 0.0
+   }
+  ]
+ },
+ {
+  "tipo": "Mato",
+  "nombre_comun": "Brothers Oro & Mato",
+  "hp": 1000,
+  "arquetipo": "jefe",
+  "fsm": "nailmaster",
+  "cadena": [
+   "Roar Antic",
+   "Roar",
+   "Roar End"
+  ],
+  "fuerte": true,
+  "entrada": [
+   "Wake"
+  ],
+  "salida": [
+   "First Idle"
+  ],
+  "total_s": 2.967,
+  "pasos": [
+   {
+    "estado": "Roar Antic",
+    "clips": [
+     {
+      "clip": "Roar Antic",
+      "cuadros": 1,
+      "fps": 12.0,
+      "sprites": 1,
+      "dur": 0.0833,
+      "bucle": false
+     }
+    ],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 0.0833,
+    "como": "clip",
+    "min": 0.0833,
+    "max": 0.0833
+   },
+   {
+    "estado": "Roar",
+    "clips": [
+     {
+      "clip": "Roar",
+      "cuadros": 5,
+      "fps": 15.0,
+      "sprites": 5,
+      "dur": 0.3333,
+      "bucle": true
+     }
+    ],
+    "crea": [
+     "Roar Wave Emitter"
+    ],
+    "activa": [
+     "$Area Title"
+    ],
+    "particulas": [
+     "$Pt JumpCharge L",
+     "$Pt JumpCharge R"
+    ],
+    "sacudida": [],
+    "sonidos": [
+     "Nailmaster_roar_01"
+    ],
+    "bloqueo_heroe": [
+     "fija Roar Object en la FSM Roar Lock del héroe",
+     "envía ROAR ENTER (el héroe queda bloqueado hasta ROAR EXIT)"
+    ],
+    "eventos": [
+     "ROAR ENTER"
+    ],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 2.8,
+    "como": "Wait",
+    "min": 2.8,
+    "max": 2.8
+   },
+   {
+    "estado": "Roar End",
+    "clips": [
+     {
+      "clip": "Roar Antic",
+      "cuadros": 1,
+      "fps": 12.0,
+      "sprites": 1,
+      "dur": 0.0833,
+      "bucle": false
+     }
+    ],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [
+     "END",
+     "ROAR EXIT"
+    ],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 0.0833,
+    "como": "clip",
+    "min": 0.0833,
+    "max": 0.0833
+   }
+  ]
+ },
+ {
+  "tipo": "Mato",
+  "nombre_comun": "Brothers Oro & Mato",
+  "hp": 1000,
+  "arquetipo": "jefe",
+  "fsm": "nailmaster",
+  "cadena": [
+   "Recovery Roar",
+   "Recover Roar End"
+  ],
+  "fuerte": false,
+  "entrada": [
+   "Getup"
+  ],
+  "salida": [
+   "Reactivate"
+  ],
+  "total_s": 0.083,
+  "pasos": [
+   {
+    "estado": "Recovery Roar",
+    "clips": [
+     {
+      "clip": "Roar",
+      "cuadros": 5,
+      "fps": 15.0,
+      "sprites": 5,
+      "dur": 0.3333,
+      "bucle": true
+     }
+    ],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": null,
+    "como": "evento",
+    "min": null,
+    "max": null
+   },
+   {
+    "estado": "Recover Roar End",
+    "clips": [
+     {
+      "clip": "Roar Antic",
+      "cuadros": 1,
+      "fps": 12.0,
+      "sprites": 1,
+      "dur": 0.0833,
+      "bucle": false
+     }
+    ],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 0.0833,
+    "como": "clip",
+    "min": 0.0833,
+    "max": 0.0833
+   }
+  ]
+ },
+ {
+  "tipo": "Mato",
+  "nombre_comun": "Brothers Oro & Mato",
+  "hp": 1000,
+  "arquetipo": "jefe",
+  "fsm": "nailmaster",
+  "cadena": [
+   "Entry To Roar",
+   "Entry Roar",
+   "Roar End 2"
+  ],
+  "fuerte": true,
+  "entrada": [
+   "Look"
+  ],
+  "salida": [
+   "Activate"
+  ],
+  "total_s": 2.75,
+  "pasos": [
+   {
+    "estado": "Entry To Roar",
+    "clips": [
+     {
+      "clip": "EntryToRoar",
+      "cuadros": 2,
+      "fps": 12.0,
+      "sprites": 2,
+      "dur": 0.1667,
+      "bucle": false
+     }
+    ],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [
+     "END"
+    ],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 0.1667,
+    "como": "clip",
+    "min": 0.1667,
+    "max": 0.1667
+   },
+   {
+    "estado": "Entry Roar",
+    "clips": [
+     {
+      "clip": "Roar",
+      "cuadros": 5,
+      "fps": 15.0,
+      "sprites": 5,
+      "dur": 0.3333,
+      "bucle": true
+     }
+    ],
+    "crea": [
+     "Roar Wave Emitter"
+    ],
+    "activa": [
+     "$Area Title"
+    ],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [
+     "Nailmaster_roar_01",
+     "Nailmaster_roar_02"
+    ],
+    "bloqueo_heroe": [
+     "fija Roar Object en la FSM Roar Lock del héroe",
+     "envía ROAR ENTER (el héroe queda bloqueado hasta ROAR EXIT)"
+    ],
+    "eventos": [
+     "ROAR ENTER"
+    ],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 2.5,
+    "como": "Wait",
+    "min": 2.5,
+    "max": 2.5
+   },
+   {
+    "estado": "Roar End 2",
+    "clips": [
+     {
+      "clip": "Roar Antic",
+      "cuadros": 1,
+      "fps": 12.0,
+      "sprites": 1,
+      "dur": 0.0833,
+      "bucle": false
+     }
+    ],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [
+     "END",
+     "ROAR EXIT"
+    ],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 0.0833,
+    "como": "clip",
+    "min": 0.0833,
+    "max": 0.0833
+   }
+  ]
+ },
+ {
+  "tipo": "Sheo Boss",
+  "nombre_comun": "Paintmaster Sheo",
+  "hp": 950,
+  "arquetipo": "jefe",
+  "fsm": "nailmaster_sheo",
+  "cadena": [
+   "Roar Antic",
+   "Roar",
+   "Roar End"
+  ],
+  "fuerte": true,
+  "entrada": [
+   "Look"
+  ],
+  "salida": [
+   "Battle Start"
+  ],
+  "total_s": 2.967,
+  "pasos": [
+   {
+    "estado": "Roar Antic",
+    "clips": [
+     {
+      "clip": "Roar Antic",
+      "cuadros": 1,
+      "fps": 12.0,
+      "sprites": 1,
+      "dur": 0.0833,
+      "bucle": false
+     }
+    ],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 0.0833,
+    "como": "clip",
+    "min": 0.0833,
+    "max": 0.0833
+   },
+   {
+    "estado": "Roar",
+    "clips": [
+     {
+      "clip": "Roar",
+      "cuadros": 4,
+      "fps": 15.0,
+      "sprites": 4,
+      "dur": 0.2667,
+      "bucle": true
+     }
+    ],
+    "crea": [
+     "Roar Wave Emitter"
+    ],
+    "activa": [
+     "$Area Title"
+    ],
+    "particulas": [
+     "$Pt Roar"
+    ],
+    "sacudida": [],
+    "sonidos": [
+     "Nailmaster_roar_01"
+    ],
+    "bloqueo_heroe": [
+     "fija Roar Object en la FSM Roar Lock del héroe",
+     "envía ROAR ENTER (el héroe queda bloqueado hasta ROAR EXIT)"
+    ],
+    "eventos": [
+     "ROAR ENTER"
+    ],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 2.8,
+    "como": "Wait",
+    "min": 2.8,
+    "max": 2.8
+   },
+   {
+    "estado": "Roar End",
+    "clips": [
+     {
+      "clip": "Roar Antic",
+      "cuadros": 1,
+      "fps": 12.0,
+      "sprites": 1,
+      "dur": 0.0833,
+      "bucle": false
+     }
+    ],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [
+     "END",
+     "ROAR EXIT"
+    ],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 0.0833,
+    "como": "clip",
+    "min": 0.0833,
+    "max": 0.0833
+   }
+  ]
+ },
+ {
+  "tipo": "Dream Mage Lord",
+  "nombre_comun": "Soul Tyrant",
+  "hp": 900,
+  "arquetipo": "jefe",
+  "fsm": "Mage Lord",
+  "cadena": [
+   "Roar",
+   "Roar End"
+  ],
+  "fuerte": true,
+  "entrada": [
+   "Music"
+  ],
+  "salida": [
+   "Set Idle Timer"
+  ],
+  "total_s": 2.4,
+  "pasos": [
+   {
+    "estado": "Roar",
+    "clips": [
+     {
+      "clip": "Roar",
+      "cuadros": 5,
+      "fps": 12.0,
+      "sprites": 5,
+      "dur": 0.4167,
+      "bucle": true
+     }
+    ],
+    "crea": [
+     "Roar Wave Emitter"
+    ],
+    "activa": [
+     "$Area Title"
+    ],
+    "particulas": [],
+    "sacudida": [
+     "BigShake"
+    ],
+    "sonidos": [],
+    "bloqueo_heroe": [
+     "fija Roar Object en la FSM Roar Lock del héroe",
+     "envía ROAR ENTER (el héroe queda bloqueado hasta ROAR EXIT)"
+    ],
+    "eventos": [
+     "ROAR ENTER"
+    ],
+    "velocidad": [],
+    "invencible": false,
+    "dano": [],
+    "dur": 2.4,
+    "como": "Wait",
+    "min": 2.4,
+    "max": 2.4
+   },
+   {
+    "estado": "Roar End",
+    "clips": [
+     {
+      "clip": "SummonToIdle",
+      "cuadros": 9,
+      "fps": 12.0,
+      "sprites": 9,
+      "dur": 0.75,
+      "bucle": true
+     }
+    ],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [
+     "END",
+     "ROAR EXIT"
+    ],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 0.0,
+    "como": "Wait",
+    "min": 0.0,
+    "max": 0.0
+   }
+  ]
+ },
+ {
+  "tipo": "Hive Knight",
+  "nombre_comun": "Hive Knight",
+  "hp": 800,
+  "arquetipo": "jefe",
+  "fsm": "Control",
+  "cadena": [
+   "Bee Roar Antic",
+   "Roar",
+   "Roar Recover",
+   "Roar Cooldown"
+  ],
+  "fuerte": false,
+  "entrada": [
+   "Attack Choice",
+   "Phase 3"
+  ],
+  "salida": [
+   "Dash Antic"
+  ],
+  "total_s": 2.4,
+  "pasos": [
+   {
+    "estado": "Bee Roar Antic",
+    "clips": [
+     {
+      "clip": "Roar Antic",
+      "cuadros": 2,
+      "fps": 15.0,
+      "sprites": 2,
+      "dur": 0.1333,
+      "bucle": true
+     }
+    ],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [
+     "hive_boss_mouth_explosion_antic"
+    ],
+    "bloqueo_heroe": [],
+    "eventos": [
+     "STUN CONTROL STOP"
+    ],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 0.5,
+    "como": "Wait",
+    "min": 0.5,
+    "max": 0.5
+   },
+   {
+    "estado": "Roar",
+    "clips": [
+     {
+      "clip": "Roar",
+      "cuadros": 4,
+      "fps": 15.0,
+      "sprites": 4,
+      "dur": 0.2667,
+      "bucle": true
+     }
+    ],
+    "crea": [],
+    "activa": [
+     "$Swarm Audio",
+     "$Mouth Swarm"
+    ],
+    "particulas": [],
+    "sacudida": [
+     "BigShake",
+     "SmallRumble"
+    ],
+    "sonidos": [
+     "HK_roar_peaking_a_bit",
+     "hive_boss_mouth_explosion"
+    ],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 1.0,
+    "como": "Wait",
+    "min": 1.0,
+    "max": 1.0
+   },
+   {
+    "estado": "Roar Recover",
+    "clips": [
+     {
+      "clip": "Roar Recover",
+      "cuadros": 3,
+      "fps": 15.0,
+      "sprites": 3,
+      "dur": 0.2,
+      "bucle": false
+     }
+    ],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [
+     "STUN CONTROL START"
+    ],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 0.2,
+    "como": "clip",
+    "min": 0.2,
+    "max": 0.2
+   },
+   {
+    "estado": "Roar Cooldown",
+    "clips": [
+     {
+      "clip": "Idle",
+      "cuadros": 5,
+      "fps": 12.0,
+      "sprites": 5,
+      "dur": 0.4167,
+      "bucle": true
+     }
+    ],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 0.7,
+    "como": "Wait",
+    "min": 0.7,
+    "max": 0.7
+   }
+  ]
+ },
+ {
+  "tipo": "Hive Knight",
+  "nombre_comun": "Hive Knight",
+  "hp": 800,
+  "arquetipo": "jefe",
+  "fsm": "Control",
+  "cadena": [
+   "Intro",
+   "Intro End"
+  ],
+  "fuerte": true,
+  "entrada": [
+   "Intro Land"
+  ],
+  "salida": [
+   "Music"
+  ],
+  "total_s": 2.25,
+  "pasos": [
+   {
+    "estado": "Intro",
+    "clips": [
+     {
+      "clip": "Intro",
+      "cuadros": 2,
+      "fps": 30.0,
+      "sprites": 2,
+      "dur": 0.0667,
+      "bucle": true
+     }
+    ],
+    "crea": [
+     "Roar Wave Emitter"
+    ],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [
+     "HK_roar_peaking_a_bit"
+    ],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 2.0,
+    "como": "Wait",
+    "min": 2.0,
+    "max": 2.0
+   },
+   {
+    "estado": "Intro End",
+    "clips": [
+     {
+      "clip": "Recover",
+      "cuadros": 3,
+      "fps": 12.0,
+      "sprites": 3,
+      "dur": 0.25,
+      "bucle": false
+     }
+    ],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [
+     "END"
+    ],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 0.25,
+    "como": "clip",
+    "min": 0.25,
+    "max": 0.25
+   }
+  ]
+ },
+ {
+  "tipo": "Mantis Traitor Lord",
+  "nombre_comun": "Traitor Lord",
+  "hp": 800,
+  "arquetipo": "jefe",
+  "fsm": "Mantis",
+  "cadena": [
+   "Roar",
+   "Roar End"
+  ],
+  "fuerte": true,
+  "entrada": [
+   "Intro Land"
+  ],
+  "salida": [
+   "Active"
+  ],
+  "total_s": 1.7,
+  "pasos": [
+   {
+    "estado": "Roar",
+    "clips": [
+     {
+      "clip": "Roar",
+      "cuadros": 4,
+      "fps": 12.0,
+      "sprites": 4,
+      "dur": 0.3333,
+      "bucle": true
+     }
+    ],
+    "crea": [
+     "Roar Wave Emitter"
+    ],
+    "activa": [
+     "$Area Title Real"
+    ],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [
+     "mawlek_scream"
+    ],
+    "bloqueo_heroe": [
+     "fija Roar Object en la FSM Roar Lock del héroe",
+     "envía ROAR ENTER (el héroe queda bloqueado hasta ROAR EXIT)"
+    ],
+    "eventos": [
+     "ROAR ENTER"
+    ],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 1.5,
+    "como": "Wait",
+    "min": 1.5,
+    "max": 1.5
+   },
+   {
+    "estado": "Roar End",
+    "clips": [
+     {
+      "clip": "Antic",
+      "cuadros": 3,
+      "fps": 15.0,
+      "sprites": 3,
+      "dur": 0.2,
+      "bucle": false
+     }
+    ],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [
+     "END",
+     "ROAR EXIT"
+    ],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 0.2,
+    "como": "clip",
+    "min": 0.2,
+    "max": 0.2
+   }
+  ]
+ },
+ {
+  "tipo": "Mantis Traitor Lord",
+  "nombre_comun": "Traitor Lord",
+  "hp": 800,
+  "arquetipo": "jefe",
+  "fsm": "Mantis",
+  "cadena": [
+   "Roar Recover"
+  ],
+  "fuerte": false,
+  "entrada": [
+   "Active"
+  ],
+  "salida": [
+   "Idle"
+  ],
+  "total_s": 0.2,
+  "pasos": [
+   {
+    "estado": "Roar Recover",
+    "clips": [
+     {
+      "clip": "Antic",
+      "cuadros": 3,
+      "fps": 15.0,
+      "sprites": 3,
+      "dur": 0.2,
+      "bucle": false
+     }
+    ],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 0.2,
+    "como": "clip",
+    "min": 0.2,
+    "max": 0.2
+   }
+  ]
+ },
+ {
+  "tipo": "Sly Boss",
+  "nombre_comun": "Great Nailsage Sly",
+  "hp": 800,
+  "arquetipo": "jefe",
+  "fsm": "Control",
+  "cadena": [
+   "Roar",
+   "Roar End"
+  ],
+  "fuerte": true,
+  "entrada": [
+   "Catch"
+  ],
+  "salida": [
+   "Battle Start"
+  ],
+  "total_s": 2.25,
+  "pasos": [
+   {
+    "estado": "Roar",
+    "clips": [],
+    "crea": [
+     "Roar Wave Emitter"
+    ],
+    "activa": [
+     "$Area Title"
+    ],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [
+     "misc_rumble_impact",
+     "Sly_New_Roar"
+    ],
+    "bloqueo_heroe": [
+     "fija Roar Object en la FSM Roar Lock del héroe",
+     "envía ROAR ENTER (el héroe queda bloqueado hasta ROAR EXIT)"
+    ],
+    "eventos": [
+     "ROAR ENTER"
+    ],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 2.0,
+    "como": "Wait",
+    "min": 2.0,
+    "max": 2.0
+   },
+   {
+    "estado": "Roar End",
+    "clips": [
+     {
+      "clip": "Roar Recover",
+      "cuadros": 3,
+      "fps": 12.0,
+      "sprites": 3,
+      "dur": 0.25,
+      "bucle": false
+     }
+    ],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [
+     "END",
+     "ROAR EXIT"
+    ],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 0.25,
+    "como": "clip",
+    "min": 0.25,
+    "max": 0.25
+   }
+  ]
+ },
+ {
+  "tipo": "Sly Boss",
+  "nombre_comun": "Great Nailsage Sly",
+  "hp": 800,
+  "arquetipo": "jefe",
+  "fsm": "Control",
+  "cadena": [
+   "Air Roar",
+   "Begin Rage",
+   "Acended HP"
+  ],
+  "fuerte": true,
+  "entrada": [
+   "Air Catch"
+  ],
+  "salida": [
+   "Flipping"
+  ],
+  "total_s": 2.75,
+  "pasos": [
+   {
+    "estado": "Air Roar",
+    "clips": [
+     {
+      "clip": "Air Roar 2",
+      "cuadros": 3,
+      "fps": 15.0,
+      "sprites": 3,
+      "dur": 0.2,
+      "bucle": true
+     }
+    ],
+    "crea": [
+     "Roar Wave Emitter"
+    ],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [
+     "misc_rumble_impact",
+     "Sly_New_Roar"
+    ],
+    "bloqueo_heroe": [
+     "fija Roar Object en la FSM Roar Lock del héroe",
+     "envía ROAR ENTER (el héroe queda bloqueado hasta ROAR EXIT)"
+    ],
+    "eventos": [
+     "ROAR ENTER"
+    ],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 2.75,
+    "como": "Wait",
+    "min": 2.75,
+    "max": 2.75
+   },
+   {
+    "estado": "Begin Rage",
+    "clips": [
+     {
+      "clip": "Dash",
+      "cuadros": 3,
+      "fps": 15.0,
+      "sprites": 3,
+      "dur": 0.2,
+      "bucle": true
+     }
+    ],
+    "crea": [],
+    "activa": [],
+    "particulas": [
+     "$Pt Rage"
+    ],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [
+     "END",
+     "ROAR EXIT"
+    ],
+    "velocidad": [],
+    "invencible": false,
+    "dano": [],
+    "dur": 0.0,
+    "como": "instantaneo",
+    "min": 0.0,
+    "max": 0.0
+   },
+   {
+    "estado": "Acended HP",
+    "clips": [],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": null,
+    "como": "evento",
+    "min": null,
+    "max": null
+   }
+  ]
+ },
+ {
+  "tipo": "Sly Boss",
+  "nombre_comun": "Great Nailsage Sly",
+  "hp": 800,
+  "arquetipo": "jefe",
+  "fsm": "Control",
+  "cadena": [
+   "Rage Dash"
+  ],
+  "fuerte": false,
+  "entrada": [
+   "Flipping"
+  ],
+  "salida": [
+   "Bounce L",
+   "Bounce R",
+   "Bounce D",
+   "Bounce U",
+   "Rage Slash Antic",
+   "Bounce U"
+  ],
+  "total_s": 1.0,
+  "pasos": [
+   {
+    "estado": "Rage Dash",
+    "clips": [],
+    "crea": [],
+    "activa": [],
+    "particulas": [
+     "$Pt Rage"
+    ],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 1.0,
+    "como": "Wait",
+    "min": 1.0,
+    "max": 1.0
+   }
+  ]
+ },
+ {
+  "tipo": "Grimm Boss",
+  "nombre_comun": "Troupe Master Grimm",
+  "hp": 750,
+  "arquetipo": "jefe",
+  "fsm": "Control",
+  "cadena": [
+   "Roar Antic",
+   "Roar",
+   "Roar End"
+  ],
+  "fuerte": true,
+  "entrada": [
+   "Bow",
+   "GG Cancel Bow"
+  ],
+  "salida": [
+   "Tele Out 2"
+  ],
+  "total_s": 1.667,
+  "pasos": [
+   {
+    "estado": "Roar Antic",
+    "clips": [
+     {
+      "clip": "Roar Antic",
+      "cuadros": 1,
+      "fps": 12.0,
+      "sprites": 1,
+      "dur": 0.0833,
+      "bucle": false
+     }
+    ],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 0.0833,
+    "como": "clip",
+    "min": 0.0833,
+    "max": 0.0833
+   },
+   {
+    "estado": "Roar",
+    "clips": [
+     {
+      "clip": "Roar",
+      "cuadros": 3,
+      "fps": 12.0,
+      "sprites": 3,
+      "dur": 0.25,
+      "bucle": true
+     }
+    ],
+    "crea": [
+     "Roar Wave Emitter"
+    ],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [
+     "grimm_scream"
+    ],
+    "bloqueo_heroe": [
+     "envía ROAR ENTER (el héroe queda bloqueado hasta ROAR EXIT)"
+    ],
+    "eventos": [
+     "ROAR ENTER"
+    ],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 1.5,
+    "como": "Wait",
+    "min": 1.5,
+    "max": 1.5
+   },
+   {
+    "estado": "Roar End",
+    "clips": [
+     {
+      "clip": "Roar Antic",
+      "cuadros": 1,
+      "fps": 12.0,
+      "sprites": 1,
+      "dur": 0.0833,
+      "bucle": false
+     }
+    ],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [
+     "END",
+     "ROAR EXIT"
+    ],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 0.0833,
+    "como": "clip",
+    "min": 0.0833,
+    "max": 0.0833
+   }
+  ]
+ },
+ {
+  "tipo": "Hornet Nosk",
+  "nombre_comun": "Winged Nosk",
+  "hp": 750,
+  "arquetipo": "jefe",
+  "fsm": "Hornet Nosk",
+  "cadena": [
+   "Acid Roar Antic"
+  ],
+  "fuerte": false,
+  "entrada": [
+   "Shift Down?"
+  ],
+  "salida": [
+   "Spit 1"
+  ],
+  "total_s": 0.3,
+  "pasos": [
+   {
+    "estado": "Acid Roar Antic",
+    "clips": [
+     {
+      "clip": "Roar",
+      "cuadros": 9,
+      "fps": 15.0,
+      "sprites": 3,
+      "dur": 0.6,
+      "bucle": true
+     }
+    ],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [
+     "AverageShake"
+    ],
+    "sonidos": [
+     "mimic_spider_scream"
+    ],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 0.3,
+    "como": "Wait",
+    "min": 0.3,
+    "max": 0.3
+   }
+  ]
+ },
+ {
+  "tipo": "Hornet Nosk",
+  "nombre_comun": "Winged Nosk",
+  "hp": 750,
+  "arquetipo": "jefe",
+  "fsm": "Hornet Nosk",
+  "cadena": [
+   "Acid Roar End"
+  ],
+  "fuerte": false,
+  "entrada": [
+   "Spit 6"
+  ],
+  "salida": [
+   "Swoop Antic"
+  ],
+  "total_s": 0.6,
+  "pasos": [
+   {
+    "estado": "Acid Roar End",
+    "clips": [
+     {
+      "clip": "Fly",
+      "cuadros": 5,
+      "fps": 14.0,
+      "sprites": 5,
+      "dur": 0.3571,
+      "bucle": true
+     }
+    ],
+    "crea": [],
+    "activa": [
+     "$Head Box"
+    ],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [
+     "Head Box (daño 1)"
+    ],
+    "dur": 0.6,
+    "como": "Wait",
+    "min": 0.6,
+    "max": 0.6
+   }
+  ]
+ },
+ {
+  "tipo": "Hornet Nosk",
+  "nombre_comun": "Winged Nosk",
+  "hp": 750,
+  "arquetipo": "jefe",
+  "fsm": "Hornet Nosk",
+  "cadena": [
+   "Summon Roar"
+  ],
+  "fuerte": false,
+  "entrada": [
+   "Choose Attack",
+   "Choose Attack 2"
+  ],
+  "salida": [
+   "Summon"
+  ],
+  "total_s": 0.2,
+  "pasos": [
+   {
+    "estado": "Summon Roar",
+    "clips": [
+     {
+      "clip": "Roar",
+      "cuadros": 9,
+      "fps": 15.0,
+      "sprites": 3,
+      "dur": 0.6,
+      "bucle": true
+     }
+    ],
+    "crea": [],
+    "activa": [
+     "$Burst Lines"
+    ],
+    "particulas": [],
+    "sacudida": [
+     "AverageShake"
+    ],
+    "sonidos": [
+     "mimic_spider_short_scream"
+    ],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 0.2,
+    "como": "Wait",
+    "min": 0.2,
+    "max": 0.2
+   }
+  ]
+ },
+ {
+  "tipo": "Jar Collector",
+  "nombre_comun": "The Collector",
+  "hp": 750,
+  "arquetipo": "jefe",
+  "fsm": "Control",
+  "cadena": [
+   "Roar End",
+   "Roar Recover"
+  ],
+  "fuerte": false,
+  "entrada": [
+   "Music"
+  ],
+  "salida": [
+   "Jump Antic"
+  ],
+  "total_s": 0.75,
+  "pasos": [
+   {
+    "estado": "Roar End",
+    "clips": [
+     {
+      "clip": "Land",
+      "cuadros": 3,
+      "fps": 12.0,
+      "sprites": 3,
+      "dur": 0.25,
+      "bucle": false
+     }
+    ],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [
+     "END",
+     "ROAR EXIT"
+    ],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 0.25,
+    "como": "clip",
+    "min": 0.25,
+    "max": 0.25
+   },
+   {
+    "estado": "Roar Recover",
+    "clips": [
+     {
+      "clip": "Idle",
+      "cuadros": 5,
+      "fps": 12.0,
+      "sprites": 5,
+      "dur": 0.4167,
+      "bucle": true
+     }
+    ],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 0.5,
+    "como": "Wait",
+    "min": 0.5,
+    "max": 0.5
+   }
+  ]
+ },
+ {
+  "tipo": "Jar Collector",
+  "nombre_comun": "The Collector",
+  "hp": 750,
+  "arquetipo": "jefe",
+  "fsm": "Control",
+  "cadena": [
+   "Roar Antic",
+   "Roar"
+  ],
+  "fuerte": true,
+  "entrada": [
+   "Start Land"
+  ],
+  "salida": [
+   "Music"
+  ],
+  "total_s": 4.5,
+  "pasos": [
+   {
+    "estado": "Roar Antic",
+    "clips": [
+     {
+      "clip": "Antic",
+      "cuadros": 3,
+      "fps": 12.0,
+      "sprites": 3,
+      "dur": 0.25,
+      "bucle": false
+     }
+    ],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 0.25,
+    "como": "clip",
+    "min": 0.25,
+    "max": 0.25
+   },
+   {
+    "estado": "Roar",
+    "clips": [
+     {
+      "clip": "Roar",
+      "cuadros": 3,
+      "fps": 12.0,
+      "sprites": 3,
+      "dur": 0.25,
+      "bucle": true
+     }
+    ],
+    "crea": [
+     "Roar Wave Emitter"
+    ],
+    "activa": [
+     "$Area Title"
+    ],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [
+     "boss_explode_clean",
+     "Collector_Roar"
+    ],
+    "bloqueo_heroe": [
+     "fija Roar Object en la FSM Roar Lock del héroe",
+     "envía ROAR ENTER (el héroe queda bloqueado hasta ROAR EXIT)"
+    ],
+    "eventos": [
+     "ROAR ENTER"
+    ],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 4.25,
+    "como": "Wait",
+    "min": 4.25,
+    "max": 4.25
+   }
+  ]
+ },
+ {
+  "tipo": "Dung Defender",
+  "nombre_comun": "Dung Defender",
+  "hp": 700,
+  "arquetipo": "jefe",
+  "fsm": "Dung Defender",
+  "cadena": [
+   "Roar?"
+  ],
+  "fuerte": true,
+  "entrada": [
+   "DO Intro?",
+   "Erupt Land"
+  ],
+  "salida": [
+   "Will Evade?",
+   "Roar End"
+  ],
+  "total_s": 3.75,
+  "pasos": [
+   {
+    "estado": "Roar?",
+    "clips": [
+     {
+      "clip": "Roar",
+      "cuadros": 4,
+      "fps": 12.0,
+      "sprites": 4,
+      "dur": 0.3333,
+      "bucle": true
+     }
+    ],
+    "crea": [
+     "Roar Wave Emitter"
+    ],
+    "activa": [
+     "$Area Title"
+    ],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [
+     "Dung_Def_roar_02",
+     "dung_defender_chest_beat_loop",
+     "dung_defender_call"
+    ],
+    "bloqueo_heroe": [
+     "fija Roar Object en la FSM Roar Lock del héroe",
+     "envía ROAR ENTER (el héroe queda bloqueado hasta ROAR EXIT)"
+    ],
+    "eventos": [
+     "ROAR ENTER"
+    ],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 3.75,
+    "como": "Wait",
+    "min": 3.75,
+    "max": 3.75
+   }
+  ]
+ },
+ {
+  "tipo": "Dung Defender",
+  "nombre_comun": "Dung Defender",
+  "hp": 700,
+  "arquetipo": "jefe",
+  "fsm": "Dung Defender",
+  "cadena": [
+   "Rage In"
+  ],
+  "fuerte": false,
+  "entrada": [
+   "Erupt Land"
+  ],
+  "salida": [
+   "Underground"
+  ],
+  "total_s": 0.25,
+  "pasos": [
+   {
+    "estado": "Rage In",
+    "clips": [],
+    "crea": [],
+    "activa": [
+     "$Splash Out"
+    ],
+    "particulas": [],
+    "sacudida": [
+     "AverageShake"
+    ],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [
+     [
+      0.0,
+      -20.0
+     ]
+    ],
+    "invencible": null,
+    "dano": [],
+    "dur": 0.25,
+    "como": "Wait",
+    "min": 0.25,
+    "max": 0.25
+   }
+  ]
+ },
+ {
+  "tipo": "Dung Defender",
+  "nombre_comun": "Dung Defender",
+  "hp": 700,
+  "arquetipo": "jefe",
+  "fsm": "Dung Defender",
+  "cadena": [
+   "Rage Roar"
+  ],
+  "fuerte": true,
+  "entrada": [
+   "Rage?"
+  ],
+  "salida": [
+   "Set Rage"
+  ],
+  "total_s": 3.75,
+  "pasos": [
+   {
+    "estado": "Rage Roar",
+    "clips": [
+     {
+      "clip": "Roar",
+      "cuadros": 4,
+      "fps": 12.0,
+      "sprites": 4,
+      "dur": 0.3333,
+      "bucle": true
+     }
+    ],
+    "crea": [
+     "Roar Wave Emitter"
+    ],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [
+     "Dung_Def_roar_02",
+     "dung_defender_call",
+     "dung_defender_chest_beat_loop"
+    ],
+    "bloqueo_heroe": [
+     "fija Roar Object en la FSM Roar Lock del héroe",
+     "envía ROAR ENTER (el héroe queda bloqueado hasta ROAR EXIT)"
+    ],
+    "eventos": [
+     "ROAR ENTER"
+    ],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 3.75,
+    "como": "Wait",
+    "min": 3.75,
+    "max": 3.75
+   }
+  ]
+ },
+ {
+  "tipo": "Mimic Spider",
+  "nombre_comun": "Nosk",
+  "hp": 680,
+  "arquetipo": "jefe",
+  "fsm": "Mimic Spider",
+  "cadena": [
+   "Trans 1"
+  ],
+  "fuerte": true,
+  "entrada": [
+   "Hollow Idle"
+  ],
+  "salida": [
+   "Trans 2"
+  ],
+  "total_s": 3.0,
+  "pasos": [
+   {
+    "estado": "Trans 1",
+    "clips": [
+     {
+      "clip": "Transform 1",
+      "cuadros": 4,
+      "fps": 12.0,
+      "sprites": 4,
+      "dur": 0.3333,
+      "bucle": false
+     }
+    ],
+    "crea": [
+     "Roar Wave Emitter"
+    ],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [
+     "mimic_spider_scream",
+     "mimic_spider_transormation_stage_1"
+    ],
+    "bloqueo_heroe": [
+     "fija Roar Object en la FSM Roar Lock del héroe",
+     "envía ROAR ENTER (el héroe queda bloqueado hasta ROAR EXIT)"
+    ],
+    "eventos": [
+     "ROAR ENTER"
+    ],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 3.0,
+    "como": "Wait",
+    "min": 3.0,
+    "max": 3.0
+   }
+  ]
+ },
+ {
+  "tipo": "Mimic Spider",
+  "nombre_comun": "Nosk",
+  "hp": 680,
+  "arquetipo": "jefe",
+  "fsm": "Mimic Spider",
+  "cadena": [
+   "Roar End",
+   "Roar Init",
+   "Roar Loop",
+   "Roar Finish"
+  ],
+  "fuerte": true,
+  "entrada": [
+   "Trans 5"
+  ],
+  "salida": [
+   "Idle"
+  ],
+  "total_s": 1.75,
+  "pasos": [
+   {
+    "estado": "Roar End",
+    "clips": [],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [
+     "END"
+    ],
+    "velocidad": [],
+    "invencible": false,
+    "dano": [],
+    "dur": 0.0,
+    "como": "instantaneo",
+    "min": 0.0,
+    "max": 0.0
+   },
+   {
+    "estado": "Roar Init",
+    "clips": [
+     {
+      "clip": "Roar Init",
+      "cuadros": 3,
+      "fps": 12.0,
+      "sprites": 3,
+      "dur": 0.25,
+      "bucle": false
+     }
+    ],
+    "crea": [],
+    "activa": [
+     "$Area Title"
+    ],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 0.25,
+    "como": "clip",
+    "min": 0.25,
+    "max": 0.25
+   },
+   {
+    "estado": "Roar Loop",
+    "clips": [
+     {
+      "clip": "Roar Loop",
+      "cuadros": 4,
+      "fps": 12.0,
+      "sprites": 4,
+      "dur": 0.3333,
+      "bucle": true
+     }
+    ],
+    "crea": [
+     "Roar Wave Emitter"
+    ],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [
+     "mimic_spider_scream"
+    ],
+    "bloqueo_heroe": [
+     "fija Roar Object en la FSM Roar Lock del héroe",
+     "envía ROAR ENTER (el héroe queda bloqueado hasta ROAR EXIT)"
+    ],
+    "eventos": [
+     "ROAR ENTER"
+    ],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 1.0,
+    "como": "Wait",
+    "min": 1.0,
+    "max": 1.0
+   },
+   {
+    "estado": "Roar Finish",
+    "clips": [
+     {
+      "clip": "Roar Finish",
+      "cuadros": 6,
+      "fps": 12.0,
+      "sprites": 4,
+      "dur": 0.5,
+      "bucle": false
+     }
+    ],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [
+     "END",
+     "ROAR EXIT"
+    ],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 0.5,
+    "como": "clip",
+    "min": 0.5,
+    "max": 0.5
+   }
+  ]
+ },
+ {
+  "tipo": "Infected Knight",
+  "nombre_comun": "Broken Vessel / Lost Kin",
+  "hp": 525,
+  "arquetipo": "jefe",
+  "fsm": "IK Control",
+  "cadena": [
+   "Roar Start"
+  ],
+  "fuerte": false,
+  "entrada": [
+   "Check",
+   "Intro Land"
+  ],
+  "salida": [
+   "Music"
+  ],
+  "total_s": 0.333,
+  "pasos": [
+   {
+    "estado": "Roar Start",
+    "clips": [
+     {
+      "clip": "Roar Start",
+      "cuadros": 4,
+      "fps": 12.0,
+      "sprites": 4,
+      "dur": 0.3333,
+      "bucle": false
+     }
+    ],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 0.3333,
+    "como": "clip",
+    "min": 0.3333,
+    "max": 0.3333
+   }
+  ]
+ },
+ {
+  "tipo": "Infected Knight",
+  "nombre_comun": "Broken Vessel / Lost Kin",
+  "hp": 525,
+  "arquetipo": "jefe",
+  "fsm": "IK Control",
+  "cadena": [
+   "Roar",
+   "Roar End"
+  ],
+  "fuerte": true,
+  "entrada": [
+   "Music"
+  ],
+  "salida": [
+   "First Counter"
+  ],
+  "total_s": 2.567,
+  "pasos": [
+   {
+    "estado": "Roar",
+    "clips": [
+     {
+      "clip": "Roar Loop",
+      "cuadros": 2,
+      "fps": 12.0,
+      "sprites": 2,
+      "dur": 0.1667,
+      "bucle": true
+     }
+    ],
+    "crea": [
+     "Roar Wave Emitter"
+    ],
+    "activa": [
+     "$Area Title"
+    ],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [
+     "hollow_knight_scream_v1"
+    ],
+    "bloqueo_heroe": [
+     "fija Roar Object en la FSM Roar Lock del héroe",
+     "envía ROAR ENTER (el héroe queda bloqueado hasta ROAR EXIT)"
+    ],
+    "eventos": [
+     "ROAR ENTER"
+    ],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 2.4,
+    "como": "Wait",
+    "min": 2.4,
+    "max": 2.4
+   },
+   {
+    "estado": "Roar End",
+    "clips": [
+     {
+      "clip": "Roar End",
+      "cuadros": 2,
+      "fps": 12.0,
+      "sprites": 2,
+      "dur": 0.1667,
+      "bucle": false
+     }
+    ],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [
+     "END",
+     "ROAR EXIT"
+    ],
+    "velocidad": [],
+    "invencible": false,
+    "dano": [],
+    "dur": 0.1667,
+    "como": "clip",
+    "min": 0.1667,
+    "max": 0.1667
+   }
+  ]
+ },
+ {
+  "tipo": "Oro",
+  "nombre_comun": "Brothers Oro & Mato",
+  "hp": 500,
+  "arquetipo": "jefe",
+  "fsm": "nailmaster",
+  "cadena": [
+   "Roar Antic",
+   "Roar",
+   "Roar End"
+  ],
+  "fuerte": true,
+  "entrada": [
+   "Wake"
+  ],
+  "salida": [
+   "First Idle"
+  ],
+  "total_s": 2.967,
+  "pasos": [
+   {
+    "estado": "Roar Antic",
+    "clips": [
+     {
+      "clip": "Roar Antic",
+      "cuadros": 1,
+      "fps": 12.0,
+      "sprites": 1,
+      "dur": 0.0833,
+      "bucle": false
+     }
+    ],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 0.0833,
+    "como": "clip",
+    "min": 0.0833,
+    "max": 0.0833
+   },
+   {
+    "estado": "Roar",
+    "clips": [
+     {
+      "clip": "Roar",
+      "cuadros": 5,
+      "fps": 15.0,
+      "sprites": 5,
+      "dur": 0.3333,
+      "bucle": true
+     }
+    ],
+    "crea": [
+     "Roar Wave Emitter"
+    ],
+    "activa": [
+     "$Area Title"
+    ],
+    "particulas": [
+     "$Pt JumpCharge L",
+     "$Pt JumpCharge R"
+    ],
+    "sacudida": [],
+    "sonidos": [
+     "Nailmaster_roar_01"
+    ],
+    "bloqueo_heroe": [
+     "fija Roar Object en la FSM Roar Lock del héroe",
+     "envía ROAR ENTER (el héroe queda bloqueado hasta ROAR EXIT)"
+    ],
+    "eventos": [
+     "ROAR ENTER"
+    ],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 2.8,
+    "como": "Wait",
+    "min": 2.8,
+    "max": 2.8
+   },
+   {
+    "estado": "Roar End",
+    "clips": [
+     {
+      "clip": "Roar Antic",
+      "cuadros": 1,
+      "fps": 12.0,
+      "sprites": 1,
+      "dur": 0.0833,
+      "bucle": false
+     }
+    ],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [
+     "END",
+     "ROAR EXIT"
+    ],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 0.0833,
+    "como": "clip",
+    "min": 0.0833,
+    "max": 0.0833
+   }
+  ]
+ },
+ {
+  "tipo": "Oro",
+  "nombre_comun": "Brothers Oro & Mato",
+  "hp": 500,
+  "arquetipo": "jefe",
+  "fsm": "nailmaster",
+  "cadena": [
+   "Recovery Roar",
+   "Recover Roar End"
+  ],
+  "fuerte": false,
+  "entrada": [
+   "Getup"
+  ],
+  "salida": [
+   "Reactivate"
+  ],
+  "total_s": 0.083,
+  "pasos": [
+   {
+    "estado": "Recovery Roar",
+    "clips": [
+     {
+      "clip": "Roar",
+      "cuadros": 5,
+      "fps": 15.0,
+      "sprites": 5,
+      "dur": 0.3333,
+      "bucle": true
+     }
+    ],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": null,
+    "como": "evento",
+    "min": null,
+    "max": null
+   },
+   {
+    "estado": "Recover Roar End",
+    "clips": [
+     {
+      "clip": "Roar Antic",
+      "cuadros": 1,
+      "fps": 12.0,
+      "sprites": 1,
+      "dur": 0.0833,
+      "bucle": false
+     }
+    ],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 0.0833,
+    "como": "clip",
+    "min": 0.0833,
+    "max": 0.0833
+   }
+  ]
+ },
+ {
+  "tipo": "Oro",
+  "nombre_comun": "Brothers Oro & Mato",
+  "hp": 500,
+  "arquetipo": "jefe",
+  "fsm": "nailmaster",
+  "cadena": [
+   "Entry To Roar",
+   "Entry Roar",
+   "Roar End 2"
+  ],
+  "fuerte": true,
+  "entrada": [
+   "Look"
+  ],
+  "salida": [
+   "Activate"
+  ],
+  "total_s": 2.75,
+  "pasos": [
+   {
+    "estado": "Entry To Roar",
+    "clips": [
+     {
+      "clip": "EntryToRoar",
+      "cuadros": 2,
+      "fps": 12.0,
+      "sprites": 2,
+      "dur": 0.1667,
+      "bucle": false
+     }
+    ],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [
+     "END"
+    ],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 0.1667,
+    "como": "clip",
+    "min": 0.1667,
+    "max": 0.1667
+   },
+   {
+    "estado": "Entry Roar",
+    "clips": [
+     {
+      "clip": "Roar",
+      "cuadros": 5,
+      "fps": 15.0,
+      "sprites": 5,
+      "dur": 0.3333,
+      "bucle": true
+     }
+    ],
+    "crea": [
+     "Roar Wave Emitter"
+    ],
+    "activa": [
+     "$Area Title"
+    ],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [
+     "Nailmaster_roar_01",
+     "Nailmaster_roar_02"
+    ],
+    "bloqueo_heroe": [
+     "fija Roar Object en la FSM Roar Lock del héroe",
+     "envía ROAR ENTER (el héroe queda bloqueado hasta ROAR EXIT)"
+    ],
+    "eventos": [
+     "ROAR ENTER"
+    ],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 2.5,
+    "como": "Wait",
+    "min": 2.5,
+    "max": 2.5
+   },
+   {
+    "estado": "Roar End 2",
+    "clips": [
+     {
+      "clip": "Roar Antic",
+      "cuadros": 1,
+      "fps": 12.0,
+      "sprites": 1,
+      "dur": 0.0833,
+      "bucle": false
+     }
+    ],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [
+     "END",
+     "ROAR EXIT"
+    ],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 0.0833,
+    "como": "clip",
+    "min": 0.0833,
+    "max": 0.0833
+   }
+  ]
+ },
+ {
+  "tipo": "False Knight Dream",
+  "nombre_comun": "Failed Champion",
+  "hp": 360,
+  "arquetipo": "jefe",
+  "fsm": "FalseyControl",
+  "cadena": [
+   "Rage Jump Antic"
+  ],
+  "fuerte": false,
+  "entrada": [
+   "Idle Pause"
+  ],
+  "salida": [
+   "Jump 2"
+  ],
+  "total_s": 0.3,
+  "pasos": [
+   {
+    "estado": "Rage Jump Antic",
+    "clips": [
+     {
+      "clip": "Jump Antic",
+      "cuadros": 3,
+      "fps": 10.0,
+      "sprites": 3,
+      "dur": 0.3,
+      "bucle": false
+     }
+    ],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 0.3,
+    "como": "clip",
+    "min": 0.3,
+    "max": 0.3
+   }
+  ]
+ },
+ {
+  "tipo": "False Knight Dream",
+  "nombre_comun": "Failed Champion",
+  "hp": 360,
+  "arquetipo": "jefe",
+  "fsm": "FalseyControl",
+  "cadena": [
+   "Rage End"
+  ],
+  "fuerte": false,
+  "entrada": [
+   "To Phase 2",
+   "To Phase 3"
+  ],
+  "salida": [
+   "Idle"
+  ],
+  "total_s": 0.75,
+  "pasos": [
+   {
+    "estado": "Rage End",
+    "clips": [
+     {
+      "clip": "Blank",
+      "cuadros": 1,
+      "fps": 30.0,
+      "sprites": 1,
+      "dur": 0.0333,
+      "bucle": false
+     },
+     {
+      "clip": "Idle",
+      "cuadros": 5,
+      "fps": 12.0,
+      "sprites": 5,
+      "dur": 0.4167,
+      "bucle": true
+     }
+    ],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 0.75,
+    "como": "Wait",
+    "min": 0.75,
+    "max": 0.75
+   }
+  ]
+ },
+ {
+  "tipo": "False Knight Dream",
+  "nombre_comun": "Failed Champion",
+  "hp": 360,
+  "arquetipo": "jefe",
+  "fsm": "FalseyControl",
+  "cadena": [
+   "Rage Begin",
+   "Rage",
+   "Rage Slam"
+  ],
+  "fuerte": false,
+  "entrada": [
+   "R Attack Antic"
+  ],
+  "salida": [
+   "Floor Crack?"
+  ],
+  "total_s": 0.249,
+  "pasos": [
+   {
+    "estado": "Rage Begin",
+    "clips": [
+     {
+      "clip": "Rage",
+      "cuadros": 5,
+      "fps": 12.0,
+      "sprites": 5,
+      "dur": 0.4167,
+      "bucle": false
+     },
+     {
+      "clip": "Blank",
+      "cuadros": 1,
+      "fps": 30.0,
+      "sprites": 1,
+      "dur": 0.0333,
+      "bucle": false
+     }
+    ],
+    "crea": [],
+    "activa": [
+     "$Hitter"
+    ],
+    "particulas": [
+     "$Rage Rocks",
+     "$Rubble Fall"
+    ],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [
+     "Hitter (daño 2)"
+    ],
+    "dur": 0.0,
+    "como": "instantaneo",
+    "min": 0.0,
+    "max": 0.0
+   },
+   {
+    "estado": "Rage",
+    "clips": [
+     {
+      "clip": "None",
+      "cuadros": null,
+      "fps": null,
+      "sprites": null,
+      "dur": null,
+      "bucle": null
+     },
+     {
+      "clip": "Rage",
+      "cuadros": 5,
+      "fps": 12.0,
+      "sprites": 5,
+      "dur": 0.4167,
+      "bucle": false
+     }
+    ],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 0.249,
+    "como": "Wait",
+    "min": 0.249,
+    "max": 0.249
+   },
+   {
+    "estado": "Rage Slam",
+    "clips": [],
+    "crea": [
+     "Slam Effect R",
+     "Dust Hit Plume R"
+    ],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [
+     "AverageShake"
+    ],
+    "sonidos": [
+     "false_knight_strike_ground"
+    ],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 0.0,
+    "como": "instantaneo",
+    "min": 0.0,
+    "max": 0.0
+   }
+  ]
+ },
+ {
+  "tipo": "Fluke Mother",
+  "nombre_comun": "Flukemarm",
+  "hp": 350,
+  "arquetipo": "jefe",
+  "fsm": "Fluke Mother",
+  "cadena": [
+   "Delay Roar",
+   "Roar Start",
+   "Roar End",
+   "Rage"
+  ],
+  "fuerte": true,
+  "entrada": [
+   "GG?"
+  ],
+  "salida": [
+   "Dead",
+   "Select Point"
+  ],
+  "total_s": 6.0,
+  "pasos": [
+   {
+    "estado": "Delay Roar",
+    "clips": [],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 1.0,
+    "como": "Wait",
+    "min": 1.0,
+    "max": 1.0
+   },
+   {
+    "estado": "Roar Start",
+    "clips": [
+     {
+      "clip": "Roar",
+      "cuadros": 4,
+      "fps": 30.0,
+      "sprites": 4,
+      "dur": 0.1333,
+      "bucle": true
+     },
+     {
+      "clip": "Vine Rage",
+      "cuadros": 3,
+      "fps": 12.0,
+      "sprites": 3,
+      "dur": 0.25,
+      "bucle": true
+     }
+    ],
+    "crea": [
+     "Roar Wave Emitter"
+    ],
+    "activa": [
+     "$Area Title"
+    ],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [
+     "fluke_mother_roar"
+    ],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 1.5,
+    "como": "Wait",
+    "min": 1.5,
+    "max": 1.5
+   },
+   {
+    "estado": "Roar End",
+    "clips": [
+     {
+      "clip": "Rage Idle",
+      "cuadros": 4,
+      "fps": 12.0,
+      "sprites": 4,
+      "dur": 0.3333,
+      "bucle": true
+     }
+    ],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [
+     "Fluke_Mother_aggressive_loop"
+    ],
+    "bloqueo_heroe": [],
+    "eventos": [
+     "END"
+    ],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 0.5,
+    "como": "Wait",
+    "min": 0.5,
+    "max": 0.5
+   },
+   {
+    "estado": "Rage",
+    "clips": [],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 3.0,
+    "como": "WaitRandom",
+    "min": 3.0,
+    "max": 3.0
+   }
+  ]
+ },
+ {
+  "tipo": "Mawlek Body",
+  "nombre_comun": "Brooding Mawlek",
+  "hp": 300,
+  "arquetipo": "jefe",
+  "fsm": "Mawlek Control",
+  "cadena": [
+   "Wake Roar",
+   "Roar End"
+  ],
+  "fuerte": true,
+  "entrada": [
+   "Title"
+  ],
+  "salida": [
+   "Music"
+  ],
+  "total_s": 2.417,
+  "pasos": [
+   {
+    "estado": "Wake Roar",
+    "clips": [
+     {
+      "clip": "Dummy Roar",
+      "cuadros": 4,
+      "fps": 15.0,
+      "sprites": 4,
+      "dur": 0.2667,
+      "bucle": true
+     }
+    ],
+    "crea": [
+     "Roar Wave Emitter"
+    ],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [
+     "mawlek_scream"
+    ],
+    "bloqueo_heroe": [
+     "fija Roar Object en la FSM Roar Lock del héroe",
+     "envía ROAR ENTER (el héroe queda bloqueado hasta ROAR EXIT)"
+    ],
+    "eventos": [
+     "ROAR ENTER"
+    ],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 2.0,
+    "como": "Wait",
+    "min": 2.0,
+    "max": 2.0
+   },
+   {
+    "estado": "Roar End",
+    "clips": [
+     {
+      "clip": "Roar Cooldown",
+      "cuadros": 5,
+      "fps": 12.0,
+      "sprites": 3,
+      "dur": 0.4167,
+      "bucle": false
+     }
+    ],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [
+     "END",
+     "ROAR EXIT"
+    ],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 0.4167,
+    "como": "clip",
+    "min": 0.4167,
+    "max": 0.4167
+   }
+  ]
+ },
+ {
+  "tipo": "Mega Zombie Beam Miner",
+  "nombre_comun": "Crystal Guardian",
+  "hp": 280,
+  "arquetipo": "jefe",
+  "fsm": "Beam Miner",
+  "cadena": [
+   "Roar Start"
+  ],
+  "fuerte": false,
+  "entrada": [
+   "Battle Init",
+   "Choice"
+  ],
+  "salida": [
+   "Lasers",
+   "Shoot Lasers?"
+  ],
+  "total_s": 0.0,
+  "pasos": [
+   {
+    "estado": "Roar Start",
+    "clips": [
+     {
+      "clip": "Roar Start",
+      "cuadros": 3,
+      "fps": 12.0,
+      "sprites": 3,
+      "dur": 0.25,
+      "bucle": true
+     }
+    ],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 0.0,
+    "como": "instantaneo",
+    "min": 0.0,
+    "max": 0.0
+   }
+  ]
+ },
+ {
+  "tipo": "Mega Zombie Beam Miner",
+  "nombre_comun": "Crystal Guardian",
+  "hp": 280,
+  "arquetipo": "jefe",
+  "fsm": "Beam Miner",
+  "cadena": [
+   "Roar",
+   "Roar End"
+  ],
+  "fuerte": true,
+  "entrada": [
+   "Lasers",
+   "Shoot Lasers?"
+  ],
+  "salida": [
+   "First Idle"
+  ],
+  "total_s": 1.25,
+  "pasos": [
+   {
+    "estado": "Roar",
+    "clips": [
+     {
+      "clip": "Roar Loop",
+      "cuadros": 2,
+      "fps": 12.0,
+      "sprites": 2,
+      "dur": 0.1667,
+      "bucle": true
+     }
+    ],
+    "crea": [
+     "Roar Wave Emitter"
+    ],
+    "activa": [],
+    "particulas": [
+     "$Crystal Rain"
+    ],
+    "sacudida": [
+     "BigShake"
+    ],
+    "sonidos": [
+     "radiance_laser_burst",
+     "radiance_misc_scream"
+    ],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 1.0,
+    "como": "Wait",
+    "min": 1.0,
+    "max": 1.0
+   },
+   {
+    "estado": "Roar End",
+    "clips": [
+     {
+      "clip": "Roar End",
+      "cuadros": 3,
+      "fps": 12.0,
+      "sprites": 3,
+      "dur": 0.25,
+      "bucle": false
+     }
+    ],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [
+     "END"
+    ],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 0.25,
+    "como": "clip",
+    "min": 0.25,
+    "max": 0.25
+   }
+  ]
+ },
+ {
+  "tipo": "Mage Lord",
+  "nombre_comun": "Soul Master",
+  "hp": 275,
+  "arquetipo": "jefe",
+  "fsm": "Mage Lord",
+  "cadena": [
+   "Roar",
+   "Roar End"
+  ],
+  "fuerte": true,
+  "entrada": [
+   "Music"
+  ],
+  "salida": [
+   "Set Idle Timer"
+  ],
+  "total_s": 3.4,
+  "pasos": [
+   {
+    "estado": "Roar",
+    "clips": [
+     {
+      "clip": "Roar",
+      "cuadros": 5,
+      "fps": 12.0,
+      "sprites": 5,
+      "dur": 0.4167,
+      "bucle": true
+     }
+    ],
+    "crea": [
+     "Roar Wave Emitter"
+    ],
+    "activa": [
+     "$Area Title"
+    ],
+    "particulas": [],
+    "sacudida": [
+     "BigShake"
+    ],
+    "sonidos": [],
+    "bloqueo_heroe": [
+     "fija Roar Object en la FSM Roar Lock del héroe",
+     "envía ROAR ENTER (el héroe queda bloqueado hasta ROAR EXIT)"
+    ],
+    "eventos": [
+     "ROAR ENTER"
+    ],
+    "velocidad": [],
+    "invencible": false,
+    "dano": [],
+    "dur": 2.4,
+    "como": "Wait",
+    "min": 2.4,
+    "max": 2.4
+   },
+   {
+    "estado": "Roar End",
+    "clips": [
+     {
+      "clip": "SummonToIdle",
+      "cuadros": 9,
+      "fps": 12.0,
+      "sprites": 9,
+      "dur": 0.75,
+      "bucle": true
+     }
+    ],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [
+     "END",
+     "ROAR EXIT"
+    ],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 1.0,
+    "como": "Wait",
+    "min": 1.0,
+    "max": 1.0
+   }
+  ]
+ },
+ {
+  "tipo": "Mega Fat Bee",
+  "nombre_comun": "Oblobble",
+  "hp": 260,
+  "arquetipo": "minijefe",
+  "fsm": "Fatty Fly Attack",
+  "cadena": [
+   "Rage Wait"
+  ],
+  "fuerte": false,
+  "entrada": [
+   "Wait"
+  ],
+  "salida": [
+   "R Antic"
+  ],
+  "total_s": 1.0,
+  "pasos": [
+   {
+    "estado": "Rage Wait",
+    "clips": [],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 1.0,
+    "como": "WaitRandom",
+    "min": 1.0,
+    "max": 1.0
+   }
+  ]
+ },
+ {
+  "tipo": "Mega Fat Bee",
+  "nombre_comun": "Oblobble",
+  "hp": 260,
+  "arquetipo": "minijefe",
+  "fsm": "fat fly bounce",
+  "cadena": [
+   "Fly Rage"
+  ],
+  "fuerte": false,
+  "entrada": [
+   "Face Left",
+   "Face Right"
+  ],
+  "salida": [
+   "Hit Down",
+   "Hit Left",
+   "Hit Right",
+   "Hit Up"
+  ],
+  "total_s": 0.0,
+  "pasos": [
+   {
+    "estado": "Fly Rage",
+    "clips": [],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": null,
+    "como": "evento",
+    "min": null,
+    "max": null
+   }
+  ]
+ },
+ {
+  "tipo": "Mega Fat Bee",
+  "nombre_comun": "Oblobble",
+  "hp": 260,
+  "arquetipo": "minijefe",
+  "fsm": "Set Rage",
+  "cadena": [
+   "Roar Antic",
+   "Roar",
+   "Roar End"
+  ],
+  "fuerte": true,
+  "entrada": [
+   "Set"
+  ],
+  "salida": [],
+  "total_s": 1.667,
+  "pasos": [
+   {
+    "estado": "Roar Antic",
+    "clips": [
+     {
+      "clip": "Shoot Antic",
+      "cuadros": 5,
+      "fps": 12.0,
+      "sprites": 5,
+      "dur": 0.4167,
+      "bucle": false
+     }
+    ],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 0.4167,
+    "como": "clip",
+    "min": 0.4167,
+    "max": 0.4167
+   },
+   {
+    "estado": "Roar",
+    "clips": [
+     {
+      "clip": "Shoot",
+      "cuadros": 2,
+      "fps": 12.0,
+      "sprites": 2,
+      "dur": 0.1667,
+      "bucle": true
+     }
+    ],
+    "crea": [
+     "Roar Wave Emitter"
+    ],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [
+     "dung_defender_call"
+    ],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 1.25,
+    "como": "Wait",
+    "min": 1.25,
+    "max": 1.25
+   },
+   {
+    "estado": "Roar End",
+    "clips": [
+     {
+      "clip": "Fly",
+      "cuadros": 5,
+      "fps": 12.0,
+      "sprites": 5,
+      "dur": 0.4167,
+      "bucle": true
+     }
+    ],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [
+     "END"
+    ],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": null,
+    "como": "evento",
+    "min": null,
+    "max": null
+   }
+  ]
+ },
+ {
+  "tipo": "Black Knight",
+  "nombre_comun": "Watcher Knight",
+  "hp": 220,
+  "arquetipo": "jefe",
+  "fsm": "Black Knight",
+  "cadena": [
+   "Roar End"
+  ],
+  "fuerte": false,
+  "entrada": [
+   "Music?"
+  ],
+  "salida": [
+   "Set Time"
+  ],
+  "total_s": 0.75,
+  "pasos": [
+   {
+    "estado": "Roar End",
+    "clips": [
+     {
+      "clip": "RoarToIdle",
+      "cuadros": 9,
+      "fps": 12.0,
+      "sprites": 9,
+      "dur": 0.75,
+      "bucle": true
+     }
+    ],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [
+     "ROAR EXIT",
+     "END"
+    ],
+    "velocidad": [],
+    "invencible": false,
+    "dano": [],
+    "dur": 0.75,
+    "como": "Wait",
+    "min": 0.75,
+    "max": 0.75
+   }
+  ]
+ },
+ {
+  "tipo": "Black Knight",
+  "nombre_comun": "Watcher Knight",
+  "hp": 220,
+  "arquetipo": "jefe",
+  "fsm": "Black Knight",
+  "cadena": [
+   "Roar Start",
+   "Roar"
+  ],
+  "fuerte": true,
+  "entrada": [
+   "Title?"
+  ],
+  "salida": [
+   "Music?"
+  ],
+  "total_s": 1.25,
+  "pasos": [
+   {
+    "estado": "Roar Start",
+    "clips": [
+     {
+      "clip": "Roar Start",
+      "cuadros": 4,
+      "fps": 16.0,
+      "sprites": 4,
+      "dur": 0.25,
+      "bucle": false
+     }
+    ],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [
+     "hollow_knight_scream_distant",
+     "misc_rumble_impact"
+    ],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 0.25,
+    "como": "clip",
+    "min": 0.25,
+    "max": 0.25
+   },
+   {
+    "estado": "Roar",
+    "clips": [
+     {
+      "clip": "Roar",
+      "cuadros": 2,
+      "fps": 16.0,
+      "sprites": 2,
+      "dur": 0.125,
+      "bucle": true
+     }
+    ],
+    "crea": [
+     "Roar Wave Emitter",
+     "Death Wave Infected"
+    ],
+    "activa": [],
+    "particulas": [
+     "$Roar Steam 1",
+     "$Roar Steam 2"
+    ],
+    "sacudida": [
+     "BigShake"
+    ],
+    "sonidos": [],
+    "bloqueo_heroe": [
+     "fija Roar Object en la FSM Roar Lock del héroe"
+    ],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 1.0,
+    "como": "Wait",
+    "min": 1.0,
+    "max": 1.0
+   }
+  ]
+ },
+ {
+  "tipo": "Ghost Warrior Markoth",
+  "nombre_comun": "Markoth",
+  "hp": 200,
+  "arquetipo": "jefe",
+  "fsm": "Attacking",
+  "cadena": [
+   "Wait rage"
+  ],
+  "fuerte": false,
+  "entrada": [
+   "Wait"
+  ],
+  "salida": [
+   "Nail"
+  ],
+  "total_s": 0.0,
+  "pasos": [
+   {
+    "estado": "Wait rage",
+    "clips": [],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": null,
+    "como": "evento",
+    "min": null,
+    "max": null
+   }
+  ]
+ },
+ {
+  "tipo": "Ghost Warrior Markoth",
+  "nombre_comun": "Markoth",
+  "hp": 200,
+  "arquetipo": "jefe",
+  "fsm": "Shield Attack",
+  "cadena": [
+   "Rage Pause",
+   "Rage Anim",
+   "Send Summon"
+  ],
+  "fuerte": false,
+  "entrada": [
+   "Idle"
+  ],
+  "salida": [
+   "Reset"
+  ],
+  "total_s": 1.5,
+  "pasos": [
+   {
+    "estado": "Rage Pause",
+    "clips": [],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 0.5,
+    "como": "Wait",
+    "min": 0.5,
+    "max": 0.5
+   },
+   {
+    "estado": "Rage Anim",
+    "clips": [
+     {
+      "clip": "Attack",
+      "cuadros": 6,
+      "fps": 12.0,
+      "sprites": 6,
+      "dur": 0.5,
+      "bucle": true
+     }
+    ],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 0.5,
+    "como": "Wait",
+    "min": 0.5,
+    "max": 0.5
+   },
+   {
+    "estado": "Send Summon",
+    "clips": [],
+    "crea": [],
+    "activa": [],
+    "particulas": [
+     "$Attack Pt"
+    ],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 0.5,
+    "como": "Wait",
+    "min": 0.5,
+    "max": 0.5
+   }
+  ]
+ },
+ {
+  "tipo": "Ghost Warrior Xero",
+  "nombre_comun": "Xero",
+  "hp": 200,
+  "arquetipo": "jefe",
+  "fsm": "Attacking",
+  "cadena": [
+   "Wait Rage"
+  ],
+  "fuerte": false,
+  "entrada": [
+   "Wait"
+  ],
+  "salida": [
+   "Check Hero Pos"
+  ],
+  "total_s": 0.0,
+  "pasos": [
+   {
+    "estado": "Wait Rage",
+    "clips": [],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": null,
+    "como": "evento",
+    "min": null,
+    "max": null
+   }
+  ]
+ },
+ {
+  "tipo": "Ghost Warrior Xero",
+  "nombre_comun": "Xero",
+  "hp": 200,
+  "arquetipo": "jefe",
+  "fsm": "Attacking",
+  "cadena": [
+   "Antic Rage"
+  ],
+  "fuerte": false,
+  "entrada": [
+   "Antic"
+  ],
+  "salida": [
+   "Choose Rage",
+   "Check Hero Pos"
+  ],
+  "total_s": 0.1,
+  "pasos": [
+   {
+    "estado": "Antic Rage",
+    "clips": [
+     {
+      "clip": "Attack",
+      "cuadros": 6,
+      "fps": 12.0,
+      "sprites": 6,
+      "dur": 0.5,
+      "bucle": true
+     }
+    ],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 0.1,
+    "como": "Wait",
+    "min": 0.1,
+    "max": 0.1
+   }
+  ]
+ },
+ {
+  "tipo": "Zote Boss",
+  "nombre_comun": "Zote (Coliseo)",
+  "hp": 200,
+  "arquetipo": "jefe",
+  "fsm": "Control",
+  "cadena": [
+   "Roar Antic",
+   "Roar",
+   "Roar End",
+   "Roar Recover"
+  ],
+  "fuerte": true,
+  "entrada": [
+   "Roar?"
+  ],
+  "salida": [
+   "Idle"
+  ],
+  "total_s": 4.0,
+  "pasos": [
+   {
+    "estado": "Roar Antic",
+    "clips": [
+     {
+      "clip": "Antic",
+      "cuadros": 3,
+      "fps": 12.0,
+      "sprites": 3,
+      "dur": 0.25,
+      "bucle": false
+     }
+    ],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 0.25,
+    "como": "clip",
+    "min": 0.25,
+    "max": 0.25
+   },
+   {
+    "estado": "Roar",
+    "clips": [
+     {
+      "clip": "Roar",
+      "cuadros": 5,
+      "fps": 12.0,
+      "sprites": 5,
+      "dur": 0.4167,
+      "bucle": true
+     }
+    ],
+    "crea": [
+     "Roar Wave Emitter"
+    ],
+    "activa": [
+     "$Area Title"
+    ],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [
+     "Zote_battle_roar"
+    ],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 2.5,
+    "como": "Wait",
+    "min": 2.5,
+    "max": 2.5
+   },
+   {
+    "estado": "Roar End",
+    "clips": [
+     {
+      "clip": "Recover",
+      "cuadros": 3,
+      "fps": 12.0,
+      "sprites": 3,
+      "dur": 0.25,
+      "bucle": false
+     }
+    ],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [
+     "END"
+    ],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 0.25,
+    "como": "clip",
+    "min": 0.25,
+    "max": 0.25
+   },
+   {
+    "estado": "Roar Recover",
+    "clips": [
+     {
+      "clip": "Idle",
+      "cuadros": 5,
+      "fps": 12.0,
+      "sprites": 5,
+      "dur": 0.4167,
+      "bucle": true
+     }
+    ],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": false,
+    "dano": [],
+    "dur": 1.0,
+    "como": "Wait",
+    "min": 1.0,
+    "max": 1.0
+   }
+  ]
+ },
+ {
+  "tipo": "Fat Fluke",
+  "nombre_comun": "Flukemunga",
+  "hp": 150,
+  "arquetipo": "embestida",
+  "fsm": "Control",
+  "cadena": [
+   "Roar"
+  ],
+  "fuerte": false,
+  "entrada": [
+   "Crawling",
+   "Flip",
+   "Turn?"
+  ],
+  "salida": [
+   "Charge"
+  ],
+  "total_s": 0.333,
+  "pasos": [
+   {
+    "estado": "Roar",
+    "clips": [
+     {
+      "clip": "Roar",
+      "cuadros": 5,
+      "fps": 15.0,
+      "sprites": 4,
+      "dur": 0.3333,
+      "bucle": false
+     }
+    ],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [
+     "ff_startle_short_02"
+    ],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 0.3333,
+    "como": "clip",
+    "min": 0.3333,
+    "max": 0.3333
+   }
+  ]
+ },
+ {
+  "tipo": "Mega Moss Charger",
+  "nombre_comun": "Massive Moss Charger",
+  "hp": 100,
+  "arquetipo": "minijefe",
+  "fsm": "Mossy Control",
+  "cadena": [
+   "Roar",
+   "Roar End"
+  ],
+  "fuerte": true,
+  "entrada": [
+   "Music"
+  ],
+  "salida": [
+   "Submerge 1"
+  ],
+  "total_s": 2.0,
+  "pasos": [
+   {
+    "estado": "Roar",
+    "clips": [
+     {
+      "clip": "Roar",
+      "cuadros": 4,
+      "fps": 12.0,
+      "sprites": 4,
+      "dur": 0.3333,
+      "bucle": true
+     }
+    ],
+    "crea": [
+     "Roar Wave Emitter"
+    ],
+    "activa": [],
+    "particulas": [
+     "$Grass Roar"
+    ],
+    "sacudida": [],
+    "sonidos": [
+     "moss_charger_charging",
+     "mawlek_scream",
+     "moss_charger_emerge"
+    ],
+    "bloqueo_heroe": [
+     "fija Roar Object en la FSM Roar Lock del héroe",
+     "envía ROAR ENTER (el héroe queda bloqueado hasta ROAR EXIT)"
+    ],
+    "eventos": [
+     "ROAR ENTER"
+    ],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 2.0,
+    "como": "Wait",
+    "min": 2.0,
+    "max": 2.0
+   },
+   {
+    "estado": "Roar End",
+    "clips": [],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [
+     "END",
+     "ROAR EXIT"
+    ],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 0.0,
+    "como": "instantaneo",
+    "min": 0.0,
+    "max": 0.0
+   }
+  ]
+ },
+ {
+  "tipo": "False Knight",
+  "nombre_comun": "False Knight",
+  "hp": 65,
+  "arquetipo": "jefe",
+  "fsm": "FalseyControl",
+  "cadena": [
+   "Rage Jump Antic"
+  ],
+  "fuerte": false,
+  "entrada": [
+   "Idle Pause"
+  ],
+  "salida": [
+   "Jump 2"
+  ],
+  "total_s": 0.3,
+  "pasos": [
+   {
+    "estado": "Rage Jump Antic",
+    "clips": [
+     {
+      "clip": "Jump Antic",
+      "cuadros": 3,
+      "fps": 10.0,
+      "sprites": 3,
+      "dur": 0.3,
+      "bucle": false
+     }
+    ],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 0.3,
+    "como": "clip",
+    "min": 0.3,
+    "max": 0.3
+   }
+  ]
+ },
+ {
+  "tipo": "False Knight",
+  "nombre_comun": "False Knight",
+  "hp": 65,
+  "arquetipo": "jefe",
+  "fsm": "FalseyControl",
+  "cadena": [
+   "Rage End"
+  ],
+  "fuerte": false,
+  "entrada": [
+   "To Phase 2",
+   "To Phase 3"
+  ],
+  "salida": [
+   "Idle"
+  ],
+  "total_s": 0.75,
+  "pasos": [
+   {
+    "estado": "Rage End",
+    "clips": [
+     {
+      "clip": "Blank",
+      "cuadros": 1,
+      "fps": 30.0,
+      "sprites": 1,
+      "dur": 0.0333,
+      "bucle": false
+     },
+     {
+      "clip": "Idle",
+      "cuadros": 5,
+      "fps": 12.0,
+      "sprites": 5,
+      "dur": 0.4167,
+      "bucle": true
+     }
+    ],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 0.75,
+    "como": "Wait",
+    "min": 0.75,
+    "max": 0.75
+   }
+  ]
+ },
+ {
+  "tipo": "False Knight",
+  "nombre_comun": "False Knight",
+  "hp": 65,
+  "arquetipo": "jefe",
+  "fsm": "FalseyControl",
+  "cadena": [
+   "Rage Begin",
+   "Rage",
+   "Rage Slam"
+  ],
+  "fuerte": false,
+  "entrada": [
+   "R Attack Antic"
+  ],
+  "salida": [
+   "Floor Crack?"
+  ],
+  "total_s": 0.249,
+  "pasos": [
+   {
+    "estado": "Rage Begin",
+    "clips": [
+     {
+      "clip": "Rage",
+      "cuadros": 5,
+      "fps": 12.0,
+      "sprites": 5,
+      "dur": 0.4167,
+      "bucle": false
+     },
+     {
+      "clip": "Blank",
+      "cuadros": 1,
+      "fps": 30.0,
+      "sprites": 1,
+      "dur": 0.0333,
+      "bucle": false
+     }
+    ],
+    "crea": [],
+    "activa": [
+     "$Hitter"
+    ],
+    "particulas": [
+     "$Rage Rocks",
+     "$Rubble Fall"
+    ],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [
+     "Hitter (daño 1)"
+    ],
+    "dur": 0.0,
+    "como": "instantaneo",
+    "min": 0.0,
+    "max": 0.0
+   },
+   {
+    "estado": "Rage",
+    "clips": [
+     {
+      "clip": "None",
+      "cuadros": null,
+      "fps": null,
+      "sprites": null,
+      "dur": null,
+      "bucle": null
+     },
+     {
+      "clip": "Rage",
+      "cuadros": 5,
+      "fps": 12.0,
+      "sprites": 5,
+      "dur": 0.4167,
+      "bucle": false
+     }
+    ],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 0.249,
+    "como": "Wait",
+    "min": 0.249,
+    "max": 0.249
+   },
+   {
+    "estado": "Rage Slam",
+    "clips": [],
+    "crea": [
+     "Slam Effect R",
+     "Dust Hit Plume R"
+    ],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [
+     "AverageShake"
+    ],
+    "sonidos": [
+     "false_knight_strike_ground"
+    ],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 0.0,
+    "como": "instantaneo",
+    "min": 0.0,
+    "max": 0.0
+   }
+  ]
+ },
+ {
+  "tipo": "Giant Buzzer",
+  "nombre_comun": "Vengefly King",
+  "hp": 55,
+  "arquetipo": "jefe",
+  "fsm": "Big Buzzer",
+  "cadena": [
+   "Intro Roar Antic",
+   "Intro Roar",
+   "Roar End"
+  ],
+  "fuerte": true,
+  "entrada": [
+   "Intro Fly"
+  ],
+  "salida": [
+   "Idle"
+  ],
+  "total_s": 1.25,
+  "pasos": [
+   {
+    "estado": "Intro Roar Antic",
+    "clips": [
+     {
+      "clip": "Roar",
+      "cuadros": 15,
+      "fps": 12.0,
+      "sprites": 15,
+      "dur": 1.25,
+      "bucle": false
+     }
+    ],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 0.332,
+    "como": "Wait",
+    "min": 0.332,
+    "max": 0.332
+   },
+   {
+    "estado": "Intro Roar",
+    "clips": [],
+    "crea": [
+     "Roar Wave Emitter"
+    ],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [
+     "BigShake"
+    ],
+    "sonidos": [
+     "big_buzzer_scream"
+    ],
+    "bloqueo_heroe": [
+     "fija Roar Object en la FSM Roar Lock del héroe",
+     "envía ROAR ENTER (el héroe queda bloqueado hasta ROAR EXIT)"
+    ],
+    "eventos": [
+     "ROAR ENTER"
+    ],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 0.9179999999999999,
+    "como": "clip",
+    "min": 0.9179999999999999,
+    "max": 0.9179999999999999
+   },
+   {
+    "estado": "Roar End",
+    "clips": [],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [
+     "ROAR EXIT",
+     "END"
+    ],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 0.0,
+    "como": "instantaneo",
+    "min": 0.0,
+    "max": 0.0
+   }
+  ]
+ },
+ {
+  "tipo": "Giant Buzzer",
+  "nombre_comun": "Vengefly King",
+  "hp": 55,
+  "arquetipo": "jefe",
+  "fsm": "Big Buzzer",
+  "cadena": [
+   "Roar Left"
+  ],
+  "fuerte": true,
+  "entrada": [
+   "Check Dir"
+  ],
+  "salida": [
+   "Summon"
+  ],
+  "total_s": 0.5,
+  "pasos": [
+   {
+    "estado": "Roar Left",
+    "clips": [],
+    "crea": [
+     "Roar Wave Emitter"
+    ],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [
+     "BigShake"
+    ],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 0.5,
+    "como": "Wait",
+    "min": 0.5,
+    "max": 0.5
+   }
+  ]
+ },
+ {
+  "tipo": "Giant Buzzer",
+  "nombre_comun": "Vengefly King",
+  "hp": 55,
+  "arquetipo": "jefe",
+  "fsm": "Big Buzzer",
+  "cadena": [
+   "Roar Right"
+  ],
+  "fuerte": true,
+  "entrada": [
+   "Check Dir"
+  ],
+  "salida": [
+   "Summon"
+  ],
+  "total_s": 0.5,
+  "pasos": [
+   {
+    "estado": "Roar Right",
+    "clips": [],
+    "crea": [
+     "Roar Wave Emitter"
+    ],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [
+     "BigShake"
+    ],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 0.5,
+    "como": "Wait",
+    "min": 0.5,
+    "max": 0.5
+   }
+  ]
+ },
+ {
+  "tipo": "Grub Mimic",
+  "nombre_comun": "Grub Mimic",
+  "hp": 45,
+  "arquetipo": "enterrado",
+  "fsm": "Grub Mimic",
+  "cadena": [
+   "Scream"
+  ],
+  "fuerte": false,
+  "entrada": [
+   "Burst 2"
+  ],
+  "salida": [
+   "Start Run",
+   "Start Run"
+  ],
+  "total_s": 1.0,
+  "pasos": [
+   {
+    "estado": "Scream",
+    "clips": [
+     {
+      "clip": "Idle",
+      "cuadros": 4,
+      "fps": 12.0,
+      "sprites": 4,
+      "dur": 0.3333,
+      "bucle": true
+     }
+    ],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [
+     "grub_mimic_initial_roar"
+    ],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": false,
+    "dano": [],
+    "dur": 1.0,
+    "como": "Wait",
+    "min": 1.0,
+    "max": 1.0
+   }
+  ]
+ },
+ {
+  "tipo": "Hollow Shade",
+  "nombre_comun": "Shade",
+  "hp": 10,
+  "arquetipo": "volador_dispara",
+  "fsm": "Shade Control",
+  "cadena": [
+   "Will Scream"
+  ],
+  "fuerte": false,
+  "entrada": [
+   "Q Other?"
+  ],
+  "salida": [
+   "Position"
+  ],
+  "total_s": 0.0,
+  "pasos": [
+   {
+    "estado": "Will Scream",
+    "clips": [],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 0.0,
+    "como": "instantaneo",
+    "min": 0.0,
+    "max": 0.0
+   }
+  ]
+ },
+ {
+  "tipo": "Hollow Shade",
+  "nombre_comun": "Shade",
+  "hp": 10,
+  "arquetipo": "volador_dispara",
+  "fsm": "Shade Control",
+  "cadena": [
+   "Scream?"
+  ],
+  "fuerte": false,
+  "entrada": [
+   "Quake?"
+  ],
+  "salida": [
+   "Attack Choice",
+   "Scream Antic"
+  ],
+  "total_s": 0.0,
+  "pasos": [
+   {
+    "estado": "Scream?",
+    "clips": [],
+    "crea": [],
+    "activa": [],
+    "particulas": [],
+    "sacudida": [],
+    "sonidos": [],
+    "bloqueo_heroe": [],
+    "eventos": [],
+    "velocidad": [],
+    "invencible": null,
+    "dano": [],
+    "dur": 0.0,
+    "como": "instantaneo",
+    "min": 0.0,
+    "max": 0.0
+   }
+  ]
+ }
+]

@@ -1,0 +1,1320 @@
+{
+ "resources.assets#3911:Roar Dust Lil": {
+  "file": "resources.assets",
+  "tag": 0,
+  "layer": 8,
+  "components": [
+   {
+    "class": "Transform"
+   },
+   {
+    "class": "ParticleSystem",
+    "data": {}
+   },
+   {
+    "class": "ParticleSystemRenderer"
+   },
+   {
+    "class": "SetParticleScale",
+    "data": {
+     "m_Enabled": 1,
+     "m_Name": "",
+     "grandParent": 0,
+     "greatGrandParent": 0
+    }
+   }
+  ],
+  "children": []
+ },
+ "resources.assets#5410:Roar Dust": {
+  "file": "resources.assets",
+  "tag": 0,
+  "layer": 8,
+  "components": [
+   {
+    "class": "Transform"
+   },
+   {
+    "class": "ParticleSystem",
+    "data": {}
+   },
+   {
+    "class": "ParticleSystemRenderer"
+   },
+   {
+    "class": "SetParticleScale",
+    "data": {
+     "m_Enabled": 1,
+     "m_Name": "",
+     "grandParent": 0,
+     "greatGrandParent": 0
+    }
+   }
+  ],
+  "children": []
+ },
+ "resources.assets#5660:Roar Wave Emitter Scream": {
+  "file": "resources.assets",
+  "tag": 0,
+  "layer": 11,
+  "components": [
+   {
+    "class": "Transform"
+   },
+   {
+    "class": "PlayMakerFSM",
+    "fsm": {
+     "name": "emitter",
+     "start": "Init",
+     "states": [
+      {
+       "name": "Emit",
+       "tr": [
+        [
+         "END",
+         "End"
+        ]
+       ],
+       "actions": [
+        {
+         "t": "DestroyObject",
+         "p": {
+          "gameObject": {
+           "var": "Lines",
+           "v": null
+          },
+          "delay": 0.0,
+          "detachChildren": false
+         }
+        },
+        {
+         "t": "SetScale",
+         "p": {
+          "gameObject": {
+           "var": "Wave 1"
+          },
+          "vector": [
+           0.0,
+           0.0,
+           0.0
+          ],
+          "x": 1.0,
+          "y": 1.0,
+          "z": 0.0,
+          "everyFrame": false,
+          "lateUpdate": false
+         }
+        },
+        {
+         "t": "SetScale",
+         "p": {
+          "gameObject": {
+           "var": "Wave 2"
+          },
+          "vector": [
+           0.0,
+           0.0,
+           0.0
+          ],
+          "x": 5.5,
+          "y": 5.5,
+          "z": 0.0,
+          "everyFrame": false,
+          "lateUpdate": false
+         }
+        },
+        {
+         "t": "iTweenScaleBy",
+         "p": {
+          "gameObject": {
+           "var": "Wave 1"
+          },
+          "id": "",
+          "vector": [
+           5.5,
+           5.5,
+           0.0
+          ],
+          "time": 0.15,
+          "delay": 0.0,
+          "speed": 0.0,
+          "easeType": 21,
+          "loopType": 1,
+          "startEvent": "",
+          "finishEvent": "",
+          "realTime": false,
+          "stopOnExit": true,
+          "loopDontFinish": true
+         }
+        },
+        {
+         "t": "iTweenScaleBy",
+         "p": {
+          "gameObject": {
+           "var": "Wave 2"
+          },
+          "id": "",
+          "vector": [
+           5.5,
+           5.5,
+           0.0
+          ],
+          "time": 0.15,
+          "delay": 0.0,
+          "speed": 0.0,
+          "easeType": 21,
+          "loopType": 1,
+          "startEvent": "",
+          "finishEvent": "",
+          "realTime": false,
+          "stopOnExit": true,
+          "loopDontFinish": true
+         }
+        }
+       ]
+      },
+      {
+       "name": "Init",
+       "tr": [
+        [
+         "FINISHED",
+         "No Waves?"
+        ]
+       ],
+       "actions": [
+        {
+         "t": "FindChild",
+         "p": {
+          "gameObject": "OWNER",
+          "childName": "wave 1",
+          "storeResult": {
+           "var": "Wave 1",
+           "v": null
+          }
+         }
+        },
+        {
+         "t": "FindChild",
+         "p": {
+          "gameObject": "OWNER",
+          "childName": "wave 2",
+          "storeResult": {
+           "var": "Wave 2",
+           "v": null
+          }
+         }
+        },
+        {
+         "t": "FindChild",
+         "p": {
+          "gameObject": "OWNER",
+          "childName": "lines",
+          "storeResult": {
+           "var": "Lines",
+           "v": null
+          }
+         }
+        },
+        {
+         "t": "SetMaterialColor",
+         "p": {
+          "gameObject": {
+           "var": "Lines"
+          },
+          "materialIndex": 0,
+          "material": null,
+          "namedColor": "_Color",
+          "color": null,
+          "everyFrame": false
+         }
+        },
+        {
+         "t": "SetMaterialColor",
+         "p": {
+          "gameObject": {
+           "var": "Wave 1"
+          },
+          "materialIndex": 0,
+          "material": null,
+          "namedColor": "_Color",
+          "color": null,
+          "everyFrame": false
+         }
+        },
+        {
+         "t": "SetMaterialColor",
+         "p": {
+          "gameObject": {
+           "var": "Wave 2"
+          },
+          "materialIndex": 0,
+          "material": null,
+          "namedColor": "_Color",
+          "color": null,
+          "everyFrame": false
+         }
+        },
+        {
+         "t": "FindGameObject",
+         "p": {
+          "objectName": "",
+          "withTag": "CameraParent",
+          "store": {
+           "var": "Camera",
+           "v": null
+          }
+         }
+        }
+       ]
+      },
+      {
+       "name": "Emit Start",
+       "tr": [
+        [
+         "FINISHED",
+         "Finish Lines"
+        ]
+       ],
+       "actions": [
+        {
+         "t": "SetFsmBool",
+         "p": {
+          "gameObject": {
+           "var": "Camera"
+          },
+          "fsmName": "CameraShake",
+          "variableName": "RumblingMed",
+          "setValue": true,
+          "everyFrame": false
+         },
+         "off": true
+        },
+        {
+         "t": "SendEventByName",
+         "p": {
+          "eventTarget": {
+           "target": 1,
+           "fsm": ""
+          },
+          "sendEvent": "MedRumble",
+          "delay": 0.0,
+          "everyFrame": false
+         }
+        },
+        {
+         "t": "SetMaterialColor",
+         "p": {
+          "gameObject": {
+           "var": "Lines"
+          },
+          "materialIndex": 0,
+          "material": null,
+          "namedColor": "_Color",
+          "color": null,
+          "everyFrame": false
+         }
+        },
+        {
+         "t": "SetMaterialColor",
+         "p": {
+          "gameObject": {
+           "var": "Wave 1"
+          },
+          "materialIndex": 0,
+          "material": null,
+          "namedColor": "_Color",
+          "color": null,
+          "everyFrame": false
+         }
+        },
+        {
+         "t": "iTweenScaleBy",
+         "p": {
+          "gameObject": {
+           "var": "Wave 1"
+          },
+          "id": "",
+          "vector": [
+           5.5,
+           5.5,
+           0.0
+          ],
+          "time": 0.15,
+          "delay": 0.0,
+          "speed": 0.0,
+          "easeType": 21,
+          "loopType": 0,
+          "startEvent": "",
+          "finishEvent": "",
+          "realTime": false,
+          "stopOnExit": true,
+          "loopDontFinish": true
+         }
+        },
+        {
+         "t": "iTweenScaleBy",
+         "p": {
+          "gameObject": {
+           "var": "Lines"
+          },
+          "id": "",
+          "vector": [
+           6.0,
+           6.0,
+           0.0
+          ],
+          "time": 0.15,
+          "delay": 0.0,
+          "speed": 0.0,
+          "easeType": 21,
+          "loopType": 0,
+          "startEvent": "",
+          "finishEvent": "",
+          "realTime": false,
+          "stopOnExit": true,
+          "loopDontFinish": true
+         }
+        },
+        {
+         "t": "Wait",
+         "p": {
+          "time": 0.15,
+          "finishEvent": "FINISHED",
+          "realTime": false
+         }
+        }
+       ]
+      },
+      {
+       "name": "Finish Lines",
+       "tr": [
+        [
+         "FINISHED",
+         "Emit"
+        ]
+       ],
+       "actions": [
+        {
+         "t": "SetMaterialColor",
+         "p": {
+          "gameObject": {
+           "var": "Wave 2"
+          },
+          "materialIndex": 0,
+          "material": null,
+          "namedColor": "_Color",
+          "color": null,
+          "everyFrame": false
+         }
+        },
+        {
+         "t": "SetScale",
+         "p": {
+          "gameObject": {
+           "var": "Wave 1"
+          },
+          "vector": [
+           0.0,
+           0.0,
+           0.0
+          ],
+          "x": 1.0,
+          "y": 1.0,
+          "z": 0.0,
+          "everyFrame": false,
+          "lateUpdate": false
+         }
+        },
+        {
+         "t": "iTweenScaleBy",
+         "p": {
+          "gameObject": {
+           "var": "Wave 1"
+          },
+          "id": "",
+          "vector": [
+           5.5,
+           5.5,
+           0.0
+          ],
+          "time": 0.15,
+          "delay": 0.0,
+          "speed": 0.0,
+          "easeType": 21,
+          "loopType": 0,
+          "startEvent": "",
+          "finishEvent": "",
+          "realTime": false,
+          "stopOnExit": true,
+          "loopDontFinish": true
+         }
+        },
+        {
+         "t": "iTweenScaleBy",
+         "p": {
+          "gameObject": {
+           "var": "Wave 2"
+          },
+          "id": "",
+          "vector": [
+           5.5,
+           5.5,
+           0.0
+          ],
+          "time": 0.15,
+          "delay": 0.0,
+          "speed": 0.0,
+          "easeType": 21,
+          "loopType": 0,
+          "startEvent": "",
+          "finishEvent": "",
+          "realTime": false,
+          "stopOnExit": true,
+          "loopDontFinish": true
+         }
+        },
+        {
+         "t": "iTweenScaleBy",
+         "p": {
+          "gameObject": {
+           "var": "Lines"
+          },
+          "id": "",
+          "vector": [
+           6.0,
+           6.0,
+           0.0
+          ],
+          "time": 0.15,
+          "delay": 0.0,
+          "speed": 0.0,
+          "easeType": 21,
+          "loopType": 0,
+          "startEvent": "",
+          "finishEvent": "",
+          "realTime": false,
+          "stopOnExit": true,
+          "loopDontFinish": true
+         }
+        },
+        {
+         "t": "Wait",
+         "p": {
+          "time": 0.15,
+          "finishEvent": "FINISHED",
+          "realTime": false
+         }
+        }
+       ]
+      },
+      {
+       "name": "End",
+       "tr": [
+        [
+         "FINISHED",
+         "Destroy"
+        ]
+       ],
+       "actions": [
+        {
+         "t": "SetFsmBool",
+         "p": {
+          "gameObject": {
+           "var": "Camera"
+          },
+          "fsmName": "CameraShake",
+          "variableName": "RumblingMed",
+          "setValue": false,
+          "everyFrame": false
+         },
+         "off": true
+        },
+        {
+         "t": "SendEventByName",
+         "p": {
+          "eventTarget": {
+           "target": 1,
+           "fsm": ""
+          },
+          "sendEvent": "StopRumble",
+          "delay": 0.0,
+          "everyFrame": false
+         }
+        },
+        {
+         "t": "DestroyObject",
+         "p": {
+          "gameObject": {
+           "var": "Wave 1",
+           "v": null
+          },
+          "delay": 0.0,
+          "detachChildren": false
+         }
+        },
+        {
+         "t": "DestroyObject",
+         "p": {
+          "gameObject": {
+           "var": "Wave 2",
+           "v": null
+          },
+          "delay": 0.0,
+          "detachChildren": false
+         }
+        },
+        {
+         "t": "Wait",
+         "p": {
+          "time": 3.0,
+          "finishEvent": "FINISHED",
+          "realTime": false
+         }
+        }
+       ]
+      },
+      {
+       "name": "Destroy",
+       "tr": [],
+       "actions": [
+        {
+         "t": "DestroySelf",
+         "p": {
+          "detachChildren": false
+         }
+        }
+       ]
+      },
+      {
+       "name": "No Waves?",
+       "tr": [
+        [
+         "FINISHED",
+         "Emit Start"
+        ]
+       ],
+       "actions": [
+        {
+         "t": "BoolTest",
+         "p": {
+          "boolVariable": {
+           "var": "No Waves",
+           "v": 0
+          },
+          "isTrue": "",
+          "isFalse": "FINISHED",
+          "everyFrame": false
+         }
+        },
+        {
+         "t": "SetSpriteRenderer",
+         "p": {
+          "gameObject": {
+           "var": "Wave 1"
+          },
+          "active": false
+         }
+        },
+        {
+         "t": "SetSpriteRenderer",
+         "p": {
+          "gameObject": {
+           "var": "Wave 2"
+          },
+          "active": false
+         }
+        }
+       ]
+      }
+     ],
+     "global": [],
+     "events": [
+      "FINISHED",
+      "END",
+      "TEST"
+     ],
+     "vars": {
+      "No Waves": 0,
+      "Camera": null,
+      "Lines": null,
+      "Wave 1": null,
+      "Wave 2": null
+     }
+    }
+   }
+  ],
+  "children": [
+   "wave 1",
+   "wave 2",
+   "lines"
+  ]
+ },
+ "sharedassets13.assets#102:Roar Wave Emitter": {
+  "file": "sharedassets13.assets",
+  "tag": 0,
+  "layer": 11,
+  "components": [
+   {
+    "class": "Transform"
+   },
+   {
+    "class": "PlayMakerFSM",
+    "fsm": {
+     "name": "emitter",
+     "start": "Init",
+     "states": [
+      {
+       "name": "Emit",
+       "tr": [
+        [
+         "END",
+         "End"
+        ]
+       ],
+       "actions": [
+        {
+         "t": "DestroyObject",
+         "p": {
+          "gameObject": {
+           "var": "Lines",
+           "v": null
+          },
+          "delay": 0.0,
+          "detachChildren": false
+         }
+        },
+        {
+         "t": "SetScale",
+         "p": {
+          "gameObject": {
+           "var": "Wave 1"
+          },
+          "vector": [
+           0.0,
+           0.0,
+           0.0
+          ],
+          "x": 1.0,
+          "y": 1.0,
+          "z": 0.0,
+          "everyFrame": false,
+          "lateUpdate": false
+         }
+        },
+        {
+         "t": "SetScale",
+         "p": {
+          "gameObject": {
+           "var": "Wave 2"
+          },
+          "vector": [
+           0.0,
+           0.0,
+           0.0
+          ],
+          "x": 5.5,
+          "y": 5.5,
+          "z": 0.0,
+          "everyFrame": false,
+          "lateUpdate": false
+         }
+        },
+        {
+         "t": "iTweenScaleBy",
+         "p": {
+          "gameObject": {
+           "var": "Wave 1"
+          },
+          "id": "",
+          "vector": [
+           5.5,
+           5.5,
+           0.0
+          ],
+          "time": 0.15,
+          "delay": 0.0,
+          "speed": 0.0,
+          "easeType": 21,
+          "loopType": 1,
+          "startEvent": "",
+          "finishEvent": "",
+          "realTime": false,
+          "stopOnExit": true,
+          "loopDontFinish": true
+         }
+        },
+        {
+         "t": "iTweenScaleBy",
+         "p": {
+          "gameObject": {
+           "var": "Wave 2"
+          },
+          "id": "",
+          "vector": [
+           5.5,
+           5.5,
+           0.0
+          ],
+          "time": 0.15,
+          "delay": 0.0,
+          "speed": 0.0,
+          "easeType": 21,
+          "loopType": 1,
+          "startEvent": "",
+          "finishEvent": "",
+          "realTime": false,
+          "stopOnExit": true,
+          "loopDontFinish": true
+         }
+        }
+       ]
+      },
+      {
+       "name": "Init",
+       "tr": [
+        [
+         "FINISHED",
+         "Pause"
+        ],
+        [
+         "END",
+         "End"
+        ]
+       ],
+       "actions": [
+        {
+         "t": "SendEventByName",
+         "p": {
+          "eventTarget": {
+           "target": 4,
+           "fsm": ""
+          },
+          "sendEvent": "CLOSE INVENTORY",
+          "delay": 0.0,
+          "everyFrame": false
+         }
+        },
+        {
+         "t": "FindChild",
+         "p": {
+          "gameObject": "OWNER",
+          "childName": "Rubble Fall",
+          "storeResult": {
+           "var": "Rubble",
+           "v": null
+          }
+         }
+        },
+        {
+         "t": "FindChild",
+         "p": {
+          "gameObject": "OWNER",
+          "childName": "wave 1",
+          "storeResult": {
+           "var": "Wave 1",
+           "v": null
+          }
+         }
+        },
+        {
+         "t": "FindChild",
+         "p": {
+          "gameObject": "OWNER",
+          "childName": "wave 2",
+          "storeResult": {
+           "var": "Wave 2",
+           "v": null
+          }
+         }
+        },
+        {
+         "t": "FindChild",
+         "p": {
+          "gameObject": "OWNER",
+          "childName": "lines",
+          "storeResult": {
+           "var": "Lines",
+           "v": null
+          }
+         }
+        },
+        {
+         "t": "SetMaterialColor",
+         "p": {
+          "gameObject": {
+           "var": "Lines"
+          },
+          "materialIndex": 0,
+          "material": null,
+          "namedColor": "_Color",
+          "color": null,
+          "everyFrame": false
+         }
+        },
+        {
+         "t": "SetMaterialColor",
+         "p": {
+          "gameObject": {
+           "var": "Wave 1"
+          },
+          "materialIndex": 0,
+          "material": null,
+          "namedColor": "_Color",
+          "color": null,
+          "everyFrame": false
+         }
+        },
+        {
+         "t": "SetMaterialColor",
+         "p": {
+          "gameObject": {
+           "var": "Wave 2"
+          },
+          "materialIndex": 0,
+          "material": null,
+          "namedColor": "_Color",
+          "color": null,
+          "everyFrame": false
+         }
+        },
+        {
+         "t": "SetParticleEmission",
+         "p": {
+          "gameObject": {
+           "var": "Rubble"
+          },
+          "emission": false
+         }
+        }
+       ]
+      },
+      {
+       "name": "Emit Start",
+       "tr": [
+        [
+         "FINISHED",
+         "Finish Lines"
+        ],
+        [
+         "END",
+         "End"
+        ]
+       ],
+       "actions": [
+        {
+         "t": "SendEventByName",
+         "p": {
+          "eventTarget": {
+           "target": 4,
+           "fsm": ""
+          },
+          "sendEvent": "ROAR WAVE START",
+          "delay": 0.0,
+          "everyFrame": false
+         }
+        },
+        {
+         "t": "SetFsmBool",
+         "p": {
+          "gameObject": {
+           "var": "CameraParent"
+          },
+          "fsmName": "CameraShake",
+          "variableName": "RumblingMed",
+          "setValue": true,
+          "everyFrame": false
+         }
+        },
+        {
+         "t": "SendEventByName",
+         "p": {
+          "eventTarget": {
+           "target": 1,
+           "fsm": ""
+          },
+          "sendEvent": "MedRumble",
+          "delay": 0.0,
+          "everyFrame": false
+         }
+        },
+        {
+         "t": "SetParticleEmission",
+         "p": {
+          "gameObject": {
+           "var": "Rubble"
+          },
+          "emission": true
+         }
+        },
+        {
+         "t": "SetMaterialColor",
+         "p": {
+          "gameObject": {
+           "var": "Lines"
+          },
+          "materialIndex": 0,
+          "material": null,
+          "namedColor": "_Color",
+          "color": null,
+          "everyFrame": false
+         }
+        },
+        {
+         "t": "SetMaterialColor",
+         "p": {
+          "gameObject": {
+           "var": "Wave 1"
+          },
+          "materialIndex": 0,
+          "material": null,
+          "namedColor": "_Color",
+          "color": null,
+          "everyFrame": false
+         }
+        },
+        {
+         "t": "iTweenScaleBy",
+         "p": {
+          "gameObject": {
+           "var": "Wave 1"
+          },
+          "id": "",
+          "vector": [
+           5.5,
+           5.5,
+           0.0
+          ],
+          "time": 0.15,
+          "delay": 0.0,
+          "speed": 0.0,
+          "easeType": 21,
+          "loopType": 0,
+          "startEvent": "",
+          "finishEvent": "",
+          "realTime": false,
+          "stopOnExit": true,
+          "loopDontFinish": true
+         }
+        },
+        {
+         "t": "iTweenScaleBy",
+         "p": {
+          "gameObject": {
+           "var": "Lines"
+          },
+          "id": "",
+          "vector": [
+           6.0,
+           6.0,
+           0.0
+          ],
+          "time": 0.15,
+          "delay": 0.0,
+          "speed": 0.0,
+          "easeType": 21,
+          "loopType": 0,
+          "startEvent": "",
+          "finishEvent": "",
+          "realTime": false,
+          "stopOnExit": true,
+          "loopDontFinish": true
+         }
+        },
+        {
+         "t": "Wait",
+         "p": {
+          "time": 0.15,
+          "finishEvent": "FINISHED",
+          "realTime": false
+         }
+        }
+       ]
+      },
+      {
+       "name": "Finish Lines",
+       "tr": [
+        [
+         "FINISHED",
+         "Emit"
+        ],
+        [
+         "END",
+         "End"
+        ]
+       ],
+       "actions": [
+        {
+         "t": "SetMaterialColor",
+         "p": {
+          "gameObject": {
+           "var": "Wave 2"
+          },
+          "materialIndex": 0,
+          "material": null,
+          "namedColor": "_Color",
+          "color": null,
+          "everyFrame": false
+         }
+        },
+        {
+         "t": "SetScale",
+         "p": {
+          "gameObject": {
+           "var": "Wave 1"
+          },
+          "vector": [
+           0.0,
+           0.0,
+           0.0
+          ],
+          "x": 1.0,
+          "y": 1.0,
+          "z": 0.0,
+          "everyFrame": false,
+          "lateUpdate": false
+         }
+        },
+        {
+         "t": "iTweenScaleBy",
+         "p": {
+          "gameObject": {
+           "var": "Wave 1"
+          },
+          "id": "",
+          "vector": [
+           5.5,
+           5.5,
+           0.0
+          ],
+          "time": 0.15,
+          "delay": 0.0,
+          "speed": 0.0,
+          "easeType": 21,
+          "loopType": 0,
+          "startEvent": "",
+          "finishEvent": "",
+          "realTime": false,
+          "stopOnExit": true,
+          "loopDontFinish": true
+         }
+        },
+        {
+         "t": "iTweenScaleBy",
+         "p": {
+          "gameObject": {
+           "var": "Wave 2"
+          },
+          "id": "",
+          "vector": [
+           5.5,
+           5.5,
+           0.0
+          ],
+          "time": 0.15,
+          "delay": 0.0,
+          "speed": 0.0,
+          "easeType": 21,
+          "loopType": 0,
+          "startEvent": "",
+          "finishEvent": "",
+          "realTime": false,
+          "stopOnExit": true,
+          "loopDontFinish": true
+         }
+        },
+        {
+         "t": "iTweenScaleBy",
+         "p": {
+          "gameObject": {
+           "var": "Lines"
+          },
+          "id": "",
+          "vector": [
+           6.0,
+           6.0,
+           0.0
+          ],
+          "time": 0.15,
+          "delay": 0.0,
+          "speed": 0.0,
+          "easeType": 21,
+          "loopType": 0,
+          "startEvent": "",
+          "finishEvent": "",
+          "realTime": false,
+          "stopOnExit": true,
+          "loopDontFinish": true
+         }
+        },
+        {
+         "t": "Wait",
+         "p": {
+          "time": 0.15,
+          "finishEvent": "FINISHED",
+          "realTime": false
+         }
+        }
+       ]
+      },
+      {
+       "name": "End",
+       "tr": [
+        [
+         "FINISHED",
+         "Destroy"
+        ]
+       ],
+       "actions": [
+        {
+         "t": "SetParticleEmission",
+         "p": {
+          "gameObject": {
+           "var": "Rubble"
+          },
+          "emission": false
+         }
+        },
+        {
+         "t": "DestroyObject",
+         "p": {
+          "gameObject": {
+           "var": "Wave 1",
+           "v": null
+          },
+          "delay": 0.0,
+          "detachChildren": false
+         }
+        },
+        {
+         "t": "DestroyObject",
+         "p": {
+          "gameObject": {
+           "var": "Wave 2",
+           "v": null
+          },
+          "delay": 0.0,
+          "detachChildren": false
+         }
+        },
+        {
+         "t": "Wait",
+         "p": {
+          "time": 3.0,
+          "finishEvent": "FINISHED",
+          "realTime": false
+         }
+        },
+        {
+         "t": "SetFsmBool",
+         "p": {
+          "gameObject": {
+           "var": "CameraParent"
+          },
+          "fsmName": "CameraShake",
+          "variableName": "RumblingMed",
+          "setValue": false,
+          "everyFrame": false
+         }
+        }
+       ]
+      },
+      {
+       "name": "Destroy",
+       "tr": [],
+       "actions": [
+        {
+         "t": "SetFsmBool",
+         "p": {
+          "gameObject": {
+           "var": "CameraParent"
+          },
+          "fsmName": "CameraShake",
+          "variableName": "RumblingMed",
+          "setValue": false,
+          "everyFrame": false
+         }
+        },
+        {
+         "t": "SendEventByName",
+         "p": {
+          "eventTarget": {
+           "target": 1,
+           "fsm": ""
+          },
+          "sendEvent": "StopRumble",
+          "delay": 0.0,
+          "everyFrame": false
+         }
+        },
+        {
+         "t": "ActivateGameObject",
+         "p": {
+          "gameObject": "OWNER",
+          "activate": false,
+          "recursive": false,
+          "resetOnExit": false,
+          "everyFrame": false
+         }
+        }
+       ]
+      },
+      {
+       "name": "Pause",
+       "tr": [
+        [
+         "FINISHED",
+         "Emit Start"
+        ],
+        [
+         "END",
+         "End"
+        ]
+       ],
+       "actions": [
+        {
+         "t": "NextFrameEvent",
+         "p": {
+          "sendEvent": "FINISHED"
+         }
+        }
+       ]
+      }
+     ],
+     "global": [
+      [
+       "ROAR WAVE END",
+       "Destroy"
+      ]
+     ],
+     "events": [
+      "FINISHED",
+      "END",
+      "ROAR WAVE END",
+      "TEST"
+     ],
+     "vars": {
+      "Lines": null,
+      "Rubble": null,
+      "Wave 1": null,
+      "Wave 2": null
+     }
+    }
+   },
+   {
+    "class": "DisableAfterTime",
+    "data": {
+     "m_Enabled": 1,
+     "m_Name": "",
+     "waitTime": 12.0,
+     "sendEvent": "ROAR WAVE END"
+    }
+   }
+  ],
+  "children": [
+   "wave 1",
+   "wave 2",
+   "lines",
+   "Rubble Fall"
+  ]
+ }
+}

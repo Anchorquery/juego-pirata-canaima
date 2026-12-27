@@ -1,0 +1,6744 @@
+{
+  "scene": "Tutorial_01",
+  "file": "level6",
+  "class_counts": {
+    "tk2dSprite": 56,
+    "tk2dSpriteAnimator": 51,
+    "tk2dTileMap": 1,
+    "TextContainer": 12,
+    "TextMeshPro": 12,
+    "SimpleRock": 8,
+    "PlayMakerCollisionEnter2D": 46,
+    "TutorialEntryPauser": 1,
+    "PlayMakerFSM": 87,
+    "PlayMakerFixedUpdate": 38,
+    "SetZ": 29,
+    "SpriteFlash": 7,
+    "DeactivateIfPlayerdataFalse": 1,
+    "HazardRespawnMarker": 11,
+    "GateSnap": 3,
+    "ParticleSystemAutoDestroy": 30,
+    "SetTextMeshProGameText": 11,
+    "ColorFader": 13,
+    "RespawnMarker": 1,
+    "ChangeFontByLanguage": 7,
+    "SetParticleScale": 11,
+    "NonSlider": 18,
+    "PlayMakerUnity2DProxy": 6,
+    "NonBouncer": 14,
+    "HazardRespawnTrigger": 8,
+    "ActivatePerLanguage": 1,
+    "OpeningGameplayCredits": 2,
+    "DeactivateIfPlayerdataTrue": 2,
+    "ActivateChildrenOnContact": 1,
+    "PlayFromRandomFrameMecanim": 5,
+    "PlayMakerUnity2d": 1,
+    "GrassCut": 41,
+    "DeactivateInDarknessWithoutLantern": 8,
+    "NonThunker": 16,
+    "SpinSelf": 29,
+    "DamageHero": 21,
+    "ParticleSystemAutoRecycle": 41,
+    "PlayMakerCollisionStay2D": 5,
+    "GrassBehaviour": 41,
+    "KeepWorldScalePositive": 2,
+    "PlayMakerTriggerStay": 6,
+    "HealthCocoon": 1,
+    "TinkEffect": 7,
+    "PlayMakerTriggerEnter2D": 1,
+    "DeactivateAfter2dtkAnimation": 2,
+    "PlayMakerTriggerExit2D": 1,
+    "PlayMakerTriggerStay2D": 1,
+    "PlayMakerCollisionExit2D": 1,
+    "BlurPlane": 1,
+    "SendEnemyMessageTrigger": 16,
+    "WaterDrip": 9,
+    "DustyPlatform": 18,
+    "HealthManager": 7,
+    "ExtraDamageable": 7,
+    "EnemyDreamnailReaction": 7,
+    "Breakable": 43,
+    "InfectedEnemyEffects": 7,
+    "AlertRange": 6,
+    "Recoil": 7,
+    "SetZRandom": 10,
+    "LineOfSightDetector": 3,
+    "WaveEffectControl": 1,
+    "StalactiteControl": 8,
+    "DamageEnemies": 8,
+    "EnemyKillEventListener": 3,
+    "EnemyDeathEffects": 7,
+    "EventRegister": 3,
+    "SetMaterialPropertyBlocks": 4,
+    "ParticleSystemAutoDisable": 1,
+    "Roof": 18,
+    "TriggerEnterEvent": 8,
+    "AreaTitleController": 1,
+    "TrackTriggerObjects": 2,
+    "SceneManager": 1,
+    "CameraLockArea": 16,
+    "TransitionPoint": 3,
+    "GeoRock": 5,
+    "PersistentBoolItem": 23,
+    "ObjectBounce": 38,
+    "GradeMarker": 1,
+    "ActionButtonIcon": 1
+  },
+  "object_counts": {
+    "Mesh": 21,
+    "GameObject": 3854,
+    "Transform": 3842,
+    "MeshRenderer": 90,
+    "MeshFilter": 90,
+    "Rigidbody2D": 73,
+    "CircleCollider2D": 15,
+    "PolygonCollider2D": 66,
+    "BoxCollider2D": 230,
+    "EdgeCollider2D": 38,
+    "AudioSource": 90,
+    "Animator": 83,
+    "RenderSettings": 1,
+    "LightmapSettings": 1,
+    "NavMeshSettings": 1,
+    "ParticleSystem": 186,
+    "ParticleSystemRenderer": 186,
+    "SpriteRenderer": 2920,
+    "CanvasRenderer": 12,
+    "RectTransform": 12,
+    "MonoBehaviour": 1011
+  },
+  "selected": [
+    {
+      "class": "RespawnMarker",
+      "path_id": 11974,
+      "owner": "Death Respawn Marker",
+      "world": [
+        35.459999084472656,
+        11.369999885559082,
+        7.380000025033951
+      ],
+      "active_in_hierarchy": true,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 662
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 4680843264
+        },
+        "m_Name": "",
+        "respawnFacingRight": 1
+      }
+    },
+    {
+      "class": "DamageHero",
+      "path_id": 12227,
+      "owner": "Buzzer 1",
+      "world": [
+        83.49845123291016,
+        48.29704666137695,
+        0.0
+      ],
+      "active_in_hierarchy": true,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 3062
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 10821304320
+        },
+        "m_Name": "",
+        "damageDealt": 1,
+        "hazardType": 1,
+        "shadowDashHazard": 0,
+        "resetOnEnable": 0
+      }
+    },
+    {
+      "class": "DamageHero",
+      "path_id": 12256,
+      "owner": "Crawler 2",
+      "world": [
+        81.79801177978516,
+        60.062232971191406,
+        0.009999999776482582
+      ],
+      "active_in_hierarchy": true,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 199
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 10821304320
+        },
+        "m_Name": "",
+        "damageDealt": 1,
+        "hazardType": 1,
+        "shadowDashHazard": 0,
+        "resetOnEnable": 0
+      }
+    },
+    {
+      "class": "DamageHero",
+      "path_id": 12257,
+      "owner": "Cave Spikes",
+      "world": [
+        8.050000190734863,
+        32.43899917602539,
+        -0.009999999776482582
+      ],
+      "active_in_hierarchy": true,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 3548
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 10821304320
+        },
+        "m_Name": "",
+        "damageDealt": 1,
+        "hazardType": 2,
+        "shadowDashHazard": 0,
+        "resetOnEnable": 0
+      }
+    },
+    {
+      "class": "DamageHero",
+      "path_id": 12263,
+      "owner": "Crawler 3",
+      "world": [
+        153.21824645996094,
+        4.975920677185059,
+        0.009999999776482582
+      ],
+      "active_in_hierarchy": true,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 1478
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 10821304320
+        },
+        "m_Name": "",
+        "damageDealt": 1,
+        "hazardType": 1,
+        "shadowDashHazard": 0,
+        "resetOnEnable": 0
+      }
+    },
+    {
+      "class": "DamageHero",
+      "path_id": 12292,
+      "owner": "Buzzer",
+      "world": [
+        86.68470764160156,
+        32.37262725830078,
+        0.0
+      ],
+      "active_in_hierarchy": true,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 2687
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 10821304320
+        },
+        "m_Name": "",
+        "damageDealt": 1,
+        "hazardType": 1,
+        "shadowDashHazard": 0,
+        "resetOnEnable": 0
+      }
+    },
+    {
+      "class": "DamageHero",
+      "path_id": 12302,
+      "owner": "Buzzer 2",
+      "world": [
+        60.18853759765625,
+        39.441307067871094,
+        0.0
+      ],
+      "active_in_hierarchy": true,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 1204
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 10821304320
+        },
+        "m_Name": "",
+        "damageDealt": 1,
+        "hazardType": 1,
+        "shadowDashHazard": 0,
+        "resetOnEnable": 0
+      }
+    },
+    {
+      "class": "DamageHero",
+      "path_id": 12308,
+      "owner": "Crawler Fixed",
+      "world": [
+        100.80999878048897,
+        11.096944808959961,
+        0.008999999612569809
+      ],
+      "active_in_hierarchy": false,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 2651
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 10821304320
+        },
+        "m_Name": "",
+        "damageDealt": 1,
+        "hazardType": 1,
+        "shadowDashHazard": 0,
+        "resetOnEnable": 0
+      }
+    },
+    {
+      "class": "DamageHero",
+      "path_id": 12322,
+      "owner": "Cave Spikes (1)",
+      "world": [
+        173.32000732421875,
+        34.470001220703125,
+        -0.009999999776482582
+      ],
+      "active_in_hierarchy": true,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 333
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 10821304320
+        },
+        "m_Name": "",
+        "damageDealt": 1,
+        "hazardType": 2,
+        "shadowDashHazard": 0,
+        "resetOnEnable": 0
+      }
+    },
+    {
+      "class": "DamageHero",
+      "path_id": 12329,
+      "owner": "Cave Spikes (3)",
+      "world": [
+        8.960000038146973,
+        52.47999954223633,
+        -0.01899999938905239
+      ],
+      "active_in_hierarchy": true,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 70
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 10821304320
+        },
+        "m_Name": "",
+        "damageDealt": 1,
+        "hazardType": 2,
+        "shadowDashHazard": 0,
+        "resetOnEnable": 0
+      }
+    },
+    {
+      "class": "DamageHero",
+      "path_id": 12338,
+      "owner": "Cave Spikes (1)",
+      "world": [
+        3.869999885559082,
+        46.61000061035156,
+        -0.009999999776482582
+      ],
+      "active_in_hierarchy": true,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 1786
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 10821304320
+        },
+        "m_Name": "",
+        "damageDealt": 1,
+        "hazardType": 2,
+        "shadowDashHazard": 0,
+        "resetOnEnable": 0
+      }
+    },
+    {
+      "class": "DamageHero",
+      "path_id": 12349,
+      "owner": "Cave Spikes (6)",
+      "world": [
+        56.95000076293945,
+        23.389999389648438,
+        -0.009999999776482582
+      ],
+      "active_in_hierarchy": true,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 1517
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 10821304320
+        },
+        "m_Name": "",
+        "damageDealt": 1,
+        "hazardType": 2,
+        "shadowDashHazard": 0,
+        "resetOnEnable": 0
+      }
+    },
+    {
+      "class": "DamageHero",
+      "path_id": 12361,
+      "owner": "Cave Spikes",
+      "world": [
+        143.5399932861328,
+        35.61000061035156,
+        -0.009999999776482582
+      ],
+      "active_in_hierarchy": true,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 1350
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 10821304320
+        },
+        "m_Name": "",
+        "damageDealt": 1,
+        "hazardType": 2,
+        "shadowDashHazard": 0,
+        "resetOnEnable": 0
+      }
+    },
+    {
+      "class": "DamageHero",
+      "path_id": 12362,
+      "owner": "Crawler 1",
+      "world": [
+        125.51000213623047,
+        11.096944808959961,
+        0.008999999612569809
+      ],
+      "active_in_hierarchy": true,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 3054
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 10821304320
+        },
+        "m_Name": "",
+        "damageDealt": 1,
+        "hazardType": 1,
+        "shadowDashHazard": 0,
+        "resetOnEnable": 0
+      }
+    },
+    {
+      "class": "HealthManager",
+      "path_id": 12460,
+      "owner": "Crawler Fixed",
+      "world": [
+        100.80999878048897,
+        11.096944808959961,
+        0.008999999612569809
+      ],
+      "active_in_hierarchy": false,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 2651
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 47076868096
+        },
+        "m_Name": "",
+        "audioPlayerPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 13871
+        },
+        "regularInvincibleAudio": {
+          "Clip": {
+            "m_FileID": 4,
+            "m_PathID": 1236
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 0.0
+        },
+        "blockHitPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 4907
+        },
+        "strikeNailPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 7232
+        },
+        "slashImpactPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 3957
+        },
+        "fireballHitPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 6311
+        },
+        "sharpShadowImpactPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 4768
+        },
+        "corpseSplatPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 6488
+        },
+        "enemyDeathSwordAudio": {
+          "Clip": {
+            "m_FileID": 4,
+            "m_PathID": 1266
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 0.0
+        },
+        "enemyDamageAudio": {
+          "Clip": {
+            "m_FileID": 4,
+            "m_PathID": 1206
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 0.0
+        },
+        "smallGeoPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 5687
+        },
+        "mediumGeoPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 6346
+        },
+        "largeGeoPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 6327
+        },
+        "hp": 8,
+        "enemyType": 0,
+        "effectOrigin": {
+          "x": 0.0,
+          "y": -0.20000000298023224,
+          "z": 0.0
+        },
+        "ignoreKillAll": 0,
+        "hpScale": {
+          "level1": 0,
+          "level2": 0,
+          "level3": 0
+        },
+        "battleScene": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "sendHitTo": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "sendKilledToObject": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "sendKilledToName": "",
+        "smallGeoDrops": 2,
+        "mediumGeoDrops": 0,
+        "largeGeoDrops": 0,
+        "megaFlingGeo": 0,
+        "hasAlternateHitAnimation": 0,
+        "alternateHitAnimation": "False",
+        "invincible": 0,
+        "invincibleFromDirection": 0,
+        "preventInvincibleEffect": 0,
+        "hasAlternateInvincibleSound": 0,
+        "alternateInvincibleSound": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "deathAudioSnapshot": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "hasSpecialDeath": 0,
+        "deathReset": 0,
+        "damageOverride": 0,
+        "ignoreAcid": 0,
+        "showGodfinderIcon": 0,
+        "showGodFinderDelay": 7.0,
+        "unlockBossScene": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "ignoreHazards": 0,
+        "ignoreWater": 0,
+        "invulnerableTime": 0.25,
+        "semiPersistent": 0,
+        "isDead": 0
+      }
+    },
+    {
+      "class": "HealthManager",
+      "path_id": 12461,
+      "owner": "Crawler 1",
+      "world": [
+        125.51000213623047,
+        11.096944808959961,
+        0.008999999612569809
+      ],
+      "active_in_hierarchy": true,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 3054
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 47076868096
+        },
+        "m_Name": "",
+        "audioPlayerPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 13871
+        },
+        "regularInvincibleAudio": {
+          "Clip": {
+            "m_FileID": 4,
+            "m_PathID": 1236
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 0.0
+        },
+        "blockHitPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 4907
+        },
+        "strikeNailPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 7232
+        },
+        "slashImpactPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 3957
+        },
+        "fireballHitPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 6311
+        },
+        "sharpShadowImpactPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 4768
+        },
+        "corpseSplatPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 6488
+        },
+        "enemyDeathSwordAudio": {
+          "Clip": {
+            "m_FileID": 4,
+            "m_PathID": 1266
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 0.0
+        },
+        "enemyDamageAudio": {
+          "Clip": {
+            "m_FileID": 4,
+            "m_PathID": 1206
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 0.0
+        },
+        "smallGeoPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 5687
+        },
+        "mediumGeoPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 6346
+        },
+        "largeGeoPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 6327
+        },
+        "hp": 8,
+        "enemyType": 0,
+        "effectOrigin": {
+          "x": 0.0,
+          "y": -0.20000000298023224,
+          "z": 0.0
+        },
+        "ignoreKillAll": 0,
+        "hpScale": {
+          "level1": 0,
+          "level2": 0,
+          "level3": 0
+        },
+        "battleScene": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "sendHitTo": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "sendKilledToObject": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "sendKilledToName": "",
+        "smallGeoDrops": 2,
+        "mediumGeoDrops": 0,
+        "largeGeoDrops": 0,
+        "megaFlingGeo": 0,
+        "hasAlternateHitAnimation": 0,
+        "alternateHitAnimation": "False",
+        "invincible": 0,
+        "invincibleFromDirection": 0,
+        "preventInvincibleEffect": 0,
+        "hasAlternateInvincibleSound": 0,
+        "alternateInvincibleSound": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "deathAudioSnapshot": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "hasSpecialDeath": 0,
+        "deathReset": 0,
+        "damageOverride": 0,
+        "ignoreAcid": 0,
+        "showGodfinderIcon": 0,
+        "showGodFinderDelay": 7.0,
+        "unlockBossScene": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "ignoreHazards": 0,
+        "ignoreWater": 0,
+        "invulnerableTime": 0.25,
+        "semiPersistent": 0,
+        "isDead": 0
+      }
+    },
+    {
+      "class": "HealthManager",
+      "path_id": 12462,
+      "owner": "Crawler 2",
+      "world": [
+        81.79801177978516,
+        60.062232971191406,
+        0.009999999776482582
+      ],
+      "active_in_hierarchy": true,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 199
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 47076868096
+        },
+        "m_Name": "",
+        "audioPlayerPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 13871
+        },
+        "regularInvincibleAudio": {
+          "Clip": {
+            "m_FileID": 4,
+            "m_PathID": 1236
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 0.0
+        },
+        "blockHitPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 4907
+        },
+        "strikeNailPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 7232
+        },
+        "slashImpactPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 3957
+        },
+        "fireballHitPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 6311
+        },
+        "sharpShadowImpactPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 4768
+        },
+        "corpseSplatPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 6488
+        },
+        "enemyDeathSwordAudio": {
+          "Clip": {
+            "m_FileID": 4,
+            "m_PathID": 1266
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 0.0
+        },
+        "enemyDamageAudio": {
+          "Clip": {
+            "m_FileID": 4,
+            "m_PathID": 1206
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 0.0
+        },
+        "smallGeoPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 5687
+        },
+        "mediumGeoPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 6346
+        },
+        "largeGeoPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 6327
+        },
+        "hp": 8,
+        "enemyType": 0,
+        "effectOrigin": {
+          "x": 0.0,
+          "y": -0.20000000298023224,
+          "z": 0.0
+        },
+        "ignoreKillAll": 0,
+        "hpScale": {
+          "level1": 0,
+          "level2": 0,
+          "level3": 0
+        },
+        "battleScene": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "sendHitTo": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "sendKilledToObject": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "sendKilledToName": "",
+        "smallGeoDrops": 2,
+        "mediumGeoDrops": 0,
+        "largeGeoDrops": 0,
+        "megaFlingGeo": 0,
+        "hasAlternateHitAnimation": 0,
+        "alternateHitAnimation": "False",
+        "invincible": 0,
+        "invincibleFromDirection": 0,
+        "preventInvincibleEffect": 0,
+        "hasAlternateInvincibleSound": 0,
+        "alternateInvincibleSound": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "deathAudioSnapshot": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "hasSpecialDeath": 0,
+        "deathReset": 0,
+        "damageOverride": 0,
+        "ignoreAcid": 0,
+        "showGodfinderIcon": 0,
+        "showGodFinderDelay": 7.0,
+        "unlockBossScene": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "ignoreHazards": 0,
+        "ignoreWater": 0,
+        "invulnerableTime": 0.25,
+        "semiPersistent": 0,
+        "isDead": 0
+      }
+    },
+    {
+      "class": "HealthManager",
+      "path_id": 12463,
+      "owner": "Crawler 3",
+      "world": [
+        153.21824645996094,
+        4.975920677185059,
+        0.009999999776482582
+      ],
+      "active_in_hierarchy": true,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 1478
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 47076868096
+        },
+        "m_Name": "",
+        "audioPlayerPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 13871
+        },
+        "regularInvincibleAudio": {
+          "Clip": {
+            "m_FileID": 4,
+            "m_PathID": 1236
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 0.0
+        },
+        "blockHitPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 4907
+        },
+        "strikeNailPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 7232
+        },
+        "slashImpactPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 3957
+        },
+        "fireballHitPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 6311
+        },
+        "sharpShadowImpactPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 4768
+        },
+        "corpseSplatPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 6488
+        },
+        "enemyDeathSwordAudio": {
+          "Clip": {
+            "m_FileID": 4,
+            "m_PathID": 1266
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 0.0
+        },
+        "enemyDamageAudio": {
+          "Clip": {
+            "m_FileID": 4,
+            "m_PathID": 1206
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 0.0
+        },
+        "smallGeoPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 5687
+        },
+        "mediumGeoPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 6346
+        },
+        "largeGeoPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 6327
+        },
+        "hp": 8,
+        "enemyType": 0,
+        "effectOrigin": {
+          "x": 0.0,
+          "y": -0.20000000298023224,
+          "z": 0.0
+        },
+        "ignoreKillAll": 0,
+        "hpScale": {
+          "level1": 0,
+          "level2": 0,
+          "level3": 0
+        },
+        "battleScene": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "sendHitTo": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "sendKilledToObject": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "sendKilledToName": "",
+        "smallGeoDrops": 2,
+        "mediumGeoDrops": 0,
+        "largeGeoDrops": 0,
+        "megaFlingGeo": 0,
+        "hasAlternateHitAnimation": 0,
+        "alternateHitAnimation": "False",
+        "invincible": 0,
+        "invincibleFromDirection": 0,
+        "preventInvincibleEffect": 0,
+        "hasAlternateInvincibleSound": 0,
+        "alternateInvincibleSound": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "deathAudioSnapshot": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "hasSpecialDeath": 0,
+        "deathReset": 0,
+        "damageOverride": 0,
+        "ignoreAcid": 0,
+        "showGodfinderIcon": 0,
+        "showGodFinderDelay": 7.0,
+        "unlockBossScene": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "ignoreHazards": 0,
+        "ignoreWater": 0,
+        "invulnerableTime": 0.25,
+        "semiPersistent": 0,
+        "isDead": 0
+      }
+    },
+    {
+      "class": "Breakable",
+      "path_id": 12479,
+      "owner": "Crossroads Statue Horn S",
+      "world": [
+        154.03094482421875,
+        62.86513900756836,
+        0.019999999552965164
+      ],
+      "active_in_hierarchy": true,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 446
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 16089350144
+        },
+        "m_Name": "",
+        "wholeRenderer": {
+          "m_FileID": 0,
+          "m_PathID": 9229
+        },
+        "wholeParts": [],
+        "remnantParts": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 445
+          }
+        ],
+        "debrisParts": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 3833
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 3779
+          }
+        ],
+        "angleOffset": -60.0,
+        "inertBackgroundThreshold": 1.0,
+        "inertForegroundThreshold": -1.0,
+        "effectOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "audioSourcePrefab": {
+          "m_FileID": 4,
+          "m_PathID": 13871
+        },
+        "breakAudioEvent": {
+          "Clip": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "PitchMin": 0.0,
+          "PitchMax": 0.0,
+          "Volume": 0.0
+        },
+        "breakAudioClipTable": {
+          "m_FileID": 2,
+          "m_PathID": 1059
+        },
+        "dustHitRegularPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10825
+        },
+        "dustHitDownPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9706
+        },
+        "flingSpeedMin": 10.0,
+        "flingSpeedMax": 17.0,
+        "strikeEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9134
+        },
+        "nailHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9132
+        },
+        "spellHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10109
+        },
+        "preventParticleRotation": 0,
+        "hitEventReciever": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "forwardBreakEvent": 0,
+        "containingParticles": [],
+        "flingObjectRegister": []
+      }
+    },
+    {
+      "class": "Breakable",
+      "path_id": 12484,
+      "owner": "Tute Door 6",
+      "world": [
+        69.5199966430664,
+        27.3700008392334,
+        -0.019999999552965164
+      ],
+      "active_in_hierarchy": true,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 1625
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 16089350144
+        },
+        "m_Name": "",
+        "wholeRenderer": {
+          "m_FileID": 0,
+          "m_PathID": 10159
+        },
+        "wholeParts": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 3790
+          }
+        ],
+        "remnantParts": [],
+        "debrisParts": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 3800
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 1629
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 1626
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 1624
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 1628
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 1627
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 3834
+          }
+        ],
+        "angleOffset": -60.0,
+        "inertBackgroundThreshold": 1.0,
+        "inertForegroundThreshold": -1.0,
+        "effectOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "audioSourcePrefab": {
+          "m_FileID": 4,
+          "m_PathID": 13871
+        },
+        "breakAudioEvent": {
+          "Clip": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "PitchMin": 0.0,
+          "PitchMax": 0.0,
+          "Volume": 0.0
+        },
+        "breakAudioClipTable": {
+          "m_FileID": 2,
+          "m_PathID": 1059
+        },
+        "dustHitRegularPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10825
+        },
+        "dustHitDownPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9706
+        },
+        "flingSpeedMin": 10.0,
+        "flingSpeedMax": 17.0,
+        "strikeEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9134
+        },
+        "nailHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9132
+        },
+        "spellHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10109
+        },
+        "preventParticleRotation": 0,
+        "hitEventReciever": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "forwardBreakEvent": 0,
+        "containingParticles": [],
+        "flingObjectRegister": []
+      }
+    },
+    {
+      "class": "Breakable",
+      "path_id": 12485,
+      "owner": "Tute Door 3",
+      "world": [
+        83.7300033569336,
+        12.630000114440918,
+        0.009999999776482582
+      ],
+      "active_in_hierarchy": true,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 1376
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 16089350144
+        },
+        "m_Name": "",
+        "wholeRenderer": {
+          "m_FileID": 0,
+          "m_PathID": 9947
+        },
+        "wholeParts": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 3792
+          }
+        ],
+        "remnantParts": [],
+        "debrisParts": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 3798
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 1380
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 1377
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 1375
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 1379
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 1378
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 3836
+          }
+        ],
+        "angleOffset": -60.0,
+        "inertBackgroundThreshold": 1.0,
+        "inertForegroundThreshold": -1.0,
+        "effectOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "audioSourcePrefab": {
+          "m_FileID": 4,
+          "m_PathID": 13871
+        },
+        "breakAudioEvent": {
+          "Clip": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "PitchMin": 0.0,
+          "PitchMax": 0.0,
+          "Volume": 0.0
+        },
+        "breakAudioClipTable": {
+          "m_FileID": 2,
+          "m_PathID": 1059
+        },
+        "dustHitRegularPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10825
+        },
+        "dustHitDownPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9706
+        },
+        "flingSpeedMin": 10.0,
+        "flingSpeedMax": 17.0,
+        "strikeEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9134
+        },
+        "nailHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9132
+        },
+        "spellHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10109
+        },
+        "preventParticleRotation": 0,
+        "hitEventReciever": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "forwardBreakEvent": 0,
+        "containingParticles": [],
+        "flingObjectRegister": []
+      }
+    },
+    {
+      "class": "Breakable",
+      "path_id": 12486,
+      "owner": "Tute Door 2",
+      "world": [
+        71.70999908447266,
+        12.630000114440918,
+        0.009999999776482582
+      ],
+      "active_in_hierarchy": true,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 1285
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 16089350144
+        },
+        "m_Name": "",
+        "wholeRenderer": {
+          "m_FileID": 0,
+          "m_PathID": 9842
+        },
+        "wholeParts": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 3791
+          }
+        ],
+        "remnantParts": [],
+        "debrisParts": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 3799
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 1288
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 1283
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 1286
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 1287
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 1284
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 3835
+          }
+        ],
+        "angleOffset": -60.0,
+        "inertBackgroundThreshold": 1.0,
+        "inertForegroundThreshold": -1.0,
+        "effectOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "audioSourcePrefab": {
+          "m_FileID": 4,
+          "m_PathID": 13871
+        },
+        "breakAudioEvent": {
+          "Clip": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "PitchMin": 0.0,
+          "PitchMax": 0.0,
+          "Volume": 0.0
+        },
+        "breakAudioClipTable": {
+          "m_FileID": 2,
+          "m_PathID": 1059
+        },
+        "dustHitRegularPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10825
+        },
+        "dustHitDownPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9706
+        },
+        "flingSpeedMin": 10.0,
+        "flingSpeedMax": 17.0,
+        "strikeEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9134
+        },
+        "nailHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9132
+        },
+        "spellHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10109
+        },
+        "preventParticleRotation": 0,
+        "hitEventReciever": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "forwardBreakEvent": 0,
+        "containingParticles": [],
+        "flingObjectRegister": []
+      }
+    },
+    {
+      "class": "Breakable",
+      "path_id": 12487,
+      "owner": "Tute Door 7",
+      "world": [
+        100.35843658447266,
+        64.54154205322266,
+        0.009999999776482582
+      ],
+      "active_in_hierarchy": true,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 2344
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 16089350144
+        },
+        "m_Name": "",
+        "wholeRenderer": {
+          "m_FileID": 0,
+          "m_PathID": 10674
+        },
+        "wholeParts": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 3793
+          }
+        ],
+        "remnantParts": [],
+        "debrisParts": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 3797
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 2340
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 2343
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 2345
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 2341
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 2342
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 3838
+          }
+        ],
+        "angleOffset": -60.0,
+        "inertBackgroundThreshold": 1.0,
+        "inertForegroundThreshold": -1.0,
+        "effectOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "audioSourcePrefab": {
+          "m_FileID": 4,
+          "m_PathID": 13871
+        },
+        "breakAudioEvent": {
+          "Clip": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "PitchMin": 0.0,
+          "PitchMax": 0.0,
+          "Volume": 0.0
+        },
+        "breakAudioClipTable": {
+          "m_FileID": 2,
+          "m_PathID": 1059
+        },
+        "dustHitRegularPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10825
+        },
+        "dustHitDownPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9706
+        },
+        "flingSpeedMin": 10.0,
+        "flingSpeedMax": 17.0,
+        "strikeEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9134
+        },
+        "nailHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9132
+        },
+        "spellHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10109
+        },
+        "preventParticleRotation": 0,
+        "hitEventReciever": {
+          "m_FileID": 0,
+          "m_PathID": 222
+        },
+        "forwardBreakEvent": 0,
+        "containingParticles": [],
+        "flingObjectRegister": []
+      }
+    },
+    {
+      "class": "Breakable",
+      "path_id": 12488,
+      "owner": "Tute Door 5",
+      "world": [
+        127.5999984741211,
+        12.630000114440918,
+        0.009999999776482582
+      ],
+      "active_in_hierarchy": true,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 3333
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 16089350144
+        },
+        "m_Name": "",
+        "wholeRenderer": {
+          "m_FileID": 0,
+          "m_PathID": 11487
+        },
+        "wholeParts": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 3794
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 2888
+          }
+        ],
+        "remnantParts": [],
+        "debrisParts": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 3796
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 3329
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 3331
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 3332
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 3334
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 3330
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 3837
+          }
+        ],
+        "angleOffset": -60.0,
+        "inertBackgroundThreshold": 1.0,
+        "inertForegroundThreshold": -1.0,
+        "effectOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "audioSourcePrefab": {
+          "m_FileID": 4,
+          "m_PathID": 13871
+        },
+        "breakAudioEvent": {
+          "Clip": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "PitchMin": 0.0,
+          "PitchMax": 0.0,
+          "Volume": 0.0
+        },
+        "breakAudioClipTable": {
+          "m_FileID": 2,
+          "m_PathID": 1059
+        },
+        "dustHitRegularPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10825
+        },
+        "dustHitDownPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9706
+        },
+        "flingSpeedMin": 10.0,
+        "flingSpeedMax": 17.0,
+        "strikeEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9134
+        },
+        "nailHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9132
+        },
+        "spellHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10109
+        },
+        "preventParticleRotation": 0,
+        "hitEventReciever": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "forwardBreakEvent": 0,
+        "containingParticles": [],
+        "flingObjectRegister": []
+      }
+    },
+    {
+      "class": "Breakable",
+      "path_id": 12489,
+      "owner": "Crossroads Statue Horned",
+      "world": [
+        107.83358001708984,
+        63.00625991821289,
+        0.019999999552965164
+      ],
+      "active_in_hierarchy": true,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 813
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 16089350144
+        },
+        "m_Name": "",
+        "wholeRenderer": {
+          "m_FileID": 0,
+          "m_PathID": 9478
+        },
+        "wholeParts": [],
+        "remnantParts": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 812
+          }
+        ],
+        "debrisParts": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 3822
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 3784
+          }
+        ],
+        "angleOffset": -60.0,
+        "inertBackgroundThreshold": 1.0,
+        "inertForegroundThreshold": -1.0,
+        "effectOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "audioSourcePrefab": {
+          "m_FileID": 4,
+          "m_PathID": 13871
+        },
+        "breakAudioEvent": {
+          "Clip": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "PitchMin": 0.0,
+          "PitchMax": 0.0,
+          "Volume": 0.0
+        },
+        "breakAudioClipTable": {
+          "m_FileID": 2,
+          "m_PathID": 1059
+        },
+        "dustHitRegularPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10825
+        },
+        "dustHitDownPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9706
+        },
+        "flingSpeedMin": 10.0,
+        "flingSpeedMax": 17.0,
+        "strikeEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9134
+        },
+        "nailHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9132
+        },
+        "spellHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10109
+        },
+        "preventParticleRotation": 0,
+        "hitEventReciever": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "forwardBreakEvent": 0,
+        "containingParticles": [],
+        "flingObjectRegister": []
+      }
+    },
+    {
+      "class": "Breakable",
+      "path_id": 12490,
+      "owner": "Crossroads Statue Horned 4",
+      "world": [
+        146.75999450683594,
+        5.21999979019165,
+        0.44999998807907104
+      ],
+      "active_in_hierarchy": true,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 128
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 16089350144
+        },
+        "m_Name": "",
+        "wholeRenderer": {
+          "m_FileID": 0,
+          "m_PathID": 8949
+        },
+        "wholeParts": [],
+        "remnantParts": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 127
+          }
+        ],
+        "debrisParts": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 3821
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 3783
+          }
+        ],
+        "angleOffset": -60.0,
+        "inertBackgroundThreshold": 1.0,
+        "inertForegroundThreshold": -1.0,
+        "effectOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "audioSourcePrefab": {
+          "m_FileID": 4,
+          "m_PathID": 13871
+        },
+        "breakAudioEvent": {
+          "Clip": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "PitchMin": 0.0,
+          "PitchMax": 0.0,
+          "Volume": 0.0
+        },
+        "breakAudioClipTable": {
+          "m_FileID": 2,
+          "m_PathID": 1059
+        },
+        "dustHitRegularPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10825
+        },
+        "dustHitDownPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9706
+        },
+        "flingSpeedMin": 10.0,
+        "flingSpeedMax": 17.0,
+        "strikeEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9134
+        },
+        "nailHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9132
+        },
+        "spellHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10109
+        },
+        "preventParticleRotation": 0,
+        "hitEventReciever": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "forwardBreakEvent": 0,
+        "containingParticles": [],
+        "flingObjectRegister": []
+      }
+    },
+    {
+      "class": "Breakable",
+      "path_id": 12491,
+      "owner": "Crossroads Statue Horned 5",
+      "world": [
+        186.27000427246094,
+        21.2549991607666,
+        0.019999999552965164
+      ],
+      "active_in_hierarchy": true,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 2574
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 16089350144
+        },
+        "m_Name": "",
+        "wholeRenderer": {
+          "m_FileID": 0,
+          "m_PathID": 10883
+        },
+        "wholeParts": [],
+        "remnantParts": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 2573
+          }
+        ],
+        "debrisParts": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 3820
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 3782
+          }
+        ],
+        "angleOffset": -60.0,
+        "inertBackgroundThreshold": 1.0,
+        "inertForegroundThreshold": -1.0,
+        "effectOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "audioSourcePrefab": {
+          "m_FileID": 4,
+          "m_PathID": 13871
+        },
+        "breakAudioEvent": {
+          "Clip": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "PitchMin": 0.0,
+          "PitchMax": 0.0,
+          "Volume": 0.0
+        },
+        "breakAudioClipTable": {
+          "m_FileID": 2,
+          "m_PathID": 1059
+        },
+        "dustHitRegularPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10825
+        },
+        "dustHitDownPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9706
+        },
+        "flingSpeedMin": 10.0,
+        "flingSpeedMax": 17.0,
+        "strikeEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9134
+        },
+        "nailHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9132
+        },
+        "spellHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10109
+        },
+        "preventParticleRotation": 0,
+        "hitEventReciever": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "forwardBreakEvent": 0,
+        "containingParticles": [],
+        "flingObjectRegister": []
+      }
+    },
+    {
+      "class": "Breakable",
+      "path_id": 12492,
+      "owner": "Crossroads Statue Horned 1",
+      "world": [
+        156.94000244140625,
+        63.034000396728516,
+        0.019999999552965164
+      ],
+      "active_in_hierarchy": true,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 2201
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 16089350144
+        },
+        "m_Name": "",
+        "wholeRenderer": {
+          "m_FileID": 0,
+          "m_PathID": 10547
+        },
+        "wholeParts": [],
+        "remnantParts": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 2198
+          }
+        ],
+        "debrisParts": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 3819
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 3781
+          }
+        ],
+        "angleOffset": -60.0,
+        "inertBackgroundThreshold": 1.0,
+        "inertForegroundThreshold": -1.0,
+        "effectOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "audioSourcePrefab": {
+          "m_FileID": 4,
+          "m_PathID": 13871
+        },
+        "breakAudioEvent": {
+          "Clip": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "PitchMin": 0.0,
+          "PitchMax": 0.0,
+          "Volume": 0.0
+        },
+        "breakAudioClipTable": {
+          "m_FileID": 2,
+          "m_PathID": 1059
+        },
+        "dustHitRegularPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10825
+        },
+        "dustHitDownPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9706
+        },
+        "flingSpeedMin": 10.0,
+        "flingSpeedMax": 17.0,
+        "strikeEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9134
+        },
+        "nailHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9132
+        },
+        "spellHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10109
+        },
+        "preventParticleRotation": 0,
+        "hitEventReciever": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "forwardBreakEvent": 0,
+        "containingParticles": [],
+        "flingObjectRegister": []
+      }
+    },
+    {
+      "class": "HealthManager",
+      "path_id": 12543,
+      "owner": "Buzzer 2",
+      "world": [
+        60.18853759765625,
+        39.441307067871094,
+        0.0
+      ],
+      "active_in_hierarchy": true,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 1204
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 47076868096
+        },
+        "m_Name": "",
+        "audioPlayerPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 13871
+        },
+        "regularInvincibleAudio": {
+          "Clip": {
+            "m_FileID": 4,
+            "m_PathID": 1236
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 0.0
+        },
+        "blockHitPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 4907
+        },
+        "strikeNailPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 7232
+        },
+        "slashImpactPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 3957
+        },
+        "fireballHitPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 6311
+        },
+        "sharpShadowImpactPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 4768
+        },
+        "corpseSplatPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 6488
+        },
+        "enemyDeathSwordAudio": {
+          "Clip": {
+            "m_FileID": 4,
+            "m_PathID": 1266
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 1.0
+        },
+        "enemyDamageAudio": {
+          "Clip": {
+            "m_FileID": 4,
+            "m_PathID": 1206
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 1.0
+        },
+        "smallGeoPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 5687
+        },
+        "mediumGeoPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 6346
+        },
+        "largeGeoPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 6327
+        },
+        "hp": 8,
+        "enemyType": 0,
+        "effectOrigin": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "ignoreKillAll": 0,
+        "hpScale": {
+          "level1": 0,
+          "level2": 0,
+          "level3": 0
+        },
+        "battleScene": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "sendHitTo": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "sendKilledToObject": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "sendKilledToName": "",
+        "smallGeoDrops": 3,
+        "mediumGeoDrops": 0,
+        "largeGeoDrops": 0,
+        "megaFlingGeo": 0,
+        "hasAlternateHitAnimation": 0,
+        "alternateHitAnimation": "False",
+        "invincible": 0,
+        "invincibleFromDirection": 0,
+        "preventInvincibleEffect": 0,
+        "hasAlternateInvincibleSound": 0,
+        "alternateInvincibleSound": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "deathAudioSnapshot": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "hasSpecialDeath": 0,
+        "deathReset": 0,
+        "damageOverride": 0,
+        "ignoreAcid": 0,
+        "showGodfinderIcon": 0,
+        "showGodFinderDelay": 7.0,
+        "unlockBossScene": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "ignoreHazards": 0,
+        "ignoreWater": 0,
+        "invulnerableTime": 0.15000000596046448,
+        "semiPersistent": 0,
+        "isDead": 0
+      }
+    },
+    {
+      "class": "HealthManager",
+      "path_id": 12544,
+      "owner": "Buzzer 1",
+      "world": [
+        83.49845123291016,
+        48.29704666137695,
+        0.0
+      ],
+      "active_in_hierarchy": true,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 3062
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 47076868096
+        },
+        "m_Name": "",
+        "audioPlayerPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 13871
+        },
+        "regularInvincibleAudio": {
+          "Clip": {
+            "m_FileID": 4,
+            "m_PathID": 1236
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 0.0
+        },
+        "blockHitPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 4907
+        },
+        "strikeNailPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 7232
+        },
+        "slashImpactPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 3957
+        },
+        "fireballHitPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 6311
+        },
+        "sharpShadowImpactPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 4768
+        },
+        "corpseSplatPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 6488
+        },
+        "enemyDeathSwordAudio": {
+          "Clip": {
+            "m_FileID": 4,
+            "m_PathID": 1266
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 1.0
+        },
+        "enemyDamageAudio": {
+          "Clip": {
+            "m_FileID": 4,
+            "m_PathID": 1206
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 1.0
+        },
+        "smallGeoPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 5687
+        },
+        "mediumGeoPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 6346
+        },
+        "largeGeoPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 6327
+        },
+        "hp": 8,
+        "enemyType": 0,
+        "effectOrigin": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "ignoreKillAll": 0,
+        "hpScale": {
+          "level1": 0,
+          "level2": 0,
+          "level3": 0
+        },
+        "battleScene": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "sendHitTo": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "sendKilledToObject": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "sendKilledToName": "",
+        "smallGeoDrops": 3,
+        "mediumGeoDrops": 0,
+        "largeGeoDrops": 0,
+        "megaFlingGeo": 0,
+        "hasAlternateHitAnimation": 0,
+        "alternateHitAnimation": "False",
+        "invincible": 0,
+        "invincibleFromDirection": 0,
+        "preventInvincibleEffect": 0,
+        "hasAlternateInvincibleSound": 0,
+        "alternateInvincibleSound": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "deathAudioSnapshot": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "hasSpecialDeath": 0,
+        "deathReset": 0,
+        "damageOverride": 0,
+        "ignoreAcid": 0,
+        "showGodfinderIcon": 0,
+        "showGodFinderDelay": 7.0,
+        "unlockBossScene": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "ignoreHazards": 0,
+        "ignoreWater": 0,
+        "invulnerableTime": 0.15000000596046448,
+        "semiPersistent": 0,
+        "isDead": 0
+      }
+    },
+    {
+      "class": "HealthManager",
+      "path_id": 12545,
+      "owner": "Buzzer",
+      "world": [
+        86.68470764160156,
+        32.37262725830078,
+        0.0
+      ],
+      "active_in_hierarchy": true,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 2687
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 47076868096
+        },
+        "m_Name": "",
+        "audioPlayerPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 13871
+        },
+        "regularInvincibleAudio": {
+          "Clip": {
+            "m_FileID": 4,
+            "m_PathID": 1236
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 0.0
+        },
+        "blockHitPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 4907
+        },
+        "strikeNailPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 7232
+        },
+        "slashImpactPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 3957
+        },
+        "fireballHitPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 6311
+        },
+        "sharpShadowImpactPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 4768
+        },
+        "corpseSplatPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 6488
+        },
+        "enemyDeathSwordAudio": {
+          "Clip": {
+            "m_FileID": 4,
+            "m_PathID": 1266
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 1.0
+        },
+        "enemyDamageAudio": {
+          "Clip": {
+            "m_FileID": 4,
+            "m_PathID": 1206
+          },
+          "PitchMin": 0.75,
+          "PitchMax": 1.25,
+          "Volume": 1.0
+        },
+        "smallGeoPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 5687
+        },
+        "mediumGeoPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 6346
+        },
+        "largeGeoPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 6327
+        },
+        "hp": 8,
+        "enemyType": 0,
+        "effectOrigin": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "ignoreKillAll": 0,
+        "hpScale": {
+          "level1": 0,
+          "level2": 0,
+          "level3": 0
+        },
+        "battleScene": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "sendHitTo": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "sendKilledToObject": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "sendKilledToName": "",
+        "smallGeoDrops": 3,
+        "mediumGeoDrops": 0,
+        "largeGeoDrops": 0,
+        "megaFlingGeo": 0,
+        "hasAlternateHitAnimation": 0,
+        "alternateHitAnimation": "False",
+        "invincible": 0,
+        "invincibleFromDirection": 0,
+        "preventInvincibleEffect": 0,
+        "hasAlternateInvincibleSound": 0,
+        "alternateInvincibleSound": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "deathAudioSnapshot": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "hasSpecialDeath": 0,
+        "deathReset": 0,
+        "damageOverride": 0,
+        "ignoreAcid": 0,
+        "showGodfinderIcon": 0,
+        "showGodFinderDelay": 7.0,
+        "unlockBossScene": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "ignoreHazards": 0,
+        "ignoreWater": 0,
+        "invulnerableTime": 0.15000000596046448,
+        "semiPersistent": 0,
+        "isDead": 0
+      }
+    },
+    {
+      "class": "Breakable",
+      "path_id": 12549,
+      "owner": "Crossroads Statue Small",
+      "world": [
+        172.28700256347656,
+        14.843000411987305,
+        0.27799999713897705
+      ],
+      "active_in_hierarchy": true,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 3176
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 16089350144
+        },
+        "m_Name": "",
+        "wholeRenderer": {
+          "m_FileID": 0,
+          "m_PathID": 11294
+        },
+        "wholeParts": [],
+        "remnantParts": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 3177
+          }
+        ],
+        "debrisParts": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 3856
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 3776
+          }
+        ],
+        "angleOffset": -60.0,
+        "inertBackgroundThreshold": 1.0,
+        "inertForegroundThreshold": -1.0,
+        "effectOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "audioSourcePrefab": {
+          "m_FileID": 4,
+          "m_PathID": 13871
+        },
+        "breakAudioEvent": {
+          "Clip": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "PitchMin": 0.0,
+          "PitchMax": 0.0,
+          "Volume": 0.0
+        },
+        "breakAudioClipTable": {
+          "m_FileID": 2,
+          "m_PathID": 1059
+        },
+        "dustHitRegularPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10825
+        },
+        "dustHitDownPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9706
+        },
+        "flingSpeedMin": 10.0,
+        "flingSpeedMax": 17.0,
+        "strikeEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9134
+        },
+        "nailHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9132
+        },
+        "spellHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10109
+        },
+        "preventParticleRotation": 0,
+        "hitEventReciever": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "forwardBreakEvent": 0,
+        "containingParticles": [],
+        "flingObjectRegister": []
+      }
+    },
+    {
+      "class": "Breakable",
+      "path_id": 12598,
+      "owner": "Embedded",
+      "world": [
+        86.43000030517578,
+        51.58999937772751,
+        0.009999999776482582
+      ],
+      "active_in_hierarchy": false,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 3640
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 16089350144
+        },
+        "m_Name": "",
+        "wholeRenderer": {
+          "m_FileID": 0,
+          "m_PathID": 11742
+        },
+        "wholeParts": [],
+        "remnantParts": [],
+        "debrisParts": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 3811
+          }
+        ],
+        "angleOffset": -60.0,
+        "inertBackgroundThreshold": 999.0,
+        "inertForegroundThreshold": -999.0,
+        "effectOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "audioSourcePrefab": {
+          "m_FileID": 4,
+          "m_PathID": 13871
+        },
+        "breakAudioEvent": {
+          "Clip": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "PitchMin": -10.0,
+          "PitchMax": 10.0,
+          "Volume": 100.0
+        },
+        "breakAudioClipTable": {
+          "m_FileID": 2,
+          "m_PathID": 1060
+        },
+        "dustHitRegularPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10825
+        },
+        "dustHitDownPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9706
+        },
+        "flingSpeedMin": 10.0,
+        "flingSpeedMax": 17.0,
+        "strikeEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9134
+        },
+        "nailHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9132
+        },
+        "spellHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10109
+        },
+        "preventParticleRotation": 0,
+        "hitEventReciever": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "forwardBreakEvent": 0,
+        "containingParticles": [],
+        "flingObjectRegister": []
+      }
+    },
+    {
+      "class": "Breakable",
+      "path_id": 12599,
+      "owner": "Embedded",
+      "world": [
+        152.8300018310547,
+        49.85000151395798,
+        0.009999999776482582
+      ],
+      "active_in_hierarchy": false,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 3647
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 16089350144
+        },
+        "m_Name": "",
+        "wholeRenderer": {
+          "m_FileID": 0,
+          "m_PathID": 11740
+        },
+        "wholeParts": [],
+        "remnantParts": [],
+        "debrisParts": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 3812
+          }
+        ],
+        "angleOffset": -60.0,
+        "inertBackgroundThreshold": 999.0,
+        "inertForegroundThreshold": -999.0,
+        "effectOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "audioSourcePrefab": {
+          "m_FileID": 4,
+          "m_PathID": 13871
+        },
+        "breakAudioEvent": {
+          "Clip": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "PitchMin": -10.0,
+          "PitchMax": 10.0,
+          "Volume": 100.0
+        },
+        "breakAudioClipTable": {
+          "m_FileID": 2,
+          "m_PathID": 1060
+        },
+        "dustHitRegularPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10825
+        },
+        "dustHitDownPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9706
+        },
+        "flingSpeedMin": 10.0,
+        "flingSpeedMax": 17.0,
+        "strikeEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9134
+        },
+        "nailHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9132
+        },
+        "spellHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10109
+        },
+        "preventParticleRotation": 0,
+        "hitEventReciever": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "forwardBreakEvent": 0,
+        "containingParticles": [],
+        "flingObjectRegister": []
+      }
+    },
+    {
+      "class": "Breakable",
+      "path_id": 12600,
+      "owner": "Embedded",
+      "world": [
+        150.11000061035156,
+        49.459998309612274,
+        0.009999999776482582
+      ],
+      "active_in_hierarchy": false,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 3633
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 16089350144
+        },
+        "m_Name": "",
+        "wholeRenderer": {
+          "m_FileID": 0,
+          "m_PathID": 11759
+        },
+        "wholeParts": [],
+        "remnantParts": [],
+        "debrisParts": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 3814
+          }
+        ],
+        "angleOffset": -60.0,
+        "inertBackgroundThreshold": 999.0,
+        "inertForegroundThreshold": -999.0,
+        "effectOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "audioSourcePrefab": {
+          "m_FileID": 4,
+          "m_PathID": 13871
+        },
+        "breakAudioEvent": {
+          "Clip": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "PitchMin": -10.0,
+          "PitchMax": 10.0,
+          "Volume": 100.0
+        },
+        "breakAudioClipTable": {
+          "m_FileID": 2,
+          "m_PathID": 1060
+        },
+        "dustHitRegularPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10825
+        },
+        "dustHitDownPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9706
+        },
+        "flingSpeedMin": 10.0,
+        "flingSpeedMax": 17.0,
+        "strikeEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9134
+        },
+        "nailHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9132
+        },
+        "spellHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10109
+        },
+        "preventParticleRotation": 0,
+        "hitEventReciever": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "forwardBreakEvent": 0,
+        "containingParticles": [],
+        "flingObjectRegister": []
+      }
+    },
+    {
+      "class": "Breakable",
+      "path_id": 12601,
+      "owner": "Embedded",
+      "world": [
+        124.38999938964844,
+        36.81999891996384,
+        0.009999999776482582
+      ],
+      "active_in_hierarchy": false,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 3634
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 16089350144
+        },
+        "m_Name": "",
+        "wholeRenderer": {
+          "m_FileID": 0,
+          "m_PathID": 11764
+        },
+        "wholeParts": [],
+        "remnantParts": [],
+        "debrisParts": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 3813
+          }
+        ],
+        "angleOffset": -60.0,
+        "inertBackgroundThreshold": 999.0,
+        "inertForegroundThreshold": -999.0,
+        "effectOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "audioSourcePrefab": {
+          "m_FileID": 4,
+          "m_PathID": 13871
+        },
+        "breakAudioEvent": {
+          "Clip": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "PitchMin": -10.0,
+          "PitchMax": 10.0,
+          "Volume": 100.0
+        },
+        "breakAudioClipTable": {
+          "m_FileID": 2,
+          "m_PathID": 1060
+        },
+        "dustHitRegularPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10825
+        },
+        "dustHitDownPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9706
+        },
+        "flingSpeedMin": 10.0,
+        "flingSpeedMax": 17.0,
+        "strikeEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9134
+        },
+        "nailHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9132
+        },
+        "spellHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10109
+        },
+        "preventParticleRotation": 0,
+        "hitEventReciever": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "forwardBreakEvent": 0,
+        "containingParticles": [],
+        "flingObjectRegister": []
+      }
+    },
+    {
+      "class": "Breakable",
+      "path_id": 12602,
+      "owner": "Embedded",
+      "world": [
+        60.880001068115234,
+        50.56999891996384,
+        0.009999999776482582
+      ],
+      "active_in_hierarchy": false,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 3712
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 16089350144
+        },
+        "m_Name": "",
+        "wholeRenderer": {
+          "m_FileID": 0,
+          "m_PathID": 11721
+        },
+        "wholeParts": [],
+        "remnantParts": [],
+        "debrisParts": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 3815
+          }
+        ],
+        "angleOffset": -60.0,
+        "inertBackgroundThreshold": 999.0,
+        "inertForegroundThreshold": -999.0,
+        "effectOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "audioSourcePrefab": {
+          "m_FileID": 4,
+          "m_PathID": 13871
+        },
+        "breakAudioEvent": {
+          "Clip": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "PitchMin": -10.0,
+          "PitchMax": 10.0,
+          "Volume": 100.0
+        },
+        "breakAudioClipTable": {
+          "m_FileID": 2,
+          "m_PathID": 1060
+        },
+        "dustHitRegularPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10825
+        },
+        "dustHitDownPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9706
+        },
+        "flingSpeedMin": 10.0,
+        "flingSpeedMax": 17.0,
+        "strikeEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9134
+        },
+        "nailHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9132
+        },
+        "spellHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10109
+        },
+        "preventParticleRotation": 0,
+        "hitEventReciever": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "forwardBreakEvent": 0,
+        "containingParticles": [],
+        "flingObjectRegister": []
+      }
+    },
+    {
+      "class": "Breakable",
+      "path_id": 12603,
+      "owner": "Embedded",
+      "world": [
+        148.1199951171875,
+        49.35000151395798,
+        0.009999999776482582
+      ],
+      "active_in_hierarchy": false,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 3697
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 16089350144
+        },
+        "m_Name": "",
+        "wholeRenderer": {
+          "m_FileID": 0,
+          "m_PathID": 11717
+        },
+        "wholeParts": [],
+        "remnantParts": [],
+        "debrisParts": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 3816
+          }
+        ],
+        "angleOffset": -60.0,
+        "inertBackgroundThreshold": 999.0,
+        "inertForegroundThreshold": -999.0,
+        "effectOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "audioSourcePrefab": {
+          "m_FileID": 4,
+          "m_PathID": 13871
+        },
+        "breakAudioEvent": {
+          "Clip": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "PitchMin": -10.0,
+          "PitchMax": 10.0,
+          "Volume": 100.0
+        },
+        "breakAudioClipTable": {
+          "m_FileID": 2,
+          "m_PathID": 1060
+        },
+        "dustHitRegularPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10825
+        },
+        "dustHitDownPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9706
+        },
+        "flingSpeedMin": 10.0,
+        "flingSpeedMax": 17.0,
+        "strikeEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9134
+        },
+        "nailHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9132
+        },
+        "spellHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10109
+        },
+        "preventParticleRotation": 0,
+        "hitEventReciever": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "forwardBreakEvent": 0,
+        "containingParticles": [],
+        "flingObjectRegister": []
+      }
+    },
+    {
+      "class": "Breakable",
+      "path_id": 12604,
+      "owner": "Embedded",
+      "world": [
+        144.83999633789062,
+        49.170001208782196,
+        0.009999999776482582
+      ],
+      "active_in_hierarchy": false,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 3698
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 16089350144
+        },
+        "m_Name": "",
+        "wholeRenderer": {
+          "m_FileID": 0,
+          "m_PathID": 11715
+        },
+        "wholeParts": [],
+        "remnantParts": [],
+        "debrisParts": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 3817
+          }
+        ],
+        "angleOffset": -60.0,
+        "inertBackgroundThreshold": 999.0,
+        "inertForegroundThreshold": -999.0,
+        "effectOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "audioSourcePrefab": {
+          "m_FileID": 4,
+          "m_PathID": 13871
+        },
+        "breakAudioEvent": {
+          "Clip": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "PitchMin": -10.0,
+          "PitchMax": 10.0,
+          "Volume": 100.0
+        },
+        "breakAudioClipTable": {
+          "m_FileID": 2,
+          "m_PathID": 1060
+        },
+        "dustHitRegularPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10825
+        },
+        "dustHitDownPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9706
+        },
+        "flingSpeedMin": 10.0,
+        "flingSpeedMax": 17.0,
+        "strikeEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9134
+        },
+        "nailHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9132
+        },
+        "spellHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10109
+        },
+        "preventParticleRotation": 0,
+        "hitEventReciever": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "forwardBreakEvent": 0,
+        "containingParticles": [],
+        "flingObjectRegister": []
+      }
+    },
+    {
+      "class": "Breakable",
+      "path_id": 12605,
+      "owner": "Embedded",
+      "world": [
+        140.1199951171875,
+        49.26999968290329,
+        0.009999999776482582
+      ],
+      "active_in_hierarchy": false,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 3685
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 16089350144
+        },
+        "m_Name": "",
+        "wholeRenderer": {
+          "m_FileID": 0,
+          "m_PathID": 11738
+        },
+        "wholeParts": [],
+        "remnantParts": [],
+        "debrisParts": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 3818
+          }
+        ],
+        "angleOffset": -60.0,
+        "inertBackgroundThreshold": 999.0,
+        "inertForegroundThreshold": -999.0,
+        "effectOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "audioSourcePrefab": {
+          "m_FileID": 4,
+          "m_PathID": 13871
+        },
+        "breakAudioEvent": {
+          "Clip": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "PitchMin": -10.0,
+          "PitchMax": 10.0,
+          "Volume": 100.0
+        },
+        "breakAudioClipTable": {
+          "m_FileID": 2,
+          "m_PathID": 1060
+        },
+        "dustHitRegularPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10825
+        },
+        "dustHitDownPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9706
+        },
+        "flingSpeedMin": 10.0,
+        "flingSpeedMax": 17.0,
+        "strikeEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9134
+        },
+        "nailHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9132
+        },
+        "spellHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10109
+        },
+        "preventParticleRotation": 0,
+        "hitEventReciever": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "forwardBreakEvent": 0,
+        "containingParticles": [],
+        "flingObjectRegister": []
+      }
+    },
+    {
+      "class": "Breakable",
+      "path_id": 12615,
+      "owner": "Tute Pole 24",
+      "world": [
+        105.5999984741211,
+        62.97999954223633,
+        -0.7599999904632568
+      ],
+      "active_in_hierarchy": true,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 934
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 16089350144
+        },
+        "m_Name": "",
+        "wholeRenderer": {
+          "m_FileID": 0,
+          "m_PathID": 9586
+        },
+        "wholeParts": [],
+        "remnantParts": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 3708
+          }
+        ],
+        "debrisParts": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 3809
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 3845
+          }
+        ],
+        "angleOffset": -60.0,
+        "inertBackgroundThreshold": 1.0,
+        "inertForegroundThreshold": -1.0,
+        "effectOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "audioSourcePrefab": {
+          "m_FileID": 4,
+          "m_PathID": 13871
+        },
+        "breakAudioEvent": {
+          "Clip": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "PitchMin": 0.0,
+          "PitchMax": 0.0,
+          "Volume": 0.0
+        },
+        "breakAudioClipTable": {
+          "m_FileID": 2,
+          "m_PathID": 1059
+        },
+        "dustHitRegularPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10825
+        },
+        "dustHitDownPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9706
+        },
+        "flingSpeedMin": 10.0,
+        "flingSpeedMax": 17.0,
+        "strikeEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9134
+        },
+        "nailHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9132
+        },
+        "spellHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10109
+        },
+        "preventParticleRotation": 0,
+        "hitEventReciever": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "forwardBreakEvent": 0,
+        "containingParticles": [],
+        "flingObjectRegister": []
+      }
+    },
+    {
+      "class": "Breakable",
+      "path_id": 12616,
+      "owner": "Tute Pole 19",
+      "world": [
+        161.22999572753906,
+        63.38999938964844,
+        0.0
+      ],
+      "active_in_hierarchy": true,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 515
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 16089350144
+        },
+        "m_Name": "",
+        "wholeRenderer": {
+          "m_FileID": 0,
+          "m_PathID": 9293
+        },
+        "wholeParts": [],
+        "remnantParts": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 3693
+          }
+        ],
+        "debrisParts": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 3808
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 3846
+          }
+        ],
+        "angleOffset": -60.0,
+        "inertBackgroundThreshold": 1.0,
+        "inertForegroundThreshold": -1.0,
+        "effectOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "audioSourcePrefab": {
+          "m_FileID": 4,
+          "m_PathID": 13871
+        },
+        "breakAudioEvent": {
+          "Clip": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "PitchMin": 0.0,
+          "PitchMax": 0.0,
+          "Volume": 0.0
+        },
+        "breakAudioClipTable": {
+          "m_FileID": 2,
+          "m_PathID": 1059
+        },
+        "dustHitRegularPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10825
+        },
+        "dustHitDownPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9706
+        },
+        "flingSpeedMin": 10.0,
+        "flingSpeedMax": 17.0,
+        "strikeEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9134
+        },
+        "nailHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9132
+        },
+        "spellHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10109
+        },
+        "preventParticleRotation": 0,
+        "hitEventReciever": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "forwardBreakEvent": 0,
+        "containingParticles": [],
+        "flingObjectRegister": []
+      }
+    },
+    {
+      "class": "Breakable",
+      "path_id": 12617,
+      "owner": "Tute Pole 17",
+      "world": [
+        115.04000091552734,
+        63.279998779296875,
+        0.0
+      ],
+      "active_in_hierarchy": true,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 363
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 16089350144
+        },
+        "m_Name": "",
+        "wholeRenderer": {
+          "m_FileID": 0,
+          "m_PathID": 9121
+        },
+        "wholeParts": [],
+        "remnantParts": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 3715
+          }
+        ],
+        "debrisParts": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 3810
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 3844
+          }
+        ],
+        "angleOffset": -60.0,
+        "inertBackgroundThreshold": 1.0,
+        "inertForegroundThreshold": -1.0,
+        "effectOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "audioSourcePrefab": {
+          "m_FileID": 4,
+          "m_PathID": 13871
+        },
+        "breakAudioEvent": {
+          "Clip": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "PitchMin": 0.0,
+          "PitchMax": 0.0,
+          "Volume": 0.0
+        },
+        "breakAudioClipTable": {
+          "m_FileID": 2,
+          "m_PathID": 1059
+        },
+        "dustHitRegularPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10825
+        },
+        "dustHitDownPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9706
+        },
+        "flingSpeedMin": 10.0,
+        "flingSpeedMax": 17.0,
+        "strikeEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9134
+        },
+        "nailHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9132
+        },
+        "spellHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10109
+        },
+        "preventParticleRotation": 0,
+        "hitEventReciever": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "forwardBreakEvent": 0,
+        "containingParticles": [],
+        "flingObjectRegister": []
+      }
+    },
+    {
+      "class": "Breakable",
+      "path_id": 12618,
+      "owner": "Tute Pole 21",
+      "world": [
+        180.5500030517578,
+        63.36000061035156,
+        0.3199999928474426
+      ],
+      "active_in_hierarchy": true,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 1651
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 16089350144
+        },
+        "m_Name": "",
+        "wholeRenderer": {
+          "m_FileID": 0,
+          "m_PathID": 10170
+        },
+        "wholeParts": [],
+        "remnantParts": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 3673
+          }
+        ],
+        "debrisParts": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 3807
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 3841
+          }
+        ],
+        "angleOffset": -60.0,
+        "inertBackgroundThreshold": 1.0,
+        "inertForegroundThreshold": -1.0,
+        "effectOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "audioSourcePrefab": {
+          "m_FileID": 4,
+          "m_PathID": 13871
+        },
+        "breakAudioEvent": {
+          "Clip": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "PitchMin": 0.0,
+          "PitchMax": 0.0,
+          "Volume": 0.0
+        },
+        "breakAudioClipTable": {
+          "m_FileID": 2,
+          "m_PathID": 1059
+        },
+        "dustHitRegularPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10825
+        },
+        "dustHitDownPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9706
+        },
+        "flingSpeedMin": 10.0,
+        "flingSpeedMax": 17.0,
+        "strikeEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9134
+        },
+        "nailHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9132
+        },
+        "spellHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10109
+        },
+        "preventParticleRotation": 0,
+        "hitEventReciever": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "forwardBreakEvent": 0,
+        "containingParticles": [],
+        "flingObjectRegister": []
+      }
+    },
+    {
+      "class": "Breakable",
+      "path_id": 12619,
+      "owner": "Tute Pole 20",
+      "world": [
+        171.2100067138672,
+        63.38999938964844,
+        0.0
+      ],
+      "active_in_hierarchy": false,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 1595
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 16089350144
+        },
+        "m_Name": "",
+        "wholeRenderer": {
+          "m_FileID": 0,
+          "m_PathID": 10124
+        },
+        "wholeParts": [],
+        "remnantParts": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 3670
+          }
+        ],
+        "debrisParts": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 3806
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 3842
+          }
+        ],
+        "angleOffset": -60.0,
+        "inertBackgroundThreshold": 1.0,
+        "inertForegroundThreshold": -1.0,
+        "effectOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "audioSourcePrefab": {
+          "m_FileID": 4,
+          "m_PathID": 13871
+        },
+        "breakAudioEvent": {
+          "Clip": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "PitchMin": 0.0,
+          "PitchMax": 0.0,
+          "Volume": 0.0
+        },
+        "breakAudioClipTable": {
+          "m_FileID": 2,
+          "m_PathID": 1059
+        },
+        "dustHitRegularPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10825
+        },
+        "dustHitDownPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9706
+        },
+        "flingSpeedMin": 10.0,
+        "flingSpeedMax": 17.0,
+        "strikeEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9134
+        },
+        "nailHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9132
+        },
+        "spellHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10109
+        },
+        "preventParticleRotation": 0,
+        "hitEventReciever": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "forwardBreakEvent": 0,
+        "containingParticles": [],
+        "flingObjectRegister": []
+      }
+    },
+    {
+      "class": "Breakable",
+      "path_id": 12620,
+      "owner": "Tute Pole 27",
+      "world": [
+        133.7100067138672,
+        11.4399995803833,
+        0.0
+      ],
+      "active_in_hierarchy": true,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 1516
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 16089350144
+        },
+        "m_Name": "",
+        "wholeRenderer": {
+          "m_FileID": 0,
+          "m_PathID": 10078
+        },
+        "wholeParts": [],
+        "remnantParts": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 3668
+          }
+        ],
+        "debrisParts": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 3805
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 3843
+          }
+        ],
+        "angleOffset": -60.0,
+        "inertBackgroundThreshold": 1.0,
+        "inertForegroundThreshold": -1.0,
+        "effectOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "audioSourcePrefab": {
+          "m_FileID": 4,
+          "m_PathID": 13871
+        },
+        "breakAudioEvent": {
+          "Clip": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "PitchMin": 0.0,
+          "PitchMax": 0.0,
+          "Volume": 0.0
+        },
+        "breakAudioClipTable": {
+          "m_FileID": 2,
+          "m_PathID": 1059
+        },
+        "dustHitRegularPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10825
+        },
+        "dustHitDownPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9706
+        },
+        "flingSpeedMin": 10.0,
+        "flingSpeedMax": 17.0,
+        "strikeEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9134
+        },
+        "nailHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9132
+        },
+        "spellHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10109
+        },
+        "preventParticleRotation": 0,
+        "hitEventReciever": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "forwardBreakEvent": 0,
+        "containingParticles": [],
+        "flingObjectRegister": []
+      }
+    },
+    {
+      "class": "Breakable",
+      "path_id": 12621,
+      "owner": "Tute Pole 29",
+      "world": [
+        41.81999969482422,
+        11.100000381469727,
+        0.30399999022483826
+      ],
+      "active_in_hierarchy": true,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 1940
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 16089350144
+        },
+        "m_Name": "",
+        "wholeRenderer": {
+          "m_FileID": 0,
+          "m_PathID": 10366
+        },
+        "wholeParts": [],
+        "remnantParts": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 3656
+          }
+        ],
+        "debrisParts": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 3804
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 3840
+          }
+        ],
+        "angleOffset": -60.0,
+        "inertBackgroundThreshold": 1.0,
+        "inertForegroundThreshold": -1.0,
+        "effectOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "audioSourcePrefab": {
+          "m_FileID": 4,
+          "m_PathID": 13871
+        },
+        "breakAudioEvent": {
+          "Clip": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "PitchMin": 0.0,
+          "PitchMax": 0.0,
+          "Volume": 0.0
+        },
+        "breakAudioClipTable": {
+          "m_FileID": 2,
+          "m_PathID": 1059
+        },
+        "dustHitRegularPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10825
+        },
+        "dustHitDownPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9706
+        },
+        "flingSpeedMin": 10.0,
+        "flingSpeedMax": 17.0,
+        "strikeEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9134
+        },
+        "nailHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9132
+        },
+        "spellHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10109
+        },
+        "preventParticleRotation": 0,
+        "hitEventReciever": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "forwardBreakEvent": 0,
+        "containingParticles": [],
+        "flingObjectRegister": []
+      }
+    },
+    {
+      "class": "Breakable",
+      "path_id": 12622,
+      "owner": "Tute Pole 28",
+      "world": [
+        31.290000915527344,
+        11.34000015258789,
+        0.0
+      ],
+      "active_in_hierarchy": true,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 3421
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 16089350144
+        },
+        "m_Name": "",
+        "wholeRenderer": {
+          "m_FileID": 0,
+          "m_PathID": 11490
+        },
+        "wholeParts": [],
+        "remnantParts": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 3621
+          }
+        ],
+        "debrisParts": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 3803
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 3839
+          }
+        ],
+        "angleOffset": -60.0,
+        "inertBackgroundThreshold": 1.0,
+        "inertForegroundThreshold": -1.0,
+        "effectOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "audioSourcePrefab": {
+          "m_FileID": 4,
+          "m_PathID": 13871
+        },
+        "breakAudioEvent": {
+          "Clip": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "PitchMin": 0.0,
+          "PitchMax": 0.0,
+          "Volume": 0.0
+        },
+        "breakAudioClipTable": {
+          "m_FileID": 2,
+          "m_PathID": 1059
+        },
+        "dustHitRegularPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10825
+        },
+        "dustHitDownPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9706
+        },
+        "flingSpeedMin": 10.0,
+        "flingSpeedMax": 17.0,
+        "strikeEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9134
+        },
+        "nailHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9132
+        },
+        "spellHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10109
+        },
+        "preventParticleRotation": 0,
+        "hitEventReciever": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "forwardBreakEvent": 0,
+        "containingParticles": [],
+        "flingObjectRegister": []
+      }
+    },
+    {
+      "class": "Breakable",
+      "path_id": 12624,
+      "owner": "Tute Pole 5",
+      "world": [
+        131.30999755859375,
+        23.360000610351562,
+        0.23399999737739563
+      ],
+      "active_in_hierarchy": true,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 767
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 16089350144
+        },
+        "m_Name": "",
+        "wholeRenderer": {
+          "m_FileID": 0,
+          "m_PathID": 9464
+        },
+        "wholeParts": [],
+        "remnantParts": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 3623
+          }
+        ],
+        "debrisParts": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 3826
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 3857
+          }
+        ],
+        "angleOffset": -60.0,
+        "inertBackgroundThreshold": 1.0,
+        "inertForegroundThreshold": -1.0,
+        "effectOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "audioSourcePrefab": {
+          "m_FileID": 4,
+          "m_PathID": 13871
+        },
+        "breakAudioEvent": {
+          "Clip": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "PitchMin": 0.0,
+          "PitchMax": 0.0,
+          "Volume": 0.0
+        },
+        "breakAudioClipTable": {
+          "m_FileID": 2,
+          "m_PathID": 1059
+        },
+        "dustHitRegularPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10825
+        },
+        "dustHitDownPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9706
+        },
+        "flingSpeedMin": 10.0,
+        "flingSpeedMax": 17.0,
+        "strikeEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9134
+        },
+        "nailHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9132
+        },
+        "spellHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10109
+        },
+        "preventParticleRotation": 0,
+        "hitEventReciever": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "forwardBreakEvent": 0,
+        "containingParticles": [],
+        "flingObjectRegister": []
+      }
+    },
+    {
+      "class": "Breakable",
+      "path_id": 12625,
+      "owner": "Tute Pole 6",
+      "world": [
+        98.44000244140625,
+        31.43000030517578,
+        0.0
+      ],
+      "active_in_hierarchy": true,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 448
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 16089350144
+        },
+        "m_Name": "",
+        "wholeRenderer": {
+          "m_FileID": 0,
+          "m_PathID": 9211
+        },
+        "wholeParts": [],
+        "remnantParts": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 3638
+          }
+        ],
+        "debrisParts": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 3827
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 3859
+          }
+        ],
+        "angleOffset": -60.0,
+        "inertBackgroundThreshold": 1.0,
+        "inertForegroundThreshold": -1.0,
+        "effectOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "audioSourcePrefab": {
+          "m_FileID": 4,
+          "m_PathID": 13871
+        },
+        "breakAudioEvent": {
+          "Clip": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "PitchMin": 0.0,
+          "PitchMax": 0.0,
+          "Volume": 0.0
+        },
+        "breakAudioClipTable": {
+          "m_FileID": 2,
+          "m_PathID": 1059
+        },
+        "dustHitRegularPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10825
+        },
+        "dustHitDownPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9706
+        },
+        "flingSpeedMin": 10.0,
+        "flingSpeedMax": 17.0,
+        "strikeEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9134
+        },
+        "nailHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9132
+        },
+        "spellHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10109
+        },
+        "preventParticleRotation": 0,
+        "hitEventReciever": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "forwardBreakEvent": 0,
+        "containingParticles": [],
+        "flingObjectRegister": []
+      }
+    },
+    {
+      "class": "Breakable",
+      "path_id": 12626,
+      "owner": "Tute Pole 14",
+      "world": [
+        127.81999969482422,
+        27.3700008392334,
+        0.009999999776482582
+      ],
+      "active_in_hierarchy": true,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 307
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 16089350144
+        },
+        "m_Name": "",
+        "wholeRenderer": {
+          "m_FileID": 0,
+          "m_PathID": 9109
+        },
+        "wholeParts": [],
+        "remnantParts": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 3636
+          }
+        ],
+        "debrisParts": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 3828
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 3858
+          }
+        ],
+        "angleOffset": -60.0,
+        "inertBackgroundThreshold": 1.0,
+        "inertForegroundThreshold": -1.0,
+        "effectOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "audioSourcePrefab": {
+          "m_FileID": 4,
+          "m_PathID": 13871
+        },
+        "breakAudioEvent": {
+          "Clip": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "PitchMin": 0.0,
+          "PitchMax": 0.0,
+          "Volume": 0.0
+        },
+        "breakAudioClipTable": {
+          "m_FileID": 2,
+          "m_PathID": 1059
+        },
+        "dustHitRegularPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10825
+        },
+        "dustHitDownPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9706
+        },
+        "flingSpeedMin": 10.0,
+        "flingSpeedMax": 17.0,
+        "strikeEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9134
+        },
+        "nailHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9132
+        },
+        "spellHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10109
+        },
+        "preventParticleRotation": 0,
+        "hitEventReciever": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "forwardBreakEvent": 0,
+        "containingParticles": [],
+        "flingObjectRegister": []
+      }
+    },
+    {
+      "class": "Breakable",
+      "path_id": 12627,
+      "owner": "Tute Pole 16",
+      "world": [
+        84.51000213623047,
+        60.459999084472656,
+        0.009999999776482582
+      ],
+      "active_in_hierarchy": true,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 1466
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 16089350144
+        },
+        "m_Name": "",
+        "wholeRenderer": {
+          "m_FileID": 0,
+          "m_PathID": 10003
+        },
+        "wholeParts": [],
+        "remnantParts": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 3641
+          }
+        ],
+        "debrisParts": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 3825
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 3860
+          }
+        ],
+        "angleOffset": -60.0,
+        "inertBackgroundThreshold": 1.0,
+        "inertForegroundThreshold": -1.0,
+        "effectOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "audioSourcePrefab": {
+          "m_FileID": 4,
+          "m_PathID": 13871
+        },
+        "breakAudioEvent": {
+          "Clip": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "PitchMin": 0.0,
+          "PitchMax": 0.0,
+          "Volume": 0.0
+        },
+        "breakAudioClipTable": {
+          "m_FileID": 2,
+          "m_PathID": 1059
+        },
+        "dustHitRegularPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10825
+        },
+        "dustHitDownPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9706
+        },
+        "flingSpeedMin": 10.0,
+        "flingSpeedMax": 17.0,
+        "strikeEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9134
+        },
+        "nailHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9132
+        },
+        "spellHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10109
+        },
+        "preventParticleRotation": 0,
+        "hitEventReciever": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "forwardBreakEvent": 0,
+        "containingParticles": [],
+        "flingObjectRegister": []
+      }
+    },
+    {
+      "class": "Breakable",
+      "path_id": 12628,
+      "owner": "Tute Pole 15",
+      "world": [
+        87.47000122070312,
+        43.77000045776367,
+        0.009999999776482582
+      ],
+      "active_in_hierarchy": true,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 2594
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 16089350144
+        },
+        "m_Name": "",
+        "wholeRenderer": {
+          "m_FileID": 0,
+          "m_PathID": 10858
+        },
+        "wholeParts": [],
+        "remnantParts": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 3672
+          }
+        ],
+        "debrisParts": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 3830
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 3861
+          }
+        ],
+        "angleOffset": -60.0,
+        "inertBackgroundThreshold": 1.0,
+        "inertForegroundThreshold": -1.0,
+        "effectOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "audioSourcePrefab": {
+          "m_FileID": 4,
+          "m_PathID": 13871
+        },
+        "breakAudioEvent": {
+          "Clip": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "PitchMin": 0.0,
+          "PitchMax": 0.0,
+          "Volume": 0.0
+        },
+        "breakAudioClipTable": {
+          "m_FileID": 2,
+          "m_PathID": 1059
+        },
+        "dustHitRegularPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10825
+        },
+        "dustHitDownPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9706
+        },
+        "flingSpeedMin": 10.0,
+        "flingSpeedMax": 17.0,
+        "strikeEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9134
+        },
+        "nailHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9132
+        },
+        "spellHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10109
+        },
+        "preventParticleRotation": 0,
+        "hitEventReciever": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "forwardBreakEvent": 0,
+        "containingParticles": [],
+        "flingObjectRegister": []
+      }
+    },
+    {
+      "class": "Breakable",
+      "path_id": 12629,
+      "owner": "Tute Pole 13",
+      "world": [
+        137.77000427246094,
+        7.289999961853027,
+        0.009999999776482582
+      ],
+      "active_in_hierarchy": true,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 2359
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 16089350144
+        },
+        "m_Name": "",
+        "wholeRenderer": {
+          "m_FileID": 0,
+          "m_PathID": 10701
+        },
+        "wholeParts": [],
+        "remnantParts": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 3665
+          }
+        ],
+        "debrisParts": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 3831
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 3862
+          }
+        ],
+        "angleOffset": -60.0,
+        "inertBackgroundThreshold": 1.0,
+        "inertForegroundThreshold": -1.0,
+        "effectOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "audioSourcePrefab": {
+          "m_FileID": 4,
+          "m_PathID": 13871
+        },
+        "breakAudioEvent": {
+          "Clip": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "PitchMin": 0.0,
+          "PitchMax": 0.0,
+          "Volume": 0.0
+        },
+        "breakAudioClipTable": {
+          "m_FileID": 2,
+          "m_PathID": 1059
+        },
+        "dustHitRegularPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10825
+        },
+        "dustHitDownPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9706
+        },
+        "flingSpeedMin": 10.0,
+        "flingSpeedMax": 17.0,
+        "strikeEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9134
+        },
+        "nailHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9132
+        },
+        "spellHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10109
+        },
+        "preventParticleRotation": 0,
+        "hitEventReciever": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "forwardBreakEvent": 0,
+        "containingParticles": [],
+        "flingObjectRegister": []
+      }
+    },
+    {
+      "class": "Breakable",
+      "path_id": 12630,
+      "owner": "Tute Pole 26",
+      "world": [
+        172.83999633789062,
+        63.400001525878906,
+        0.4020000100135803
+      ],
+      "active_in_hierarchy": false,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 2217
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 16089350144
+        },
+        "m_Name": "",
+        "wholeRenderer": {
+          "m_FileID": 0,
+          "m_PathID": 10558
+        },
+        "wholeParts": [],
+        "remnantParts": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 3690
+          }
+        ],
+        "debrisParts": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 3832
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 3863
+          }
+        ],
+        "angleOffset": -60.0,
+        "inertBackgroundThreshold": 1.0,
+        "inertForegroundThreshold": -1.0,
+        "effectOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "audioSourcePrefab": {
+          "m_FileID": 4,
+          "m_PathID": 13871
+        },
+        "breakAudioEvent": {
+          "Clip": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "PitchMin": 0.0,
+          "PitchMax": 0.0,
+          "Volume": 0.0
+        },
+        "breakAudioClipTable": {
+          "m_FileID": 2,
+          "m_PathID": 1059
+        },
+        "dustHitRegularPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10825
+        },
+        "dustHitDownPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9706
+        },
+        "flingSpeedMin": 10.0,
+        "flingSpeedMax": 17.0,
+        "strikeEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9134
+        },
+        "nailHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9132
+        },
+        "spellHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10109
+        },
+        "preventParticleRotation": 0,
+        "hitEventReciever": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "forwardBreakEvent": 0,
+        "containingParticles": [],
+        "flingObjectRegister": []
+      }
+    },
+    {
+      "class": "Breakable",
+      "path_id": 12631,
+      "owner": "Tute Pole 4",
+      "world": [
+        169.4770050048828,
+        15.5,
+        0.009999999776482582
+      ],
+      "active_in_hierarchy": true,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 3227
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 16089350144
+        },
+        "m_Name": "",
+        "wholeRenderer": {
+          "m_FileID": 0,
+          "m_PathID": 11384
+        },
+        "wholeParts": [],
+        "remnantParts": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 3694
+          }
+        ],
+        "debrisParts": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 3829
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 3864
+          }
+        ],
+        "angleOffset": -60.0,
+        "inertBackgroundThreshold": 1.0,
+        "inertForegroundThreshold": -1.0,
+        "effectOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "audioSourcePrefab": {
+          "m_FileID": 4,
+          "m_PathID": 13871
+        },
+        "breakAudioEvent": {
+          "Clip": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "PitchMin": 0.0,
+          "PitchMax": 0.0,
+          "Volume": 0.0
+        },
+        "breakAudioClipTable": {
+          "m_FileID": 2,
+          "m_PathID": 1059
+        },
+        "dustHitRegularPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10825
+        },
+        "dustHitDownPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9706
+        },
+        "flingSpeedMin": 10.0,
+        "flingSpeedMax": 17.0,
+        "strikeEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9134
+        },
+        "nailHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9132
+        },
+        "spellHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10109
+        },
+        "preventParticleRotation": 0,
+        "hitEventReciever": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "forwardBreakEvent": 0,
+        "containingParticles": [],
+        "flingObjectRegister": []
+      }
+    },
+    {
+      "class": "Breakable",
+      "path_id": 12649,
+      "owner": "Crossroads Statue Shell 2",
+      "world": [
+        67.56999969482422,
+        33.119998931884766,
+        0.25999999046325684
+      ],
+      "active_in_hierarchy": true,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 3147
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 16089350144
+        },
+        "m_Name": "",
+        "wholeRenderer": {
+          "m_FileID": 0,
+          "m_PathID": 11330
+        },
+        "wholeParts": [],
+        "remnantParts": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 3148
+          }
+        ],
+        "debrisParts": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 3849
+          }
+        ],
+        "angleOffset": -60.0,
+        "inertBackgroundThreshold": 1.0,
+        "inertForegroundThreshold": -1.0,
+        "effectOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "audioSourcePrefab": {
+          "m_FileID": 4,
+          "m_PathID": 13871
+        },
+        "breakAudioEvent": {
+          "Clip": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "PitchMin": 0.0,
+          "PitchMax": 0.0,
+          "Volume": 0.0
+        },
+        "breakAudioClipTable": {
+          "m_FileID": 2,
+          "m_PathID": 1059
+        },
+        "dustHitRegularPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10825
+        },
+        "dustHitDownPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9706
+        },
+        "flingSpeedMin": 10.0,
+        "flingSpeedMax": 17.0,
+        "strikeEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9134
+        },
+        "nailHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9132
+        },
+        "spellHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10109
+        },
+        "preventParticleRotation": 0,
+        "hitEventReciever": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "forwardBreakEvent": 0,
+        "containingParticles": [],
+        "flingObjectRegister": []
+      }
+    },
+    {
+      "class": "Breakable",
+      "path_id": 12650,
+      "owner": "Crossroads Statue Shell",
+      "world": [
+        111.66999816894531,
+        63.060001373291016,
+        0.07999999821186066
+      ],
+      "active_in_hierarchy": true,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 3414
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 16089350144
+        },
+        "m_Name": "",
+        "wholeRenderer": {
+          "m_FileID": 0,
+          "m_PathID": 11545
+        },
+        "wholeParts": [],
+        "remnantParts": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 3413
+          }
+        ],
+        "debrisParts": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 3848
+          }
+        ],
+        "angleOffset": -60.0,
+        "inertBackgroundThreshold": 1.0,
+        "inertForegroundThreshold": -1.0,
+        "effectOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "audioSourcePrefab": {
+          "m_FileID": 4,
+          "m_PathID": 13871
+        },
+        "breakAudioEvent": {
+          "Clip": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "PitchMin": 0.0,
+          "PitchMax": 0.0,
+          "Volume": 0.0
+        },
+        "breakAudioClipTable": {
+          "m_FileID": 2,
+          "m_PathID": 1059
+        },
+        "dustHitRegularPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10825
+        },
+        "dustHitDownPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9706
+        },
+        "flingSpeedMin": 10.0,
+        "flingSpeedMax": 17.0,
+        "strikeEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9134
+        },
+        "nailHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9132
+        },
+        "spellHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10109
+        },
+        "preventParticleRotation": 0,
+        "hitEventReciever": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "forwardBreakEvent": 0,
+        "containingParticles": [],
+        "flingObjectRegister": []
+      }
+    },
+    {
+      "class": "Breakable",
+      "path_id": 12683,
+      "owner": "health plant 01 break",
+      "world": [
+        53.630001068115234,
+        58.65999984741211,
+        0.5299999713897705
+      ],
+      "active_in_hierarchy": true,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 2315
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 16089350144
+        },
+        "m_Name": "",
+        "wholeRenderer": {
+          "m_FileID": 0,
+          "m_PathID": 10684
+        },
+        "wholeParts": [],
+        "remnantParts": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 2316
+          }
+        ],
+        "debrisParts": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 3853
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 3786
+          }
+        ],
+        "angleOffset": -60.0,
+        "inertBackgroundThreshold": 1.0,
+        "inertForegroundThreshold": -1.0,
+        "effectOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "audioSourcePrefab": {
+          "m_FileID": 4,
+          "m_PathID": 13871
+        },
+        "breakAudioEvent": {
+          "Clip": {
+            "m_FileID": 2,
+            "m_PathID": 163
+          },
+          "PitchMin": 0.8999999761581421,
+          "PitchMax": 1.100000023841858,
+          "Volume": 1.0
+        },
+        "breakAudioClipTable": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "dustHitRegularPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10825
+        },
+        "dustHitDownPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9706
+        },
+        "flingSpeedMin": 10.0,
+        "flingSpeedMax": 17.0,
+        "strikeEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9134
+        },
+        "nailHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9132
+        },
+        "spellHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10109
+        },
+        "preventParticleRotation": 0,
+        "hitEventReciever": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "forwardBreakEvent": 0,
+        "containingParticles": [],
+        "flingObjectRegister": []
+      }
+    },
+    {
+      "class": "DamageHero",
+      "path_id": 12700,
+      "owner": "Stalactite Hazard 1",
+      "world": [
+        144.83999633789062,
+        49.470001220703125,
+        0.009999999776482582
+      ],
+      "active_in_hierarchy": true,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 760
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 10821304320
+        },
+        "m_Name": "",
+        "damageDealt": 1,
+        "hazardType": 1,
+        "shadowDashHazard": 0,
+        "resetOnEnable": 0
+      }
+    },
+    {
+      "class": "DamageHero",
+      "path_id": 12701,
+      "owner": "Stalactite Hazard 2",
+      "world": [
+        148.1199951171875,
+        49.650001525878906,
+        0.009999999776482582
+      ],
+      "active_in_hierarchy": true,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 869
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 10821304320
+        },
+        "m_Name": "",
+        "damageDealt": 1,
+        "hazardType": 1,
+        "shadowDashHazard": 0,
+        "resetOnEnable": 0
+      }
+    },
+    {
+      "class": "DamageHero",
+      "path_id": 12702,
+      "owner": "Stalactite Hazard 5",
+      "world": [
+        60.880001068115234,
+        50.869998931884766,
+        0.009999999776482582
+      ],
+      "active_in_hierarchy": true,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 350
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 10821304320
+        },
+        "m_Name": "",
+        "damageDealt": 1,
+        "hazardType": 1,
+        "shadowDashHazard": 0,
+        "resetOnEnable": 0
+      }
+    },
+    {
+      "class": "DamageHero",
+      "path_id": 12703,
+      "owner": "Stalactite Hazard",
+      "world": [
+        140.1199951171875,
+        49.56999969482422,
+        0.009999999776482582
+      ],
+      "active_in_hierarchy": true,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 1305
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 10821304320
+        },
+        "m_Name": "",
+        "damageDealt": 1,
+        "hazardType": 1,
+        "shadowDashHazard": 0,
+        "resetOnEnable": 0
+      }
+    },
+    {
+      "class": "DamageHero",
+      "path_id": 12704,
+      "owner": "Stalactite Hazard 4",
+      "world": [
+        152.8300018310547,
+        50.150001525878906,
+        0.009999999776482582
+      ],
+      "active_in_hierarchy": true,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 2550
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 10821304320
+        },
+        "m_Name": "",
+        "damageDealt": 1,
+        "hazardType": 1,
+        "shadowDashHazard": 0,
+        "resetOnEnable": 0
+      }
+    },
+    {
+      "class": "DamageHero",
+      "path_id": 12705,
+      "owner": "Stalactite Hazard (1)",
+      "world": [
+        86.43000030517578,
+        51.88999938964844,
+        0.009999999776482582
+      ],
+      "active_in_hierarchy": true,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 2730
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 10821304320
+        },
+        "m_Name": "",
+        "damageDealt": 1,
+        "hazardType": 1,
+        "shadowDashHazard": 0,
+        "resetOnEnable": 0
+      }
+    },
+    {
+      "class": "DamageHero",
+      "path_id": 12706,
+      "owner": "Stalactite Hazard",
+      "world": [
+        124.38999938964844,
+        37.119998931884766,
+        0.009999999776482582
+      ],
+      "active_in_hierarchy": true,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 2928
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 10821304320
+        },
+        "m_Name": "",
+        "damageDealt": 1,
+        "hazardType": 1,
+        "shadowDashHazard": 0,
+        "resetOnEnable": 0
+      }
+    },
+    {
+      "class": "DamageHero",
+      "path_id": 12707,
+      "owner": "Stalactite Hazard 3",
+      "world": [
+        150.11000061035156,
+        49.7599983215332,
+        0.009999999776482582
+      ],
+      "active_in_hierarchy": true,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 2970
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 10821304320
+        },
+        "m_Name": "",
+        "damageDealt": 1,
+        "hazardType": 1,
+        "shadowDashHazard": 0,
+        "resetOnEnable": 0
+      }
+    },
+    {
+      "class": "Breakable",
+      "path_id": 12708,
+      "owner": "Tute Door 1",
+      "world": [
+        59.59000015258789,
+        12.529999732971191,
+        0.009999999776482582
+      ],
+      "active_in_hierarchy": true,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 2192
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 16089350144
+        },
+        "m_Name": "",
+        "wholeRenderer": {
+          "m_FileID": 0,
+          "m_PathID": 10546
+        },
+        "wholeParts": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 3777
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 1163
+          }
+        ],
+        "remnantParts": [],
+        "debrisParts": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 3872
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 2190
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 2188
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 2191
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 2189
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 2194
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 3774
+          }
+        ],
+        "angleOffset": -60.0,
+        "inertBackgroundThreshold": 1.0,
+        "inertForegroundThreshold": -1.0,
+        "effectOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "audioSourcePrefab": {
+          "m_FileID": 4,
+          "m_PathID": 13871
+        },
+        "breakAudioEvent": {
+          "Clip": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "PitchMin": 0.0,
+          "PitchMax": 0.0,
+          "Volume": 0.0
+        },
+        "breakAudioClipTable": {
+          "m_FileID": 2,
+          "m_PathID": 1059
+        },
+        "dustHitRegularPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10825
+        },
+        "dustHitDownPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9706
+        },
+        "flingSpeedMin": 10.0,
+        "flingSpeedMax": 17.0,
+        "strikeEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9134
+        },
+        "nailHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9132
+        },
+        "spellHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10109
+        },
+        "preventParticleRotation": 0,
+        "hitEventReciever": {
+          "m_FileID": 0,
+          "m_PathID": 652
+        },
+        "forwardBreakEvent": 1,
+        "containingParticles": [],
+        "flingObjectRegister": []
+      }
+    },
+    {
+      "class": "Breakable",
+      "path_id": 12709,
+      "owner": "Tute Door 4",
+      "world": [
+        102.75,
+        12.529999732971191,
+        0.009999999776482582
+      ],
+      "active_in_hierarchy": true,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 1328
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 16089350144
+        },
+        "m_Name": "",
+        "wholeRenderer": {
+          "m_FileID": 0,
+          "m_PathID": 9919
+        },
+        "wholeParts": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 3778
+          }
+        ],
+        "remnantParts": [],
+        "debrisParts": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 3871
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 1329
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 1327
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 1330
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 1326
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 1331
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 3775
+          }
+        ],
+        "angleOffset": -60.0,
+        "inertBackgroundThreshold": 1.0,
+        "inertForegroundThreshold": -1.0,
+        "effectOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "audioSourcePrefab": {
+          "m_FileID": 4,
+          "m_PathID": 13871
+        },
+        "breakAudioEvent": {
+          "Clip": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "PitchMin": 0.0,
+          "PitchMax": 0.0,
+          "Volume": 0.0
+        },
+        "breakAudioClipTable": {
+          "m_FileID": 2,
+          "m_PathID": 1059
+        },
+        "dustHitRegularPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10825
+        },
+        "dustHitDownPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9706
+        },
+        "flingSpeedMin": 10.0,
+        "flingSpeedMax": 17.0,
+        "strikeEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9134
+        },
+        "nailHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9132
+        },
+        "spellHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10109
+        },
+        "preventParticleRotation": 0,
+        "hitEventReciever": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "forwardBreakEvent": 0,
+        "containingParticles": [],
+        "flingObjectRegister": []
+      }
+    },
+    {
+      "class": "Breakable",
+      "path_id": 12721,
+      "owner": "health plant 02 break",
+      "world": [
+        56.209999084472656,
+        58.439998626708984,
+        0.6000000238418579
+      ],
+      "active_in_hierarchy": true,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 2490
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 16089350144
+        },
+        "m_Name": "",
+        "wholeRenderer": {
+          "m_FileID": 0,
+          "m_PathID": 10776
+        },
+        "wholeParts": [],
+        "remnantParts": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 2488
+          }
+        ],
+        "debrisParts": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 3851
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 3787
+          }
+        ],
+        "angleOffset": -60.0,
+        "inertBackgroundThreshold": 1.0,
+        "inertForegroundThreshold": -1.0,
+        "effectOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "audioSourcePrefab": {
+          "m_FileID": 4,
+          "m_PathID": 13871
+        },
+        "breakAudioEvent": {
+          "Clip": {
+            "m_FileID": 2,
+            "m_PathID": 163
+          },
+          "PitchMin": 0.8999999761581421,
+          "PitchMax": 1.100000023841858,
+          "Volume": 1.0
+        },
+        "breakAudioClipTable": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "dustHitRegularPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10825
+        },
+        "dustHitDownPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9706
+        },
+        "flingSpeedMin": 10.0,
+        "flingSpeedMax": 17.0,
+        "strikeEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9134
+        },
+        "nailHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9132
+        },
+        "spellHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10109
+        },
+        "preventParticleRotation": 0,
+        "hitEventReciever": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "forwardBreakEvent": 0,
+        "containingParticles": [],
+        "flingObjectRegister": []
+      }
+    },
+    {
+      "class": "Breakable",
+      "path_id": 12722,
+      "owner": "health plant 02 break",
+      "world": [
+        62.83000183105469,
+        58.83000183105469,
+        0.6000000238418579
+      ],
+      "active_in_hierarchy": true,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 2227
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 16089350144
+        },
+        "m_Name": "",
+        "wholeRenderer": {
+          "m_FileID": 0,
+          "m_PathID": 10604
+        },
+        "wholeParts": [],
+        "remnantParts": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 2225
+          }
+        ],
+        "debrisParts": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 3850
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 3788
+          }
+        ],
+        "angleOffset": -60.0,
+        "inertBackgroundThreshold": 1.0,
+        "inertForegroundThreshold": -1.0,
+        "effectOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "audioSourcePrefab": {
+          "m_FileID": 4,
+          "m_PathID": 13871
+        },
+        "breakAudioEvent": {
+          "Clip": {
+            "m_FileID": 2,
+            "m_PathID": 163
+          },
+          "PitchMin": 0.8999999761581421,
+          "PitchMax": 1.100000023841858,
+          "Volume": 1.0
+        },
+        "breakAudioClipTable": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "dustHitRegularPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10825
+        },
+        "dustHitDownPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9706
+        },
+        "flingSpeedMin": 10.0,
+        "flingSpeedMax": 17.0,
+        "strikeEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9134
+        },
+        "nailHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9132
+        },
+        "spellHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10109
+        },
+        "preventParticleRotation": 0,
+        "hitEventReciever": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "forwardBreakEvent": 0,
+        "containingParticles": [],
+        "flingObjectRegister": []
+      }
+    },
+    {
+      "class": "Breakable",
+      "path_id": 12723,
+      "owner": "health plant 02 break",
+      "world": [
+        60.400001525878906,
+        58.68000030517578,
+        -0.9100000262260437
+      ],
+      "active_in_hierarchy": true,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 3081
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 16089350144
+        },
+        "m_Name": "",
+        "wholeRenderer": {
+          "m_FileID": 0,
+          "m_PathID": 11215
+        },
+        "wholeParts": [],
+        "remnantParts": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 3080
+          }
+        ],
+        "debrisParts": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 3852
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 3789
+          }
+        ],
+        "angleOffset": -60.0,
+        "inertBackgroundThreshold": 1.0,
+        "inertForegroundThreshold": -1.0,
+        "effectOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "audioSourcePrefab": {
+          "m_FileID": 4,
+          "m_PathID": 13871
+        },
+        "breakAudioEvent": {
+          "Clip": {
+            "m_FileID": 2,
+            "m_PathID": 163
+          },
+          "PitchMin": 0.8999999761581421,
+          "PitchMax": 1.100000023841858,
+          "Volume": 1.0
+        },
+        "breakAudioClipTable": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "dustHitRegularPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10825
+        },
+        "dustHitDownPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9706
+        },
+        "flingSpeedMin": 10.0,
+        "flingSpeedMax": 17.0,
+        "strikeEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9134
+        },
+        "nailHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 9132
+        },
+        "spellHitEffectPrefab": {
+          "m_FileID": 4,
+          "m_PathID": 10109
+        },
+        "preventParticleRotation": 0,
+        "hitEventReciever": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "forwardBreakEvent": 0,
+        "containingParticles": [],
+        "flingObjectRegister": []
+      }
+    },
+    {
+      "class": "CameraLockArea",
+      "path_id": 12736,
+      "owner": "CameraLockArea 1 (1)",
+      "world": [
+        196.10000610351562,
+        32.15999984741211,
+        0.0
+      ],
+      "active_in_hierarchy": true,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 195
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 44493176832
+        },
+        "m_Name": "",
+        "cameraXMin": 172.39999389648438,
+        "cameraYMin": 20.100000381469727,
+        "cameraXMax": -1.0,
+        "cameraYMax": -1.0,
+        "preventLookUp": 0,
+        "preventLookDown": 1,
+        "maxPriority": 0
+      }
+    },
+    {
+      "class": "CameraLockArea",
+      "path_id": 12737,
+      "owner": "CameraLockArea 11",
+      "world": [
+        193.13999938964844,
+        72.81999969482422,
+        0.0
+      ],
+      "active_in_hierarchy": true,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 252
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 44493176832
+        },
+        "m_Name": "",
+        "cameraXMin": -1.0,
+        "cameraYMin": 68.5,
+        "cameraXMax": -1.0,
+        "cameraYMax": 68.5,
+        "preventLookUp": 0,
+        "preventLookDown": 0,
+        "maxPriority": 0
+      }
+    },
+    {
+      "class": "CameraLockArea",
+      "path_id": 12738,
+      "owner": "CameraLockArea 3",
+      "world": [
+        120.13677978515625,
+        72.8243179321289,
+        0.0
+      ],
+      "active_in_hierarchy": true,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 530
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 44493176832
+        },
+        "m_Name": "",
+        "cameraXMin": -1.0,
+        "cameraYMin": 66.26000213623047,
+        "cameraXMax": -1.0,
+        "cameraYMax": 68.2300033569336,
+        "preventLookUp": 0,
+        "preventLookDown": 0,
+        "maxPriority": 0
+      }
+    },
+    {
+      "class": "CameraLockArea",
+      "path_id": 12739,
+      "owner": "CameraLockArea 13",
+      "world": [
+        35.716773986816406,
+        19.354318618774414,
+        0.0
+      ],
+      "active_in_hierarchy": true,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 775
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 44493176832
+        },
+        "m_Name": "",
+        "cameraXMin": 30.0,
+        "cameraYMin": 14.109999656677246,
+        "cameraXMax": -1.0,
+        "cameraYMax": 14.109999656677246,
+        "preventLookUp": 0,
+        "preventLookDown": 1,
+        "maxPriority": 0
+      }
+    },
+    {
+      "class": "CameraLockArea",
+      "path_id": 12740,
+      "owner": "CameraLockArea 8",
+      "world": [
+        122.05999755859375,
+        40.65999984741211,
+        0.0
+      ],
+      "active_in_hierarchy": true,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 1602
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 44493176832
+        },
+        "m_Name": "",
+        "cameraXMin": -1.0,
+        "cameraYMin": 33.0,
+        "cameraXMax": -1.0,
+        "cameraYMax": 33.0,
+        "preventLookUp": 0,
+        "preventLookDown": 0,
+        "maxPriority": 0
+      }
+    },
+    {
+      "class": "CameraLockArea",
+      "path_id": 12741,
+      "owner": "CameraLockArea 7",
+      "world": [
+        155.08999633789062,
+        42.86000061035156,
+        0.0
+      ],
+      "active_in_hierarchy": true,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 2002
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 44493176832
+        },
+        "m_Name": "",
+        "cameraXMin": -1.0,
+        "cameraYMin": 39.95000076293945,
+        "cameraXMax": -1.0,
+        "cameraYMax": 44.20000076293945,
+        "preventLookUp": 0,
+        "preventLookDown": 0,
+        "maxPriority": 0
+      }
+    },
+    {
+      "class": "CameraLockArea",
+      "path_id": 12742,
+      "owner": "CameraLockArea Collapser",
+      "world": [
+        120.13677978515625,
+        72.8243179321289,
+        0.0
+      ],
+      "active_in_hierarchy": true,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 2213
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 44493176832
+        },
+        "m_Name": "",
+        "cameraXMin": -1.0,
+        "cameraYMin": 66.26000213623047,
+        "cameraXMax": -1.0,
+        "cameraYMax": 68.2300033569336,
+        "preventLookUp": 0,
+        "preventLookDown": 0,
+        "maxPriority": 0
+      }
+    },
+    {
+      "class": "CameraLockArea",
+      "path_id": 12743,
+      "owner": "CameraLockArea 4",
+      "world": [
+        70.7167739868164,
+        52.78431701660156,
+        0.0
+      ],
+      "active_in_hierarchy": true,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 2205
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 44493176832
+        },
+        "m_Name": "",
+        "cameraXMin": 65.5999984741211,
+        "cameraYMin": 30.0,
+        "cameraXMax": -1.0,
+        "cameraYMax": 47.56999969482422,
+        "preventLookUp": 0,
+        "preventLookDown": 0,
+        "maxPriority": 0
+      }
+    },
+    {
+      "class": "CameraLockArea",
+      "path_id": 12744,
+      "owner": "CameraLockArea 1",
+      "world": [
+        15.696773529052734,
+        19.354318618774414,
+        0.0
+      ],
+      "active_in_hierarchy": true,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 2349
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 44493176832
+        },
+        "m_Name": "",
+        "cameraXMin": -1.0,
+        "cameraYMin": 14.109999656677246,
+        "cameraXMax": 50.0,
+        "cameraYMax": -1.0,
+        "preventLookUp": 0,
+        "preventLookDown": 1,
+        "maxPriority": 0
+      }
+    },
+    {
+      "class": "CameraLockArea",
+      "path_id": 12745,
+      "owner": "CameraLockArea 14",
+      "world": [
+        140.41000366210938,
+        40.65999984741211,
+        0.0
+      ],
+      "active_in_hierarchy": true,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 2409
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 44493176832
+        },
+        "m_Name": "",
+        "cameraXMin": -1.0,
+        "cameraYMin": -1.0,
+        "cameraXMax": -1.0,
+        "cameraYMax": 34.709999084472656,
+        "preventLookUp": 0,
+        "preventLookDown": 0,
+        "maxPriority": 0
+      }
+    },
+    {
+      "class": "CameraLockArea",
+      "path_id": 12746,
+      "owner": "CameraLockArea 10",
+      "world": [
+        178.10000610351562,
+        45.70000076293945,
+        0.0
+      ],
+      "active_in_hierarchy": true,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 2605
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 44493176832
+        },
+        "m_Name": "",
+        "cameraXMin": -1.0,
+        "cameraYMin": 38.0,
+        "cameraXMax": -1.0,
+        "cameraYMax": 38.0,
+        "preventLookUp": 0,
+        "preventLookDown": 0,
+        "maxPriority": 0
+      }
+    },
+    {
+      "class": "CameraLockArea",
+      "path_id": 12747,
+      "owner": "CameraLockArea 9",
+      "world": [
+        158.61000061035156,
+        14.699999809265137,
+        0.0
+      ],
+      "active_in_hierarchy": true,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 2654
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 44493176832
+        },
+        "m_Name": "",
+        "cameraXMin": -1.0,
+        "cameraYMin": 0.0,
+        "cameraXMax": 157.5,
+        "cameraYMax": -1.0,
+        "preventLookUp": 0,
+        "preventLookDown": 1,
+        "maxPriority": 0
+      }
+    },
+    {
+      "class": "CameraLockArea",
+      "path_id": 12748,
+      "owner": "CameraLockArea 2",
+      "world": [
+        66.11677551269531,
+        69.72431945800781,
+        0.0
+      ],
+      "active_in_hierarchy": true,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 2724
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 44493176832
+        },
+        "m_Name": "",
+        "cameraXMin": 60.70000076293945,
+        "cameraYMin": 62.5,
+        "cameraXMax": 60.70000076293945,
+        "cameraYMax": 62.5,
+        "preventLookUp": 0,
+        "preventLookDown": 0,
+        "maxPriority": 0
+      }
+    },
+    {
+      "class": "CameraLockArea",
+      "path_id": 12749,
+      "owner": "CameraLockArea 5",
+      "world": [
+        86.49677276611328,
+        52.78431701660156,
+        0.0
+      ],
+      "active_in_hierarchy": true,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 2895
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 44493176832
+        },
+        "m_Name": "",
+        "cameraXMin": -1.0,
+        "cameraYMin": 30.0,
+        "cameraXMax": -1.0,
+        "cameraYMax": -1.0,
+        "preventLookUp": 0,
+        "preventLookDown": 0,
+        "maxPriority": 0
+      }
+    },
+    {
+      "class": "CameraLockArea",
+      "path_id": 12750,
+      "owner": "CameraLockArea",
+      "world": [
+        35.716773986816406,
+        19.354318618774414,
+        0.0
+      ],
+      "active_in_hierarchy": true,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 2914
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 44493176832
+        },
+        "m_Name": "",
+        "cameraXMin": 30.0,
+        "cameraYMin": 14.109999656677246,
+        "cameraXMax": -1.0,
+        "cameraYMax": 14.109999656677246,
+        "preventLookUp": 0,
+        "preventLookDown": 1,
+        "maxPriority": 0
+      }
+    },
+    {
+      "class": "CameraLockArea",
+      "path_id": 12751,
+      "owner": "CameraLockArea 6",
+      "world": [
+        155.08999633789062,
+        42.86000061035156,
+        0.0
+      ],
+      "active_in_hierarchy": true,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 2988
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 44493176832
+        },
+        "m_Name": "",
+        "cameraXMin": -1.0,
+        "cameraYMin": 42.70000076293945,
+        "cameraXMax": -1.0,
+        "cameraYMax": 42.70000076293945,
+        "preventLookUp": 0,
+        "preventLookDown": 0,
+        "maxPriority": 0
+      }
+    },
+    {
+      "class": "TransitionPoint",
+      "path_id": 12752,
+      "owner": "right1",
+      "world": [
+        193.5,
+        68.0,
+        0.0
+      ],
+      "active_in_hierarchy": true,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 279
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 31088181248
+        },
+        "m_Name": "",
+        "isADoor": 0,
+        "dontWalkOutOfDoor": 0,
+        "entryDelay": 0.0,
+        "alwaysEnterRight": 0,
+        "alwaysEnterLeft": 0,
+        "hardLandOnExit": 0,
+        "targetScene": "Town",
+        "entryPoint": "left1",
+        "entryOffset": {
+          "x": -1.0,
+          "y": 0.0
+        },
+        "alwaysUnloadUnusedAssets": 0,
+        "customFadeFSM": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "nonHazardGate": 0,
+        "respawnMarker": {
+          "m_FileID": 0,
+          "m_PathID": 11956
+        },
+        "atmosSnapshot": {
+          "m_FileID": 4,
+          "m_PathID": 3835
+        },
+        "enviroSnapshot": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "actorSnapshot": {
+          "m_FileID": 4,
+          "m_PathID": 3827
+        },
+        "musicSnapshot": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "sceneLoadVisualization": 0,
+        "customFade": 0,
+        "forceWaitFetch": 0
+      }
+    },
+    {
+      "class": "TransitionPoint",
+      "path_id": 12753,
+      "owner": "top1",
+      "world": [
+        34.5,
+        93.5,
+        0.0
+      ],
+      "active_in_hierarchy": true,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 980
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 31088181248
+        },
+        "m_Name": "",
+        "isADoor": 0,
+        "dontWalkOutOfDoor": 0,
+        "entryDelay": 1.0,
+        "alwaysEnterRight": 0,
+        "alwaysEnterLeft": 0,
+        "hardLandOnExit": 0,
+        "targetScene": "Cliffs_02",
+        "entryPoint": "bot2",
+        "entryOffset": {
+          "x": 0.0,
+          "y": 3.5
+        },
+        "alwaysUnloadUnusedAssets": 0,
+        "customFadeFSM": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "nonHazardGate": 0,
+        "respawnMarker": {
+          "m_FileID": 0,
+          "m_PathID": 11995
+        },
+        "atmosSnapshot": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "enviroSnapshot": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "actorSnapshot": {
+          "m_FileID": 4,
+          "m_PathID": 3827
+        },
+        "musicSnapshot": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "sceneLoadVisualization": 0,
+        "customFade": 0,
+        "forceWaitFetch": 0
+      }
+    },
+    {
+      "class": "TransitionPoint",
+      "path_id": 12754,
+      "owner": "top2",
+      "world": [
+        11.0,
+        80.5,
+        0.0
+      ],
+      "active_in_hierarchy": true,
+      "data": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 2505
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 16777216,
+          "m_PathID": 31088181248
+        },
+        "m_Name": "",
+        "isADoor": 0,
+        "dontWalkOutOfDoor": 0,
+        "entryDelay": 0.0,
+        "alwaysEnterRight": 0,
+        "alwaysEnterLeft": 0,
+        "hardLandOnExit": 0,
+        "targetScene": "Cliffs_02",
+        "entryPoint": "bot1",
+        "entryOffset": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "alwaysUnloadUnusedAssets": 0,
+        "customFadeFSM": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "nonHazardGate": 0,
+        "respawnMarker": {
+          "m_FileID": 0,
+          "m_PathID": 12110
+        },
+        "atmosSnapshot": {
+          "m_FileID": 4,
+          "m_PathID": 3835
+        },
+        "enviroSnapshot": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "actorSnapshot": {
+          "m_FileID": 4,
+          "m_PathID": 3827
+        },
+        "musicSnapshot": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "sceneLoadVisualization": 0,
+        "customFade": 0,
+        "forceWaitFetch": 0
+      }
+    }
+  ],
+  "errors": []
+}

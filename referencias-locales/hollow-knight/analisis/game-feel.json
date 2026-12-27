@@ -1,0 +1,50 @@
+{
+  "resumen": {
+    "heroe": {},
+    "invulnerable_pulse": [
+      {
+        "dueno": "Knight",
+        "invulColor": {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "pulseDuration": 0.10000000149011612
+      }
+    ],
+    "muerte_enemigos": {
+      "enemyDeathType": {
+        "0": 34,
+        "5": 1
+      },
+      "doKillFreeze": {
+        "1": 35
+      },
+      "corpseFlingSpeed": {
+        "15.0": 23,
+        "10.0": 2,
+        "20.0": 10
+      },
+      "lowCorpseArc": {
+        "0": 35
+      }
+    },
+    "conteo_clases": {
+      "InvulnerablePulse": 1,
+      "NailSlash": 5,
+      "HeroBox": 1,
+      "EnemyDeathEffects": 35,
+      "InfectedEnemyEffects": 35,
+      "HealthManager": 43
+    },
+    "errores": 1
+  },
+  "errores": [
+    {
+      "archivo": "resources.assets",
+      "path_id": 20549,
+      "error": "Expected to read 9308 bytes, but only read 9256 bytes"
+    }
+  ]
+}
